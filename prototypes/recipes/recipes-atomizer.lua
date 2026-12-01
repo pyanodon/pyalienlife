@@ -677,7 +677,7 @@ if mods.pyalternativeenergy then
     RECIPE {
         type = "recipe",
         name = "chitin-to-geothermal-water-new",
-        category = "atomizer",
+        categories = {"atomizer"},
         enabled = false,
         energy_required = 10,
         ingredients = {
@@ -691,7 +691,7 @@ if mods.pyalternativeenergy then
     RECIPE {
         type = "recipe",
         name = "bonemeal-to-geothermal-water",
-        category = "atomizer",
+        categories = {"atomizer"},
         enabled = false,
         energy_requred = 10,
         ingredients = {
@@ -706,7 +706,7 @@ if mods.pyalternativeenergy then
     RECIPE {
         type = "recipe",
         name = "heat-geothermal-water-to-3000",
-        category = "rhe",
+        categories = {"rhe"},
         enabled = false,
         energy_required = 10, -- I chose this number for fun :)
         ingredients = {
@@ -721,7 +721,7 @@ if mods.pyalternativeenergy then
     RECIPE {
         type = "recipe",
         name = "chitin-to-geothermal-water-new",
-        category = "atomizer",
+        categories = {"atomizer"},
         enabled = false,
         energy_required = 10,
         ingredients = {
@@ -735,7 +735,7 @@ if mods.pyalternativeenergy then
     RECIPE {
         type = "recipe",
         name = "bonemeal-to-geothermal-water",
-        category = "atomizer",
+        categories = {"atomizer"},
         enabled = false,
         energy_requred = 10,
         ingredients = {
@@ -750,7 +750,7 @@ if mods.pyalternativeenergy then
     RECIPE {
         type = "recipe",
         name = "heat-geothermal-water-to-3000",
-        category = "rhe",
+        categories = {"rhe"},
         enabled = false,
         energy_required = 10, -- I chose this number for fun :)
         ingredients = {
