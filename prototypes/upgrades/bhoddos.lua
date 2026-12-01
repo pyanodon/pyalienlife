@@ -16,7 +16,7 @@ if data then
         recipe:remove_ingredient("manure")
         recipe:remove_ingredient("bacteria-1-barrel")
         recipe:remove_result("barrel")
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for i, recipe in pairs {
@@ -29,29 +29,26 @@ if data then
         recipe:add_ingredient {type = "item", name = "soil", amount = i}
         recipe:add_result {type = "item", name = "plutonium-oxide", amount = i}
         recipe.main_product = "plutonium-oxide"
-        data:extend {recipe}
+        recipe:extend()
     end
 
-    for i, spore in pairs {
+    for i, recipe in pairs {
         RECIPE("bhoddos-spore"):copy(),
     } do
-        spore.name = spore.name .. "-upgraded"
-        spore.main_product = "bhoddos-spore"
-        spore.ingredients = {
+        recipe.name = recipe.name .. "-upgraded"
+        recipe.main_product = "bhoddos-spore"
+        recipe.ingredients = {
             {type = "item", name = "rich-dust", amount = 1}
         }
-        spore:multiply_result_amount("bhoddos-spore", 10)
-        data:extend {spore}
+        recipe:multiply_result_amount("bhoddos-spore", 10)
+        recipe:extend()
     end
 
-    local sporopollenin = RECIPE("sporopollenin"):copy()
-    sporopollenin.name = "sporopollenin-gills"
+    local sporopollenin = RECIPE("sporopollenin"):copy("sporopollenin-gills"):extend()
     sporopollenin:remove_ingredient("navens-spore")
     sporopollenin:remove_ingredient("rennea")
-    data:extend {sporopollenin}
 
-    local biomass_sporopollenin = RECIPE("biomass-sporopollenin"):copy()
-    biomass_sporopollenin.name = biomass_sporopollenin.name .. "-nerfed"
+    local biomass_sporopollenin = RECIPE("biomass-sporopollenin"):copy("biomass-sporopollenin-nerfed"):extend()
     biomass_sporopollenin:multiply_ingredient_amount("sporopollenin", 3)
     biomass_sporopollenin.results = {
         {type = "item", name = "fungal-substrate", amount = 2}
@@ -59,7 +56,6 @@ if data then
     biomass_sporopollenin.icons = nil
     biomass_sporopollenin.icon = nil
     biomass_sporopollenin.icon_size = nil
-    data:extend {biomass_sporopollenin}
     table.insert(
         data.raw.technology["microfilters-mk02"].effects--[[@cast -?]],
         {

@@ -21,7 +21,7 @@ if data then
             recipe.results[1].independent_probability = recipe.results[1].independent_probability * 1.5
             recipe.energy_required = recipe.energy_required--[[@cast -?]] * 0.75
         end
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for i, recipe in pairs {
@@ -50,17 +50,15 @@ if data then
             recipe.results[1].independent_probability = recipe.results[1].independent_probability * 0.75
             recipe.energy_required = recipe.energy_required--[[@cast -?]] * 1.5
         end
-        data:extend {recipe}
+        recipe:extend()
     end
 
-    local brains = RECIPE("ex-bra-scro"):copy()
-    brains.name = "scrondrix-brain-slaughterhouse-ex"
+    local brains = RECIPE("ex-bra-scro"):copy("scrondrix-brain-slaughterhouse-ex"):extend()
     brains.localised_name = {"recipe-name.ex-bra-scro"}
     brains:multiply_result_amount("brain", 16)
     brains:multiply_result_amount("pineal-gland", 0.25)
 
-    local experimental = RECIPE("Caged-scrondrix-9"):copy()
-    experimental.name = "scrondrix-experimental-treatment"
+    local experimental = RECIPE("Caged-scrondrix-9"):copy("scrondrix-experimental-treatment"):extend()
     experimental:add_ingredient {name = "arthurian-codex", amount = 1, type = "item"}
     experimental.results = {
         {name = "bones",                 amount = 1,     type = "item",  independent_probability = 0.6},
@@ -69,8 +67,6 @@ if data then
         {name = "brain-caged-scrondrix", amount = 1,     type = "item",  independent_probability = 0.4},
     }
     experimental.main_product = "brain-caged-scrondrix"
-
-    data:extend {brains, experimental}
 end
 
 return {

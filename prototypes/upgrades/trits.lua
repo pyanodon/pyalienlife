@@ -7,7 +7,7 @@ if data then
     } do
         recipe.name = recipe.name .. "-mgo"
         recipe:remove_ingredient("trits")
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for _, recipe in pairs {
@@ -19,7 +19,7 @@ if data then
         recipe.name = recipe.name .. "-dc"
         recipe.energy_required = recipe.energy_required--[[@cast -?]] * 2
         recipe:multiply_result_amount("trits", 1.5)
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for i, recipe in pairs {
@@ -30,7 +30,7 @@ if data then
     } do
         recipe.name = recipe.name .. "-with-nexelit"
         recipe:add_ingredient {type = "item", name = "high-grade-nexelit", amount = i * 100}
-        data:extend {recipe}
+        recipe:extend()
     end
 end
 

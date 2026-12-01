@@ -9,7 +9,7 @@ if data then
         recipe:add_ingredient {name = "soil", amount = 40 * i, type = "item"}
         recipe:multiply_result_amount("cadaveric-arum", 1.3)
         recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 1.15)
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for i, recipe in pairs {
@@ -20,7 +20,7 @@ if data then
     } do
         recipe.name = recipe.name .. "-with-nanofibrils"
         recipe:add_ingredient {name = "nanofibrils", amount = 10 * (2 ^ (i - 1)), type = "item"}
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for i, recipe in pairs {
@@ -32,7 +32,7 @@ if data then
         recipe.name = recipe.name .. "-msa"
         recipe.main_product = "cadaveric-arum"
         recipe:add_result {name = "msa", amount = 55 * i, type = "fluid"}
-        data:extend {recipe}
+        recipe:extend()
     end
 end
 

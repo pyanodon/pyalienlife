@@ -80,7 +80,7 @@ if data then
         recipe:add_result_amount("fish", -i)
         recipe:add_result {type = "item", name = "fish-food-01", amount = i}
         recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 0.9)
-        data:extend {recipe}
+        recipe:extend()
     end
 
     local ingredients = table.deepcopy(data.raw.recipe["fish-hydrolysate"].ingredients)--[[@as data.IngredientPrototype[] ]]
@@ -153,7 +153,7 @@ if data then
             recipe:add_result(path_three_dousing_byproducts[j])
         end
         recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 0.9)
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for i = 1, 4 do

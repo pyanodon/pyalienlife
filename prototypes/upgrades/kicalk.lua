@@ -13,7 +13,7 @@ if data then
         recipe:add_result {type = "item", name = "kicalk", amount = math.ceil(amount * 0.35)}
         recipe.main_product = "kicalk-dry"
         recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 0.8)
-        data:extend {recipe}
+        recipe:extend()
     end
 
     data:extend {{
@@ -57,7 +57,7 @@ if data then
     } do
         recipe.name = recipe.name .. "-with-mesh"
         recipe:add_ingredient {name = "heating-system", amount = i, type = "item"}
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for i, recipe in pairs {
@@ -73,7 +73,7 @@ if data then
         recipe:add_ingredient {type = "fluid", amount = 200, name = "water-saline", fluidbox_index = 1}
         recipe.main_product = "kicalk"
         recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 0.8)
-        data:extend {recipe}
+        recipe:extend()
     end
 
     local other_species = {
@@ -114,7 +114,7 @@ if data then
             recipe:add_ingredient {type = "item", name = "ulric-cub", amount = 1}
         end
         recipe:multiply_result_amount("kicalk", 1.35)
-        data:extend {recipe}
+        recipe:extend()
     end
 end
 

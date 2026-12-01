@@ -27,22 +27,14 @@ if data then
         }
     }
 
-    local recipe = RECIPE("snarer-heart"):copy()
-    recipe.name = "snarer-heart-mutation"
-    recipe.results = {
+    RECIPE("snarer-heart"):copy("snarer-heart-mutation"):extend().results = {
         {type = "item", independent_probability = 0.99,  name = "snarer-heart", amount = 1},
         {type = "item", independent_probability = 0.099, name = "snarer-heart", amount = 1}
     }
-    data:extend {recipe}
 
-    recipe = RECIPE("space-suit"):copy()
-    recipe:remove_ingredient("science-coating")
-    recipe.name = "space-suit-mutation"
-    data:extend {recipe}
+    RECIPE("space-suit"):copy("space-suit-mutation"):extend():remove_ingredient("science-coating")
 
-    recipe = RECIPE("space-dingrit"):copy("space-dingrit-mutation")
-    recipe:multiply_ingredient_amount("immunosupressants", 0.5)
-    data:extend {recipe}
+    RECIPE("space-dingrit"):copy("space-dingrit-mutation"):extend():multiply_ingredient_amount("immunosupressants", 0.5)
 
     for i, recipe in pairs {
         RECIPE("dingrits-1"):copy(),
@@ -53,7 +45,7 @@ if data then
         recipe.name = recipe.name .. "-training"
         recipe:add_result {type = "item", amount = 1, independent_probability = 0.8, name = "dingrits-food-01", ignored_by_productivity = 1}
         if i > 2 then recipe:add_result {type = "item", amount = 1, independent_probability = 0.8, name = "dingrits-food-02", ignored_by_productivity = 1} end
-        data:extend {recipe}
+        recipe:extend()
     end
 end
 
