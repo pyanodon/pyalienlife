@@ -4,7 +4,7 @@ RECIPE {
     type = "recipe",
     name = "fluidavan",
     energy_required = 50,
-    category = "creature-chamber",
+    categories = {"creature-chamber"},
     enabled = false,
     ingredients = {
         {type = "item",  name = "cocoon",               amount = 10},
@@ -32,8 +32,9 @@ ITEM {
 
 data:extend {{
     type = "unit",
+    tall = true,
     ai_settings = {do_separation = false},
-    additional_pastable_entities = {"fluidavan", "fluidavan-turd", "flyavan", "flyavan-turd", "caravan", "caravan-turd"},
+    additional_pastable_entities = {"fluidavan", "fluidavan-turd", "flyavan", "flyavan-turd", "fluidflyavan", "fluidflyavan-turd", "caravan", "caravan-turd"},
     name = "fluidavan",
     can_open_gates = true,
     map_color = {1, 1, 1},
