@@ -1,8 +1,6 @@
 if data then
-    local zungror = RECIPE("zungror"):copy()
-    zungror.name = "zungror-with-yaedols-codex"
+    local zungror = RECIPE("zungror"):copy("zungror-with-yaedols-codex"):extend()
     zungror:add_ingredient {name = "yaedols-codex", amount = 6, type = "item"}
-    data:extend {zungror}
 
     for i, recipe in pairs {
         RECIPE("zungror-cocoon-1"):copy(),
@@ -12,20 +10,16 @@ if data then
         recipe.name = recipe.name .. "-rich-clay"
         recipe:add_ingredient {name = "rich-clay", amount = 2, type = "item"}
         recipe:multiply_result_amount("zungror-cocoon", 2)
-        data:extend {recipe}
+        recipe:extend()
     end
 
-    local duplicated_spinner = RECIPE("vsk"):copy()
-    duplicated_spinner.name = "vsk-duplicated"
+    local duplicated_spinner = RECIPE("vsk"):copy("vsk-duplicated"):extend()
     duplicated_spinner.energy_required = duplicated_spinner.energy_required--[[@cast -?]] * 5
     duplicated_spinner:multiply_result_amount("vsk", 5)
-    data:extend {duplicated_spinner}
 
-    local buffed_fiber = RECIPE("pre-fiber-1"):copy()
-    buffed_fiber.name = "pre-fiber-1-buffed"
+    local buffed_fiber = RECIPE("pre-fiber-1"):copy("pre-fiber-1-buffed"):extend()
     buffed_fiber:multiply_ingredient_amount("zungror-cocoon", 0.5)
     buffed_fiber:multiply_result_amount("pre-fiber-1", 10)
-    data:extend {buffed_fiber}
 
     local isotope_table = {
         [{type = "item", name = "pu-239", amount = 2}] = RECIPE("zungror-raising-1"):copy(),
@@ -41,7 +35,7 @@ if data then
         recipe:remove_ingredient("arqad-honey-barrel")
         recipe:remove_result("barrel")
         recipe:add_result_amount("cage", -1)
-        data:extend {recipe}
+        recipe:extend()
     end
 end
 

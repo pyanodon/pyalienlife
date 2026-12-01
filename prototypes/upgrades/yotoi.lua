@@ -1,11 +1,9 @@
 if data then
-    local recipe = RECIPE("yotoi-seeds"):copy()
-    recipe.name = "yotoi-seeds-cold"
+    local recipe = RECIPE("yotoi-seeds"):copy("yotoi-seeds-cold"):extend()
     recipe:add_ingredient {type = "fluid", name = "cold-air", amount = 30}
     recipe:add_ingredient {type = "item", name = "yotoi-leaves", amount = 1}
     recipe:multiply_result_amount("yotoi-seeds", 3)
     recipe.energy_required = recipe.energy_required--[[@cast -?]] * 4
-    data:extend {recipe}
 
     for i, recipe in pairs {
         RECIPE("yotoi-1"):copy(),
@@ -17,7 +15,7 @@ if data then
         recipe:add_ingredient {type = "item", name = "burner-inserter", amount = 1}
         recipe:add_result {name = "yotoi-leaves", amount = i * 4, type = "item"}
         recipe.main_product = "yotoi-leaves"
-        data:extend {recipe}
+        recipe:extend()
     end
 
     data:extend {
@@ -64,7 +62,7 @@ if data then
         recipe:add_result_amount("yotoi", 1)
         recipe:add_result_amount("yotoi-fruit", 1)
         recipe.main_product = "fertilizer"
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for i, recipe in pairs {
@@ -75,7 +73,7 @@ if data then
     } do
         recipe.name = recipe.name .. "-with-nutrient"
         recipe:add_ingredient {type = "item", name = "nutrient", amount = 2 ^ (i - 1)}
-        data:extend {recipe}
+        recipe:extend()
     end
 end
 

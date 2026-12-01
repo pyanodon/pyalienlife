@@ -36,7 +36,7 @@ if data then
     } do
         recipe.name = recipe.name .. "-abacus"
         recipe:add_ingredient {name = "abacus", amount = i, type = "item"}
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for i, recipe in pairs {
@@ -54,7 +54,7 @@ if data then
         recipe.energy_required = recipe.energy_required--[[@cast -?]] / 2
         recipe.main_product = "warmer-stone-brick"
         recipe:remove_ingredient("bedding")
-        data:extend {recipe}
+        recipe:extend()
     end
 
     data:extend {{

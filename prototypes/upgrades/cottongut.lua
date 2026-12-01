@@ -12,7 +12,7 @@ if data then
         recipe.name = recipe.name .. "-80-20"
         recipe:add_result_amount(cottongut_sciences[i], 1)
         recipe.energy_required = recipe.energy_required--[[@cast -?]] * 5
-        data:extend {recipe}
+        recipe:extend()
     end
 
     data:extend {{
@@ -44,7 +44,7 @@ if data then
         recipe:add_ingredient {name = "cottongut-food-03", amount = 1, type = "item"}
         recipe:multiply_result_amount("cottongut", 1.5)
         recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 0.85)
-        data:extend {recipe}
+        recipe:extend()
     end
 
     --[[@type table<integer, string> ]]
@@ -57,7 +57,7 @@ if data then
     } do
         recipe.name = recipe.name .. "-ultrasound"
         recipe:add_ingredient {name = metals[i], amount = 80, type = "item"}--[[@as data.IngredientPrototype]]
-        data:extend {recipe}
+        recipe:extend()
     end
 end
 

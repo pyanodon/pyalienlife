@@ -12,7 +12,7 @@ if data then
         else
             recipe:add_result {name = "chimeric-proteins", amount = i * 20, type = "item"}
         end
-        data:extend {recipe}
+        recipe:extend()
     end
 
     data:extend {{
@@ -50,7 +50,7 @@ if data then
         recipe:add_ingredient {type = "item", name = "hydrofluoric-acid-barrel", amount = 5}
         recipe:add_result_amount("barrel", 5)
         recipe:multiply_result_amount("xeno-egg", 10)
-        data:extend {recipe}
+        recipe:extend()
     end
 end
 

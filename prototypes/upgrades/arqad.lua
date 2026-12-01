@@ -41,17 +41,17 @@ if data then
                 break
             end
         end
-        data:extend {recipe}
+        recipe:extend()
     end
 
-    for recipe, result_name in pairs {
-        [RECIPE("wax"):copy()] = "wax",
-        [RECIPE("wax-to-lube"):copy()] = "lubricant",
-        [RECIPE("honey-comb"):copy()] = "arqad-honey",
+    for result_name, recipe in pairs {
+        ["wax"] = RECIPE("wax"):copy(),
+        ["lubricant"] = RECIPE("wax-to-lube"):copy(),
+        ["arqad-honey"] = RECIPE("honey-comb"):copy(),
     } do
         recipe.name = recipe.name .. "-buffed"
         recipe:multiply_result_amount(result_name, 3)
-        data:extend {recipe}
+        recipe:extend()
     end
 
     data:extend {
@@ -94,7 +94,7 @@ if data then
             machine_recipe.name = machine_recipe.name .. "-with-cags"
             machine_recipe:add_ingredient {name = "cags", amount = 10 * i, type = "item"}
             machine_recipe:add_ingredient {name = "hydrangeaceae", amount = 1, type = "item"}
-            data:extend {machine_recipe}
+            machine_recipe:extend()
         end
     else
         for i, machine_recipe in pairs {
@@ -105,17 +105,16 @@ if data then
         } do
             machine_recipe.name = machine_recipe.name .. "-with-cags"
             machine_recipe:add_ingredient {name = "cags", amount = 10 * i, type = "item"}
-            data:extend {machine_recipe}
+            machine_recipe:extend()
         end
     end
 
-    local ez_queen = RECIPE("arqad"):copy()
-    ez_queen.name = "ez-queen"
+    local ez_queen = RECIPE("arqad"):copy("ez-queen")
     ez_queen:remove_result("arqad")
     ez_queen:add_result {type = "item", name = "arqad-queen", amount = 1}
     ez_queen.energy_required = ez_queen.energy_required--[[@cast -?]] * 2
     ez_queen.main_product = "arqad-queen"
-    data:extend {ez_queen}
+    ez_queen:extend()
 end
 
 return {

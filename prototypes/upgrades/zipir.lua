@@ -22,7 +22,7 @@ if data then
             end
         end
         recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 0.8)
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for i, recipe in pairs {
@@ -42,18 +42,18 @@ if data then
                 break
             end
         end
-        data:extend {recipe}
+        recipe:extend()
     end
 
-    for i, machine_recipe in pairs {
+    for i, recipe in pairs {
         RECIPE("zipir-reef-mk01"):copy(),
         RECIPE("zipir-reef-mk02"):copy(),
         RECIPE("zipir-reef-mk03"):copy(),
         RECIPE("zipir-reef-mk04"):copy(),
     } do
-        machine_recipe.name = machine_recipe.name .. "-with-rc"
-        machine_recipe:add_ingredient {name = "rc-mk0" .. i, amount = 1, type = "item"}
-        data:extend {machine_recipe}
+        recipe.name = recipe.name .. "-with-rc"
+        recipe:add_ingredient {name = "rc-mk0" .. i, amount = 1, type = "item"}
+        recipe:extend()
     end
 end
 

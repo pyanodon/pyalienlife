@@ -35,7 +35,7 @@ if data then
                 end
             end
             if #dna_samples ~= 0 then
-                local replacement = table.deepcopy(recipe)
+                local replacement = recipe:copy()
                 replacement.name = replacement.name .. "-earth-sample-turd"
                 replacement.enabled = false
                 replacement.main_product = replacement.main_product or replacement.results--[[@cast -?]][1]--[[@cast -?]].name
@@ -53,7 +53,7 @@ if data then
             end
         end
     end
-    data:extend(to_add)
+    for _, recipe in pairs(to_add) do recipe:extend() end
 
     --[[@type table<integer, string> ]]
     local arthurians = {
@@ -70,14 +70,13 @@ if data then
     } do
         recipe.name = recipe.name .. "-arthurian"
         recipe:add_ingredient {type = "item", name = arthurians[i], amount = 1}--[[@as data.IngredientPrototype]]
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for _, unit_name in pairs(units) do
         local unit = table.deepcopy(data.raw.unit[unit_name])
         local recipe = RECIPE(unit_name):copy()
-        local item = table.deepcopy(data.raw.item[unit_name] or data.raw["item-with-tags"][unit_name] or data.raw.module[unit_name])
-        if not item then error("no item for " .. unit_name) end
+        local item = ITEM(unit_name):copy()
         local name = unit_name .. "-turd"
 
         unit.name = name
@@ -113,7 +112,9 @@ if data then
             convert_recipe.localised_description = {"recipe-description.will-delete-metadata-warning"}
         end
 
-        data:extend {unit, recipe, item, convert_recipe}
+        recipe:extend()
+        item:extend()
+        data:extend {unit, convert_recipe}
     end
 elseif script then
     ---@diagnostic disable-next-line: assign-type-mismatch

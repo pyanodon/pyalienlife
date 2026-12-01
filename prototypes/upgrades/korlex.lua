@@ -11,7 +11,7 @@ if data then
         recipe:multiply_result_amount("barrel", 2)
         recipe:multiply_result_amount("barrel-milk", 2)
         recipe.energy_required = recipe.energy_required--[[@cast -?]] * 2
-        data:extend {recipe}
+        recipe:extend()
     end
 
     data:extend {{
@@ -40,7 +40,7 @@ if data then
         recipe:add_ingredient {type = "item", name = "barrel-milk", amount = i}
         recipe:add_result {type = "item", name = "empty-barrel-milk", amount = i}
         recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 1.3)
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for i, recipe in pairs {
@@ -54,7 +54,7 @@ if data then
         recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 0.7)
         recipe:add_result {type = "item", name = "kimberlite-grade3", amount_min = i * 11, amount_max = i * 16}
         recipe.main_product = "kimberlite-grade3"
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for i, recipe in pairs {
@@ -65,7 +65,7 @@ if data then
     } do
         recipe.name = recipe.name .. "-with-nexelit"
         recipe:add_ingredient {type = "item", name = "saturated-nexelit-cartridge", amount = 10 * i}
-        data:extend {recipe}
+        recipe:extend()
     end
 end
 

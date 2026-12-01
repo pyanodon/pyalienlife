@@ -15,14 +15,12 @@ if data then
                 result.independent_probability = result.independent_probability--[[@cast -?]] + 0.2
             end
         end
-        data:extend {recipe}
+        recipe:extend()
     end
 
-    local strangelets = RECIPE("full-render-antelope"):copy()
-    strangelets.name = "full-render-antelope-existential"
+    local strangelets = RECIPE("full-render-antelope"):copy("full-render-antelope-existential"):extend()
     strangelets.main_product = "strangelets"
     strangelets:add_result {type = "item", name = "strangelets", independent_probability = 0.5, amount = 1}
-    data:extend {strangelets}
 
     data:extend {
         {

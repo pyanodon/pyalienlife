@@ -8,7 +8,7 @@ if data then
         recipe.name = recipe.name .. "-with-lamp"
         recipe:add_ingredient {type = "item", name = "small-lamp", amount = 1}
         recipe:multiply_result_amount("bio-scafold", 2)
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for i, recipe in pairs {
@@ -19,7 +19,7 @@ if data then
     } do
         recipe.name = recipe.name .. "-yag"
         recipe:add_ingredient {type = "item", name = "yag-laser-module", amount = 2 * i}
-        data:extend {recipe}
+        recipe:extend()
     end
 
     data:extend {

@@ -61,7 +61,7 @@ if data then
     } do
         recipe.name = recipe.name .. "-saddle"
         recipe:add_ingredient {name = "saddle", amount = 1, type = "item"}
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for i, recipe in pairs {
@@ -73,7 +73,7 @@ if data then
         recipe.name = recipe.name .. "-manure"
         recipe:add_result {name = "manure", amount = 2, type = "item"}
         if i ~= 1 then recipe:add_result {name = "bedding", amount_max = 1, type = "item", amount_min = 0} end
-        data:extend {recipe}
+        recipe:extend()
     end
 end
 

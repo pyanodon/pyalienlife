@@ -1,8 +1,5 @@
 if data then
-    local recipe = RECIPE("navens-sample"):copy()
-    recipe.name = "navens-sample-with-vonix-gen"
-    recipe:add_ingredient {type = "item", name = "vonix-codex", amount = 5}
-    data:extend {recipe}
+    RECIPE("navens-sample"):copy("navens-sample-with-vonix-gen"):extend():add_ingredient {type = "item", name = "vonix-codex", amount = 5}
 
     data:extend {{
         type = "recipe",
@@ -63,7 +60,7 @@ if data then
         recipe.main_product = "navens-abomination"
         recipe.results = {{type = "item", name = "navens-abomination", amount = profit[i]}}
         recipe.energy_required = recipe.energy_required--[[@cast -?]] * 1.5
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for i, recipe in pairs {
@@ -74,7 +71,7 @@ if data then
     } do
         recipe.name = recipe.name .. "-sterilization"
         recipe:add_ingredient {type = "fluid", name = "phosphorus-tricloride", amount = 1}
-        data:extend {recipe}
+        recipe:extend()
     end
     table.insert(
         data.raw.technology["microfilters"].effects--[[@cast -?]],

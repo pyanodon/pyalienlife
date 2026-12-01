@@ -37,7 +37,7 @@ if data then
         recipe:add_ingredient {name = "microchip", amount = 1, type = "item"}
         recipe:add_result {name = "microchip", amount = 1, type = "item", independent_probability = 0.25}
         recipe:add_result {name = "fetal-serum", amount_min = 50 * i, amount_max = 70 * i, type = "fluid"}
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for _, recipe in pairs {
@@ -55,7 +55,7 @@ if data then
         recipe:remove_ingredient("fawogae")
         recipe:remove_ingredient("ralesia-seeds")
         recipe:remove_ingredient("bedding")
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for _, poop_recipe in pairs {
@@ -73,7 +73,7 @@ if data then
                 poop_recipe:add_result {name = ingredient.name, amount_min = 0, amount_max = ingredient.amount, type = "item"}--[[@as data.ProductPrototype]]
             end
         end
-        data:extend {poop_recipe}
+        poop_recipe:extend()
     end
 
     local electronics = {"controler-mk01", "controler-mk02", "controler-mk03", "controler-mk04"}--[[@as string[] ]]
@@ -85,7 +85,7 @@ if data then
     } do
         recipe.name = recipe.name .. "-with-electronics"
         recipe:add_ingredient {name = electronics[i], amount = 10 * i, type = "item"}--[[@as data.IngredientPrototype]]
-        data:extend {recipe}
+        recipe:extend()
     end
 end
 
