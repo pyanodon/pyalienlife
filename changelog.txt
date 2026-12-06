@@ -4,6 +4,7 @@ Date: ???
   Changes:
     - Fixed error in 3.1.0 migration when moving from very old PyAL versions
     - Fixed caravan interrupts interrupting themselves
+    - Fixed that dig sites could be beaconed, causing them to instantly produce large amounts of nexelit. Resolves https://github.com/pyanodon/pybugreports/issues/1644
 ---------------------------------------------------------------------------------------------------
 Version: 3.1.9
 Date: 2026-11-16

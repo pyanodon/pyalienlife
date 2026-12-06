@@ -227,6 +227,7 @@ ENTITY {
     energy_usage = "1W",
     crafting_categories = {"dino-dig-site"},
     allowed_module_categories = {"digosaurus"},
+    effect_receiver = {uses_beacon_effects = false},
     energy_source = {
         type = "electric",
         usage_priority = "primary-input",
