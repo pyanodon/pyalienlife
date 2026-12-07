@@ -441,7 +441,7 @@ local function machine_replacement(old_machine_name, new_machine_name, assemblin
                     rocket_parts = old_machine.rocket_parts
                 end
                 crafting_progress = old_machine.crafting_progress
-                bonus_progress = old_machine.bonus_progress
+                bonus_progress = math.max(0, old_machine.bonus_progress) --TODO: See if Wube fixes this post-2.1.26
                 result_quality = not is_ghost and old_machine.result_quality or nil -- doesn't work on ghosts
                 products_finished = old_machine.products_finished
             end
