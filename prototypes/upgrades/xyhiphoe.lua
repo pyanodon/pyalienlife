@@ -28,7 +28,7 @@ if data then
         recipe:add_result {type = "item", name = "coke", amount = 1}
 
         recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 8 / 14)
-        data:extend {recipe}
+        recipe:extend()
     end
 
     data:extend {{
@@ -62,7 +62,7 @@ if data then
         recipe:add_result_amount("xyhiphoe-cub", 2)
         recipe:remove_ingredient("pressured-water")
         recipe:add_result {type = "fluid", name = "acetone", amount = i * 150}
-        data:extend {recipe}
+        recipe:extend()
     end
 end
 

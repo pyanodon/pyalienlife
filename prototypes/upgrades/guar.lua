@@ -9,7 +9,7 @@ if data then
         recipe:add_ingredient {type = "item", name = "fungicide", amount = 1}
         recipe:add_result {type = "item", name = "zinc-nanocomplex", amount = 2 ^ (i - 1)}
         recipe.main_product = "zinc-nanocomplex"
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for _, recipe in pairs {
@@ -30,7 +30,7 @@ if data then
         recipe:multiply_ingredient_amount("guar-seeds", 0.65)
         recipe:remove_ingredient("pesticide-mk01")
         recipe:remove_ingredient("pesticide-mk02")
-        data:extend {recipe}
+        recipe:extend()
     end
 
     local bots = {"py-logistic-robot-mk01", "py-logistic-robot-mk02", "py-logistic-robot-mk03", "py-logistic-robot-mk04"}--[[@as table<int, string> ]]
@@ -42,7 +42,7 @@ if data then
     } do
         recipe.name = recipe.name .. "-with-bots"
         recipe:add_ingredient {type = "item", name = bots[i], amount = 4 * i}--[[@as data.IngredientPrototype]]
-        data:extend {recipe}
+        recipe:extend()
     end
 end
 

@@ -15,7 +15,7 @@ if data then
         recipe:remove_ingredient("syrup-01-barrel")
         recipe:remove_ingredient("water-barrel")
         recipe:remove_result("barrel")
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for i, recipe in pairs {
@@ -27,7 +27,7 @@ if data then
         recipe.main_product = recipe.name
         recipe.name = recipe.name .. "-with-lamp"
         recipe:add_result {type = "item", name = "small-lamp", amount = i * 32}
-        data:extend {recipe}
+        recipe:extend()
     end
 
     data:extend {{

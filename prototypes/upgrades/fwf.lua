@@ -30,8 +30,7 @@
 ]]
 
 if data then
-    local fiber = RECIPE("fiber-01"):copy()
-    fiber.name = "fiber-dry-storage"
+    local fiber = RECIPE("fiber-01"):copy("fiber-dry-storage"):extend()
     fiber.energy_required = fiber.energy_required--[[@cast -?]] * 2
     fiber:multiply_result_amount("raw-fiber", 4)
     fiber:add_result {type = "item", name = "biomass", amount = 6}
@@ -39,19 +38,13 @@ if data then
     fiber.icon = nil
     fiber.icon_size = nil
     fiber.main_product = "fiber"
-    data:extend {fiber}
 
-    local wood_fast = RECIPE("log-wood"):copy()
-    wood_fast.name = "log-wood-fast"
+    local wood_fast = RECIPE("log-wood"):copy("log-wood-fast"):extend()
     wood_fast:multiply_result_amount("wood", 2)
     wood_fast.energy_required = 1
     wood_fast.enabled = false
-    data:extend {wood_fast}
 
-    local machine_recipe = RECIPE("fwf-mk01"):copy()
-    machine_recipe.name = machine_recipe.name .. "-with-furnace"
-    machine_recipe:add_ingredient {name = "stone-furnace", amount = 1, type = "item"}
-    data:extend {machine_recipe}
+    RECIPE("fwf-mk01"):copy("fwf-mk01-with-furnace"):extend():add_ingredient {name = "stone-furnace", amount = 1, type = "item"}
 
     for _, recipe in pairs {
         RECIPE("log3"):copy(),
@@ -59,7 +52,7 @@ if data then
     } do
         recipe.name = recipe.name .. "-cheap"
         recipe:multiply_ingredient_amount("ash", 2)
-        data:extend {recipe}
+        recipe:extend()
     end
 end
 

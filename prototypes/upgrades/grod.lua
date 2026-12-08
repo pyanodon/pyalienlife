@@ -16,7 +16,7 @@ if data then
         recipe:remove_ingredient("coarse")
         recipe:remove_ingredient("limestone")
         recipe:remove_ingredient("ash")
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for recipe, result in pairs {
@@ -33,7 +33,7 @@ if data then
         recipe.name = recipe.name .. "-tailings"
         recipe:add_ingredient_amount("tailings", 100)
         recipe:multiply_result_amount(result, 8)
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for _, recipe in pairs {
@@ -44,14 +44,12 @@ if data then
     } do
         recipe.name = recipe.name .. "-dry"
         recipe:remove_ingredient("water")
-        data:extend {recipe}
+        recipe:extend()
     end
 
-    local seeds = RECIPE("grod-seeds"):copy()
-    seeds.name = "grod-seeds-heavy-water"
+    local seeds = RECIPE("grod-seeds"):copy("grod-seeds-heavy-water"):extend()
     seeds.main_product = "grod-seeds"
     seeds:add_result {type = "fluid", name = "flavonoids", amount = 160}
-    data:extend {seeds}
 end
 
 return {
