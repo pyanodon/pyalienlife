@@ -306,7 +306,7 @@ local caravan_prototypes = {
     },
     fluidavan = {
         opens_player_inventory = true,
-        max_volume = prototypes.entity["py-tank-4000"].fluid_capacity,
+        max_volume = prototypes.entity["py-tank-4"].fluid_capacity,
         fuel_size = 2,
         destructible = false,
         outpost = "outpost-fluid",
@@ -345,7 +345,7 @@ local caravan_prototypes = {
     },
     fluidflyavan = {
         opens_player_inventory = true,
-        max_volume = prototypes.entity["py-tank-10000"].fluid_capacity,
+        max_volume = prototypes.entity["py-tank-10"].fluid_capacity,
         fuel_size = 4,
         destructible = false,
         outpost = "outpost-aerial-fluid",
