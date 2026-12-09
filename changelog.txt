@@ -6,6 +6,7 @@ Date: ???
     - Fixed caravan interrupts interrupting themselves
     - Fixed that dig sites could be beaconed, causing them to instantly produce large amounts of nexelit. Resolves https://github.com/pyanodon/pybugreports/issues/1644
     - Fixed crash when upgrading T.U.R.D. machines that somehow have negative bonus_progress
+    - Fixed number of used combs returned from higher tier arqad recipes to match number of arqad nests. Resolves https://github.com/pyanodon/pybugreports/issues/1401
 ---------------------------------------------------------------------------------------------------
 Version: 3.1.9
 Date: 2026-11-16
