@@ -52,7 +52,7 @@ if data then
 
     for _, path in pairs {"laser", "music", "lard"} do
         for _, recipe_name in pairs(rendering_recipes) do
-            local recipe = RECIPE(recipe_name):copy(function(r) return r.name .. "-" .. path end)
+            local recipe = RECIPE(recipe_name):copy(function(r) return r.name .. "-" .. path end):extend()
             recipe.localised_name = recipe.localised_name or {"recipe-name." .. recipe_name}
             for _, ingredient in pairs(things_to_add[path].ingredients) do
                 recipe:add_ingredient(ingredient)
@@ -72,7 +72,6 @@ if data then
                     recipe:multiply_result_amount(product, 2)
                 end
             end
-            data:extend {recipe}
             table.insert(effects[path], {old = recipe_name, new = recipe.name, type = "recipe-replacement"})
         end
     end

@@ -7,7 +7,7 @@ if data then
     } do
         recipe.name = recipe.name .. "-ratio"
         recipe:multiply_result_amount("kmauts-cub", 1.35)
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for _, recipe in pairs {
@@ -25,7 +25,7 @@ if data then
         end
         local _, amount = recipe:remove_result("barrel")--[[@cast amount int]]
         recipe:add_result {type = "item", name = "soaked-gel-barrel", amount = amount}
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for _, recipe in pairs {
@@ -41,14 +41,12 @@ if data then
                 break
             end
         end
-        data:extend {recipe}
+        recipe:extend()
     end
 
-    local food = RECIPE("kmauts-ration"):copy()
+    local food = RECIPE("kmauts-ration"):copy("kmauts-ration-chitin"):extend()
     food:add_ingredient {type = "item", name = "chitin", amount = 3}
     food:add_result_amount("kmauts-ration", 4)
-    food.name = "kmauts-ration-chitin"
-    data:extend {food}
 end
 
 return {
