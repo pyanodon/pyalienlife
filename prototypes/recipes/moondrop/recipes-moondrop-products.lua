@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "moonshine-gasoline-1",
     categories = {"moon"},
@@ -14,7 +14,7 @@ RECIPE {
     },
 }:add_unlock("moondrop-mk05")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "moonshine-diesel-1",
     categories = {"moon"},
@@ -30,7 +30,7 @@ RECIPE {
     },
 }:add_unlock("moondrop-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "moonshine-kerosene-1",
     categories = {"moon"},
@@ -46,7 +46,7 @@ RECIPE {
     },
 }:add_unlock("moondrop-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "moonshine-fueloil-1",
     categories = {"moon"},
@@ -66,7 +66,7 @@ RECIPE {
 
 ---MK01-----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "moonshine-gasoline-pressing-1",
     categories = {"hpf"},
@@ -82,7 +82,7 @@ RECIPE {
     main_product = "gasoline",
 }:add_unlock("moondrop-mk05")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "moonshine-diesel-pressing-1",
     categories = {"hpf"},
@@ -98,7 +98,7 @@ RECIPE {
     main_product = "diesel",
 }:add_unlock("moondrop-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "moonshine-kerosene-pressing-1",
     categories = {"hpf"},
@@ -114,7 +114,7 @@ RECIPE {
     main_product = "kerosene",
 }:add_unlock("moondrop-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "moonshine-fueloil-pressing-1",
     categories = {"hpf"},

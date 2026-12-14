@@ -4,7 +4,7 @@
 
 --mk02--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ralesia-mk02",
     categories = {"ralesia"},
@@ -30,10 +30,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-ralesia",
-    order = "za"
+    order = "za",
 }:add_unlock("ralesia-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ralesia-mk02-breeder",
     categories = {"ralesia"},
@@ -58,10 +58,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-ralesia",
-    order = "za"
+    order = "za",
 }:add_unlock("ralesia-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ralesia-seeds-mk02",
     categories = {"nursery"},
@@ -71,16 +71,16 @@ RECIPE {
         {type = "item", name = "ralesia-mk02", amount = 5},
     },
     results = {
-        {type = "item", name = "ralesia-seeds-mk02", amount = 8}
+        {type = "item", name = "ralesia-seeds-mk02", amount = 8},
     },
     main_product = "ralesia-seeds-mk02",
     subgroup = "py-alienlife-ralesia",
-    order = "za"
+    order = "za",
 }:add_unlock("ralesia-mk02")
 
 --mk03--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ralesia-mk03",
     categories = {"ralesia"},
@@ -108,10 +108,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-ralesia",
-    order = "zb"
+    order = "zb",
 }:add_unlock("ralesia-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ralesia-mk03-breeder",
     categories = {"ralesia"},
@@ -136,10 +136,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-ralesia",
-    order = "za"
+    order = "za",
 }:add_unlock("ralesia-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ralesia-seeds-mk03",
     categories = {"nursery"},
@@ -149,16 +149,16 @@ RECIPE {
         {type = "item", name = "ralesia-mk03", amount = 5},
     },
     results = {
-        {type = "item", name = "ralesia-seeds-mk03", amount = 8}
+        {type = "item", name = "ralesia-seeds-mk03", amount = 8},
     },
     main_product = "ralesia-seeds-mk03",
     subgroup = "py-alienlife-ralesia",
-    order = "za"
+    order = "za",
 }:add_unlock("ralesia-mk03")
 
 --mk04--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ralesia-mk04",
     categories = {"ralesia"},
@@ -185,10 +185,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-ralesia",
-    order = "zc"
+    order = "zc",
 }:add_unlock("ralesia-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ralesia-mk04-breeder",
     categories = {"ralesia"},
@@ -213,10 +213,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-ralesia",
-    order = "za"
+    order = "za",
 }:add_unlock("ralesia-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ralesia-seeds-mk04",
     categories = {"nursery"},
@@ -226,9 +226,9 @@ RECIPE {
         {type = "item", name = "ralesia-mk04", amount = 5},
     },
     results = {
-        {type = "item", name = "ralesia-seeds-mk04", amount = 8}
+        {type = "item", name = "ralesia-seeds-mk04", amount = 8},
     },
     main_product = "ralesia-seeds-mk04",
     subgroup = "py-alienlife-ralesia",
-    order = "za"
+    order = "za",
 }:add_unlock("ralesia-mk04")

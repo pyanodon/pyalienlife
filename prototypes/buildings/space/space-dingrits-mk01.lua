@@ -1,11 +1,11 @@
-data:extend {{
+data:extend{{
     type = "collision-layer",
-    name = "layer_14" -- this is not the 14th layer btw
+    name = "layer_14", -- this is not the 14th layer btw
 }}
 
 ---WIP---
 ---REDO RECIPE---
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "space-dingrits-mk01",
     energy_required = 1,
@@ -19,11 +19,11 @@ RECIPE {
         {type = "item", name = "steel-plate",        amount = 50},
     },
     results = {
-        {type = "item", name = "space-dingrits-mk01", amount = 1}
-    }
+        {type = "item", name = "space-dingrits-mk01", amount = 1},
+    },
 }:add_unlock("dingrits")
 
-ITEM {
+ITEM{
     type = "item",
     name = "space-dingrits-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/dingrits-pack-mk01.png",
@@ -32,10 +32,10 @@ ITEM {
     subgroup = "py-alienlife-buildings-mk01",
     order = "d",
     place_result = "space-dingrits-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "space-dingrits-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/dingrits-pack-mk01.png",
@@ -57,7 +57,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 1.5
+            pollution = 1.5,
         },
     },
     energy_usage = "500kW",
@@ -74,8 +74,8 @@ ENTITY {
                     line_length = 20,
                     width = 96,
                     height = 96,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = util.by_pixel(-128, -176),
@@ -88,8 +88,8 @@ ENTITY {
                     line_length = 20,
                     width = 64,
                     height = 64,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = util.by_pixel(-64, -64),
@@ -102,8 +102,8 @@ ENTITY {
                     line_length = 20,
                     width = 64,
                     height = 96,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = util.by_pixel(-5, -96),
@@ -116,8 +116,8 @@ ENTITY {
                     line_length = 20,
                     width = 96,
                     height = 96,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = util.by_pixel(109, 20),
@@ -130,8 +130,8 @@ ENTITY {
                     line_length = 20,
                     width = 64,
                     height = 96,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = util.by_pixel(144, 19),
@@ -144,8 +144,8 @@ ENTITY {
                     line_length = 20,
                     width = 64,
                     height = 96,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = util.by_pixel(51, -9),
@@ -158,8 +158,8 @@ ENTITY {
                     line_length = 20,
                     width = 64,
                     height = 96,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = util.by_pixel(-18, 80),
@@ -172,8 +172,8 @@ ENTITY {
                     line_length = 20,
                     width = 64,
                     height = 64,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = util.by_pixel(14, 104),
@@ -186,8 +186,8 @@ ENTITY {
                     line_length = 20,
                     width = 64,
                     height = 95,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = util.by_pixel(60, -96),
@@ -201,8 +201,8 @@ ENTITY {
                     width = 64,
                     height = 64,
                     run_mode = "forward-then-backward",
-                    animation_speed = 0.3
-                }
+                    animation_speed = 0.3,
+                },
             },
 
         },
@@ -214,7 +214,7 @@ ENTITY {
                     height = 480,
                     frame_count = 1,
                     line_length = 1,
-                    shift = util.by_pixel(16, -16)
+                    shift = util.by_pixel(16, -16),
                 },
                 {
                     filename = "__pyalienlifegraphics__/graphics/entity/dingrits-pack/off-mask.png",
@@ -223,7 +223,7 @@ ENTITY {
                     frame_count = 1,
                     line_length = 1,
                     shift = util.by_pixel(16, -16),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
             },
         },
@@ -234,5 +234,5 @@ ENTITY {
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/dingrits-pack.ogg", volume = 0.62},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/dingrits-pack.ogg", volume = 0.3},
-    }
+    },
 }

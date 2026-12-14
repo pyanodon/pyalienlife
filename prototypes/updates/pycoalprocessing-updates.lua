@@ -2,7 +2,7 @@ ITEM("automation-science-pack"):set("icon", "__pyalienlifegraphics3__/graphics/i
 TECHNOLOGY("automation-science-pack"):set("icon_size", 64):create_icons("__pyalienlifegraphics3__/graphics/icons/automation-science-pack.png")
 
 
-TECHNOLOGY("wood-processing"):set_fields {prerequisites = {"moss-mk01"}}
+TECHNOLOGY("wood-processing"):set_fields{prerequisites = {"moss-mk01"}}
 TECHNOLOGY("cooling-tower-1"):add_pack("py-science-pack-1")
 TECHNOLOGY("energy-1"):add_pack("py-science-pack-1")
 TECHNOLOGY("py-burner"):add_pack("py-science-pack-1")
@@ -34,9 +34,9 @@ if data.raw.technology["railway-mk03"] then TECHNOLOGY("railway-mk03"):add_pack(
 TECHNOLOGY("filtration-mk02"):add_pack("py-science-pack-3")
 TECHNOLOGY("methanol-processing-2"):add_pack("py-science-pack-3")
 
-TECHNOLOGY("electric-energy-accumulators"):set_fields {prerequisites = {}}:add_pack("py-science-pack-1"):remove_pack("logistic-science-pack")
+TECHNOLOGY("electric-energy-accumulators"):set_fields{prerequisites = {}}:add_pack("py-science-pack-1"):remove_pack("logistic-science-pack")
 
-RECIPE("accumulator"):remove_ingredient("battery"):add_ingredient {type = "item", name = "battery", amount = 30}
+RECIPE("accumulator"):remove_ingredient("battery"):add_ingredient{type = "item", name = "battery", amount = 30}
 
 --BUILDINDS--
 
@@ -63,7 +63,7 @@ data.raw.lab.lab.allowed_module_categories = {"vatbrain"}
 
 --RECIPES--
 RECIPE("ralesia"):remove_unlock("ralesia")
-RECIPE("bonemeal"):remove_unlock("ulric"):set_fields {hidden = true}
+RECIPE("bonemeal"):remove_unlock("ulric"):set_fields{hidden = true}
 RECIPE("coal-fawogae"):remove_unlock("coal-processing-1"):add_unlock("fawogae-mk01")
 
 RECIPE("automated-factory-mk01"):remove_unlock("fast-inserter"):add_unlock("automation-2")
@@ -71,12 +71,12 @@ RECIPE("botanical-nursery"):remove_unlock("wood-processing"):add_unlock("botany-
 RECIPE("botanical-nursery-mk02"):remove_unlock("machines-mk03"):add_unlock("botany-mk02")
 RECIPE("botanical-nursery-mk03"):remove_unlock("machines-mk04"):add_unlock("botany-mk03")
 RECIPE("botanical-nursery-mk04"):remove_unlock("machines-mk05"):add_unlock("botany-mk04")
-RECIPE("hpf"):remove_unlock("coal-processing-1"):set_fields {enabled = true}
+RECIPE("hpf"):remove_unlock("coal-processing-1"):set_fields{enabled = true}
 RECIPE("ulric-corral-mk01"):remove_unlock("coal-processing-1")
-ITEM("botanical-nursery"):set("icon", "__pyalienlifegraphics__/graphics/icons/botanical-nursery-mk01.png"):set_fields {icon_size = 64,}:subgroup_order("py-alienlife-buildings-mk01", "b")
-ITEM("botanical-nursery-mk02"):set("icon", "__pyalienlifegraphics__/graphics/icons/botanical-nursery-mk02.png"):set_fields {icon_size = 64,}:subgroup_order("py-alienlife-buildings-mk02", "b")
-ITEM("botanical-nursery-mk03"):set("icon", "__pyalienlifegraphics__/graphics/icons/botanical-nursery-mk03.png"):set_fields {icon_size = 64,}:subgroup_order("py-alienlife-buildings-mk03", "b")
-ITEM("botanical-nursery-mk04"):set("icon", "__pyalienlifegraphics__/graphics/icons/botanical-nursery-mk04.png"):set_fields {icon_size = 64,}:subgroup_order("py-alienlife-buildings-mk04", "b")
+ITEM("botanical-nursery"):set("icon", "__pyalienlifegraphics__/graphics/icons/botanical-nursery-mk01.png"):set_fields{icon_size = 64}:subgroup_order("py-alienlife-buildings-mk01", "b")
+ITEM("botanical-nursery-mk02"):set("icon", "__pyalienlifegraphics__/graphics/icons/botanical-nursery-mk02.png"):set_fields{icon_size = 64}:subgroup_order("py-alienlife-buildings-mk02", "b")
+ITEM("botanical-nursery-mk03"):set("icon", "__pyalienlifegraphics__/graphics/icons/botanical-nursery-mk03.png"):set_fields{icon_size = 64}:subgroup_order("py-alienlife-buildings-mk03", "b")
+ITEM("botanical-nursery-mk04"):set("icon", "__pyalienlifegraphics__/graphics/icons/botanical-nursery-mk04.png"):set_fields{icon_size = 64}:subgroup_order("py-alienlife-buildings-mk04", "b")
 
 RECIPE("automated-factory-mk01"):replace_ingredient("fast-inserter", "inserter")
 
@@ -87,16 +87,16 @@ ITEM("bonemeal"):subgroup_order("py-alienlife-creature-product", "a")
 ITEM("organics"):subgroup_order("py-alienlife-items", "a")
 ITEM("mukmoux-fat"):subgroup_order("py-alienlife-creature-product", "a")
 ITEM("fawogae-substrate"):subgroup_order("py-alienlife-items", "a")
-RECIPE("fawogae"):set_fields {enabled = false}
-RECIPE("log1"):add_ingredient {type = "item", name = "wood-seedling", amount = 3}:subgroup_order("py-alienlife-plants", "a"):replace_category("nursery", "fwf")
-RECIPE("log2"):add_ingredient {type = "item", name = "wood-seedling", amount = 3}:subgroup_order("py-alienlife-plants", "a"):replace_category("nursery", "fwf")
-RECIPE("log3"):add_ingredient {type = "item", name = "wood-seedling", amount = 3}:subgroup_order("py-alienlife-plants", "a"):replace_category("nursery", "fwf")
-RECIPE("log4"):add_ingredient {type = "item", name = "wood-seedling", amount = 3}:subgroup_order("py-alienlife-plants", "a"):replace_category("nursery", "fwf")
-RECIPE("log5"):add_ingredient {type = "item", name = "wood-seedling", amount = 3}:subgroup_order("py-alienlife-plants", "a"):replace_category("nursery", "fwf")
-RECIPE("log6"):add_ingredient {type = "item", name = "wood-seedling", amount = 3}:subgroup_order("py-alienlife-plants", "a"):replace_category("nursery", "fwf")
-RECIPE("log-wood"):subgroup_order("py-alienlife-plants", "a"):remove_unlock("wood-processing"):set_fields {always_show_made_in = true}:replace_category("wpu", "wpu-handcrafting")
-RECIPE("fawogae-substrate"):remove_ingredient("fawogae"):add_ingredient {type = "item", name = "petri-dish-bacteria", amount = 2}:add_ingredient {type = "item", name = "cellulose", amount = 3}:replace_ingredient("coke", "moss"):subgroup_order("py-alienlife-items", "a")
-RECIPE("bio-sample01"):add_ingredient {type = "item", name = "petri-dish-bacteria", amount = 2}:add_ingredient {type = "item", name = "native-flora", amount = 12}
+RECIPE("fawogae"):set_fields{enabled = false}
+RECIPE("log1"):add_ingredient{type = "item", name = "wood-seedling", amount = 3}:subgroup_order("py-alienlife-plants", "a"):replace_category("nursery", "fwf")
+RECIPE("log2"):add_ingredient{type = "item", name = "wood-seedling", amount = 3}:subgroup_order("py-alienlife-plants", "a"):replace_category("nursery", "fwf")
+RECIPE("log3"):add_ingredient{type = "item", name = "wood-seedling", amount = 3}:subgroup_order("py-alienlife-plants", "a"):replace_category("nursery", "fwf")
+RECIPE("log4"):add_ingredient{type = "item", name = "wood-seedling", amount = 3}:subgroup_order("py-alienlife-plants", "a"):replace_category("nursery", "fwf")
+RECIPE("log5"):add_ingredient{type = "item", name = "wood-seedling", amount = 3}:subgroup_order("py-alienlife-plants", "a"):replace_category("nursery", "fwf")
+RECIPE("log6"):add_ingredient{type = "item", name = "wood-seedling", amount = 3}:subgroup_order("py-alienlife-plants", "a"):replace_category("nursery", "fwf")
+RECIPE("log-wood"):subgroup_order("py-alienlife-plants", "a"):remove_unlock("wood-processing"):set_fields{always_show_made_in = true}:replace_category("wpu", "wpu-handcrafting")
+RECIPE("fawogae-substrate"):remove_ingredient("fawogae"):add_ingredient{type = "item", name = "petri-dish-bacteria", amount = 2}:add_ingredient{type = "item", name = "cellulose", amount = 3}:replace_ingredient("coke", "moss"):subgroup_order("py-alienlife-items", "a")
+RECIPE("bio-sample01"):add_ingredient{type = "item", name = "petri-dish-bacteria", amount = 2}:add_ingredient{type = "item", name = "native-flora", amount = 12}
 RECIPE("fawogae-substrate"):add_unlock("basic-substrate").enabled = false
 
 RECIPE("wpu-mk01"):replace_ingredient("wood", {type = "item", name = "log", amount = 5}):remove_unlock("wood-processing")
@@ -104,10 +104,10 @@ RECIPE("botanical-nursery"):replace_ingredient("wood", {type = "item", name = "p
 
 RECIPE("ralesia-seeds"):subgroup_order("py-alienlife-ralesia", "a"):replace_ingredient("ralesia", "ralesia"):replace_category("crafting", "nursery")
 --RECIPE('chemical-science-pack'):add_ingredient({type = "item", name = "alien-sample-02", amount = 1})
-RECIPE("filtration-media"):add_ingredient {type = "item", name = "micro-fiber", amount = 2}
-RECIPE("flask"):remove_ingredient("wood"):add_ingredient {type = "item", name = "stopper", amount = 4}:remove_ingredient("molten-glass"):add_ingredient {type = "fluid", name = "molten-glass", amount = 100, fluidbox_index = 2}
-RECIPE("hotair-flask"):remove_ingredient("wood"):add_ingredient {type = "item", name = "stopper", amount = 4}:remove_ingredient("molten-glass"):add_ingredient {type = "fluid", name = "molten-glass", amount = 100, fluidbox_index = 2}
-RECIPE("aromatics-to-plastic"):remove_ingredient("aromatics"):add_ingredient {type = "fluid", name = "aromatics", amount = 50}:remove_ingredient("syngas"):add_ingredient {type = "fluid", name = "syngas", amount = 100}:replace_category("oil-processing", "biofactory")
+RECIPE("filtration-media"):add_ingredient{type = "item", name = "micro-fiber", amount = 2}
+RECIPE("flask"):remove_ingredient("wood"):add_ingredient{type = "item", name = "stopper", amount = 4}:remove_ingredient("molten-glass"):add_ingredient{type = "fluid", name = "molten-glass", amount = 100, fluidbox_index = 2}
+RECIPE("hotair-flask"):remove_ingredient("wood"):add_ingredient{type = "item", name = "stopper", amount = 4}:remove_ingredient("molten-glass"):add_ingredient{type = "fluid", name = "molten-glass", amount = 100, fluidbox_index = 2}
+RECIPE("aromatics-to-plastic"):remove_ingredient("aromatics"):add_ingredient{type = "fluid", name = "aromatics", amount = 50}:remove_ingredient("syngas"):add_ingredient{type = "fluid", name = "syngas", amount = 100}:replace_category("oil-processing", "biofactory")
 RECIPE("oil-refinery"):remove_unlock("plastics")
 RECIPE("flask"):add_unlock("py-science-pack-1").enabled = false
 
@@ -125,14 +125,14 @@ RECIPE("washer"):add_unlock("soil-washing").enabled = false
 RECIPE("muddy-sludge"):add_unlock("soil-washing").enabled = false
 RECIPE("soil-washing"):add_unlock("soil-washing").enabled = false
 
-RECIPE("tpa"):replace_ingredient("nichrome", "cobalt-extract"):add_ingredient {type = "item", name = "yotoi-fruit", amount = 1}:add_ingredient {type = "fluid", name = "manure-bacteria", amount = 20}
-RECIPE("optical-fiber"):add_ingredient {type = "item", name = "photophore", amount = 1}
+RECIPE("tpa"):replace_ingredient("nichrome", "cobalt-extract"):add_ingredient{type = "item", name = "yotoi-fruit", amount = 1}:add_ingredient{type = "fluid", name = "manure-bacteria", amount = 20}
+RECIPE("optical-fiber"):add_ingredient{type = "item", name = "photophore", amount = 1}
 
-RECIPE("automation-science-pack"):clear_ingredients():add_ingredient {type = "item", name = "planter-box", amount = 2}:add_ingredient {type = "item", name = "native-flora", amount = 10}:add_ingredient {type = "item", name = "electronic-circuit", amount = 2}
-RECIPE("automation-science-pack"):set_fields {energy_required = 5, results = {{type = "item", name = "automation-science-pack", amount = 1}}}
+RECIPE("automation-science-pack"):clear_ingredients():add_ingredient{type = "item", name = "planter-box", amount = 2}:add_ingredient{type = "item", name = "native-flora", amount = 10}:add_ingredient{type = "item", name = "electronic-circuit", amount = 2}
+RECIPE("automation-science-pack"):set_fields{energy_required = 5, results = {{type = "item", name = "automation-science-pack", amount = 1}}}
 RECIPE("soil-extractor-mk01"):remove_ingredient("tinned-cable")
 
-RECIPE("py-construction-robot-mk01"):add_ingredient {type = "fluid", name = "fish-oil", amount = 50}
+RECIPE("py-construction-robot-mk01"):add_ingredient{type = "fluid", name = "fish-oil", amount = 50}
 
 RECIPE("distilator"):add_unlock("coal-processing-1").enabled = false
 RECIPE("coal-gas"):add_unlock("coal-processing-1").enabled = false

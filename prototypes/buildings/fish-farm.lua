@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fish-farm-mk01",
     energy_required = 1,
@@ -15,11 +15,11 @@ RECIPE {
         {type = "item", name = "lead-plate",         amount = 40},
     },
     results = {
-        {type = "item", name = "fish-farm-mk01", amount = 1}
-    }
+        {type = "item", name = "fish-farm-mk01", amount = 1},
+    },
 }:add_unlock("fish-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fish-farm-mk02",
     energy_required = 1,
@@ -35,11 +35,11 @@ RECIPE {
         {type = "item", name = "nbti-alloy",       amount = 30},
     },
     results = {
-        {type = "item", name = "fish-farm-mk02", amount = 1}
-    }
-}:add_unlock("water-animals-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 30}
+        {type = "item", name = "fish-farm-mk02", amount = 1},
+    },
+}:add_unlock("water-animals-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 30}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fish-farm-mk03",
     energy_required = 1,
@@ -54,11 +54,11 @@ RECIPE {
         {type = "item", name = "processing-unit",      amount = 50},
     },
     results = {
-        {type = "item", name = "fish-farm-mk03", amount = 1}
-    }
-}:add_unlock("water-animals-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 30}
+        {type = "item", name = "fish-farm-mk03", amount = 1},
+    },
+}:add_unlock("water-animals-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 30}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fish-farm-mk04",
     energy_required = 1,
@@ -73,8 +73,8 @@ RECIPE {
         {type = "item", name = "control-unit",   amount = 10},
     },
     results = {
-        {type = "item", name = "fish-farm-mk04", amount = 1}
-    }
+        {type = "item", name = "fish-farm-mk04", amount = 1},
+    },
 }:add_unlock("water-animals-mk04")
 
 local FULL_CRAFTING_SPEED = 1 -- crafting speed when full of mk01 modules
@@ -85,7 +85,7 @@ for i = 1, 4 do
     local icon_size = 64
     local MODULE_SLOTS = 7 * i
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -94,10 +94,10 @@ for i = 1, 4 do
         subgroup = "py-alienlife-farm-buildings-mk0" .. i,
         order = "d",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -120,7 +120,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 3
+                pollution = 3,
             },
         },
         energy_usage = i .. "MW",
@@ -139,7 +139,7 @@ for i = 1, 4 do
                         height = 256,
                         animation_speed = 0.35,
                         draw_as_glow = true,
-                    }
+                    },
                 },
                 {
                     north_position = util.by_pixel(-32, -16),
@@ -154,7 +154,7 @@ for i = 1, 4 do
                         height = 256,
                         animation_speed = 0.35,
                         draw_as_glow = true,
-                    }
+                    },
                 },
                 {
                     north_position = util.by_pixel(64, -16),
@@ -169,7 +169,7 @@ for i = 1, 4 do
                         height = 256,
                         animation_speed = 0.35,
                         draw_as_glow = true,
-                    }
+                    },
                 },
                 {
                     north_position = util.by_pixel(144, -16),
@@ -184,7 +184,7 @@ for i = 1, 4 do
                         height = 256,
                         animation_speed = 0.35,
                         draw_as_glow = true,
-                    }
+                    },
                 },
             },
             animation = {
@@ -195,7 +195,7 @@ for i = 1, 4 do
                         height = 384,
                         frame_count = 1,
                         line_length = 1,
-                        shift = util.by_pixel(16, -16)
+                        shift = util.by_pixel(16, -16),
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/fish-farm/off-mask.png",
@@ -204,9 +204,9 @@ for i = 1, 4 do
                         frame_count = 1,
                         line_length = 1,
                         shift = util.by_pixel(16, -16),
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
-                }
+                },
             },
         },
         fluid_boxes_off_when_no_fluid_recipe = true,
@@ -218,7 +218,7 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 volume = 100,
                 pipe_connections = {{flow_direction = "input", position = {0.0, -5.0}, direction = defines.direction.north}},
-                secondary_draw_orders = {north = -1}
+                secondary_draw_orders = {north = -1},
             },
             {
                 production_type = "input",
@@ -226,7 +226,7 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 volume = 100,
                 pipe_connections = {{flow_direction = "input", position = {0.0, 5.0}, direction = defines.direction.south}},
-                secondary_draw_orders = {north = -1}
+                secondary_draw_orders = {north = -1},
             },
             {
                 production_type = "output",
@@ -234,7 +234,7 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 volume = 100,
                 pipe_connections = {{flow_direction = "input-output", position = {5.0, 0.0}, direction = defines.direction.east}},
-                secondary_draw_orders = {north = -1}
+                secondary_draw_orders = {north = -1},
             },
             {
                 production_type = "output",
@@ -242,13 +242,13 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 volume = 100,
                 pipe_connections = {{flow_direction = "input-output", position = {-5.0, 0.0}, direction = defines.direction.west}},
-                secondary_draw_orders = {north = -1}
+                secondary_draw_orders = {north = -1},
             },
         },
         impact_category = "metal-large",
         working_sound = {
             sound = {filename = "__pyalienlifegraphics__/sounds/fish-farm.ogg", volume = 0.65},
             idle_sound = {filename = "__pyalienlifegraphics__/sounds/fish-farm.ogg", volume = 0.3},
-        }
+        },
     }
 end

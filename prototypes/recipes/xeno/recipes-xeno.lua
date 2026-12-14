@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "xeno",
     categories = {"creature-chamber"},
@@ -22,10 +22,10 @@ RECIPE {
     results = {
         {type = "item", name = "xeno", amount = 1},
     },
-    icons = py.composite_icon("xeno", "xeno-codex")
+    icons = py.composite_icon("xeno", "xeno-codex"),
 }:add_unlock("xeno")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "xeno-codex",
     categories = {"crafting"},
@@ -86,7 +86,8 @@ RECIPE {
     subgroup = 'py-alienlife-xeno',
     order = 'a',
 }:add_unlock("growth-hormone")
-]] --
+]]
+--
 ----adverse products----
 
 
@@ -97,7 +98,7 @@ RECIPE {
 
 
 ---caged---
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "caged-xeno",
     categories = {"crafting"},
@@ -112,7 +113,7 @@ RECIPE {
     },
 }:add_unlock("xeno")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "uncaged-xeno",
     categories = {"crafting"},
@@ -129,7 +130,7 @@ RECIPE {
 }:add_unlock("xeno")
 
 if mods["pyhightech"] then
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "xeno-phosphoric",
         categories = {"biofactory"},

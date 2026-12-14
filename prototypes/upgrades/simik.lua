@@ -14,8 +14,8 @@ local tech_upgrades =
                 {"logistic-science-pack",   1},
                 {"chemical-science-pack",   1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs =
     {
@@ -44,7 +44,7 @@ local tech_upgrades =
                     module_amount = 64, -- actual module bonus
                 },
                 productivity = -0.0,    -- productivity. and yes i know you`ll never use this but I`ll make sure it works anyway
-                pollution = 0.0         -- pollution this machine will produce while running
+                pollution = 0.0,        -- pollution this machine will produce while running
             },
             techs_to_lock =             -- techs that should be locked and hidden if this tech is researched
             {
@@ -74,7 +74,7 @@ local tech_upgrades =
                 consumption = 0.35,
                 speed = 0.0,
                 productivity = 0.5,
-                pollution = 0.45
+                pollution = 0.45,
             },
             techs_to_lock =
             {
@@ -85,7 +85,7 @@ local tech_upgrades =
             prerequisites =     -- table of all techs that are replaced by this one.
             {
                 --'example-1'
-            }
+            },
         },
         example_3 =
         {
@@ -108,15 +108,15 @@ local tech_upgrades =
                 consumption = -0.3,
                 speed = 0,
                 productivity = 0.0,
-                pollution = -0.75
+                pollution = -0.75,
             },
             techs_to_lock =
             {
                 "unstable",
-                "arcanium"
-            }
+                "arcanium",
+            },
         },
-    }
+    },
 }
 
 return (tech_upgrades)

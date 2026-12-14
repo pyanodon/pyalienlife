@@ -1,6 +1,6 @@
 local MODULE_SLOTS = 10
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phadai-enclosure-mk03",
     energy_required = 0.5,
@@ -15,11 +15,11 @@ RECIPE {
         {type = "item", name = "low-density-structure", amount = 50},
     },
     results = {
-        {type = "item", name = "phadai-enclosure-mk03", amount = 1}
-    }
-}:add_unlock("land-animals-mk04"):add_ingredient {type = "item", name = "small-parts-03", amount = 100}
+        {type = "item", name = "phadai-enclosure-mk03", amount = 1},
+    },
+}:add_unlock("land-animals-mk04"):add_ingredient{type = "item", name = "small-parts-03", amount = 100}
 
-ITEM {
+ITEM{
     type = "item",
     name = "phadai-enclosure-mk03",
     icon = "__pyalienlifegraphics__/graphics/icons/phadai-enclosure-mk03.png",
@@ -28,10 +28,10 @@ ITEM {
     subgroup = "py-alienlife-farm-buildings-mk03",
     order = "d",
     place_result = "phadai-enclosure-mk03",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "phadai-enclosure-mk03",
     icon = "__pyalienlifegraphics__/graphics/icons/phadai-enclosure-mk03.png",
@@ -53,7 +53,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 1
+            pollution = 1,
         },
     },
     energy_usage = "750kW",
@@ -73,7 +73,7 @@ ENTITY {
                     height = 224,
                     animation_speed = 0.5,
                     draw_as_glow = true,
-                }
+                },
             },
             {
                 north_position = {3, -0.5},
@@ -86,8 +86,8 @@ ENTITY {
                     line_length = 15,
                     width = 128,
                     height = 159,
-                    animation_speed = 0.45
-                }
+                    animation_speed = 0.45,
+                },
             },
             {
                 north_position = {3.8, 4.0},
@@ -100,8 +100,8 @@ ENTITY {
                     line_length = 5,
                     width = 128,
                     height = 64,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = {-3.0, 0.0},
@@ -114,8 +114,8 @@ ENTITY {
                     line_length = 10,
                     width = 160,
                     height = 96,
-                    animation_speed = 0.35
-                }
+                    animation_speed = 0.35,
+                },
             },
             {
                 north_position = {-3.0, 3.0},
@@ -128,8 +128,8 @@ ENTITY {
                     line_length = 10,
                     width = 160,
                     height = 96,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = {-1.0, -2.0},
@@ -142,8 +142,8 @@ ENTITY {
                     line_length = 10,
                     width = 128,
                     height = 128,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = {3.5, -4.0},
@@ -156,8 +156,8 @@ ENTITY {
                     line_length = 10,
                     width = 64,
                     height = 64,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = util.by_pixel(0, -144),
@@ -173,7 +173,7 @@ ENTITY {
                     height = 192,
                     animation_speed = 0.4,
                     draw_as_glow = true,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(0, 48),
@@ -189,7 +189,7 @@ ENTITY {
                     height = 192,
                     animation_speed = 0.4,
                     draw_as_glow = true,
-                }
+                },
             },
         },
         animation = {
@@ -200,7 +200,7 @@ ENTITY {
                     height = 480,
                     frame_count = 1,
                     line_length = 1,
-                    shift = util.by_pixel(16, -32)
+                    shift = util.by_pixel(16, -32),
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/phadai-enclosure/off-mask.png",
@@ -209,9 +209,9 @@ ENTITY {
                     frame_count = 1,
                     line_length = 1,
                     shift = util.by_pixel(16, -32),
-                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0}
+                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0},
                 },
-            }
+            },
         },
     },
 
@@ -219,5 +219,5 @@ ENTITY {
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/phadai-enclosure.ogg", volume = 0.55},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/phadai-out.ogg", volume = 0.9},
-    }
+    },
 }

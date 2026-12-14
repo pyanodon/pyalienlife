@@ -14,7 +14,7 @@ gui_events[defines.events.on_gui_click]["py_caravan_destination_add_button"] = f
     local unit_number = CaravanGui.get_gui(player).tags.unit_number
     assert(unit_number)
     local last_opened = {
-        caravan = unit_number
+        caravan = unit_number,
     }
     -- edge case: when having the edit_interrupt GUI open, clicking on the Add destination button in the caravan GUI
     -- should close the edit_interrupt GUI. But the on_gui_click event handler responsible for that is called AFTER
@@ -126,10 +126,10 @@ gui_events[defines.events.on_gui_selection_state_changed]["py_caravan_destinatio
     local unit_number = event.element.tags.unit_number
     local caravan_data = storage.caravans[unit_number]
 
-    local schedule = caravan_data.schedule--[[@cast -?]][schedule_id]
+    local schedule = caravan_data.schedule --[[@cast -?]][schedule_id]
     local actions = schedule.actions
 
-    local valid_actions = table.invert(CaravanUtils.get_valid_actions_for_entity(caravan_data.entity.name, caravan_data.schedule--[[@cast -?]][schedule_id].entity))
+    local valid_actions = table.invert(CaravanUtils.get_valid_actions_for_entity(caravan_data.entity.name, caravan_data.schedule --[[@cast -?]][schedule_id].entity))
 
     -- off-by-one index is used to show "+ Add action" text
     if element.selected_index == 0 or element.selected_index > #valid_actions then return end
@@ -145,13 +145,13 @@ gui_events[defines.events.on_gui_selection_state_changed]["py_caravan_destinatio
     elseif type == "outpost-fluid-count" then
         localised_name = {"caravan-actions.outpost-fluid-count2", {"caravan-gui.not-specified"}}
     end
-    table.insert(caravan_data.schedule--[[@cast -?]][schedule_id].actions, CaravanUtils.ensure_item_count{type = type, localised_name = localised_name})
+    table.insert(caravan_data.schedule --[[@cast -?]][schedule_id].actions, CaravanUtils.ensure_item_count{type = type, localised_name = localised_name})
 
     CaravanGuiComponents.update_schedule_pane(player)
 end
 
 gui_events[defines.events.on_gui_click]["py_outpost_name"] = function(event)
-    local player = game.get_player(event.player_index)--[[@as LuaPlayer]]
+    local player = game.get_player(event.player_index) --[[@as LuaPlayer]]
     local gui = CaravanGui.get_gui(player)
     local element = event.element
     local tags = element.tags
@@ -185,7 +185,7 @@ gui_events[defines.events.on_gui_click]["py_outpost_name"] = function(event)
 
     local last_opened = {
         caravan = gui.tags.unit_number,
-        schedule_id = element.tags.schedule_id
+        schedule_id = element.tags.schedule_id,
     }
     CaravanImpl.select_destination(player, last_opened, is_valid and schedule.entity or schedule.position)
 end
@@ -217,7 +217,7 @@ gui_events[defines.events.on_gui_click]["py_edit_interrupt_target_name"] = funct
     -- else reassign
     local last_opened = {
         caravan = gui.tags.unit_number,
-        schedule_id = element.tags.schedule_id
+        schedule_id = element.tags.schedule_id,
     }
     CaravanImpl.select_destination(player, last_opened, is_valid and schedule.entity or schedule.position)
 end

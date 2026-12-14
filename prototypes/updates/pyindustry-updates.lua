@@ -1,7 +1,7 @@
 data.raw.tile["hazard-concrete-left"].vehicle_friction_modifier = 400
 data.raw.tile["hazard-concrete-right"].vehicle_friction_modifier = 400
 
-for _, py_tile in pairs {
+for _, py_tile in pairs{
     "py-asphalt",
     "py-iron-oxide",
     "py-limestone",

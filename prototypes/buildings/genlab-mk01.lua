@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "genlab-mk01",
     energy_required = 1,
@@ -14,11 +14,11 @@ RECIPE {
         {type = "item", name = "titanium-plate",     amount = 40},
     },
     results = {
-        {type = "item", name = "genlab-mk01", amount = 1}
-    }
+        {type = "item", name = "genlab-mk01", amount = 1},
+    },
 }:add_unlock("genetics-mk01")
 
-ITEM {
+ITEM{
     type = "item",
     name = "genlab-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/genlab-mk01.png",
@@ -27,10 +27,10 @@ ITEM {
     subgroup = "py-alienlife-buildings-mk01",
     order = "a",
     place_result = "genlab-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "genlab-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/genlab-mk01.png",
@@ -52,7 +52,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 1
+            pollution = 1,
         },
     },
     energy_usage = "400kW",
@@ -67,7 +67,7 @@ ENTITY {
                     line_length = 8,
                     frame_count = 100,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(16, 96)
+                    shift = util.by_pixel(16, 96),
                 },
                 {
                     filename = "__pyalienlifegraphics__/graphics/entity/genlab/a1.png",
@@ -76,7 +76,7 @@ ENTITY {
                     line_length = 16,
                     frame_count = 100,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(-48, -64)
+                    shift = util.by_pixel(-48, -64),
                 },
                 {
                     filename = "__pyalienlifegraphics__/graphics/entity/genlab/a1-mask.png",
@@ -86,7 +86,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.4,
                     shift = util.by_pixel(-48, -64),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics__/graphics/entity/genlab/a2.png",
@@ -95,7 +95,7 @@ ENTITY {
                     line_length = 16,
                     frame_count = 100,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(80, -64)
+                    shift = util.by_pixel(80, -64),
                 },
                 {
                     filename = "__pyalienlifegraphics__/graphics/entity/genlab/a2-mask.png",
@@ -105,9 +105,9 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.4,
                     shift = util.by_pixel(80, -64),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
-            }
+            },
         },
     },
     fluid_boxes_off_when_no_fluid_recipe = true,
@@ -119,7 +119,7 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
             pipe_connections = {{flow_direction = "input", position = {0.0, -3.0}, direction = defines.direction.north}},
-            secondary_draw_orders = {north = -1}
+            secondary_draw_orders = {north = -1},
         },
         {
             production_type = "input",
@@ -127,7 +127,7 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
             pipe_connections = {{flow_direction = "input", position = {-2.0, -3.0}, direction = defines.direction.north}},
-            secondary_draw_orders = {north = -1}
+            secondary_draw_orders = {north = -1},
         },
         {
             production_type = "input",
@@ -135,7 +135,7 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
             pipe_connections = {{flow_direction = "input", position = {2.0, -3.0}, direction = defines.direction.north}},
-            secondary_draw_orders = {north = -1}
+            secondary_draw_orders = {north = -1},
         },
         {
             production_type = "output",
@@ -143,7 +143,7 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
             pipe_connections = {{flow_direction = "output", position = {0.0, 3.0}, direction = defines.direction.south}},
-            secondary_draw_orders = {north = -1}
+            secondary_draw_orders = {north = -1},
         },
         {
             production_type = "output",
@@ -151,7 +151,7 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
             pipe_connections = {{flow_direction = "output", position = {-2.0, 3.0}, direction = defines.direction.south}},
-            secondary_draw_orders = {north = -1}
+            secondary_draw_orders = {north = -1},
         },
         {
             production_type = "output",
@@ -159,7 +159,7 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
             pipe_connections = {{flow_direction = "output", position = {2.0, 3.0}, direction = defines.direction.south}},
-            secondary_draw_orders = {north = -1}
+            secondary_draw_orders = {north = -1},
         },
     },
 
@@ -167,5 +167,5 @@ ENTITY {
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/genlab.ogg", volume = 1.5},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/genlab.ogg", volume = 0.3},
-    }
+    },
 }

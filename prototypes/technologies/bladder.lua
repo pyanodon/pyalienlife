@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "bladder",
     icon = "__pyalienlifegraphics__/graphics/technology/bladder.png",
@@ -15,6 +15,6 @@ TECHNOLOGY {
             {"chemical-science-pack",   2},
             {"py-science-pack-3",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

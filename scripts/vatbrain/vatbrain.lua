@@ -16,7 +16,7 @@ py.on_event(py.events.on_built(), function(event)
     local entity = event.entity
     if not entity.valid or entity.name ~= "vat-brain" then return end
 
-    local beacon = entity.surface.create_entity {
+    local beacon = entity.surface.create_entity{
         name = "hidden-beacon-vatbrain",
         position = entity.position,
         force = entity.force,
@@ -29,7 +29,7 @@ py.on_event(py.events.on_destroyed(), function(event)
     local entity = event.entity
     if entity.name ~= "vat-brain" then return end
 
-    local beacon = entity.surface.find_entities_filtered {position = entity.position, radius = 3, name = "hidden-beacon-vatbrain", limit = 1}[1]
+    local beacon = entity.surface.find_entities_filtered{position = entity.position, radius = 3, name = "hidden-beacon-vatbrain", limit = 1}[1]
     if beacon then
         storage.vatbrains[beacon.unit_number] = nil
         beacon.destroy()
@@ -57,7 +57,7 @@ py.register_on_nth_tick(41, "Vatbrain", "pyal", function()
         if vatbrain_data.current_lvl ~= module_tier then
             local module_slot = beacon.get_inventory(defines.inventory.beacon_modules)
             module_slot.clear()
-            module_slot.insert {name = module, amount = 1}
+            module_slot.insert{name = module, amount = 1}
             vatbrain_data.current_lvl = module_tier
         end
 

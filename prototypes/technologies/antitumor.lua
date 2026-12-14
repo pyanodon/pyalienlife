@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "antitumor",
     icon = "__pyalienlifegraphics__/graphics/technology/antitumor.png",
@@ -16,6 +16,6 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"production-science-pack", 1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

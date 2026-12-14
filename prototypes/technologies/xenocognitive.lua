@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "xgv",
     icon = "__pyalienlifegraphics__/graphics/technology/xgv.png",
@@ -18,6 +18,6 @@ TECHNOLOGY {
             {"py-science-pack-3",       1},
             {"production-science-pack", 3},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

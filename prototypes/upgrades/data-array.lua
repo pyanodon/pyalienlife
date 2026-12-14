@@ -1,18 +1,18 @@
 if data then
-    data:extend {{
+    data:extend{{
         type = "recipe",
         name = "earth-generic-sample-duplication",
         ingredients = {
             {type = "item", name = "iron-chest",           amount = 1},
-            {type = "item", name = "earth-generic-sample", amount = 1}
+            {type = "item", name = "earth-generic-sample", amount = 1},
         },
         results = {{name = "earth-generic-sample", amount = 2, type = "item", ignored_by_productivity = 1, ignored_by_stats = 1}},
         enabled = false,
         energy_required = 40,
-        categories = {"data-array"}
+        categories = {"data-array"},
     }}
 
-    data:extend {{
+    data:extend{{
         type = "recipe",
         name = "solar-panel-equipment-cheap",
         ingredients = {
@@ -26,16 +26,16 @@ if data then
         results = {{name = "solar-panel-mk01", amount = 1, type = "item"}},
         enabled = false,
         energy_required = 40,
-        categories = {"crafting"}
+        categories = {"crafting"},
     }}
 
     local machine_recipe = RECIPE("data-array"):copy("data-array-with-solar"):extend()
-    machine_recipe:add_ingredient {name = "solar-panel-mk01", amount = 2, type = "item"}
+    machine_recipe:add_ingredient{name = "solar-panel-mk01", amount = 2, type = "item"}
 end
 
 return {
     affected_entities = { -- the entities that should be effected by this tech upgrade
-        "data-array"
+        "data-array",
     },
     master_tech = { -- tech that is shown in the tech tree
         name = "data-array-upgrade",
@@ -50,8 +50,8 @@ return {
                 {"py-science-pack-1",       1},
                 {"logistic-science-pack",   1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -60,7 +60,7 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {consumption = 20, productivity = 0.1, type = "module-effects"}
+                {consumption = 20, productivity = 0.1, type = "module-effects"},
             },
         },
         {
@@ -69,8 +69,8 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {recipe = "earth-generic-sample-duplication", type = "unlock-recipe"}
-            }
+                {recipe = "earth-generic-sample-duplication", type = "unlock-recipe"},
+            },
         },
         {
             name = "solar-p",
@@ -81,8 +81,8 @@ return {
                 {consumption = -0.3,                     speed = 0.3,                   type = "module-effects"},
                 {recipe = "solar-panel-equipment-cheap", type = "unlock-recipe"},
                 {old = "data-array",                     new = "data-array-with-solar", type = "recipe-replacement"},
-            }
-        }
+            },
+        },
     },
-    module_category = "data-array"
+    module_category = "data-array",
 }

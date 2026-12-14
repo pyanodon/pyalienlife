@@ -1,5 +1,5 @@
 if data then
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("kicalk-1"):copy(),
         RECIPE("kicalk-2"):copy(),
         RECIPE("kicalk-3"):copy(),
@@ -7,16 +7,16 @@ if data then
         RECIPE("kicalk-5"):copy(),
     } do
         recipe.name = recipe.name .. "-dry"
-        local amount = recipe.results--[[@cast -?]][1]--[[@cast -?]].amount--[[@as number]]
+        local amount = recipe.results --[[@cast -?]][1] --[[@cast -?]].amount --[[@as number]]
         recipe:remove_result("kicalk")
-        recipe:add_result {type = "item", name = "kicalk-dry", amount = math.floor(amount / 2)}
-        recipe:add_result {type = "item", name = "kicalk", amount = math.ceil(amount * 0.35)}
+        recipe:add_result{type = "item", name = "kicalk-dry", amount = math.floor(amount / 2)}
+        recipe:add_result{type = "item", name = "kicalk", amount = math.ceil(amount * 0.35)}
         recipe.main_product = "kicalk-dry"
-        recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 0.8)
+        recipe.energy_required = math.ceil(recipe.energy_required --[[@cast -?]] * 0.8)
         recipe:extend()
     end
 
-    data:extend {{
+    data:extend{{
         type = "recipe",
         name = "heating-system-cheap",
         categories = {"crafting-with-fluid"},
@@ -34,7 +34,7 @@ if data then
         },
     }}
 
-    data:extend {{
+    data:extend{{
         type = "recipe",
         name = "kicalk-dry-bedding",
         categories = {"wpu"},
@@ -49,18 +49,18 @@ if data then
         },
     }}
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("kicalk-plantation-mk01"):copy(),
         RECIPE("kicalk-plantation-mk02"):copy(),
         RECIPE("kicalk-plantation-mk03"):copy(),
         RECIPE("kicalk-plantation-mk04"):copy(),
     } do
         recipe.name = recipe.name .. "-with-mesh"
-        recipe:add_ingredient {name = "heating-system", amount = i, type = "item"}
+        recipe:add_ingredient{name = "heating-system", amount = i, type = "item"}
         recipe:extend()
     end
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("kicalk-1"):copy(),
         RECIPE("kicalk-2"):copy(),
         RECIPE("kicalk-3"):copy(),
@@ -68,11 +68,11 @@ if data then
         RECIPE("kicalk-5"):copy(),
     } do
         recipe.name = recipe.name .. "-saline"
-        recipe:add_result {type = "item", name = "kicalk-seeds", amount = i * 4}
+        recipe:add_result{type = "item", name = "kicalk-seeds", amount = i * 4}
         recipe:remove_ingredient("water")
-        recipe:add_ingredient {type = "fluid", amount = 200, name = "water-saline", fluidbox_index = 1}
+        recipe:add_ingredient{type = "fluid", amount = 200, name = "water-saline", fluidbox_index = 1}
         recipe.main_product = "kicalk"
-        recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 0.8)
+        recipe.energy_required = math.ceil(recipe.energy_required --[[@cast -?]] * 0.8)
         recipe:extend()
     end
 
@@ -94,10 +94,10 @@ if data then
         },
         {
             {{type = "item", name = "cridren-seeds", amount = 3}, {type = "item", name = "cridren", amount = 3}},
-        }
+        },
     }
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("kicalk-1"):copy(),
         RECIPE("kicalk-2"):copy(),
         RECIPE("kicalk-3"):copy(),
@@ -111,7 +111,7 @@ if data then
             recipe:add_result(other[2])
         end
         if i == 5 then
-            recipe:add_ingredient {type = "item", name = "ulric-cub", amount = 1}
+            recipe:add_ingredient{type = "item", name = "ulric-cub", amount = 1}
         end
         recipe:multiply_result_amount("kicalk", 1.35)
         recipe:extend()
@@ -139,8 +139,8 @@ return {
                 {"chemical-science-pack",   1},
                 {"py-science-pack-3",       1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -175,7 +175,7 @@ return {
                 {old = "kicalk-3", new = "kicalk-3-saline", type = "recipe-replacement"},
                 {old = "kicalk-4", new = "kicalk-4-saline", type = "recipe-replacement"},
                 {old = "kicalk-5", new = "kicalk-5-saline", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "crop-rotation",
@@ -188,8 +188,8 @@ return {
                 {old = "kicalk-3", new = "kicalk-3-rotation", type = "recipe-replacement"},
                 {old = "kicalk-4", new = "kicalk-4-rotation", type = "recipe-replacement"},
                 {old = "kicalk-5", new = "kicalk-5-rotation", type = "recipe-replacement"},
-            }
-        }
+            },
+        },
     },
-    module_category = "kicalk"
+    module_category = "kicalk",
 }

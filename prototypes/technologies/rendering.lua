@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "rendering",
     icon = "__pyalienlifegraphics__/graphics/technology/rendering.png",
@@ -11,6 +11,6 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 3},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

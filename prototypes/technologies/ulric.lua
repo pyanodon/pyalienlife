@@ -18,9 +18,9 @@ TECHNOLOGY {
     }
 }
 ]]
-TECHNOLOGY("ulric"):set_fields {icon = "__pyalienlifegraphics__/graphics/technology/ulric.png"}:add_pack("py-science-pack-1"):add_pack("logistic-science-pack")
+TECHNOLOGY("ulric"):set_fields{icon = "__pyalienlifegraphics__/graphics/technology/ulric.png"}:add_pack("py-science-pack-1"):add_pack("logistic-science-pack")
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "ulric-mk02",
     icon = "__pyalienlifegraphics__/graphics/technology/ulric-mk02.png",
@@ -36,11 +36,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"py-science-pack-2",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "ulric-mk03",
     icon = "__pyalienlifegraphics__/graphics/technology/ulric-mk03.png",
@@ -58,11 +58,11 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"py-science-pack-3",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "ulric-mk04",
     icon = "__pyalienlifegraphics__/graphics/technology/ulric-mk04.png",
@@ -82,6 +82,6 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"py-science-pack-4",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

@@ -2,7 +2,7 @@
 --SUR--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-mk02",
     categories = {"rc"},
@@ -30,13 +30,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-simik",
-    order = "za"
-}:add_unlock("simik-mk02"):add_ingredient {type = "item", name = "stone-wool", amount = 1}:add_ingredient {type = "fluid", name = "reactor-waste-1", amount = 10}
+    order = "za",
+}:add_unlock("simik-mk02"):add_ingredient{type = "item", name = "stone-wool", amount = 1}:add_ingredient{type = "fluid", name = "reactor-waste-1", amount = 10}
 
 --mk03--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-mk03",
     categories = {"rc"},
@@ -62,13 +62,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-simik",
-    order = "zb"
-}:add_unlock("simik-mk03"):add_ingredient {type = "item", name = "advanced-substrate", amount = 1}:add_ingredient {type = "item", name = "biopolymer", amount = 1}:add_ingredient {type = "fluid", name = "plutonium-peroxide", amount = 10}
+    order = "zb",
+}:add_unlock("simik-mk03"):add_ingredient{type = "item", name = "advanced-substrate", amount = 1}:add_ingredient{type = "item", name = "biopolymer", amount = 1}:add_ingredient{type = "fluid", name = "plutonium-peroxide", amount = 10}
 
 --mk04--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-mk04",
     categories = {"rc"},
@@ -96,12 +96,12 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-simik",
-    order = "zc"
-}:add_unlock("simik-mk04"):add_ingredient {type = "item", name = "advanced-substrate", amount = 1}:add_ingredient {type = "fluid", name = "fluorine-gas", amount = 10}
+    order = "zc",
+}:add_unlock("simik-mk04"):add_ingredient{type = "item", name = "advanced-substrate", amount = 1}:add_ingredient{type = "fluid", name = "fluorine-gas", amount = 10}
 
 --MK02 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-mk02r",
     categories = {"bio-printer"},
@@ -131,10 +131,10 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-simik",
-    order = "za"
-}:add_unlock("simik-mk02"):add_ingredient {type = "item", name = "urea", amount = 50}
+    order = "za",
+}:add_unlock("simik-mk02"):add_ingredient{type = "item", name = "urea", amount = 50}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-simik-codex",
     categories = {"data-array"},
@@ -152,7 +152,7 @@ RECIPE {
 
 --MK03 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-mk03r",
     categories = {"bio-printer"},
@@ -182,11 +182,11 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-simik",
-    order = "za"
+    order = "za",
 }:add_unlock("simik-mk03")
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-simik-im",
     categories = {"data-array"},
@@ -204,7 +204,7 @@ RECIPE {
 
 --MK04 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-mk04r",
     categories = {"bio-printer"},
@@ -232,10 +232,10 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-simik",
-    order = "za"
-}:add_unlock("simik-mk04"):add_ingredient {type = "item", name = "nanocarrier", amount = 1}
+    order = "za",
+}:add_unlock("simik-mk04"):add_ingredient{type = "item", name = "nanocarrier", amount = 1}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-simik-ai",
     categories = {"data-array"},

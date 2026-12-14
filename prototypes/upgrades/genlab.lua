@@ -1,22 +1,22 @@
 if data then
     local adam = RECIPE("adam42-gen"):copy("adam42-gen-laser"):extend()
-    adam:add_ingredient {name = "personal-laser-defense-equipment", amount = 1, type = "item"}
-    adam:add_result {name = "personal-laser-defense-equipment", amount = 1, type = "item", independent_probability = 0.99, ignored_by_productivity = 1, ignored_by_stats = 1}
+    adam:add_ingredient{name = "personal-laser-defense-equipment", amount = 1, type = "item"}
+    adam:add_result{name = "personal-laser-defense-equipment", amount = 1, type = "item", independent_probability = 0.99, ignored_by_productivity = 1, ignored_by_stats = 1}
     adam:remove_result("adam42-gen")
-    adam:add_result {name = "adam42-gen", type = "item", amount_min = 1, amount_max = 2}
-    adam.energy_required = adam.energy_required--[[@cast -?]] * 4
+    adam:add_result{name = "adam42-gen", type = "item", amount_min = 1, amount_max = 2}
+    adam.energy_required = adam.energy_required --[[@cast -?]] * 4
     adam.main_product = "adam42-gen"
 
     local pks = RECIPE("enzyme-pks"):copy("enzyme-pks-nickel-carbonyl"):extend()
-    pks:add_ingredient {name = "nickel-carbonyl", amount = 200, type = "fluid"}
+    pks:add_ingredient{name = "nickel-carbonyl", amount = 200, type = "fluid"}
     pks:multiply_result_amount("enzyme-pks", 2)
-    pks.energy_required = pks.energy_required--[[@cast -?]] * 2
+    pks.energy_required = pks.energy_required --[[@cast -?]] * 2
     pks.main_product = "enzyme-pks"
 
     local hmas = RECIPE("hmas"):copy("hmas-pvp"):extend()
-    hmas:add_ingredient {name = "pvp", amount = 2, type = "item"}
+    hmas:add_ingredient{name = "pvp", amount = 2, type = "item"}
     hmas:multiply_result_amount("hmas", 2.5)
-    hmas.energy_required = hmas.energy_required--[[@cast -?]] * 3
+    hmas.energy_required = hmas.energy_required --[[@cast -?]] * 3
 end
 
 return {
@@ -44,8 +44,8 @@ return {
                 {"py-science-pack-3",       1},
                 {"production-science-pack", 1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -54,7 +54,7 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {old = "adam42-gen", new = "adam42-gen-laser", type = "recipe-replacement"}
+                {old = "adam42-gen", new = "adam42-gen-laser", type = "recipe-replacement"},
             },
         },
         {
@@ -63,8 +63,8 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {old = "enzyme-pks", new = "enzyme-pks-nickel-carbonyl", type = "recipe-replacement"}
-            }
+                {old = "enzyme-pks", new = "enzyme-pks-nickel-carbonyl", type = "recipe-replacement"},
+            },
         },
         {
             name = "dwx",
@@ -72,8 +72,8 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {old = "hmas", new = "hmas-pvp", type = "recipe-replacement"}
-            }
-        }
-    }
+                {old = "hmas", new = "hmas-pvp", type = "recipe-replacement"},
+            },
+        },
+    },
 }

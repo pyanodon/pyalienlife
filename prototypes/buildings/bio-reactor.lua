@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bio-reactor-mk01",
     energy_required = 0.5,
@@ -10,11 +10,11 @@ RECIPE {
         --{type = "item", name = "glass", amount = 35}
     },
     results = {
-        {type = "item", name = "bio-reactor-mk01", amount = 1}
-    }
+        {type = "item", name = "bio-reactor-mk01", amount = 1},
+    },
 }:add_unlock("cottongut-science-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bio-reactor-mk02",
     energy_required = 0.5,
@@ -30,11 +30,11 @@ RECIPE {
         {type = "item", name = "neuroprocessor",   amount = 20},
     },
     results = {
-        {type = "item", name = "bio-reactor-mk02", amount = 1}
-    }
+        {type = "item", name = "bio-reactor-mk02", amount = 1},
+    },
 }:add_unlock("biotech-machines-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bio-reactor-mk03",
     energy_required = 0.5,
@@ -49,11 +49,11 @@ RECIPE {
         {type = "item", name = "ticocr-alloy",         amount = 20},
     },
     results = {
-        {type = "item", name = "bio-reactor-mk03", amount = 1}
-    }
-}:add_unlock("biotech-machines-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 30}
+        {type = "item", name = "bio-reactor-mk03", amount = 1},
+    },
+}:add_unlock("biotech-machines-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 30}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bio-reactor-mk04",
     energy_required = 0.5,
@@ -67,11 +67,11 @@ RECIPE {
         {type = "item", name = "blanket",          amount = 1},
     },
     results = {
-        {type = "item", name = "bio-reactor-mk04", amount = 1}
-    }
+        {type = "item", name = "bio-reactor-mk04", amount = 1},
+    },
 }:add_unlock("biotech-machines-mk04")
 
-data:extend {{
+data:extend{{
     name = "bio-reactor",
     type = "module-category",
 }}
@@ -81,7 +81,7 @@ for i = 1, 4 do
     local icon = "__pyalienlifegraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -90,10 +90,10 @@ for i = 1, 4 do
         subgroup = "py-alienlife-buildings-mk0" .. i,
         order = "a",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -116,7 +116,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 2 * i
+                pollution = 2 * i,
             },
         },
         energy_usage = (400 * i) .. "kW",
@@ -134,8 +134,8 @@ for i = 1, 4 do
                         height = 236,
                         line_length = 8,
                         animation_speed = 0.3,
-                        priority = "medium"
-                    }
+                        priority = "medium",
+                    },
                 },
                 {
                     north_position = {0.312, -0.218},
@@ -150,8 +150,8 @@ for i = 1, 4 do
                         line_length = 8,
                         animation_speed = 0.3,
                         tint = py.tints[i],
-                        priority = "medium"
-                    }
+                        priority = "medium",
+                    },
                 },
             },
             animation = {
@@ -169,7 +169,7 @@ for i = 1, 4 do
                         height = 236,
                         frame_count = 1,
                         shift = {0.312, -0.218},
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                 },
             },
@@ -220,6 +220,6 @@ for i = 1, 4 do
         working_sound = {
             sound = {filename = "__pyfusionenergygraphics__/sounds/bio-reactor.ogg", volume = 1.2},
             idle_sound = {filename = "__pyfusionenergygraphics__/sounds/bio-reactor.ogg", volume = 0.3},
-        }
+        },
     }
 end

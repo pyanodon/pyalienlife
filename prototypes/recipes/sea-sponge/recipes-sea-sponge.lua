@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sea-sponge",
     categories = {"creature-chamber"},
@@ -19,10 +19,10 @@ RECIPE {
     results = {
         {type = "item", name = "sea-sponge", amount = 1},
     },
-    icons = py.composite_icon("sea-sponge", "sea-sponge-codex")
+    icons = py.composite_icon("sea-sponge", "sea-sponge-codex"),
 }:add_unlock("water-invertebrates-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sea-sponge-codex",
     categories = {"crafting"},
@@ -39,7 +39,7 @@ RECIPE {
     },
 }:add_unlock("water-invertebrates-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "earth-sea-sponge-sample",
     categories = {"data-array"},
@@ -58,7 +58,7 @@ RECIPE {
 ----food----
 
 ---breeding---
-py.autorecipes {
+py.autorecipes{
     name = "sea-sponge",
     categories = {"sponge"},
     main_product = "sea-sponge",
@@ -69,7 +69,7 @@ py.autorecipes {
             ingredients =
             {
                 {type = "item",  name = "sea-sponge-sprouts", amount = 1},
-                {type = "fluid", name = "muddy-sludge",  amount = 100},
+                {type = "fluid", name = "muddy-sludge",       amount = 100},
                 {type = "fluid", name = "zogna-bacteria",     amount = 40},
             },
             results =
@@ -83,8 +83,8 @@ py.autorecipes {
         {
             ingredients =
             {
-                {type = "fluid", name = "muddy-sludge", remove_item = true},
-                {type = "fluid", name = "phytoplankton",     amount = 40},
+                {type = "fluid", name = "muddy-sludge",  remove_item = true},
+                {type = "fluid", name = "phytoplankton", amount = 40},
             },
             results =
             {
@@ -94,12 +94,12 @@ py.autorecipes {
             crafting_speed = 40,
             tech = "water-invertebrates-mk02",
         },
-    }
+    },
 }
 
 ----adverse products----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sea-sponge-processing-01",
     categories = {"atomizer"},
@@ -113,10 +113,10 @@ RECIPE {
     },
     subgroup = "py-alienlife-sponge",
     order = "c",
-    icons = py.composite_icon("ore-quartz", "sea-sponge")
+    icons = py.composite_icon("ore-quartz", "sea-sponge"),
 }:add_unlock("water-invertebrates-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sea-sponge-sprouts-processing-01",
     categories = {"atomizer"},
@@ -130,12 +130,12 @@ RECIPE {
     },
     subgroup = "py-alienlife-sponge",
     order = "c",
-    icons = py.composite_icon("ore-quartz", "sea-sponge-sprouts")
+    icons = py.composite_icon("ore-quartz", "sea-sponge-sprouts"),
 }:add_unlock("water-invertebrates-mk01")
 
 
 ----PROCESSING----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sea-sponge-sprouts",
     categories = {"bio-reactor"},
@@ -149,7 +149,7 @@ RECIPE {
     },
 }:add_unlock("water-invertebrates-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sea-sponge-sprouts-2",
     categories = {"bio-reactor"},
@@ -163,7 +163,7 @@ RECIPE {
     },
 }:add_unlock("water-invertebrates-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sea-sponge-sprouts-3",
     categories = {"bio-reactor"},
@@ -177,7 +177,7 @@ RECIPE {
     },
 }:add_unlock("water-invertebrates-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sea-sponge-sprouts-4",
     categories = {"bio-reactor"},

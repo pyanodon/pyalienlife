@@ -1,5 +1,5 @@
 if data then
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("zipir-a-1"):copy(),
         RECIPE("zipir-a-2"):copy(),
         RECIPE("zipir-a-3"):copy(),
@@ -8,11 +8,11 @@ if data then
         RECIPE("zipir-a-6"):copy(),
     } do
         recipe.name = recipe.name .. "-suicide"
-        recipe:add_result {name = "zipir-eggs", amount_min = 2, amount_max = 3, type = "item"}
-        recipe:add_result {name = "guts", amount = 1, type = "item"}
+        recipe:add_result{name = "zipir-eggs", amount_min = 2, amount_max = 3, type = "item"}
+        recipe:add_result{name = "guts", amount = 1, type = "item"}
         recipe:multiply_ingredient_amount("zipir-food-01", 0.5)
         recipe:multiply_ingredient_amount("zipir-food-02", 0.5)
-        for _, result in pairs(recipe.results--[[@cast -?]]) do
+        for _, result in pairs(recipe.results --[[@cast -?]]) do
             if result.name == "zipir1" then
                 if result.independent_probability then
                     result.independent_probability = result.independent_probability - 0.15
@@ -21,11 +21,11 @@ if data then
                 end
             end
         end
-        recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 0.8)
+        recipe.energy_required = math.ceil(recipe.energy_required --[[@cast -?]] * 0.8)
         recipe:extend()
     end
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("zipir-eggs-1"):copy(),
         RECIPE("zipir-eggs-2"):copy(),
         RECIPE("zipir-eggs-3"):copy(),
@@ -33,26 +33,26 @@ if data then
         RECIPE("zipir-eggs-5"):copy(),
     } do
         recipe.name = recipe.name .. "-trits-gen"
-        recipe.energy_required = recipe.energy_required--[[@cast -?]] * 1.5
-        recipe:add_ingredient {name = "trits-codex", type = "item", amount = 1}
-        recipe:add_result {name = "trits-codex", type = "item", amount = 1, independent_probability = 0.95}
-        for _, result in pairs(recipe.results--[[@cast -?]]) do
+        recipe.energy_required = recipe.energy_required --[[@cast -?]] * 1.5
+        recipe:add_ingredient{name = "trits-codex", type = "item", amount = 1}
+        recipe:add_result{name = "trits-codex", type = "item", amount = 1, independent_probability = 0.95}
+        for _, result in pairs(recipe.results --[[@cast -?]]) do
             if result.name == "zipir-eggs" then
-                result.amount_max = result.amount_max--[[@cast -?]] * 2
+                result.amount_max = result.amount_max --[[@cast -?]] * 2
                 break
             end
         end
         recipe:extend()
     end
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("zipir-reef-mk01"):copy(),
         RECIPE("zipir-reef-mk02"):copy(),
         RECIPE("zipir-reef-mk03"):copy(),
         RECIPE("zipir-reef-mk04"):copy(),
     } do
         recipe.name = recipe.name .. "-with-rc"
-        recipe:add_ingredient {name = "rc-mk0" .. i, amount = 1, type = "item"}
+        recipe:add_ingredient{name = "rc-mk0" .. i, amount = 1, type = "item"}
         recipe:extend()
     end
 end
@@ -77,8 +77,8 @@ return {
                 {"logistic-science-pack",   1},
                 {"py-science-pack-2",       1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -106,7 +106,7 @@ return {
                 {old = "zipir-eggs-3", new = "zipir-eggs-3-trits-gen", type = "recipe-replacement"},
                 {old = "zipir-eggs-4", new = "zipir-eggs-4-trits-gen", type = "recipe-replacement"},
                 {old = "zipir-eggs-5", new = "zipir-eggs-5-trits-gen", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "hatchery",
@@ -120,8 +120,8 @@ return {
                 {old = "zipir-reef-mk02", new = "zipir-reef-mk02-with-rc", type = "recipe-replacement"},
                 {old = "zipir-reef-mk03", new = "zipir-reef-mk03-with-rc", type = "recipe-replacement"},
                 {old = "zipir-reef-mk04", new = "zipir-reef-mk04-with-rc", type = "recipe-replacement"},
-            }
-        }
+            },
+        },
     },
-    module_category = "zipir"
+    module_category = "zipir",
 }

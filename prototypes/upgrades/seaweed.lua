@@ -1,5 +1,5 @@
 if data then
-    for recipe, ingredient in pairs {
+    for recipe, ingredient in pairs{
         [RECIPE("seaweed-crop-mk01"):copy()] = {type = "item", name = "decider-combinator", amount = 10},
         [RECIPE("seaweed-crop-mk02"):copy()] = {type = "item", name = "arithmetic-combinator", amount = 20},
         [RECIPE("seaweed-crop-mk03"):copy()] = {type = "item", name = "decider-combinator", amount = 30},
@@ -10,7 +10,7 @@ if data then
         recipe:extend()
     end
 
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("seaweed-1"):copy(),
         RECIPE("seaweed-2"):copy(),
         RECIPE("seaweed-3"):copy(),
@@ -23,7 +23,7 @@ if data then
         recipe:extend()
     end
 
-    data:extend {{
+    data:extend{{
         name = "slacked-lime-seaweed-recycle",
         energy_required = 16,
         categories = {"seaweed"},
@@ -37,10 +37,10 @@ if data then
         },
         enabled = false,
         type = "recipe",
-        main_product = "calcium-carbide"
+        main_product = "calcium-carbide",
     }}
 
-    data:extend {{
+    data:extend{{
         name = "slacked-lime-from-seaweed",
         energy_required = 4,
         categories = {"bof"},
@@ -55,7 +55,7 @@ if data then
         },
         enabled = false,
         type = "recipe",
-        main_product = "slacked-lime"
+        main_product = "slacked-lime",
     }}
 end
 
@@ -78,8 +78,8 @@ return {
                 {"automation-science-pack", 1},
                 {"logistic-science-pack",   1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -104,7 +104,7 @@ return {
                 {recipe = "carbon-dust",                  type = "unlock-recipe", also_unlocked_by_techs = true},
                 {recipe = "slacked-lime-seaweed-recycle", type = "unlock-recipe"},
                 {recipe = "slacked-lime-from-seaweed",    type = "unlock-recipe"},
-            }
+            },
         },
         {
             name = "recirculation-pump",
@@ -116,9 +116,9 @@ return {
                 {old = "seaweed-2", new = "seaweed-2-dry", type = "recipe-replacement"},
                 {old = "seaweed-3", new = "seaweed-3-dry", type = "recipe-replacement"},
                 {old = "seaweed-4", new = "seaweed-4-dry", type = "recipe-replacement"},
-                {old = "seaweed-5", new = "seaweed-5-dry", type = "recipe-replacement"}
-            }
-        }
+                {old = "seaweed-5", new = "seaweed-5-dry", type = "recipe-replacement"},
+            },
+        },
     },
-    module_category = "seaweed"
+    module_category = "seaweed",
 }

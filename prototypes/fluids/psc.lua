@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "psc",
     icon = "__pyalienlifegraphics__/graphics/icons/psc.png",
@@ -9,5 +9,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alienlife-psc-chelator",
-    order = "g"
+    order = "g",
 }

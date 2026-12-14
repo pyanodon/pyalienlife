@@ -17,7 +17,7 @@ local tech_upgrades = {
 
 
 if (data and mods.pyhightech) or (script and script.active_mods.pyhightech) then -- is pyHT installed?
-    for _, upgrade in pairs {
+    for _, upgrade in pairs{
         "prototypes/upgrades/fwf",
         "prototypes/upgrades/cadaveric",
         "prototypes/upgrades/moondrop",
@@ -37,7 +37,7 @@ if (data and mods.pyhightech) or (script and script.active_mods.pyhightech) then
 end
 
 if (data and mods.pyalternativeenergy) or (script and script.active_mods.pyalternativeenergy) then -- is pyAE installed?
-    for _, upgrade in pairs {
+    for _, upgrade in pairs{
         "prototypes/upgrades/atomizer",
         "prototypes/upgrades/bioreactor",
         "prototypes/upgrades/zungror",
@@ -76,7 +76,7 @@ if (data and mods.pyalternativeenergy) or (script and script.active_mods.pyalter
 end
 
 if (data and mods.pyhightech) or (script and script.active_mods.pyhightech) then -- is pyHT installed?
-    for _, upgrade in pairs {
+    for _, upgrade in pairs{
         "prototypes/upgrades/wpu",                                               -- wood processing unit must be executed last as this one adjusts module categories of other turds.
     } do
         table.insert(tech_upgrades, require(upgrade))
@@ -96,9 +96,9 @@ local function build_module_effects_turd(tech_upgrade, sub_tech, effect)
 
     local effective_speed
 
-    local is_this_a_speed_module_that_effects_farm_buildings = mk1--[[@cast -?]].crafting_speed ~= 1 and tech_upgrade.module_category and tech_upgrade.affected_entities and effect.speed and effect.speed ~= 0
+    local is_this_a_speed_module_that_effects_farm_buildings = mk1 --[[@cast -?]].crafting_speed ~= 1 and tech_upgrade.module_category and tech_upgrade.affected_entities and effect.speed and effect.speed ~= 0
     if is_this_a_speed_module_that_effects_farm_buildings then
-        effective_speed = mk1_module_slots--[[@cast -?]] * effect.speed
+        effective_speed = mk1_module_slots --[[@cast -?]] * effect.speed
     end
 
     local module = {
@@ -118,17 +118,17 @@ local function build_module_effects_turd(tech_upgrade, sub_tech, effect)
             speed = effective_speed or effect.speed or 0,
             productivity = effect.productivity or 0,
             pollution = -1 * (effect.pollution or 0),
-            quality = effect.quality or 0
+            quality = effect.quality or 0,
         },
         localised_name = {"technology-name." .. sub_tech.name},
         localised_description = {"turd.font", {"turd.module"}},
-        not_voidable = true
+        not_voidable = true,
     }
 
     if not data.raw["module-category"][module.category] then
-        data:extend {{
+        data:extend{{
             type = "module-category",
-            name = module.category
+            name = module.category,
         }}
     end
 
@@ -149,16 +149,16 @@ local function build_module_effects_turd(tech_upgrade, sub_tech, effect)
             if i ~= 1 then
                 module.localised_name = {"", {"technology-name." .. sub_tech.name}, " MK0" .. i}
             end
-            data:extend {module}
+            data:extend{module}
         end
     else
-        data:extend {module}
+        data:extend{module}
     end
 
     -- https://github.com/pyanodon/pybugreports/issues/809
     if effect.productivity and effect.productivity ~= 0 then
         for _, recipe in pairs(data.raw.recipe) do
-            if not recipe.allow_productivity and RECIPE(recipe.name):has_categories(mk1--[[@cast -?]].crafting_categories) then
+            if not recipe.allow_productivity and RECIPE(recipe.name):has_categories(mk1 --[[@cast -?]].crafting_categories) then
                 recipe.allow_productivity = true
             end
         end
@@ -171,11 +171,11 @@ local function build_tech_upgrade(tech_upgrade)
     local effects = master_tech.effects or {}
 
     for _, sub_tech in pairs(tech_upgrade.sub_techs) do
-        data:extend {{
+        data:extend{{
             type = "sprite",
             name = sub_tech.name,
             filename = sub_tech.icon,
-            size = sub_tech.icon_size
+            size = sub_tech.icon_size,
         }}
 
         effects[#effects + 1] = {
@@ -187,8 +187,8 @@ local function build_tech_upgrade(tech_upgrade)
                 "[font=default-semibold][color=255,230,192]",
                 {"technology-name." .. sub_tech.name},
                 "[/color][/font]\n",
-                {"technology-description." .. sub_tech.name}
-            }
+                {"technology-description." .. sub_tech.name},
+            },
         }
 
         for _, effect in pairs(sub_tech.effects) do
@@ -206,7 +206,7 @@ local function build_tech_upgrade(tech_upgrade)
                     recipe.icons = util.combine_icons(icon_base, {{
                         icon = "__pycoalprocessinggraphics__/graphics/icons/gui/turd.png",
                         shift = {10, -10},
-                        scale = 0.35
+                        scale = 0.35,
                     }}, {}, 40)
                     -- this property isn't transferred by combine_icons and allows the overlay to sit outside the render area of the base icon
                     recipe.icons[#recipe.icons].floating = true
@@ -223,12 +223,12 @@ local function build_tech_upgrade(tech_upgrade)
                 if machine then
                     local icon_base = machine.icons or {{
                         icon = machine.icon,
-                        icon_size = machine.icon_size
+                        icon_size = machine.icon_size,
                     }}
                     machine.icons = util.combine_icons(icon_base, {{
                         icon = "__pycoalprocessinggraphics__/graphics/icons/gui/turd.png",
                         shift = {10, -10},
-                        scale = 0.35
+                        scale = 0.35,
                     }}, {}, 40)
                     machine.icons[#machine.icons].floating = true
                     machine.icon = nil
@@ -240,7 +240,7 @@ local function build_tech_upgrade(tech_upgrade)
         end
     end
 
-    TECHNOLOGY {
+    TECHNOLOGY{
         type = "technology",
         name = master_tech.name,
         icon = master_tech.icon,
@@ -249,7 +249,7 @@ local function build_tech_upgrade(tech_upgrade)
         prerequisites = master_tech.prerequisites,
         effects = effects,
         unit = master_tech.unit,
-        localised_description = {"", {"turd.font", {"turd.tech"}}, "\n", {"turd.tech-2", tostring(#tech_upgrade.sub_techs)}}
+        localised_description = {"", {"turd.font", {"turd.tech"}}, "\n", {"turd.tech-2", tostring(#tech_upgrade.sub_techs)}},
     }
 end
 
@@ -288,18 +288,18 @@ if helpers.stage == "prototype" then
     py.yafc_integrations.pyalienlife_turds = function()
         py.log.debug("Improve TURD selection")
 
-        ITEM {
+        ITEM{
             type = "item",
             name = "hidden-beacon-turd",
             icon = data.raw["beacon"]["hidden-beacon-turd"].icon,
             icon_size = data.raw["beacon"]["hidden-beacon-turd"].icon_size,
-            place_result = "hidden-beacon-turd"
+            place_result = "hidden-beacon-turd",
         }
-        RECIPE {
+        RECIPE{
             type = "recipe",
             name = "hidden-beacon-turd",
             ingredients = {},
-            results = {{type = "item", name = "hidden-beacon-turd", amount = 1}}
+            results = {{type = "item", name = "hidden-beacon-turd", amount = 1}},
         }
 
         for _, tech_upgrade in pairs(indexed_tech_upgrades) do
@@ -317,31 +317,31 @@ if helpers.stage == "prototype" then
                             end
                         end
                         for _, module in pairs(modules) do
-                            RECIPE {
+                            RECIPE{
                                 type = "recipe",
                                 name = module,
                                 enabled = false,
                                 ingredients = {},
-                                result = module
+                                result = module,
                             }
                             table.insert(effects, {
                                 type = "unlock-recipe",
-                                recipe = module
+                                recipe = module,
                             })
                         end
                     elseif effect.type == "unlock-recipe" then
                         table.insert(effects, {
                             type = "unlock-recipe",
-                            recipe = effect.recipe
+                            recipe = effect.recipe,
                         })
                     elseif effect.type == "recipe-replacement" then
                         table.insert(effects, {
                             type = "unlock-recipe",
-                            recipe = effect.new
+                            recipe = effect.new,
                         })
                     end
                 end
-                TECHNOLOGY {
+                TECHNOLOGY{
                     type = "technology",
                     name = "turd-select-" .. tech.name,
                     localised_name = {"", {"turd.select"}, " ", {"technology-name." .. tech.name}},
@@ -354,10 +354,10 @@ if helpers.stage == "prototype" then
                     unit = {
                         count = 1,
                         ingredients = {},
-                        time = 60
-                    }
+                        time = 60,
+                    },
                 }
-                TECHNOLOGY {
+                TECHNOLOGY{
                     type = "technology",
                     name = tech.name,
                     icon = tech.icon,
@@ -368,8 +368,8 @@ if helpers.stage == "prototype" then
                     unit = {
                         count = 1,
                         ingredients = {},
-                        time = 60
-                    }
+                        time = 60,
+                    },
                 }
             end
         end

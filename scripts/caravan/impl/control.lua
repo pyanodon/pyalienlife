@@ -12,11 +12,11 @@ local P = {}
 ---@param entity LuaEntity
 function P.goto_entity(caravan_data, entity)
     local caravan = caravan_data.entity
-    caravan.commandable.set_command {
+    caravan.commandable.set_command{
         type = defines.command.go_to_location,
         destination_entity = entity,
         distraction = defines.distraction.none,
-        pathfind_flags = caravan_prototypes[caravan.name].pathfinder_flags
+        pathfind_flags = caravan_prototypes[caravan.name].pathfinder_flags,
     }
     caravan_data.arrival_tick = nil
 end
@@ -26,11 +26,11 @@ end
 ---@param position MapPosition
 function P.goto_position(caravan_data, position)
     local caravan = caravan_data.entity
-    caravan.commandable.set_command {
+    caravan.commandable.set_command{
         type = defines.command.go_to_location,
         destination = position,
         distraction = defines.distraction.none,
-        pathfind_flags = caravan_prototypes[caravan.name].pathfinder_flags
+        pathfind_flags = caravan_prototypes[caravan.name].pathfinder_flags,
     }
     caravan_data.arrival_tick = nil
 end
@@ -38,10 +38,10 @@ end
 ---Sets the caravan to walk aimlessly in a radius.
 ---@param caravan_data table Caravan
 function P.wander(caravan_data)
-    caravan_data.entity.commandable.set_command {
+    caravan_data.entity.commandable.set_command{
         type = defines.command.wander,
         distraction = defines.distraction.none,
-        radius = 10
+        radius = 10,
     }
 end
 
@@ -66,7 +66,7 @@ function P.eat(caravan_data)
         local fuel = caravan_data.fuel_inventory
         for _, item in pairs(fuel.get_contents()) do
             item = item.name
-            fuel.remove {name = item, count = 1}
+            fuel.remove{name = item, count = 1}
             caravan_data.fuel_bar = caravan_prototypes[entity.name].favorite_foods[item]
             caravan_data.last_eaten_fuel_value = caravan_data.fuel_bar
             entity.force.get_item_production_statistics(entity.surface_index).on_flow(item, -1)
@@ -116,7 +116,7 @@ function P.instantiate_caravan(entity)
         schedule = {},
         interrupts = {},
         schedule_id = -1,
-        action_id = -1
+        action_id = -1,
     }
 
     if prototype.favorite_foods and prototype.fuel_size then
@@ -142,13 +142,13 @@ function P.select_destination(player, last_opened, camera_position)
     if not stack then return end
     if stack.valid_for_read then
         if player.insert(stack) == 0 then
-            player.surface.spill_item_stack {position = player.position, stack = stack, enable_looted = true, force = player.force}
+            player.surface.spill_item_stack{position = player.position, stack = stack, enable_looted = true, force = player.force}
         end
         stack.clear()
     end
-    stack.set_stack {name = "caravan-control"}
+    stack.set_stack{name = "caravan-control"}
 
-    -- store the location so the window reappears where it was last left    
+    -- store the location so the window reappears where it was last left
     if player.gui.screen.caravan_gui then
         Utils.store_gui_location(player.gui.screen.caravan_gui)
     end

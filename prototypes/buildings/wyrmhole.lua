@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "wyrmhole",
     enabled = false,
@@ -17,11 +17,11 @@ RECIPE {
         {type = "item", name = "automated-factory-mk03", amount = 1},
     },
     results = {
-        {type = "item", name = "wyrmhole", amount = 1}
-    }
+        {type = "item", name = "wyrmhole", amount = 1},
+    },
 }:add_unlock("domestication-mk05")
 
-ITEM {
+ITEM{
     type = "item",
     name = "wyrmhole",
     icon = "__pyalienlifegraphics3__/graphics/icons/logistic-station.png",
@@ -30,10 +30,10 @@ ITEM {
     subgroup = "py-alienlife-buildings-others",
     order = "a",
     place_result = "wyrmhole",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "linked-container",
     name = "wyrmhole",
     icon = "__pyalienlifegraphics3__/graphics/icons/logistic-station.png",
@@ -49,8 +49,8 @@ ENTITY {
     resistances = {
         {
             type = "fire",
-            percent = 90
-        }
+            percent = 90,
+        },
     },
     collision_box = {{-7.3, -7.3}, {7.3, 7.3}},
     selection_box = {{-7.5, -7.5}, {7.5, 7.5}},
@@ -71,13 +71,13 @@ ENTITY {
         points = {
             shadow = {
                 red = {-0.484375, -6.10938},
-                green = {-0.390625, -6.10938}
+                green = {-0.390625, -6.10938},
             },
             wire = {
                 red = {-0.1875, -5.59375},
-                green = {-0.1875, -5.71875}
-            }
-        }
+                green = {-0.1875, -5.71875},
+            },
+        },
     },
     circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     stateless_visualisation = {
@@ -90,7 +90,7 @@ ENTITY {
                     line_length = 50,
                     frame_count = 250,
                     shift = util.by_pixel(-224, 96),
-                    animation_speed = 0.18
+                    animation_speed = 0.18,
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/logistic-station/b2.png",
@@ -99,7 +99,7 @@ ENTITY {
                     line_length = 50,
                     frame_count = 250,
                     shift = util.by_pixel(-192, 96),
-                    animation_speed = 0.18
+                    animation_speed = 0.18,
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/logistic-station/b3.png",
@@ -108,7 +108,7 @@ ENTITY {
                     line_length = 50,
                     frame_count = 250,
                     shift = util.by_pixel(-160, 96),
-                    animation_speed = 0.18
+                    animation_speed = 0.18,
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/logistic-station/b4.png",
@@ -118,7 +118,7 @@ ENTITY {
                     frame_count = 250,
                     shift = util.by_pixel(-128, 96),
                     run_mode = "backward",
-                    animation_speed = 0.18
+                    animation_speed = 0.18,
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/logistic-station/b5.png",
@@ -127,7 +127,7 @@ ENTITY {
                     line_length = 50,
                     frame_count = 250,
                     shift = util.by_pixel(-96, 96),
-                    animation_speed = 0.18
+                    animation_speed = 0.18,
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/logistic-station/b6.png",
@@ -136,7 +136,7 @@ ENTITY {
                     line_length = 50,
                     frame_count = 250,
                     shift = util.by_pixel(-64, 96),
-                    animation_speed = 0.18
+                    animation_speed = 0.18,
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/logistic-station/b7.png",
@@ -145,7 +145,7 @@ ENTITY {
                     line_length = 50,
                     frame_count = 250,
                     shift = util.by_pixel(-32, 96),
-                    animation_speed = 0.18
+                    animation_speed = 0.18,
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/logistic-station/b8.png",
@@ -154,7 +154,7 @@ ENTITY {
                     line_length = 50,
                     frame_count = 250,
                     shift = util.by_pixel(-0, 96),
-                    animation_speed = 0.18
+                    animation_speed = 0.18,
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/logistic-station/b9.png",
@@ -163,7 +163,7 @@ ENTITY {
                     line_length = 50,
                     frame_count = 250,
                     shift = util.by_pixel(32, 96),
-                    animation_speed = 0.18
+                    animation_speed = 0.18,
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/logistic-station/b10.png",
@@ -172,7 +172,7 @@ ENTITY {
                     line_length = 50,
                     frame_count = 250,
                     shift = util.by_pixel(64, 96),
-                    animation_speed = 0.18
+                    animation_speed = 0.18,
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/logistic-station/b11.png",
@@ -181,7 +181,7 @@ ENTITY {
                     line_length = 50,
                     frame_count = 250,
                     shift = util.by_pixel(96, 96),
-                    animation_speed = 0.18
+                    animation_speed = 0.18,
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/logistic-station/b12.png",
@@ -190,7 +190,7 @@ ENTITY {
                     line_length = 50,
                     frame_count = 250,
                     shift = util.by_pixel(128, 96),
-                    animation_speed = 0.18
+                    animation_speed = 0.18,
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/logistic-station/b13.png",
@@ -199,7 +199,7 @@ ENTITY {
                     line_length = 50,
                     frame_count = 250,
                     shift = util.by_pixel(160, 96),
-                    animation_speed = 0.18
+                    animation_speed = 0.18,
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/logistic-station/b14.png",
@@ -208,7 +208,7 @@ ENTITY {
                     line_length = 50,
                     frame_count = 250,
                     shift = util.by_pixel(192, 96),
-                    animation_speed = 0.18
+                    animation_speed = 0.18,
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/logistic-station/b15.png",
@@ -217,7 +217,7 @@ ENTITY {
                     line_length = 50,
                     frame_count = 250,
                     shift = util.by_pixel(224, 96),
-                    animation_speed = 0.18
+                    animation_speed = 0.18,
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/logistic-station/t1.png",
@@ -226,7 +226,7 @@ ENTITY {
                     line_length = 50,
                     frame_count = 250,
                     shift = util.by_pixel(-224, -192),
-                    animation_speed = 0.18
+                    animation_speed = 0.18,
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/logistic-station/t2.png",
@@ -235,7 +235,7 @@ ENTITY {
                     line_length = 50,
                     frame_count = 250,
                     shift = util.by_pixel(-192, -192),
-                    animation_speed = 0.18
+                    animation_speed = 0.18,
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/logistic-station/t3.png",
@@ -244,7 +244,7 @@ ENTITY {
                     line_length = 50,
                     frame_count = 250,
                     shift = util.by_pixel(-160, -192),
-                    animation_speed = 0.18
+                    animation_speed = 0.18,
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/logistic-station/t4.png",
@@ -253,7 +253,7 @@ ENTITY {
                     line_length = 50,
                     frame_count = 250,
                     shift = util.by_pixel(-128, -192),
-                    animation_speed = 0.18
+                    animation_speed = 0.18,
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/logistic-station/t5.png",
@@ -262,7 +262,7 @@ ENTITY {
                     line_length = 50,
                     frame_count = 250,
                     shift = util.by_pixel(-96, -192),
-                    animation_speed = 0.18
+                    animation_speed = 0.18,
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/logistic-station/t6.png",
@@ -271,7 +271,7 @@ ENTITY {
                     line_length = 50,
                     frame_count = 250,
                     shift = util.by_pixel(-64, -192),
-                    animation_speed = 0.18
+                    animation_speed = 0.18,
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/logistic-station/t7.png",
@@ -280,7 +280,7 @@ ENTITY {
                     line_length = 50,
                     frame_count = 250,
                     shift = util.by_pixel(-32, -192),
-                    animation_speed = 0.18
+                    animation_speed = 0.18,
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/logistic-station/t8.png",
@@ -289,7 +289,7 @@ ENTITY {
                     line_length = 50,
                     frame_count = 250,
                     shift = util.by_pixel(-0, -192),
-                    animation_speed = 0.18
+                    animation_speed = 0.18,
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/logistic-station/t9.png",
@@ -298,7 +298,7 @@ ENTITY {
                     line_length = 50,
                     frame_count = 250,
                     shift = util.by_pixel(32, -192),
-                    animation_speed = 0.18
+                    animation_speed = 0.18,
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/logistic-station/t10.png",
@@ -307,7 +307,7 @@ ENTITY {
                     line_length = 50,
                     frame_count = 250,
                     shift = util.by_pixel(64, -192),
-                    animation_speed = 0.18
+                    animation_speed = 0.18,
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/logistic-station/t11.png",
@@ -316,7 +316,7 @@ ENTITY {
                     line_length = 50,
                     frame_count = 250,
                     shift = util.by_pixel(96, -192),
-                    animation_speed = 0.18
+                    animation_speed = 0.18,
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/logistic-station/t12.png",
@@ -325,7 +325,7 @@ ENTITY {
                     line_length = 50,
                     frame_count = 250,
                     shift = util.by_pixel(128, -192),
-                    animation_speed = 0.18
+                    animation_speed = 0.18,
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/logistic-station/t13.png",
@@ -334,7 +334,7 @@ ENTITY {
                     line_length = 50,
                     frame_count = 250,
                     shift = util.by_pixel(160, -192),
-                    animation_speed = 0.18
+                    animation_speed = 0.18,
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/logistic-station/t14.png",
@@ -343,7 +343,7 @@ ENTITY {
                     line_length = 50,
                     frame_count = 250,
                     shift = util.by_pixel(192, -192),
-                    animation_speed = 0.18
+                    animation_speed = 0.18,
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/logistic-station/t15.png",
@@ -352,20 +352,20 @@ ENTITY {
                     line_length = 50,
                     frame_count = 250,
                     shift = util.by_pixel(224, -192),
-                    animation_speed = 0.18
+                    animation_speed = 0.18,
                 },
-            }
-        }
-    }
+            },
+        },
+    },
 }
 
-ENTITY {
+ENTITY{
     type = "lamp",
     name = "wyrmhole-skin",
     icon = "__pyalienlifegraphics3__/graphics/icons/logistic-station.png",
     icon_size = 64,
     hidden = true,
-    flags = {"placeable-player", "player-creation",},
+    flags = {"placeable-player", "player-creation"},
     subgroup = "py-containers-warehouse",
     order = "a",
     map_color = {r = 0, g = 0.365, b = 0.58, a = 1},
@@ -378,7 +378,7 @@ ENTITY {
         type = "electric",
         usage_priority = "lamp",
         render_no_power_icon = true,
-        buffer_capacity = "250MW"
+        buffer_capacity = "250MW",
     },
     localised_name = {"entity-name.wyrmhole"},
     localised_description = {"entity-description.wyrmhole"},
@@ -387,5 +387,5 @@ ENTITY {
     working_sound = {
         sound = {filename = "__pyalienlifegraphics3__/sounds/pydrive.ogg", volume = 1.1},
     },
-    selectable_in_game = false
+    selectable_in_game = false,
 }

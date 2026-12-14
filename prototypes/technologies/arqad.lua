@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "arqad",
     icon = "__pyalienlifegraphics__/graphics/technology/arqad.png",
@@ -13,11 +13,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"py-science-pack-1",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "arqad-mk02",
     icon = "__pyalienlifegraphics__/graphics/technology/arqad-mk02.png",
@@ -34,11 +34,11 @@ TECHNOLOGY {
             {"py-science-pack-2",       1},
             {"chemical-science-pack",   1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "arqad-mk03",
     icon = "__pyalienlifegraphics__/graphics/technology/arqad-mk03.png",
@@ -54,13 +54,13 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"py-science-pack-2",       1},
             {"chemical-science-pack",   1},
-            {"py-science-pack-3",       1}
+            {"py-science-pack-3",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "arqad-mk04",
     icon = "__pyalienlifegraphics__/graphics/technology/arqad-mk04.png",
@@ -80,6 +80,6 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"py-science-pack-4",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

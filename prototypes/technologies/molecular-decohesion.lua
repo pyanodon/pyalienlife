@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "molecular-decohesion",
     icon = "__pyalienlifegraphics__/graphics/technology/molecular-decohesion.png",
@@ -10,13 +10,13 @@ TECHNOLOGY {
         count = 100,
         ingredients = {
             {"automation-science-pack", 4},
-            {"py-science-pack-1",       1}
+            {"py-science-pack-1",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "molecular-decohesion-mk02",
     icon = "__pyalienlifegraphics__/graphics/technology/molecular-decohesion-mk02.png",
@@ -32,11 +32,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   2},
             {"py-science-pack-2",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "molecular-decohesion-mk03",
     icon = "__pyalienlifegraphics__/graphics/technology/molecular-decohesion-mk03.png",
@@ -54,11 +54,11 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"py-science-pack-3",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "molecular-decohesion-mk04",
     icon = "__pyalienlifegraphics__/graphics/technology/molecular-decohesion-mk04.png",
@@ -78,6 +78,6 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"py-science-pack-4",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

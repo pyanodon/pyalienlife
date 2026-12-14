@@ -1,6 +1,6 @@
 ---WIP---
 ---REDO RECIPE---
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "space-arthurian-pen-mk01",
     energy_required = 1,
@@ -14,11 +14,11 @@ RECIPE {
         {type = "item", name = "advanced-circuit", amount = 35},
     },
     results = {
-        {type = "item", name = "space-arthurian-pen-mk01", amount = 1}
-    }
+        {type = "item", name = "space-arthurian-pen-mk01", amount = 1},
+    },
 }:add_unlock("arthurian")
 
-ITEM {
+ITEM{
     type = "item",
     name = "space-arthurian-pen-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/arthurian-pen-mk01.png",
@@ -27,10 +27,10 @@ ITEM {
     subgroup = "py-alienlife-buildings-mk01",
     order = "d",
     place_result = "space-arthurian-pen-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "space-arthurian-pen-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/arthurian-pen-mk01.png",
@@ -51,7 +51,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 3
+            pollution = 3,
         },
     },
     energy_usage = "200kW",
@@ -69,8 +69,8 @@ ENTITY {
                     line_length = 20,
                     width = 65,
                     height = 64,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = {3.3, -0.5},
@@ -83,8 +83,8 @@ ENTITY {
                     line_length = 20,
                     width = 64,
                     height = 64,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = {3.5, 0.5},
@@ -97,8 +97,8 @@ ENTITY {
                     line_length = 20,
                     width = 47,
                     height = 38,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = {-0.8, 1.7},
@@ -111,8 +111,8 @@ ENTITY {
                     line_length = 20,
                     width = 96,
                     height = 64,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = {-2.5, 0.8},
@@ -125,8 +125,8 @@ ENTITY {
                     line_length = 20,
                     width = 64,
                     height = 64,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = {0.0, -1.0},
@@ -140,8 +140,8 @@ ENTITY {
                     run_mode = "forward-then-backward",
                     width = 80,
                     height = 64,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
 
         },
@@ -153,7 +153,7 @@ ENTITY {
                     height = 346,
                     frame_count = 1,
                     line_length = 1,
-                    shift = util.by_pixel(4, -12)
+                    shift = util.by_pixel(4, -12),
                 },
                 {
                     filename = "__pyalienlifegraphics__/graphics/entity/arthurian-pen/a1-mask.png",
@@ -162,7 +162,7 @@ ENTITY {
                     frame_count = 1,
                     line_length = 1,
                     shift = util.by_pixel(4, -12),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
 
             },
@@ -172,5 +172,5 @@ ENTITY {
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/arthurian-pen.ogg", volume = 1.0},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/arthurian-pen.ogg", volume = 0.3},
-    }
+    },
 }

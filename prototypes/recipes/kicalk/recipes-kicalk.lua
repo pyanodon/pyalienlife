@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kicalk-sample",
     categories = {"nursery"},
@@ -20,10 +20,10 @@ RECIPE {
     results = {
         {type = "item", name = "kicalk", amount = 1},
     },
-    icons = py.composite_icon("kicalk", "kicalk-codex")
+    icons = py.composite_icon("kicalk", "kicalk-codex"),
 }:add_unlock("kicalk")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kicalk-codex",
     categories = {"crafting"},
@@ -40,7 +40,7 @@ RECIPE {
     },
 }:add_unlock("kicalk")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "earth-palmtree-sample",
     categories = {"data-array"},
@@ -61,7 +61,7 @@ RECIPE {
 
 -----SEEDS----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kicalk-seeds",
     categories = {"nursery"},
@@ -71,13 +71,13 @@ RECIPE {
         {type = "item", name = "kicalk", amount = 2},
     },
     results = {
-        {type = "item", name = "kicalk-seeds", amount = 5}
+        {type = "item", name = "kicalk-seeds", amount = 5},
     },
 }:add_unlock("kicalk")
 
 ---REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "replicator-kicalk",
     categories = {"advanced-crafting"},
@@ -96,4 +96,4 @@ RECIPE {
     results = {
         {type = "item", name = "replicator-kicalk", amount = 1},
     },
-}:add_unlock("mega-farm-kicalk"):add_ingredient {type = "item", name = "nems", amount = 10}:add_ingredient {type = "item", name = "carbon-nanotube", amount = 10}
+}:add_unlock("mega-farm-kicalk"):add_ingredient{type = "item", name = "nems", amount = 10}:add_ingredient{type = "item", name = "carbon-nanotube", amount = 10}

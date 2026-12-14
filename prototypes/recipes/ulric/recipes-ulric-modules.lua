@@ -5,7 +5,7 @@
 --mk02--
 --DONE--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ulric-mk02",
     categories = {"rc"},
@@ -20,8 +20,8 @@ RECIPE {
     },
     results = {
         {type = "item", name = "ulric-mk02", amount = 1, independent_probability = 0.005},
-        {type = "item", name = "barrel",     amount = 7, ignored_by_productivity = 7, ignored_by_stats = 7},
-        {type = "item", name = "ulric",      amount = 1, independent_probability = 0.5,           ignored_by_productivity = 1, ignored_by_stats = 1},
+        {type = "item", name = "barrel",     amount = 7, ignored_by_productivity = 7,    ignored_by_stats = 7},
+        {type = "item", name = "ulric",      amount = 1, independent_probability = 0.5,  ignored_by_productivity = 1, ignored_by_stats = 1},
     },
     --main_product = "ulric-mk02",
     icons =
@@ -31,10 +31,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-ulric",
-    order = "za"
-}:add_unlock("ulric-mk02"):add_ingredient {type = "item", name = "raw-fiber", amount = 6}
+    order = "za",
+}:add_unlock("ulric-mk02"):add_ingredient{type = "item", name = "raw-fiber", amount = 6}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ulric-mk02-dna-sample",
     categories = {"ulric"},
@@ -58,10 +58,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-ulric",
-    order = "za"
+    order = "za",
 }:add_unlock("ulric-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ulric-mk02-dna-sample-02",
     categories = {"ulric"},
@@ -86,10 +86,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-ulric",
-    order = "za"
+    order = "za",
 }:add_unlock("ulric-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ulric-mk02-breeding",
     categories = {"ulric"},
@@ -115,10 +115,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-ulric",
-    order = "za"
+    order = "za",
 }:add_unlock("ulric-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ulric-mk02-raising",
     categories = {"ulric"},
@@ -143,10 +143,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-ulric",
-    order = "za"
-}:add_unlock("ulric-mk02"):add_ingredient {type = "item", name = "raw-fiber", amount = 8}
+    order = "za",
+}:add_unlock("ulric-mk02"):add_ingredient{type = "item", name = "raw-fiber", amount = 8}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ulric-recharge-mk02",
     categories = {"bay"},
@@ -168,13 +168,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-ulric",
-    order = "za"
+    order = "za",
 }:add_unlock("ulric-mk02")
 
 --MK03--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ulric-mk03",
     categories = {"rc"},
@@ -190,8 +190,8 @@ RECIPE {
     },
     results = {
         {type = "item", name = "ulric-mk03", amount = 1, independent_probability = 0.004},
-        {type = "item", name = "barrel",     amount = 7, ignored_by_productivity = 7, ignored_by_stats = 7},
-        {type = "item", name = "ulric-mk02", amount = 1, independent_probability = 0.6,           ignored_by_productivity = 1, ignored_by_stats = 1},
+        {type = "item", name = "barrel",     amount = 7, ignored_by_productivity = 7,    ignored_by_stats = 7},
+        {type = "item", name = "ulric-mk02", amount = 1, independent_probability = 0.6,  ignored_by_productivity = 1, ignored_by_stats = 1},
     },
     --main_product = "ulric-mk03",
     icons =
@@ -201,11 +201,11 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-ulric",
-    order = "zb"
-}:add_unlock("ulric-mk03"):add_ingredient {type = "item", name = "raw-fiber", amount = 6}
+    order = "zb",
+}:add_unlock("ulric-mk03"):add_ingredient{type = "item", name = "raw-fiber", amount = 6}
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ulric-mk03-dna-sample",
     categories = {"ulric"},
@@ -224,10 +224,10 @@ RECIPE {
     icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk03.png",
     icon_size = 64,
     subgroup = "py-alienlife-ulric",
-    order = "za"
+    order = "za",
 }:add_unlock("ulric-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ulric-mk03-dna-sample-02",
     categories = {"ulric"},
@@ -247,10 +247,10 @@ RECIPE {
     icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk03.png",
     icon_size = 64,
     subgroup = "py-alienlife-ulric",
-    order = "za"
+    order = "za",
 }:add_unlock("ulric-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ulric-mk03-breeding",
     categories = {"ulric"},
@@ -276,10 +276,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-ulric",
-    order = "za"
+    order = "za",
 }:add_unlock("ulric-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ulric-mk03-raising",
     categories = {"ulric"},
@@ -304,10 +304,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-ulric",
-    order = "za"
-}:add_unlock("ulric-mk03"):add_ingredient {type = "item", name = "raw-fiber", amount = 8}
+    order = "za",
+}:add_unlock("ulric-mk03"):add_ingredient{type = "item", name = "raw-fiber", amount = 8}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ulric-recharge-mk03",
     categories = {"bay"},
@@ -326,7 +326,7 @@ RECIPE {
 --MK04--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ulric-mk04",
     categories = {"rc"},
@@ -342,8 +342,8 @@ RECIPE {
     },
     results = {
         {type = "item", name = "ulric-mk04", amount = 1, independent_probability = 0.003},
-        {type = "item", name = "barrel",     amount = 7, ignored_by_productivity = 7, ignored_by_stats = 7},
-        {type = "item", name = "ulric-mk03", amount = 1, independent_probability = 0.7,           ignored_by_productivity = 1, ignored_by_stats = 1},
+        {type = "item", name = "barrel",     amount = 7, ignored_by_productivity = 7,    ignored_by_stats = 7},
+        {type = "item", name = "ulric-mk03", amount = 1, independent_probability = 0.7,  ignored_by_productivity = 1, ignored_by_stats = 1},
     },
     --main_product = "ulric-mk04",
     icons =
@@ -353,11 +353,11 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-ulric",
-    order = "zc"
-}:add_unlock("ulric-mk04"):add_ingredient {type = "item", name = "raw-fiber", amount = 6}
+    order = "zc",
+}:add_unlock("ulric-mk04"):add_ingredient{type = "item", name = "raw-fiber", amount = 6}
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ulric-mk04-dna-sample",
     categories = {"ulric"},
@@ -376,10 +376,10 @@ RECIPE {
     icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk04.png",
     icon_size = 64,
     subgroup = "py-alienlife-ulric",
-    order = "za"
+    order = "za",
 }:add_unlock("ulric-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ulric-mk04-dna-sample-02",
     categories = {"ulric"},
@@ -399,10 +399,10 @@ RECIPE {
     icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk04.png",
     icon_size = 64,
     subgroup = "py-alienlife-ulric",
-    order = "za"
+    order = "za",
 }:add_unlock("ulric-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ulric-mk04-breeding",
     categories = {"ulric"},
@@ -428,10 +428,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-ulric",
-    order = "za"
+    order = "za",
 }:add_unlock("ulric-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ulric-mk04-raising",
     categories = {"ulric"},
@@ -456,10 +456,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-ulric",
-    order = "za"
-}:add_unlock("ulric-mk04"):add_ingredient {type = "item", name = "raw-fiber", amount = 8}
+    order = "za",
+}:add_unlock("ulric-mk04"):add_ingredient{type = "item", name = "raw-fiber", amount = 8}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ulric-recharge-mk04",
     categories = {"bay"},

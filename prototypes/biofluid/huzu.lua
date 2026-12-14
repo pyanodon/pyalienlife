@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "huzu",
     energy_required = 120,
@@ -15,11 +15,11 @@ RECIPE {
         {type = "fluid", name = "fetal-serum",          amount = 50},
     },
     results = {
-        {type = "item", name = "huzu", amount = 1}
-    }
-}:add_unlock {"biofluid-mk02"}
+        {type = "item", name = "huzu", amount = 1},
+    },
+}:add_unlock{"biofluid-mk02"}
 
-ITEM {
+ITEM{
     type = "item",
     name = "huzu",
     icon = "__pyalienlifegraphics2__/graphics/icons/huzu.png",
@@ -28,7 +28,7 @@ ITEM {
     subgroup = "py-alienlife-biofluid-network",
     order = "y",
     place_result = "huzu",
-    stack_size = 10
+    stack_size = 10,
 }
 
 local animation = {
@@ -43,7 +43,7 @@ local animation = {
             shift = util.by_pixel(33.5, 18.75),
             draw_as_shadow = true,
             direction_count = 16,
-            scale = 0.5
+            scale = 0.5,
         },
         {
             filename = "__pyalienlifegraphics2__/graphics/entity/bots/huzu/carry.png",
@@ -54,9 +54,9 @@ local animation = {
             frame_count = 30,
             shift = util.by_pixel(0, -5),
             direction_count = 16,
-            scale = 0.5
-        }
-    }
+            scale = 0.5,
+        },
+    },
 }
 
 ---@as data.UnitPrototype
@@ -84,7 +84,7 @@ local unit = {
         cooldown = 0,
         ammo_category = "melee",
         ammo_type = _G.make_unit_melee_ammo_type(0),
-        animation = animation
+        animation = animation,
     },
     vision_distance = 0,
     movement_speed = 0.12,
@@ -98,13 +98,13 @@ local unit = {
     working_sound = {
         aggregation = {
             max_count = 2,
-            remove = true
+            remove = true,
         },
         filename = "__pyalienlifegraphics3__/sounds/ocula-walk.ogg",
-        volume = 0.4
+        volume = 0.4,
     },
     map_color = {0, 0.5, 0},
-    selection_priority = 51
+    selection_priority = 51,
 }
 
-data:extend {unit}
+data:extend{unit}

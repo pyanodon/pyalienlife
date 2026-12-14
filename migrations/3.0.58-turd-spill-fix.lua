@@ -2,7 +2,7 @@
 local turd_buildings = {}
 for building_name in pairs(prototypes.entity) do
     if building_name:find("turd%-") or building_name:find("%-turd") then
-        turd_buildings[#turd_buildings+1] = building_name
+        turd_buildings[#turd_buildings + 1] = building_name
     end
 end
 local removed = 0

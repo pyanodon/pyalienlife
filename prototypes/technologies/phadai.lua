@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "phadai",
     icon = "__pyalienlifegraphics__/graphics/technology/phadai.png",
@@ -16,11 +16,11 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"py-science-pack-3",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "phadai-mk02",
     icon = "__pyalienlifegraphics__/graphics/technology/phadai-mk02.png",
@@ -39,11 +39,11 @@ TECHNOLOGY {
             {"py-science-pack-3",       1},
             {"production-science-pack", 1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "phadai-mk03",
     icon = "__pyalienlifegraphics__/graphics/technology/phadai-mk03.png",
@@ -63,11 +63,11 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"py-science-pack-4",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "phadai-mk04",
     icon = "__pyalienlifegraphics__/graphics/technology/phadai-mk04.png",
@@ -89,6 +89,6 @@ TECHNOLOGY {
             {"py-science-pack-4",       1},
             {"utility-science-pack",    1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

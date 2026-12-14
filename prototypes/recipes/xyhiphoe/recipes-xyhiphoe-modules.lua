@@ -4,7 +4,7 @@
 
 --mk02--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "xyhiphoe-mk02",
     categories = {"rc"},
@@ -30,10 +30,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-xyhiphoe",
-    order = "za"
+    order = "za",
 }:add_unlock("water-invertebrates-mk02"):replace_ingredient("saps", "blood-meal")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "xyhiphoe-cub-mk02-breeder",
     categories = {"rc"},
@@ -61,10 +61,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-xyhiphoe",
-    order = "za"
+    order = "za",
 }:add_unlock("water-invertebrates-mk02"):replace_ingredient("saps", "blood-meal")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "xyhiphoe-mk02-breeder",
     categories = {"creature-chamber"},
@@ -85,12 +85,12 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-xyhiphoe",
-    order = "za"
+    order = "za",
 }:add_unlock("water-invertebrates-mk02")
 
 --mk03--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "xyhiphoe-mk03",
     categories = {"rc"},
@@ -117,10 +117,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-xyhiphoe",
-    order = "zb"
+    order = "zb",
 }:add_unlock("water-invertebrates-mk03"):replace_ingredient("saps", "blood-meal")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "xyhiphoe-cub-mk03-breeder",
     categories = {"rc"},
@@ -148,10 +148,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-xyhiphoe",
-    order = "zb"
+    order = "zb",
 }:add_unlock("water-invertebrates-mk03"):replace_ingredient("saps", "blood-meal")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "xyhiphoe-mk03-breeder",
     categories = {"creature-chamber"},
@@ -173,13 +173,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-xyhiphoe",
-    order = "zb"
+    order = "zb",
 }:add_unlock("water-invertebrates-mk03")
 
 --mk04--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "xyhiphoe-mk04",
     categories = {"rc"},
@@ -206,10 +206,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-xyhiphoe",
-    order = "zc"
+    order = "zc",
 }:add_unlock("water-invertebrates-mk04"):replace_ingredient("saps", "blood-meal")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "xyhiphoe-cub-mk04-breeder",
     categories = {"rc"},
@@ -237,10 +237,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-xyhiphoe",
-    order = "zc"
+    order = "zc",
 }:add_unlock("water-invertebrates-mk04"):replace_ingredient("saps", "blood-meal")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "xyhiphoe-mk04-breeder",
     categories = {"creature-chamber"},
@@ -262,5 +262,5 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-xyhiphoe",
-    order = "zc"
+    order = "zc",
 }:add_unlock("water-invertebrates-mk04")

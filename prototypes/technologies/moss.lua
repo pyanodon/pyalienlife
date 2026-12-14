@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "moss-mk01",
     icon = "__pyalienlifegraphics__/graphics/technology/moss-mk01.png",
@@ -11,11 +11,11 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "moss-mk02",
     icon = "__pyalienlifegraphics__/graphics/technology/moss-mk02.png",
@@ -31,11 +31,11 @@ TECHNOLOGY {
             {"py-science-pack-1",       1},
             {"py-science-pack-2",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "moss-mk03",
     icon = "__pyalienlifegraphics__/graphics/technology/moss-mk03.png",
@@ -52,11 +52,11 @@ TECHNOLOGY {
             {"py-science-pack-2",       1},
             {"chemical-science-pack",   1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "moss-mk04",
     icon = "__pyalienlifegraphics__/graphics/technology/moss-mk04.png",
@@ -75,8 +75,8 @@ TECHNOLOGY {
             {"py-science-pack-3",       1},
             {"production-science-pack", 1},
             {"py-science-pack-4",       1},
-            {"military-science-pack",   1}
+            {"military-science-pack",   1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

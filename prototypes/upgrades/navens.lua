@@ -1,7 +1,7 @@
 if data then
-    RECIPE("navens-sample"):copy("navens-sample-with-vonix-gen"):extend():add_ingredient {type = "item", name = "vonix-codex", amount = 5}
+    RECIPE("navens-sample"):copy("navens-sample-with-vonix-gen"):extend():add_ingredient{type = "item", name = "vonix-codex", amount = 5}
 
-    data:extend {{
+    data:extend{{
         type = "recipe",
         name = "pre-pesticide-01-navens",
         ingredients = {
@@ -14,17 +14,17 @@ if data then
         },
         energy_required = 20,
         enabled = false,
-        categories = {"biofactory"}
+        categories = {"biofactory"},
     }}
 
-    data:extend {
+    data:extend{
         {
             type = "item",
             name = "navens-abomination",
             icon = "__pyalienlifegraphics__/graphics/icons/abomination.png",
             icon_size = 64,
             stack_size = 50,
-            subgroup = "py-alienlife-auog"
+            subgroup = "py-alienlife-auog",
         },
         {
             type = "recipe",
@@ -33,48 +33,48 @@ if data then
             subgroup = "py-alienlife-auog",
             ingredients = {{type = "item", name = "navens-abomination", amount = 1}},
             results = {
-                {name = "navens",            type = "item",  amount_min = 13, amount_max = 16},
+                {name = "navens",       type = "item",  amount_min = 13, amount_max = 16},
                 {name = "muddy-sludge", type = "fluid", amount = 10},
-                {type = "item",              name = "guts",  amount = 1}
+                {type = "item",         name = "guts",  amount = 1},
             },
             enabled = false,
             icon = "__pyalienlifegraphics__/graphics/icons/rendering-abomination.png",
             icon_size = 64,
             localised_name = {"recipe-name.full-render-navens-abomination"},
-            energy_required = 10
-        }
+            energy_required = 10,
+        },
     }
 
-    local victims = {"auog", "mukmoux", "scrondrix", "zungror"}--[[@as string[] ]]
-    local profit = {1, 2, 4, 6}--[[@as int[] ]]
+    local victims = {"auog", "mukmoux", "scrondrix", "zungror"} --[[@as string[] ]]
+    local profit = {1, 2, 4, 6} --[[@as int[] ]]
     if not mods.pyalternativeenergy then victims[4] = "antelope" end
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("navens-1"):copy(),
         RECIPE("navens-2"):copy(),
         RECIPE("navens-3"):copy(),
         RECIPE("navens-4"):copy(),
     } do
         recipe.name = recipe.name .. "-abomination"
-        recipe:add_ingredient {name = victims[i], amount = 1, type = "item"}--[[@as data.IngredientPrototype]]
+        recipe:add_ingredient{name = victims[i], amount = 1, type = "item"} --[[@as data.IngredientPrototype]]
         recipe:remove_ingredient("guts")
         recipe.main_product = "navens-abomination"
         recipe.results = {{type = "item", name = "navens-abomination", amount = profit[i]}}
-        recipe.energy_required = recipe.energy_required--[[@cast -?]] * 1.5
+        recipe.energy_required = recipe.energy_required --[[@cast -?]] * 1.5
         recipe:extend()
     end
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("navens-spore"):copy(),
         RECIPE("navens-spore-mk02"):copy(),
         RECIPE("navens-spore-mk03"):copy(),
         RECIPE("navens-spore-mk04"):copy(),
     } do
         recipe.name = recipe.name .. "-sterilization"
-        recipe:add_ingredient {type = "fluid", name = "phosphorus-tricloride", amount = 1}
+        recipe:add_ingredient{type = "fluid", name = "phosphorus-tricloride", amount = 1}
         recipe:extend()
     end
     table.insert(
-        data.raw.technology["microfilters"].effects--[[@cast -?]],
+        data.raw.technology["microfilters"].effects --[[@cast -?]],
         {
             type = "change-recipe-productivity",
             recipe = "navens-spore-sterilization",
@@ -83,7 +83,7 @@ if data then
         }
     )
     table.insert(
-        data.raw.technology["microfilters-mk02"].effects--[[@cast -?]],
+        data.raw.technology["microfilters-mk02"].effects --[[@cast -?]],
         {
             type = "change-recipe-productivity",
             recipe = "navens-spore-sterilization",
@@ -114,8 +114,8 @@ return {
                 {"chemical-science-pack",   1},
                 {"py-science-pack-3",       1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -126,7 +126,7 @@ return {
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
                 {speed = 0.08,                       type = "module-effects"},
                 {recipe = "pre-pesticide-01-navens", type = "unlock-recipe"},
-                {old = "navens-sample",              new = "navens-sample-with-vonix-gen", type = "recipe-replacement"}
+                {old = "navens-sample",              new = "navens-sample-with-vonix-gen", type = "recipe-replacement"},
             },
         },
         {
@@ -140,7 +140,7 @@ return {
                 {old = "navens-spore-mk02", new = "navens-spore-mk02-sterilization", type = "recipe-replacement"},
                 {old = "navens-spore-mk03", new = "navens-spore-mk03-sterilization", type = "recipe-replacement"},
                 {old = "navens-spore-mk04", new = "navens-spore-mk04-sterilization", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "lichen",
@@ -156,5 +156,5 @@ return {
             },
         },
     },
-    module_category = "navens"
+    module_category = "navens",
 }

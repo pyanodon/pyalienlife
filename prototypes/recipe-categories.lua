@@ -1,4 +1,4 @@
-data:extend {
+data:extend{
     {
         type = "recipe-category",
         name = "moss",
@@ -9,11 +9,11 @@ data:extend {
     },
     {
         type = "recipe-category",
-        name = "spore"
+        name = "spore",
     },
     {
         type = "recipe-category",
-        name = "micro-mine"
+        name = "micro-mine",
     },
     {
         type = "recipe-category",
@@ -21,19 +21,19 @@ data:extend {
     },
     {
         type = "recipe-category",
-        name = "biofactory"
+        name = "biofactory",
     },
     {
         type = "recipe-category",
-        name = "incubator"
+        name = "incubator",
     },
     {
         type = "recipe-category",
-        name = "creature-chamber"
+        name = "creature-chamber",
     },
     {
         type = "recipe-category",
-        name = "bio-printer"
+        name = "bio-printer",
     },
     {
         type = "recipe-category",
@@ -49,7 +49,7 @@ data:extend {
     },
     {
         type = "recipe-category",
-        name = "data-array"
+        name = "data-array",
     },
     {
         type = "recipe-category",
@@ -93,7 +93,7 @@ data:extend {
     },
     {
         type = "recipe-category",
-        name = "atomizer"
+        name = "atomizer",
     },
     {
         type = "recipe-category",
@@ -161,7 +161,7 @@ data:extend {
     },
     {
         type = "recipe-category",
-        name = "bay"
+        name = "bay",
     },
     {
         type = "recipe-category",
@@ -181,120 +181,120 @@ data:extend {
     },
     {
         type = "recipe-category",
-        name = "ralesia-farm"
+        name = "ralesia-farm",
     },
     {
         type = "recipe-category",
-        name = "rennea-farm"
+        name = "rennea-farm",
     },
     {
         type = "recipe-category",
-        name = "tuuphra-farm"
+        name = "tuuphra-farm",
     },
     {
         type = "recipe-category",
-        name = "grod-farm"
+        name = "grod-farm",
     },
     {
         type = "recipe-category",
-        name = "kicalk-farm"
+        name = "kicalk-farm",
     },
     {
         type = "recipe-category",
-        name = "yotoi-farm"
+        name = "yotoi-farm",
     },
     {
         type = "recipe-category",
-        name = "arum-farm"
+        name = "arum-farm",
     },
     {
         type = "recipe-category",
-        name = "bioreserve-farm"
+        name = "bioreserve-farm",
     },
     {
         type = "recipe-category",
-        name = "vat"
+        name = "vat",
     },
     {
         type = "recipe-category",
-        name = "science"
+        name = "science",
     },
     {
         type = "recipe-category",
-        name = "research"
+        name = "research",
     },
     {
         type = "recipe-category",
-        name = "compost"
+        name = "compost",
     },
     ------crops------
     {
         type = "resource-category",
-        name = "ralesia-flowers"
+        name = "ralesia-flowers",
     },
     {
         type = "resource-category",
-        name = "tuuphra-tuber"
+        name = "tuuphra-tuber",
     },
     {
         type = "resource-category",
-        name = "rennea-flowers"
+        name = "rennea-flowers",
     },
     {
         type = "resource-category",
-        name = "grod-flower"
+        name = "grod-flower",
     },
     {
         type = "resource-category",
-        name = "yotoi-tree"
+        name = "yotoi-tree",
     },
     {
         type = "resource-category",
-        name = "yotoi-tree-fruit"
+        name = "yotoi-tree-fruit",
     },
     {
         type = "resource-category",
-        name = "kicalk-tree"
+        name = "kicalk-tree",
     },
     {
         type = "resource-category",
-        name = "arum"
+        name = "arum",
     },
     ------ores------
     {
         type = "fuel-category",
-        name = "bio-container"
+        name = "bio-container",
     },
     {
         type = "resource-category",
-        name = "ore-bioreserve"
+        name = "ore-bioreserve",
     },
     {
         type = "resource-category",
-        name = "basic-with-fluid"
+        name = "basic-with-fluid",
     },
     {
         type = "resource-category",
-        name = "ore-nexelit"
+        name = "ore-nexelit",
     },
     {
         type = "recipe-category",
-        name = "slaughterhouse"
+        name = "slaughterhouse",
     },
     {
         type = "recipe-category",
-        name = "space-cottongut"
+        name = "space-cottongut",
     },
     {
         type = "recipe-category",
-        name = "vrauk-rendering"
+        name = "vrauk-rendering",
     },
     {
         type = "recipe-category",
-        name = "wpu-handcrafting"
+        name = "wpu-handcrafting",
     },
     {
         type = "recipe-category",
-        name = "research-handcrafting"
+        name = "research-handcrafting",
     },
 }

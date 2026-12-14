@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "creamy-latex",
     icon = "__pyalienlifegraphics__/graphics/icons/creamy-latex.png",
@@ -9,10 +9,10 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alienlife-latex",
-    order = "b"
+    order = "b",
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "creamy-latex",
     categories = {"washer"},

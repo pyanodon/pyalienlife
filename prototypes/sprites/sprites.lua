@@ -1,4 +1,4 @@
-data:extend {
+data:extend{
     {
         type = "sprite",
         name = "no_module_animal",
@@ -6,7 +6,7 @@ data:extend {
         priority = "extra-high-no-scale",
         width = 64,
         height = 64,
-        flags = {"gui-icon"}
+        flags = {"gui-icon"},
     },
     {
         type = "sprite",
@@ -15,7 +15,7 @@ data:extend {
         priority = "extra-high-no-scale",
         width = 64,
         height = 64,
-        flags = {"gui-icon"}
+        flags = {"gui-icon"},
     },
     {
         type = "sprite",
@@ -24,7 +24,7 @@ data:extend {
         priority = "extra-high-no-scale",
         width = 64,
         height = 64,
-        flags = {"gui-icon"}
+        flags = {"gui-icon"},
     },
     {
         type = "sprite",
@@ -43,7 +43,7 @@ data:extend {
         priority = "extra-high-no-scale",
         width = 64,
         height = 64,
-        flags = {"gui-icon"}
+        flags = {"gui-icon"},
     },
     {
         type = "sprite",
@@ -52,7 +52,7 @@ data:extend {
         priority = "extra-high-no-scale",
         width = 64,
         height = 64,
-        flags = {"gui-icon"}
+        flags = {"gui-icon"},
     },
     {
         type = "virtual-signal",
@@ -60,7 +60,7 @@ data:extend {
         icon = "__pyalienlifegraphics__/graphics/icons/missing-animal.png",
         priority = "extra-high-no-scale",
         flags = {"gui-icon"},
-        hidden = true
+        hidden = true,
     },
     {
         type = "virtual-signal",
@@ -68,7 +68,7 @@ data:extend {
         icon = "__pyalienlifegraphics__/graphics/icons/missing-plant.png",
         priority = "extra-high-no-scale",
         flags = {"gui-icon"},
-        hidden = true
+        hidden = true,
     },
     {
         type = "virtual-signal",
@@ -76,6 +76,6 @@ data:extend {
         icon = "__pyalienlifegraphics__/graphics/icons/missing-fungus.png",
         priority = "extra-high-no-scale",
         flags = {"gui-icon"},
-        hidden = true
+        hidden = true,
     },
 }

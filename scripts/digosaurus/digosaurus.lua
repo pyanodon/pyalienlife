@@ -100,36 +100,36 @@ function Digosaurus.start_mining_command(dig_site, i)
     local entity = dig_site.entity
     local prototype = Digosaurus.dig_sites[entity.name]
     local spawn_point = prototype.spawn_point[entity.direction]
-    local digosaur = entity.surface.create_entity {
+    local digosaur = entity.surface.create_entity{
         name = dig_site.digosaur_inventory[i].name,
         position = {entity.position.x + spawn_point.x, entity.position.y + spawn_point.y},
         force = entity.force,
         create_build_effect_smoke = false,
-        direction = entity.direction
-    }---@cast digosaur -?
-    local proxy = entity.surface.create_entity {
+        direction = entity.direction,
+    } ---@cast digosaur -?
+    local proxy = entity.surface.create_entity{
         name = Digosaurus.creatures[digosaur.name].proxy,
         position = ore.position,
         force = entity.force,
-        create_build_effect_smoke = false
-    }---@cast proxy -?
+        create_build_effect_smoke = false,
+    } ---@cast proxy -?
 
-    digosaur.commandable.set_command {
+    digosaur.commandable.set_command{
         type = defines.command.attack,
         target = proxy,
-        distraction = defines.distraction.none
+        distraction = defines.distraction.none,
     }
 
     ---@type Digosaur
     local digosaur_data = {
-      i = i,
-      entity = digosaur,
-      proxy = proxy,
-      ore_id = rng,
-      ore = ore,
-      parent_id = entity.unit_number,
-      state = "mining",
-      ores_gained_per_trip = 0
+        i = i,
+        entity = digosaur,
+        proxy = proxy,
+        ore_id = rng,
+        ore = ore,
+        parent_id = entity.unit_number,
+        state = "mining",
+        ores_gained_per_trip = 0,
     }
     dig_site.active_digosaurs[i] = digosaur_data
     storage.digosaurs[digosaur.unit_number] = digosaur_data
@@ -153,7 +153,7 @@ function Digosaurus.eat(food_inventory, food_inventory_contents, entity)
     for _, food in pairs(food_inventory_contents) do
         food = food.name
         if Digosaurus.foods[food] then
-            food_inventory.remove {name = food, count = 1}
+            food_inventory.remove{name = food, count = 1}
             entity.force.get_item_production_statistics(entity.surface_index).on_flow(food, -1) -- todo THIS WILL CRASH put a surface in get_item_production_statistics()
             return food
         end
@@ -168,7 +168,7 @@ local function remove_nonfood_items_from_food_inventory(dig_site)
     if trash_slot.valid_for_read then return end
     local food_inventory = dig_site.food_inventory
     for i = 1, #food_inventory do
-        local food = food_inventory[i--[[@as uint]]]
+        local food = food_inventory[ i --[[@as uint]] ]
         if food.valid_for_read and not Digosaurus.foods[food.name] then
             food.swap_stack(trash_slot)
             return
@@ -231,15 +231,15 @@ py.on_event(defines.events.on_ai_command_completed, function(event)
 
     if digosaur_data.state == "mining" then
         digosaur_data.state = "returning"
-        digosaur.commandable.set_command {
+        digosaur.commandable.set_command{
             type = defines.command.go_to_location,
             destination_entity = dig_data.entity,
             distraction = defines.distraction.none,
             radius = -1.2,
             pathfind_flags = {
                 allow_paths_through_own_entities = true,
-                low_priority = true
-            }
+                low_priority = true,
+            },
         }
     elseif digosaur_data.state == "returning" then
         local prototype = Digosaurus.creatures[digosaur.name]
@@ -251,11 +251,11 @@ py.on_event(defines.events.on_ai_command_completed, function(event)
         if not ore or not ore.valid then return end
 
         for _, product in pairs(ore.prototype.mineable_properties.products) do
-          ---@cast product Product
+            ---@cast product Product
             if product.type == "item" then
                 local to_insert = math.min(ore.amount, digosaur_data.ores_gained_per_trip or 1) * product.amount * prototype.mining_bonus
                 if to_insert == 0 then return end
-                local ore_removed = dig_data.inventory.insert {name = product.name, count = to_insert} / product.amount / prototype.mining_bonus ---@cast ore_removed uint
+                local ore_removed = dig_data.inventory.insert{name = product.name, count = to_insert} / product.amount / prototype.mining_bonus ---@cast ore_removed uint
                 if not dig_data.inventory[1].valid_for_read or ore_removed == 0 then return end
                 if ore.prototype.infinite_resource then
                     -- pass
@@ -283,7 +283,7 @@ py.on_event(py.events.on_built(), function(event)
     local force = entity.force
     local position = entity.position
 
-    local food_input = surface.create_entity {name = "dino-dig-site-food-input", force = force, position = position}
+    local food_input = surface.create_entity{name = "dino-dig-site-food-input", force = force, position = position}
     local food_inventory = food_input.get_inventory(defines.inventory.chest)
 
     storage.dig_sites[entity.unit_number] = {
@@ -294,7 +294,7 @@ py.on_event(py.events.on_built(), function(event)
         food_inventory = food_inventory,
         digosaur_inventory = entity.get_module_inventory(),
         active_digosaurs = {},
-        scanned_ores = {}
+        scanned_ores = {},
     }
 
     Digosaurus.scan_ores(storage.dig_sites[entity.unit_number])
@@ -312,7 +312,7 @@ py.on_event(py.events.on_destroyed(), function(event)
 
     local buffer = event.buffer
     if buffer then
-        for _, inventory in pairs {dig_data.food_inventory, dig_data.digosaur_inventory} do
+        for _, inventory in pairs{dig_data.food_inventory, dig_data.digosaur_inventory} do
             for i = 1, #inventory do
                 local slot = inventory[i]
                 if slot then buffer.insert(slot) end
@@ -359,7 +359,7 @@ gui_events[defines.events.on_gui_click]["dig_food_."] = function(event)
     if cursor_stack.valid_for_read and not Digosaurus.foods[cursor_stack.name] then return end
 
     if py.distance_squared(player.position, dig_data.entity.position) > player.reach_distance ^ 2 then
-        player.play_sound {path = "utility/cannot_build"}
+        player.play_sound{path = "utility/cannot_build"}
         return
     end
 
@@ -378,11 +378,11 @@ function Digosaurus.scan_ores(dig_site)
 
     local area = {
         {position.x - range + offset.x, position.y - range + offset.y},
-        {position.x + range + offset.x, position.y + range + offset.y}
+        {position.x + range + offset.x, position.y + range + offset.y},
     }
 
     dig_site.scanned_ores = table.filter(
-        entity.surface.find_entities_filtered {area = area, type = "resource"},
+        entity.surface.find_entities_filtered{area = area, type = "resource"},
         function(ore) return Digosaurus.resource_categories[ore.prototype.resource_category] end
     )
 end
@@ -404,7 +404,7 @@ local function swap_to_stack(player, item_name, cursor_stack)
     if cursor_stack.swap_stack(stack) then
         player.hand_location = {
             inventory = defines.inventory.character_main,
-            slot = stack_pos
+            slot = stack_pos,
         }
         return true
     end

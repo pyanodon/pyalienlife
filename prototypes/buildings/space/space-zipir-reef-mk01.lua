@@ -1,6 +1,6 @@
 ---WIP---
 ---REDO RECIPE---
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "space-zipir-reef-mk01",
     energy_required = 0.5,
@@ -10,14 +10,14 @@ RECIPE {
         {type = "item", name = "automated-factory-mk01", amount = 2},
         {type = "item", name = "steel-plate",            amount = 100},
         {type = "item", name = "electronic-circuit",     amount = 20},
-        {type = "item", name = "pipe",                   amount = 15}
+        {type = "item", name = "pipe",                   amount = 15},
     },
     results = {
-        {type = "item", name = "space-zipir-reef-mk01", amount = 1}
-    }
+        {type = "item", name = "space-zipir-reef-mk01", amount = 1},
+    },
 }:add_unlock("zipir")
 
-ITEM {
+ITEM{
     type = "item",
     name = "space-zipir-reef-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/zipir-reef-mk01.png",
@@ -26,10 +26,10 @@ ITEM {
     subgroup = "py-alienlife-buildings-mk01",
     order = "d",
     place_result = "space-zipir-reef-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "space-zipir-reef-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/zipir-reef-mk01.png",
@@ -50,7 +50,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 2
+            pollution = 2,
         },
     },
     energy_usage = "600kW",
@@ -68,8 +68,8 @@ ENTITY {
                     width = 64,
                     height = 192,
                     animation_speed = 0.5,
-                    shift = util.by_pixel(0, 0)
-                }
+                    shift = util.by_pixel(0, 0),
+                },
             },
             {
                 north_position = util.by_pixel(-112.5, -50),
@@ -83,8 +83,8 @@ ENTITY {
                     width = 64,
                     height = 192,
                     animation_speed = 0.5,
-                    shift = util.by_pixel(64, 0)
-                }
+                    shift = util.by_pixel(64, 0),
+                },
             },
             {
                 north_position = util.by_pixel(-112.5, -50),
@@ -98,8 +98,8 @@ ENTITY {
                     width = 64,
                     height = 192,
                     animation_speed = 0.5,
-                    shift = util.by_pixel(128, 0)
-                }
+                    shift = util.by_pixel(128, 0),
+                },
             },
             {
                 north_position = util.by_pixel(-112.5, -50),
@@ -113,8 +113,8 @@ ENTITY {
                     width = 64,
                     height = 192,
                     animation_speed = 0.5,
-                    shift = util.by_pixel(192, 0)
-                }
+                    shift = util.by_pixel(192, 0),
+                },
             },
             {
                 north_position = util.by_pixel(-112.5, -50),
@@ -128,8 +128,8 @@ ENTITY {
                     width = 13,
                     height = 192,
                     animation_speed = 0.5,
-                    shift = util.by_pixel(230, 0)
-                }
+                    shift = util.by_pixel(230, 0),
+                },
             },
 
         },
@@ -150,10 +150,10 @@ ENTITY {
                     frame_count = 1,
                     line_length = 1,
                     shift = util.by_pixel(8, -1),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
 
-            }
+            },
         },
     },
     fluid_boxes_off_when_no_fluid_recipe = true,
@@ -164,33 +164,33 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {0.0, 4.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "input", position = {0.0, 4.0}, direction = defines.direction.south}},
         },
         {
             production_type = "input",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {4.0, 0.0}, direction = defines.direction.east}}
+            pipe_connections = {{flow_direction = "input", position = {4.0, 0.0}, direction = defines.direction.east}},
         },
         {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {0.0, -4.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "output", position = {0.0, -4.0}, direction = defines.direction.north}},
         },
         {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {-4.0, 0.0}, direction = defines.direction.west}}
+            pipe_connections = {{flow_direction = "output", position = {-4.0, 0.0}, direction = defines.direction.west}},
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/zipir.ogg", volume = 1.5},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/zipir.ogg", volume = 0.3},
-    }
+    },
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "artificial-blood",
     categories = {"biofactory"},
@@ -14,7 +14,7 @@ RECIPE {
     --main_product = "cocoon",
 }:add_unlock("biotech-mk02")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "artificial-blood",
     icon = "__pyalienlifegraphics__/graphics/icons/artificial-blood.png",
@@ -25,5 +25,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alienlife-fluids",
-    order = "f"
+    order = "f",
 }

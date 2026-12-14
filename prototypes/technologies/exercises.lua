@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "exercises",
     icon = "__pyalienlifegraphics__/graphics/technology/exercises.png",
@@ -14,11 +14,11 @@ TECHNOLOGY {
             {"chemical-science-pack",   2},
             {"py-science-pack-3",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "myostatin",
     icon = "__pyalienlifegraphics__/graphics/technology/myostatin.png",
@@ -35,6 +35,6 @@ TECHNOLOGY {
             {"production-science-pack", 2},
             {"py-science-pack-4",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

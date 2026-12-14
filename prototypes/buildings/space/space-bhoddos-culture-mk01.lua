@@ -1,6 +1,6 @@
 ---WIP---
 ---REDO RECIPE---
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "space-bhoddos-culture-mk01",
     energy_required = 1,
@@ -15,11 +15,11 @@ RECIPE {
         {type = "item", name = "tin-plate",          amount = 50},
     },
     results = {
-        {type = "item", name = "space-bhoddos-culture-mk01", amount = 1}
-    }
+        {type = "item", name = "space-bhoddos-culture-mk01", amount = 1},
+    },
 }:add_unlock("bhoddos")
 
-ITEM {
+ITEM{
     type = "item",
     name = "space-bhoddos-culture-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/bhoddos-culture-mk01.png",
@@ -28,10 +28,10 @@ ITEM {
     subgroup = "py-alienlife-buildings-mk01",
     order = "c",
     place_result = "space-bhoddos-culture-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "space-bhoddos-culture-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/bhoddos-culture-mk01.png",
@@ -52,7 +52,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 1
+            pollution = 1,
         },
     },
     energy_usage = "400kW",
@@ -69,8 +69,8 @@ ENTITY {
                     line_length = 20,
                     width = 96,
                     height = 384,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = util.by_pixel(-32, -48),
@@ -83,8 +83,8 @@ ENTITY {
                     line_length = 20,
                     width = 96,
                     height = 384,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = util.by_pixel(64, -48),
@@ -97,8 +97,8 @@ ENTITY {
                     line_length = 20,
                     width = 96,
                     height = 384,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = util.by_pixel(160, -48),
@@ -111,8 +111,8 @@ ENTITY {
                     line_length = 20,
                     width = 96,
                     height = 384,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
 
         },
@@ -123,7 +123,7 @@ ENTITY {
                     width = 384,
                     height = 416,
                     frame_count = 1,
-                    shift = util.by_pixel(16, -32)
+                    shift = util.by_pixel(16, -32),
                 },
                 {
                     filename = "__pyalienlifegraphics__/graphics/entity/bhoddos-culture/off-mask.png",
@@ -131,9 +131,9 @@ ENTITY {
                     height = 416,
                     frame_count = 1,
                     shift = util.by_pixel(16, -32),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
-            }
+            },
         },
     },
 
@@ -146,33 +146,33 @@ ENTITY {
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {1.0, -5.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {1.0, -5.0}, direction = defines.direction.north}},
         },
         {
             production_type = "input",
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {-1.0, -5.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {-1.0, -5.0}, direction = defines.direction.north}},
         },
         {
             production_type = "output",
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {1.0, 5.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "output", position = {1.0, 5.0}, direction = defines.direction.south}},
         },
         {
             production_type = "output",
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {-1.0, 5.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "output", position = {-1.0, 5.0}, direction = defines.direction.south}},
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/bhoddos-culture.ogg", volume = 2.0},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/bhoddos-culture.ogg", volume = 0.3},
-    }
+    },
 }

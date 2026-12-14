@@ -1,16 +1,16 @@
 local util = require "util"
 
 for i = 4, 10, 2 do
-    data:extend {{
+    data:extend{{
         name = "mount-grid-10x" .. i,
         type = "equipment-grid",
         width = 10,
         height = i,
-        equipment_categories = {"py-mount-generator"}
+        equipment_categories = {"py-mount-generator"},
     }}
 end
 
-data:extend {
+data:extend{
     {
         name = "py-mount-generator",
         type = "generator-equipment",
@@ -44,10 +44,10 @@ data:extend {
         subgroup = "py-alienlife-buildings-others",
         hidden = true,
         flags = {"not-stackable", "only-in-cursor"},
-    }
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "crawdad",
     energy_required = 60,
@@ -63,12 +63,12 @@ RECIPE {
         {type = "item",  name = "bio-sample",           amount = 50},
         {type = "item",  name = "earth-generic-sample", amount = 20},
         {type = "fluid", name = "water-saline",         amount = 500},
-        {type = "fluid", name = "blood",                amount = 300}
+        {type = "fluid", name = "blood",                amount = 300},
     },
-    results = {{type = "item", name = "crawdad", amount = 1}}
+    results = {{type = "item", name = "crawdad", amount = 1}},
 }:add_unlock("mounts-mk01")
 
-ITEM {
+ITEM{
     type = "item-with-entity-data",
     name = "crawdad",
     icon = "__pyalienlifegraphics__/graphics/icons/crawdad.png",
@@ -81,7 +81,7 @@ ITEM {
     icon_tintable_mask = "__pyalienlifegraphics__/graphics/icons/mount-mask.png",
 }
 
-data:extend {{
+data:extend{{
     type = "car",
     name = "crawdad",
     icon = "__pyalienlifegraphics__/graphics/icons/crawdad.png",
@@ -102,28 +102,28 @@ data:extend {{
         {
             type = "fire",
             decrease = 15,
-            percent = 60
+            percent = 60,
         },
         {
             type = "physical",
             decrease = 15,
-            percent = 60
+            percent = 60,
         },
         {
             type = "impact",
             decrease = 20,
-            percent = 100
+            percent = 100,
         },
         {
             type = "explosion",
             decrease = 20,
-            percent = 100
+            percent = 100,
         },
         {
             type = "acid",
             decrease = 0,
-            percent = 70
-        }
+            percent = 70,
+        },
     },
     collision_box = {{-0.9, -1.3}, {0.9, 1.3}},
     selection_box = {{-0.9, -1.3}, {0.9, 1.3}},
@@ -135,7 +135,7 @@ data:extend {{
         type = "burner",
         fuel_categories = {"fish"},
         effectivity = 1,
-        fuel_inventory_size = 2
+        fuel_inventory_size = 2,
     },
     consumption = "800kW",
     --terrain_friction_modifier = 0.01,
@@ -150,12 +150,12 @@ data:extend {{
                 flags = {"light"},
                 scale = 2,
                 width = 200,
-                height = 200
+                height = 200,
             },
             shift = {-0.1, -7},
             size = 1,
             intensity = 0.7,
-            color = {r = 0.9, g = 1.0, b = 1.0}
+            color = {r = 0.9, g = 1.0, b = 1.0},
         },
         {
             type = "oriented",
@@ -166,13 +166,13 @@ data:extend {{
                 flags = {"light"},
                 scale = 2,
                 width = 200,
-                height = 200
+                height = 200,
             },
             shift = {0.1, -7},
             size = 1,
             intensity = 0.7,
-            color = {r = 0.9, g = 1.0, b = 1.0}
-        }
+            color = {r = 0.9, g = 1.0, b = 1.0},
+        },
     },
     animation = {
         layers = {
@@ -192,9 +192,9 @@ data:extend {{
                     "__pyalienlifegraphics3__/graphics/entity/crawdad/crawdad-02.png",
                     "__pyalienlifegraphics3__/graphics/entity/crawdad/crawdad-03.png",
                     "__pyalienlifegraphics3__/graphics/entity/crawdad/crawdad-04.png",
-                    "__pyalienlifegraphics3__/graphics/entity/crawdad/crawdad-05.png"
+                    "__pyalienlifegraphics3__/graphics/entity/crawdad/crawdad-05.png",
                 },
-                scale = 0.75
+                scale = 0.75,
             },
             {
                 priority = "low",
@@ -213,11 +213,11 @@ data:extend {{
                     "__pyalienlifegraphics3__/graphics/entity/crawdad/crawdad-sh-02.png",
                     "__pyalienlifegraphics3__/graphics/entity/crawdad/crawdad-sh-03.png",
                     "__pyalienlifegraphics3__/graphics/entity/crawdad/crawdad-sh-04.png",
-                    "__pyalienlifegraphics3__/graphics/entity/crawdad/crawdad-sh-05.png"
+                    "__pyalienlifegraphics3__/graphics/entity/crawdad/crawdad-sh-05.png",
                 },
-                scale = 0.75
-            }
-        }
+                scale = 0.75,
+            },
+        },
     },
     turret_animation = {
         layers = {
@@ -228,9 +228,9 @@ data:extend {{
                 height = 32,
                 frame_count = 1,
                 direction_count = 1,
-                shift = util.by_pixel(-0.0, -0.0)
-            }
-        }
+                shift = util.by_pixel(-0.0, -0.0),
+            },
+        },
     },
     turret_rotation_speed = 0.35 / 60,
     turret_return_timeout = 300,
@@ -239,11 +239,11 @@ data:extend {{
     working_sound = {
         sound = {
             filename = "__pyalienlifegraphics3__/sounds/crawdad-breath.ogg",
-            volume = 0.6
+            volume = 0.6,
         },
         match_speed_to_activity = false,
         activity_to_speed_modifiers = {minimum = 0.05},
-        activity_to_volume_modifiers ={multiplier = 0.8}
+        activity_to_volume_modifiers = {multiplier = 0.8},
     },
     open_sound = {filename = "__pyalienlifegraphics3__/sounds/crawdad-in.ogg", volume = 0.5},
     close_sound = {filename = "__pyalienlifegraphics3__/sounds/crawdad-out.ogg", volume = 0.5},
@@ -255,6 +255,6 @@ data:extend {{
     minimap_representation = {
         filename = "__pyalienlifegraphics2__/graphics/icons/caravan-map-tag-mk01.png",
         flags = {"icon"},
-        size = {64, 64}
+        size = {64, 64},
     },
 }}

@@ -5,7 +5,7 @@
 --mk02--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "trits-mk02",
     categories = {"rc"},
@@ -33,13 +33,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-trits",
-    order = "za"
+    order = "za",
 }:add_unlock("trits-mk02")
 
 --mk03--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "trits-mk03",
     categories = {"rc"},
@@ -68,13 +68,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-trits",
-    order = "zb"
+    order = "zb",
 }:add_unlock("trits-mk03")
 
 --mk04--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "trits-mk04",
     categories = {"rc"},
@@ -103,12 +103,12 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-trits",
-    order = "zc"
+    order = "zc",
 }:add_unlock("trits-mk04")
 
 --MK02 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "trits-mk02r",
     categories = {"bio-printer"},
@@ -137,10 +137,10 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-trits",
-    order = "za"
+    order = "za",
 }:add_unlock("trits-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-trits-codex",
     categories = {"data-array"},
@@ -158,7 +158,7 @@ RECIPE {
 
 --MK03 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "trits-mk03r",
     categories = {"bio-printer"},
@@ -187,11 +187,11 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-trits",
-    order = "za"
+    order = "za",
 }:add_unlock("trits-mk03")
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-trits-im",
     categories = {"data-array"},
@@ -209,7 +209,7 @@ RECIPE {
 
 --MK04 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "trits-mk04r",
     categories = {"bio-printer"},
@@ -238,10 +238,10 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-trits",
-    order = "za"
-}:add_unlock("trits-mk04"):add_ingredient {type = "item", name = "nanocarrier", amount = 1}
+    order = "za",
+}:add_unlock("trits-mk04"):add_ingredient{type = "item", name = "nanocarrier", amount = 1}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-trits-ai",
     categories = {"data-array"},

@@ -1,6 +1,6 @@
 -- https://github.com/pyanodon/pybugreports/issues/825
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "soot-separation",
     icon = "__pyalienlifegraphics2__/graphics/technology/ash-separation.png",
@@ -18,6 +18,6 @@ TECHNOLOGY {
             {"py-science-pack-1",       1},
             {"logistic-science-pack",   1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }

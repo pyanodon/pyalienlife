@@ -1,6 +1,6 @@
 ---WIP---
 ---REDO RECIPE---
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "space-cridren-enclosure-mk01",
     energy_required = 1,
@@ -13,11 +13,11 @@ RECIPE {
         {type = "item", name = "advanced-circuit", amount = 40},
     },
     results = {
-        {type = "item", name = "space-cridren-enclosure-mk01", amount = 1}
-    }
+        {type = "item", name = "space-cridren-enclosure-mk01", amount = 1},
+    },
 }:add_unlock("cridren")
 
-ITEM {
+ITEM{
     type = "item",
     name = "space-cridren-enclosure-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/cridren-enclosure-mk01.png",
@@ -26,10 +26,10 @@ ITEM {
     subgroup = "py-alienlife-buildings-mk01",
     order = "d",
     place_result = "space-cridren-enclosure-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "space-cridren-enclosure-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/cridren-enclosure-mk01.png",
@@ -50,7 +50,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = -1
+            pollution = -1,
         },
     },
     energy_usage = "200kW",
@@ -67,8 +67,8 @@ ENTITY {
                     line_length = 32,
                     width = 64,
                     height = 320,
-                    animation_speed = 0.3
-                }
+                    animation_speed = 0.3,
+                },
             },
             {
                 north_position = util.by_pixel(-32, -62),
@@ -81,8 +81,8 @@ ENTITY {
                     line_length = 32,
                     width = 64,
                     height = 320,
-                    animation_speed = 0.3
-                }
+                    animation_speed = 0.3,
+                },
             },
             {
                 north_position = util.by_pixel(32, -62),
@@ -95,8 +95,8 @@ ENTITY {
                     line_length = 32,
                     width = 64,
                     height = 320,
-                    animation_speed = 0.3
-                }
+                    animation_speed = 0.3,
+                },
             },
             {
                 north_position = util.by_pixel(96, -62),
@@ -109,8 +109,8 @@ ENTITY {
                     line_length = 32,
                     width = 64,
                     height = 320,
-                    animation_speed = 0.3
-                }
+                    animation_speed = 0.3,
+                },
             },
             {
                 north_position = util.by_pixel(144, -62),
@@ -123,8 +123,8 @@ ENTITY {
                     line_length = 32,
                     width = 32,
                     height = 320,
-                    animation_speed = 0.3
-                }
+                    animation_speed = 0.3,
+                },
             },
 
         },
@@ -136,7 +136,7 @@ ENTITY {
                     height = 352,
                     frame_count = 1,
                     line_length = 1,
-                    shift = util.by_pixel(16, -16)
+                    shift = util.by_pixel(16, -16),
                 },
                 {
                     filename = "__pyalienlifegraphics__/graphics/entity/cridren-enclosure/off-mask.png",
@@ -145,7 +145,7 @@ ENTITY {
                     frame_count = 1,
                     line_length = 1,
                     shift = util.by_pixel(16, -16),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
 
             },
@@ -155,5 +155,5 @@ ENTITY {
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/cridren-enclosure.ogg", volume = 1.0},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/cridren-enclosure.ogg", volume = 0.3},
-    }
+    },
 }

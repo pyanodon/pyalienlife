@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yotoi-sample",
     categories = {"nursery"},
@@ -21,10 +21,10 @@ RECIPE {
     results = {
         {type = "item", name = "yotoi", amount = 2},
     },
-    icons = py.composite_icon("yotoi", "yotoi-codex")
+    icons = py.composite_icon("yotoi", "yotoi-codex"),
 }:add_unlock("yotoi")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yotoi-codex",
     categories = {"crafting"},
@@ -40,7 +40,7 @@ RECIPE {
     },
 }:add_unlock("yotoi")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "earth-tropical-tree-sample",
     categories = {"data-array"},
@@ -62,7 +62,7 @@ RECIPE {
 
 -----SEEDS----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yotoi-seeds",
     categories = {"nursery"},
@@ -72,13 +72,13 @@ RECIPE {
         {type = "item", name = "yotoi-fruit", amount = 8},
     },
     results = {
-        {type = "item", name = "yotoi-seeds", amount = 3}
+        {type = "item", name = "yotoi-seeds", amount = 3},
     },
 }:add_unlock("yotoi")
 
 -----LEAVES----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yotoi-leaves",
     categories = {"wpu"},
@@ -88,13 +88,13 @@ RECIPE {
         {type = "item", name = "yotoi", amount = 2},
     },
     results = {
-        {type = "item", name = "yotoi-leaves", amount = 5}
+        {type = "item", name = "yotoi-leaves", amount = 5},
     },
 }:add_unlock("yotoi")
 
 -----REPLICATOR----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "replicator-yotoi",
     categories = {"advanced-crafting"},
@@ -113,9 +113,9 @@ RECIPE {
     results = {
         {type = "item", name = "replicator-yotoi", amount = 1},
     },
-}:add_unlock("mega-farm-yotoi"):add_ingredient {type = "item", name = "nems", amount = 10}:add_ingredient {type = "item", name = "carbon-nanotube", amount = 10}
+}:add_unlock("mega-farm-yotoi"):add_ingredient{type = "item", name = "nems", amount = 10}:add_ingredient{type = "item", name = "carbon-nanotube", amount = 10}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "replicator-yotoi-fruit",
     categories = {"advanced-crafting"},
@@ -134,4 +134,4 @@ RECIPE {
     results = {
         {type = "item", name = "replicator-yotoi-fruit", amount = 1},
     },
-}:add_unlock("mega-farm-yotoi"):add_ingredient {type = "item", name = "nems", amount = 10}:add_ingredient {type = "item", name = "carbon-nanotube", amount = 10}
+}:add_unlock("mega-farm-yotoi"):add_ingredient{type = "item", name = "nems", amount = 10}:add_ingredient{type = "item", name = "carbon-nanotube", amount = 10}

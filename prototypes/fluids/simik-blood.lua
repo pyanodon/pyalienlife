@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "simik-blood",
     icon = "__pyalienlifegraphics2__/graphics/icons/simik-blood.png",
@@ -9,5 +9,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alienlife-simik",
-    order = "f"
+    order = "f",
 }

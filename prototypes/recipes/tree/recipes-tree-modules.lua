@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tree-mk02",
     categories = {"fwf"},
@@ -7,14 +7,14 @@ RECIPE {
     ingredients = {
         {type = "item",  name = "planter-box",        amount = 1},
         {type = "item",  name = "wood-seedling-mk02", amount = 3},
-        {type = "fluid", name = "muddy-sludge",  amount = 200},
+        {type = "fluid", name = "muddy-sludge",       amount = 200},
     },
     results = {
         {type = "item", name = "tree-mk02", amount = 1},
     },
 }:add_unlock("wood-processing-2")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tree-mk03",
     categories = {"fwf"},
@@ -24,14 +24,14 @@ RECIPE {
         {type = "item",  name = "planter-box",        amount = 1},
         {type = "item",  name = "wood-seedling-mk03", amount = 3},
         {type = "item",  name = "sodium-alginate",    amount = 1},
-        {type = "fluid", name = "muddy-sludge",  amount = 200},
+        {type = "fluid", name = "muddy-sludge",       amount = 200},
     },
     results = {
         {type = "item", name = "tree-mk03", amount = 1},
     },
 }:add_unlock("wood-processing-3")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tree-mk04",
     categories = {"fwf"},
@@ -41,14 +41,14 @@ RECIPE {
         {type = "item",  name = "planter-box",        amount = 1},
         {type = "item",  name = "wood-seedling-mk04", amount = 3},
         {type = "item",  name = "sodium-alginate",    amount = 1},
-        {type = "fluid", name = "muddy-sludge",  amount = 200},
+        {type = "fluid", name = "muddy-sludge",       amount = 200},
     },
     results = {
         {type = "item", name = "tree-mk04", amount = 1},
     },
-}:add_unlock("wood-processing-4"):add_ingredient {type = "item", name = "urea", amount = 3}
+}:add_unlock("wood-processing-4"):add_ingredient{type = "item", name = "urea", amount = 3}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "wood-seedling-mk02",
     categories = {"nursery"},
@@ -65,7 +65,7 @@ RECIPE {
     },
 }:add_unlock("wood-processing-2")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "wood-seedling-mk03",
     categories = {"nursery"},
@@ -83,7 +83,7 @@ RECIPE {
     },
 }:add_unlock("wood-processing-3")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "wood-seedling-mk04",
     categories = {"nursery"},
@@ -102,16 +102,16 @@ RECIPE {
     },
 }:add_unlock("wood-processing-4")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "wood-seeds-mk02",
     categories = {"nursery"},
     enabled = false,
     energy_required = 20,
     ingredients = {
-        {type = "item",  name = "tree-mk01",         amount = 1},
-        {type = "fluid", name = "tailings", amount = 200},
-        {type = "item",  name = "moss-gen",          amount = 3},
+        {type = "item",  name = "tree-mk01", amount = 1},
+        {type = "fluid", name = "tailings",  amount = 200},
+        {type = "item",  name = "moss-gen",  amount = 3},
     },
     results = {
         {type = "item", name = "wood-seeds-mk02", amount = 1, independent_probability = 0.005},
@@ -124,18 +124,18 @@ RECIPE {
     },
 }:add_unlock("wood-processing-2")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "wood-seeds-mk03",
     categories = {"nursery"},
     enabled = false,
     energy_required = 20,
     ingredients = {
-        {type = "item",  name = "tree-mk02",         amount = 1},
-        {type = "fluid", name = "tailings", amount = 200},
-        {type = "fluid", name = "anthracene-oil",    amount = 200},
-        {type = "item",  name = "moss-gen",          amount = 5},
-        {type = "item",  name = "cdna",              amount = 3},
+        {type = "item",  name = "tree-mk02",      amount = 1},
+        {type = "fluid", name = "tailings",       amount = 200},
+        {type = "fluid", name = "anthracene-oil", amount = 200},
+        {type = "item",  name = "moss-gen",       amount = 5},
+        {type = "item",  name = "cdna",           amount = 3},
     },
     results = {
         {type = "item", name = "wood-seeds-mk03", amount = 1, independent_probability = 0.005},
@@ -148,7 +148,7 @@ RECIPE {
     },
 }:add_unlock("wood-processing-3")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "wood-seeds-mk04",
     categories = {"nursery"},
@@ -173,7 +173,7 @@ RECIPE {
     },
 }:add_unlock("wood-processing-4")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "wood-seeds-mk02-breeder",
     categories = {"wpu"},
@@ -191,7 +191,7 @@ RECIPE {
     },
 }:add_unlock("wood-processing-2")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "wood-seeds-mk03-breeder",
     categories = {"wpu"},
@@ -209,7 +209,7 @@ RECIPE {
     },
 }:add_unlock("wood-processing-3")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "wood-seeds-mk04-breeder",
     categories = {"wpu"},

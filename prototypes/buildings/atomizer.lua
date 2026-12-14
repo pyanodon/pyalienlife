@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "atomizer-mk01",
     energy_required = 0.5,
@@ -13,11 +13,11 @@ RECIPE {
         {type = "item", name = "nickel-plate",       amount = 25},
     },
     results = {
-        {type = "item", name = "atomizer-mk01", amount = 1}
-    }
+        {type = "item", name = "atomizer-mk01", amount = 1},
+    },
 }:add_unlock("molecular-decohesion")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "atomizer-mk02",
     energy_required = 0.5,
@@ -29,14 +29,14 @@ RECIPE {
         {type = "item", name = "lead-plate",       amount = 20},
         {type = "item", name = "latex",            amount = 30},
         {type = "item", name = "neuroprocessor",   amount = 20},
-        {type = "item", name = "small-parts-02",   amount = 30}
+        {type = "item", name = "small-parts-02",   amount = 30},
     },
     results = {
-        {type = "item", name = "atomizer-mk02", amount = 1}
-    }
+        {type = "item", name = "atomizer-mk02", amount = 1},
+    },
 }:add_unlock("biotech-machines-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "atomizer-mk03",
     energy_required = 0.5,
@@ -48,14 +48,14 @@ RECIPE {
         {type = "item", name = "electric-engine-unit", amount = 10},
         {type = "item", name = "molybdenum-plate",     amount = 30},
         {type = "item", name = "ticocr-alloy",         amount = 20},
-        {type = "item", name = "small-parts-03",       amount = 30}
+        {type = "item", name = "small-parts-03",       amount = 30},
     },
     results = {
-        {type = "item", name = "atomizer-mk03", amount = 1}
-    }
+        {type = "item", name = "atomizer-mk03", amount = 1},
+    },
 }:add_unlock("biotech-machines-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "atomizer-mk04",
     energy_required = 0.5,
@@ -67,22 +67,22 @@ RECIPE {
         {type = "item", name = "super-alloy",   amount = 30},
     },
     results = {
-        {type = "item", name = "atomizer-mk04", amount = 1}
-    }
+        {type = "item", name = "atomizer-mk04", amount = 1},
+    },
 }:add_unlock("biotech-machines-mk04"):replace_ingredient("control-unit", "intelligent-unit")
 
 local base_craft_speed = 1
 local module_slots_per_tier = 1
 local base_name = "atomizer-mk0"
 local base_subgroup = "py-alienlife-buildings-mk0"
-local energy_tiers = {"800kW","900kW", "1100kW", "1300kW"}
+local energy_tiers = {"800kW", "900kW", "1100kW", "1300kW"}
 
 for tier = 1, 4 do
     local name = base_name .. tier
     local module_slots = module_slots_per_tier * tier
     local craft_speed = base_craft_speed * tier
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = "__pyalienlifegraphics__/graphics/icons/" .. name .. ".png",
@@ -91,10 +91,10 @@ for tier = 1, 4 do
         subgroup = base_subgroup .. tier,
         order = "a",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = "__pyalienlifegraphics__/graphics/icons/" .. name .. ".png",
@@ -120,7 +120,7 @@ for tier = 1, 4 do
             fuel_inventory_size = 1,
             burnt_inventory_size = 1,
             emissions_per_minute = {
-                pollution = 0.06
+                pollution = 0.06,
             },
         },
         energy_usage = energy_tiers[tier],
@@ -140,7 +140,7 @@ for tier = 1, 4 do
                         height = 192,
                         animation_speed = 0.5,
                         draw_as_glow = true,
-                    }
+                    },
                 },
             },
             animation = {
@@ -150,7 +150,7 @@ for tier = 1, 4 do
                         width = 256,
                         height = 256,
                         frame_count = 1,
-                        shift = util.by_pixel(16, -16)
+                        shift = util.by_pixel(16, -16),
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/atomizer/off-mask.png",
@@ -158,9 +158,9 @@ for tier = 1, 4 do
                         height = 256,
                         frame_count = 1,
                         shift = util.by_pixel(16, -16),
-                        tint = py.tints[tier]
+                        tint = py.tints[tier],
                     },
-                }
+                },
             },
         },
         fluid_boxes_off_when_no_fluid_recipe = true,
@@ -171,34 +171,34 @@ for tier = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {1.0, -3.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {1.0, -3.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {-1.0, -3.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {-1.0, -3.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {1.0, 3.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {1.0, 3.0}, direction = defines.direction.south}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-1.0, 3.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {-1.0, 3.0}, direction = defines.direction.south}},
             },
         },
         impact_category = "metal-large",
         working_sound = {
             sound = {filename = "__pyalienlifegraphics__/sounds/atomizer.ogg", volume = 1.0},
             idle_sound = {filename = "__pyalienlifegraphics__/sounds/atomizer.ogg", volume = 0.3},
-        }
+        },
     }
 end

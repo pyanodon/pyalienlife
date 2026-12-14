@@ -6,7 +6,7 @@ ITEM("fawogae-plantation-mk02"):subgroup_order("py-alienlife-farm-buildings-mk02
 ITEM("fawogae-plantation-mk03"):subgroup_order("py-alienlife-farm-buildings-mk03", "d")
 ITEM("fawogae-plantation-mk04"):subgroup_order("py-alienlife-farm-buildings-mk04", "d")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fawogae-plantation-mk01",
     energy_required = 1,
@@ -17,11 +17,11 @@ RECIPE {
         {type = "item", name = "electronic-circuit", amount = 10},
         {type = "item", name = "copper-cable",       amount = 25},
         {type = "item", name = "iron-plate",         amount = 20},
-        {type = "item", name = "wood",               amount = 100}
+        {type = "item", name = "wood",               amount = 100},
     },
     results = {
-        {type = "item", name = "fawogae-plantation-mk01", amount = 1}
-    }
+        {type = "item", name = "fawogae-plantation-mk01", amount = 1},
+    },
 }:add_unlock("fawogae-mk01")
 
 data.raw["assembling-machine"]["fawogae-plantation-mk01"].effect_receiver = {base_effect = {speed = -1}, speed_limits = {low = -0.9999}}

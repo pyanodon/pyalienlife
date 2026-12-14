@@ -5,7 +5,7 @@
 --mk02--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kicalk-mk02",
     categories = {"kicalk"},
@@ -32,10 +32,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-kicalk",
-    order = "za"
+    order = "za",
 }:add_unlock("kicalk-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kicalk-mk02-breeder",
     categories = {"kicalk"},
@@ -62,10 +62,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-kicalk",
-    order = "za"
+    order = "za",
 }:add_unlock("kicalk-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kicalk-seeds-mk02",
     categories = {"nursery"},
@@ -75,14 +75,14 @@ RECIPE {
         {type = "item", name = "kicalk-mk02", amount = 4},
     },
     results = {
-        {type = "item", name = "kicalk-seeds-mk02", amount = 5}
+        {type = "item", name = "kicalk-seeds-mk02", amount = 5},
     },
 }:add_unlock("kicalk-mk02")
 
 --mk03--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kicalk-mk03",
     categories = {"kicalk"},
@@ -111,10 +111,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-kicalk",
-    order = "zb"
+    order = "zb",
 }:add_unlock("kicalk-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kicalk-mk03-breeder",
     categories = {"kicalk"},
@@ -144,10 +144,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-kicalk",
-    order = "zb"
+    order = "zb",
 }:add_unlock("kicalk-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kicalk-seeds-mk03",
     categories = {"nursery"},
@@ -157,14 +157,14 @@ RECIPE {
         {type = "item", name = "kicalk-mk03", amount = 5},
     },
     results = {
-        {type = "item", name = "kicalk-seeds-mk03", amount = 5}
+        {type = "item", name = "kicalk-seeds-mk03", amount = 5},
     },
 }:add_unlock("kicalk-mk03")
 
 --mk04--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kicalk-mk04",
     categories = {"kicalk"},
@@ -193,10 +193,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-kicalk",
-    order = "zc"
+    order = "zc",
 }:add_unlock("kicalk-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kicalk-mk04-breeder",
     categories = {"kicalk"},
@@ -230,10 +230,10 @@ RECIPE {
     },
     --icon_size = 64,
     subgroup = "py-alienlife-kicalk",
-    order = "zc"
+    order = "zc",
 }:add_unlock("kicalk-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kicalk-seeds-mk04",
     categories = {"nursery"},
@@ -243,6 +243,6 @@ RECIPE {
         {type = "item", name = "kicalk-mk04", amount = 6},
     },
     results = {
-        {type = "item", name = "kicalk-seeds-mk04", amount = 6}
+        {type = "item", name = "kicalk-seeds-mk04", amount = 6},
     },
 }:add_unlock("kicalk-mk04")

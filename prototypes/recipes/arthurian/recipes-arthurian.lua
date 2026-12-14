@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arthurian",
     categories = {"creature-chamber"},
@@ -20,10 +20,10 @@ RECIPE {
     results = {
         {type = "item", name = "arthurian", amount = 1},
     },
-    icons = py.composite_icon("arthurian", "arthurian-codex")
+    icons = py.composite_icon("arthurian", "arthurian-codex"),
 }:add_unlock("arthurian")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arthurian-codex",
     categories = {"crafting"},
@@ -40,7 +40,7 @@ RECIPE {
     },
 }:add_unlock("arthurian")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "earth-lizard-sample",
     categories = {"data-array"},
@@ -57,7 +57,7 @@ RECIPE {
 }:add_unlock("arthurian")
 
 ----food----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arthurian-food-01",
     categories = {"crafting-with-fluid"},
@@ -79,7 +79,7 @@ RECIPE {
     },
 }:add_unlock("arthurian-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arthurian-food-02",
     categories = {"crafting-with-fluid"},
@@ -111,7 +111,7 @@ RECIPE {
 
 ---growing---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arthurian-grow-01",
     categories = {"incubator"},
@@ -171,13 +171,14 @@ RECIPE {
     subgroup = 'py-alienlife-arthurian',
     order = 'a',
 }:add_unlock("growth-hormone")
-]] --
+]]
+--
 
 ----PROCESSING----
 
 
 ---caged---
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "caged-arthurian",
     categories = {"crafting"},
@@ -192,7 +193,7 @@ RECIPE {
     },
 }:add_unlock("arthurian")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "uncaged-arthurian",
     categories = {"crafting"},

@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik",
     categories = {"creature-chamber"},
@@ -23,10 +23,10 @@ RECIPE {
     results = {
         {type = "item", name = "simik", amount = 1},
     },
-    icons = py.composite_icon("simik", "simik-codex")
+    icons = py.composite_icon("simik", "simik-codex"),
 }:add_unlock("simik-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "strorix-unknown-sample",
     categories = {"data-array"},
@@ -42,7 +42,7 @@ RECIPE {
     },
 }:add_unlock("simik-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-codex",
     categories = {"crafting"},
@@ -60,7 +60,7 @@ RECIPE {
 }:add_unlock("simik-mk01")
 
 ----food----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-food-01",
     categories = {"crafting-with-fluid"},
@@ -83,7 +83,7 @@ RECIPE {
     },
 }:add_unlock("simik-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-food-02",
     categories = {"crafting-with-fluid"},
@@ -155,13 +155,14 @@ RECIPE {
     subgroup = 'py-alienlife-simik',
     order = 'a',
 }:add_unlock("growth-hormone")
-]] --
+]]
+--
 ----adverse products----
 
 
 ----PROCESSING----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-blood-to-tar",
     categories = {"tar"},
@@ -179,10 +180,10 @@ RECIPE {
         secondary = {r = 1, g = 1, b = 1},
         tertiary = {r = 0.290, g = 0.388, b = 0.172},
         quaternary = {r = 0.290, g = 0.388, b = 0.172},
-    }
+    },
 }:add_unlock("simik-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-blood-to-oleochemicals",
     categories = {"olefin"},
@@ -196,7 +197,7 @@ RECIPE {
     },
 }:add_unlock("simik-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-blood-to-kimberlite",
     categories = {"pan"},
@@ -211,7 +212,7 @@ RECIPE {
 }:add_unlock("simik-mk02")
 
 ---caged---
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "caged-simik",
     categories = {"crafting"},
@@ -226,7 +227,7 @@ RECIPE {
     },
 }:add_unlock("simik-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "uncaged-simik",
     categories = {"crafting"},

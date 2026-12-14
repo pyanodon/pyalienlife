@@ -1,5 +1,5 @@
 if data then
-    data:extend {
+    data:extend{
         {
             type = "recipe",
             name = "gas-bladder-to-deuterium",
@@ -7,7 +7,7 @@ if data then
             energy_required = 10,
             categories = {"gas-refinery"},
             ingredients = {{type = "item", name = "gas-bladder", amount = 1}},
-            results = {{type = "fluid", name = "deuterium", amount = 5}}
+            results = {{type = "fluid", name = "deuterium", amount = 5}},
         },
         {
             type = "recipe",
@@ -16,24 +16,24 @@ if data then
             energy_required = 10,
             categories = {"gas-refinery"},
             ingredients = {{type = "item", name = "gas-bladder", amount = 1}},
-            results = {{type = "fluid", name = "dry-gas-stream", amount = 5}}
-        }
+            results = {{type = "fluid", name = "dry-gas-stream", amount = 5}},
+        },
     }
 
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("phagnot-cub-1"):copy(),
         RECIPE("phagnot-cub-2"):copy(),
         RECIPE("phagnot-cub-3"):copy(),
         RECIPE("phagnot-cub-4"):copy(),
     } do
         recipe.name = recipe.name .. "-fast"
-        recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 0.7)
+        recipe.energy_required = math.ceil(recipe.energy_required --[[@cast -?]] * 0.7)
         recipe:multiply_ingredient_amount("yotoi-seeds", 2 / 3)
         recipe:add_result_amount("phagnot-cub", 1)
         recipe:extend()
     end
 
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("phagnot-1"):copy(),
         RECIPE("phagnot-2"):copy(),
         RECIPE("phagnot-3"):copy(),
@@ -44,12 +44,12 @@ if data then
         RECIPE("phagnot-cub-4"):copy(),
     } do
         recipe.name = recipe.name .. "-kicalk"
-        recipe:add_ingredient {name = "kicalk", amount = 1, type = "item"}
+        recipe:add_ingredient{name = "kicalk", amount = 1, type = "item"}
         recipe:remove_ingredient("raw-fiber")
         recipe:extend()
     end
 
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("phagnot-food-01"):copy(),
         RECIPE("phagnot-food-02"):copy(),
     } do
@@ -79,8 +79,8 @@ return {
                 {"logistic-science-pack",   1},
                 {"chemical-science-pack",   1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -103,7 +103,7 @@ return {
                 {old = "phagnot-cub-2", new = "phagnot-cub-2-fast", type = "recipe-replacement"},
                 {old = "phagnot-cub-3", new = "phagnot-cub-3-fast", type = "recipe-replacement"},
                 {old = "phagnot-cub-4", new = "phagnot-cub-4-fast", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "hr",
@@ -121,8 +121,8 @@ return {
                 {old = "phagnot-cub-4",   new = "phagnot-cub-4-kicalk",   type = "recipe-replacement"},
                 {old = "phagnot-food-01", new = "phagnot-food-01-kicalk", type = "recipe-replacement"},
                 {old = "phagnot-food-02", new = "phagnot-food-02-kicalk", type = "recipe-replacement"},
-            }
-        }
+            },
+        },
     },
-    module_category = "phagnot"
+    module_category = "phagnot",
 }

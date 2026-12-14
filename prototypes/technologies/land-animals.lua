@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "land-animals-mk01",
     icon = "__pyalienlifegraphics__/graphics/technology/land-animals-mk01.png",
@@ -11,11 +11,11 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "land-animals-mk02",
     icon = "__pyalienlifegraphics__/graphics/technology/land-animals-mk02.png",
@@ -32,11 +32,11 @@ TECHNOLOGY {
             {"py-science-pack-2",       1},
             {"chemical-science-pack",   2},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "land-animals-mk03",
     icon = "__pyalienlifegraphics__/graphics/technology/land-animals-mk03.png",
@@ -55,11 +55,11 @@ TECHNOLOGY {
             {"chemical-science-pack",   2},
             {"production-science-pack", 1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "land-animals-mk04",
     icon = "__pyalienlifegraphics__/graphics/technology/land-animals-mk04.png",
@@ -79,11 +79,11 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"utility-science-pack",    1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "land-animals-mk05",
     icon = "__pyalienlifegraphics__/graphics/technology/land-animals-mk05.png",
@@ -106,6 +106,6 @@ TECHNOLOGY {
             {"utility-science-pack",    2},
             {"space-science-pack",      1},
         },
-        time = 1200
-    }
+        time = 1200,
+    },
 }

@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "guar",
     icon = "__pyalienlifegraphics__/graphics/technology/guar-mk01.png",
@@ -14,11 +14,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"py-science-pack-2",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "guar-mk02",
     icon = "__pyalienlifegraphics__/graphics/technology/guar-mk02.png",
@@ -35,11 +35,11 @@ TECHNOLOGY {
             {"py-science-pack-2",       1},
             {"chemical-science-pack",   1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "guar-mk03",
     icon = "__pyalienlifegraphics__/graphics/technology/guar-mk03.png",
@@ -57,12 +57,12 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"py-science-pack-3",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "guar-mk04",
     icon = "__pyalienlifegraphics__/graphics/technology/guar-mk04.png",
@@ -82,6 +82,6 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"py-science-pack-4",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

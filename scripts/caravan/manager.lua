@@ -13,10 +13,10 @@ local function add_gui_row(caravan_data, key, table, inner)
     local prototype = caravan_prototypes[entity.name]
 
     -- "inner" here is a relative gui, otherwise it's in the caravan manager screen
-    local frame = table.add {type = "frame", direction = "vertical", tags = {unit_number = key}, style = inner and "inside_shallow_frame" or nil}
+    local frame = table.add{type = "frame", direction = "vertical", tags = {unit_number = key}, style = inner and "inside_shallow_frame" or nil}
     frame.style.natural_width = inner and 240 or 450
 
-    local button_flow = frame.add {type = "flow", name = "button_flow", direction = "horizontal"}
+    local button_flow = frame.add{type = "flow", name = "button_flow", direction = "horizontal"}
     button_flow.style.vertical_align = "top"
     button_flow.style.height = 30
     if inner then
@@ -25,39 +25,39 @@ local function add_gui_row(caravan_data, key, table, inner)
         button_flow.style.top_margin = 5
     end
 
-    local caption_flow = button_flow.add {type = "flow", name = "caption_flow", direction = "horizontal"}
+    local caption_flow = button_flow.add{type = "flow", name = "caption_flow", direction = "horizontal"}
 
-    local title = caption_flow.add {
+    local title = caption_flow.add{
         name = "title",
         type = "label",
         caption = Utils.get_name(caravan_data),
         style = "frame_title",
-        ignored_by_interaction = true
+        ignored_by_interaction = true,
     }
     title.style.maximal_width = inner and 140 or 240
 
-    local rename_button = caption_flow.add {
+    local rename_button = caption_flow.add{
         type = "sprite-button",
         name = "py_rename_caravan_button",
         style = "mini_button_aligned_to_text_vertically_when_centered",
         sprite = "utility/rename_icon",
-        tags = {unit_number = key, maximal_width = inner and 140 or 240}
+        tags = {unit_number = key, maximal_width = inner and 140 or 240},
     }
     rename_button.style.top_margin = 6
 
-    button_flow.add {type = "empty-widget"}.style.horizontally_stretchable = true
+    button_flow.add{type = "empty-widget"}.style.horizontally_stretchable = true
 
     local tooltip = Utils.get_summary_tooltip(caravan_data)
-    local view_inventory_button = button_flow.add {
+    local view_inventory_button = button_flow.add{
         type = "sprite-button",
         name = "py_view_inventory_button",
         style = "tool_button",
         sprite = "utility/center",
         tooltip = tooltip,
-        tags = {unit_number = caravan_data.unit_number}
+        tags = {unit_number = caravan_data.unit_number},
     }
 
-    local open_caravan_button = button_flow.add {
+    local open_caravan_button = button_flow.add{
         type = "sprite-button",
         name = "py_click_caravan",
         style = "tool_button",
@@ -65,40 +65,40 @@ local function add_gui_row(caravan_data, key, table, inner)
         hovered_sprite = "utility/logistic_network_panel_black",
         clicked_sprite = "utility/logistic_network_panel_black",
         tooltip = {"caravan-gui.open", entity.prototype.localised_name},
-        tags = {unit_number = caravan_data.unit_number}
+        tags = {unit_number = caravan_data.unit_number},
     }
 
-    local open_map_button = button_flow.add {
+    local open_map_button = button_flow.add{
         type = "sprite-button",
         name = "py_open_map_button",
         style = "tool_button",
         sprite = "utility/map",
         tooltip = {"caravan-gui.view-on-map"},
-        tags = {unit_number = caravan_data.unit_number}
+        tags = {unit_number = caravan_data.unit_number},
     }
 
-    for _, button in pairs {open_caravan_button, view_inventory_button, open_map_button} do
+    for _, button in pairs{open_caravan_button, view_inventory_button, open_map_button} do
         button.style.size = {30, 30}
         button.style.top_margin = -2
         button.style.bottom_margin = -4
     end
 
-    local camera_frame = frame.add {type = "frame", name = "camera_frame", style = "inside_shallow_frame"}
-    local camera = camera_frame.add {type = "camera", name = "camera", style = "py_caravan_camera", position = entity.position, surface_index = entity.surface.index}
+    local camera_frame = frame.add{type = "frame", name = "camera_frame", style = "inside_shallow_frame"}
+    local camera = camera_frame.add{type = "camera", name = "camera", style = "py_caravan_camera", position = entity.position, surface_index = entity.surface.index}
     camera.entity = entity
     camera.visible = true
     camera.style.height = 155
     camera.zoom = (prototype.camera_zoom or 0.5) / 2
 
-    local status_flow = frame.add {type = "flow", direction = "horizontal"}
+    local status_flow = frame.add{type = "flow", direction = "horizontal"}
     status_flow.style.height = 0
     status_flow.style.top_margin = -26
     status_flow.style.bottom_margin = 6
     status_flow.style.left_margin = 5
-    local status_sprite = status_flow.add {type = "sprite"}
+    local status_sprite = status_flow.add{type = "sprite"}
     status_sprite.resize_to_sprite = false
     status_sprite.style.size = {16, 16}
-    local status_text = status_flow.add {type = "label"}
+    local status_text = status_flow.add{type = "label"}
     local state, img = Impl.status_info(caravan_data)
     status_text.caption = {"", "[font=default-bold]", state, "[/font]"}
     status_sprite.sprite = img
@@ -129,7 +129,7 @@ gui_events[defines.events.on_gui_click]["py_view_inventory_button"] = function(e
 end
 
 gui_events[defines.events.on_gui_click]["py_open_map_button"] = function(event)
-    local player = game.get_player(event.player_index)--[[@as LuaPlayer]]
+    local player = game.get_player(event.player_index) --[[@as LuaPlayer]]
     local element = event.element
     local tags = element.tags
     local caravan_data = storage.caravans[tags.unit_number]
@@ -146,7 +146,7 @@ gui_events[defines.events.on_gui_click]["py_open_map_button"] = function(event)
     player.opened = nil
     if entity or position then
         local zoom = player.zoom
-        player.set_controller {
+        player.set_controller{
             type = defines.controllers.remote,
             position = position or entity.position,
         }
@@ -161,12 +161,12 @@ local function title_edit_mode(caption_flow, caravan_data)
     local index = title.get_index_in_parent()
     title.destroy()
 
-    local textfield = caption_flow.add {
+    local textfield = caption_flow.add{
         type = "textfield",
         name = "py_rename_caravan_textfield",
         text = Utils.get_name(caravan_data),
         tags = {index = caravan_data.entity.unit_number},
-        index = index
+        index = index,
     }
     textfield.focus()
     textfield.select_all()
@@ -178,7 +178,7 @@ local function title_edit_mode(caption_flow, caravan_data)
     button.sprite = "utility/check_mark"
     button.hovered_sprite = "utility/check_mark"
     button.clicked_sprite = "utility/check_mark"
-    button.style--[[@as LuaStyle]].size = {26, 26}
+    button.style --[[@as LuaStyle]].size = {26, 26}
 end
 
 local function title_display_mode(caption_flow, caravan_data)
@@ -186,12 +186,12 @@ local function title_display_mode(caption_flow, caravan_data)
     local index = textfield.get_index_in_parent()
     textfield.destroy()
 
-    local title = caption_flow.add {
+    local title = caption_flow.add{
         type = "label",
         name = "title",
         caption = Utils.get_name(caravan_data),
         style = "train_stop_subheader",
-        index = index
+        index = index,
     }
     title.style.left_padding = 0
     local button = caption_flow.py_rename_caravan_button
@@ -249,11 +249,11 @@ end
 local function create_gui(gui, player)
     local has_any = has_any_caravan_at_all()
 
-    local table = gui.add {
+    local table = gui.add{
         type = "table",
         name = "table",
         column_count = 4,
-        style = "filter_group_table"
+        style = "filter_group_table",
     }
     if has_any then
         for key, caravan_data in pairs(storage.caravans) do
@@ -263,21 +263,21 @@ local function create_gui(gui, player)
         end
     else
         table.style.top_margin = 30
-        local gui = gui.add {type = "frame", style = "negative_subheader_frame", direction = "horizontal", name = "no_spacecrafts_frame", index = 1}
+        local gui = gui.add{type = "frame", style = "negative_subheader_frame", direction = "horizontal", name = "no_spacecrafts_frame", index = 1}
         gui.style.top_margin = -4
         gui.style.left_margin = -8
         gui.style.right_margin = -20
-        gui = gui.add {type = "flow", direction = "horizontal", style = "centering_horizontal_flow"}
+        gui = gui.add{type = "flow", direction = "horizontal", style = "centering_horizontal_flow"}
         gui.style.horizontally_stretchable = true
-        local warning = gui.add {type = "label", caption = "[font=heading-1]⚠[/font]", style = "bold_label"}
+        local warning = gui.add{type = "label", caption = "[font=heading-1]⚠[/font]", style = "bold_label"}
         warning.style.top_margin = 4
         warning.style.bottom_margin = -4
-        gui.add {type = "label", caption = {"caravan-gui.empty"}, style = "bold_label"}.style.single_line = false
-        gui.add {type = "label", caption = {"caravan-gui.empty-2"}}.style.single_line = false
+        gui.add{type = "label", caption = {"caravan-gui.empty"}, style = "bold_label"}.style.single_line = false
+        gui.add{type = "label", caption = {"caravan-gui.empty-2"}}.style.single_line = false
     end
     for _ = 1, 4 do
         for _ = 1, 2 do
-            local ew = table.add {type = "empty-widget"}
+            local ew = table.add{type = "empty-widget"}
             ew.style.vertically_stretchable = true
             ew.style.horizontally_stretchable = true
         end
@@ -314,17 +314,17 @@ end
 --creates the relative frame from of the remote view gui
 local function instantiate_relative_frame(gui, anchor)
     if anchor then
-        return gui.relative.add {
+        return gui.relative.add{
             type = "frame",
             name = "relative_caravan_gui",
             caption = {"caravan-gui.caption"},
             direction = "vertical",
-            anchor = anchor
+            anchor = anchor,
         }
     end
     if not gui.relative.caravan_flow then return end
-        gui.relative.caravan_flow.clear()
-    return gui.relative.caravan_flow.add {
+    gui.relative.caravan_flow.clear()
+    return gui.relative.caravan_flow.add{
         type = "frame",
         name = "relative_caravan_gui",
         caption = {"caravan-gui.caption"},
@@ -341,7 +341,7 @@ local function build_gui_connected(player, entity, anchor)
     main_frame.style.minimal_width = 300
     main_frame.tags = {unit_number = entity.unit_number}
 
-    local scroll_pane = main_frame.add {type = "scroll-pane", style = "list_box_scroll_pane", vertical_scroll_policy = "auto"}
+    local scroll_pane = main_frame.add{type = "scroll-pane", style = "list_box_scroll_pane", vertical_scroll_policy = "auto"}
     scroll_pane.style.horizontally_stretchable = true
     scroll_pane.style.top_margin = -6
 
@@ -360,7 +360,7 @@ py.on_event(defines.events.on_gui_opened, function(event)
     if old_gui then old_gui.destroy() end
     build_gui_connected(player, entity, {
         gui = CaravanGui.guess_gui_type(entity),
-        position = defines.relative_gui_position.left
+        position = defines.relative_gui_position.left,
     })
 end)
 

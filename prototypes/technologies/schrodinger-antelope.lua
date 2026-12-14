@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "schrodinger-antelope",
     icon = "__pyalienlifegraphics__/graphics/technology/schrodinger-antelope.png",
@@ -14,6 +14,6 @@ TECHNOLOGY {
             {"chemical-science-pack",   2},
             {"production-science-pack", 2},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

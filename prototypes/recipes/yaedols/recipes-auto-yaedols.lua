@@ -1,4 +1,4 @@
-py.autorecipes {
+py.autorecipes{
     name = "yaedols",
     categories = {"yaedols"},
     main_product = "yaedols",
@@ -14,13 +14,13 @@ py.autorecipes {
                 {name = "water",            amount = 80, fluidbox_index = 1},
                 {name = "fungal-substrate", amount = 2},
                 {name = "fertilizer",       amount = 5},
-			}--[[@as data.IngredientPrototype[] ]],
+            } --[[@as data.IngredientPrototype[] ]],
             results =
             {
-                {name = "yaedols", amount = 3}
-			}--[[@as data.ProductPrototype[] ]],
+                {name = "yaedols", amount = 3},
+            } --[[@as data.ProductPrototype[] ]],
             crafting_speed = 140,
-            tech = "yaedols"
+            tech = "yaedols",
         },
         --py
         {
@@ -32,10 +32,10 @@ py.autorecipes {
             },
             results =
             {
-                {name = "yaedols", add_amount = 3}
+                {name = "yaedols", add_amount = 3},
             },
             crafting_speed = 110,
-            tech = "yaedols-mk02"
+            tech = "yaedols-mk02",
         },
         --prod
         {
@@ -48,10 +48,10 @@ py.autorecipes {
             },
             results =
             {
-                {name = "yaedols", add_amount = 6}
+                {name = "yaedols", add_amount = 6},
             },
             crafting_speed = 80,
-            tech = "yaedols-mk03"
+            tech = "yaedols-mk03",
         },
         --utility
         {
@@ -65,12 +65,12 @@ py.autorecipes {
             },
             results =
             {
-                {name = "yaedols", add_amount = 12}
+                {name = "yaedols", add_amount = 12},
             },
             crafting_speed = 50,
-            tech = "yaedols-mk04"
+            tech = "yaedols-mk04",
         },
-    }
+    },
 }
 
 --[[
@@ -88,4 +88,5 @@ py.autorecipes {
     },
 	}
 }
-]] --
+]]
+--

@@ -16,7 +16,7 @@ local function get_condition_groups(interrupt)
     local operators = interrupt.conditions_operators
     local conditions = interrupt.conditions
 
-    local or_indices = table.filter(table.map(operators, function (o, idx) return o == 0 and idx or -1 end), function (i) return i ~= -1 end)
+    local or_indices = table.filter(table.map(operators, function(o, idx) return o == 0 and idx or -1 end), function(i) return i ~= -1 end)
 
     if #or_indices == 0 then
         table.insert(groups, table.deepcopy(conditions))
@@ -43,27 +43,27 @@ local function evaluate_condition(caravan_data, condition)
 end
 
 local function evaluate_condition_group(caravan_data, condition_group)
-    return table.all(condition_group, function (c) return evaluate_condition(caravan_data, c) end)
+    return table.all(condition_group, function(c) return evaluate_condition(caravan_data, c) end)
 end
 
 function P.evaluate_conditions(caravan_data, interrupt)
     local condition_groups = get_condition_groups(interrupt)
 
-    return table.any(condition_groups, function (cg) return evaluate_condition_group(caravan_data, cg) end)
+    return table.any(condition_groups, function(cg) return evaluate_condition_group(caravan_data, cg) end)
 end
 
 function P.find_interrupt_to_trigger(caravan_data)
     local current_schedule = caravan_data.schedule[caravan_data.schedule_id]
 
     -- current schedule_id is the "soon-to-be-previous" schedule_id, do not count it
-    local temporary_schedule = table.find(caravan_data.schedule, function (sch, idx) return idx ~= caravan_data.schedule_id and sch.temporary ~= nil end)
+    local temporary_schedule = table.find(caravan_data.schedule, function(sch, idx) return idx ~= caravan_data.schedule_id and sch.temporary ~= nil end)
 
     for _, interrupt_name in pairs(caravan_data.interrupts) do
         local interrupt = storage.interrupts[interrupt_name]
         -- TODO: shouldn't we assert `interrupt`? Is it a check for multiplayer shenanigans?
         -- This schedule/condition check allows us to emulate vanilla train behavior where a blank interrupt with a met condition can stop a schedule
         if interrupt and (#interrupt.schedule > 0 or #interrupt.conditions > 0) then
-            if not current_schedule or temporary_schedule == nil or 
+            if not current_schedule or temporary_schedule == nil or
                 -- Interrupts shouldn't be able to interrupt themselves, even if they can interrupt others
                 (interrupt.inside_interrupt and not current_schedule.temporary or current_schedule.temporary.name ~= current_schedule.name) then
                 if P.evaluate_conditions(caravan_data, interrupt) then
@@ -99,7 +99,10 @@ end
 -- Returns a copy of the caravan schedule without temporary stops, and the adjusted schedule_id
 function P.remove_temporary_stops(caravan_data)
     local removed_index
-    local fn = function (s, idx) if s.temporary and removed_index == nil then removed_index = idx end return s.temporary == nil end
+    local fn = function(s, idx)
+        if s.temporary and removed_index == nil then removed_index = idx end
+        return s.temporary == nil
+    end
     local new_schedule = table.filter(caravan_data.schedule, fn)
 
     return new_schedule, adjust_schedule_id(caravan_data.schedule, new_schedule, removed_index, caravan_data.schedule_id)

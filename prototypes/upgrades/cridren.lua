@@ -1,5 +1,5 @@
 if data then
-    data:extend {{
+    data:extend{{
         type = "recipe",
         name = "cridren-sixth-layer-ethylene-chlorohydrin",
         enabled = false,
@@ -18,10 +18,10 @@ if data then
         energy_required = 40,
         main_product = "ethylene-chlorohydrin-barrel",
         icon = "__pypetroleumhandlinggraphics__/graphics/icons/ethylene-chlorohydrin.png",
-        icon_size = 32
+        icon_size = 32,
     }}
 
-    data:extend {{
+    data:extend{{
         type = "recipe",
         name = "cridren-sixth-layer-organic-acid-anhydride",
         enabled = false,
@@ -29,7 +29,7 @@ if data then
         ingredients = {
             {type = "item", name = "caged-vrauks",            amount = 1},
             {type = "item", name = "geothermal-water-barrel", amount = 20},
-            {type = "item", name = "p2s5",                    amount = 1}
+            {type = "item", name = "p2s5",                    amount = 1},
         },
         results = {
             {type = "item", name = "chitin",                        amount = 3},
@@ -40,10 +40,10 @@ if data then
         energy_required = 40,
         main_product = "organic-acid-anhydride-barrel",
         icon = "__pyalternativeenergygraphics__/graphics/icons/organic-acid-anhydride.png",
-        icon_size = 64
+        icon_size = 64,
     }}
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("cridren-1"):copy(),
         RECIPE("cridren-2"):copy(),
         RECIPE("cridren-3"):copy(),
@@ -53,21 +53,21 @@ if data then
         recipe:multiply_ingredient_amount("caged-arthurian", 2)
         recipe:multiply_result_amount("cridren", 2)
         recipe:add_result_amount("cridren", 1)
-        recipe.energy_required = recipe.energy_required--[[@cast -?]] * 2
+        recipe.energy_required = recipe.energy_required --[[@cast -?]] * 2
         recipe:multiply_result_amount("cage", 2)
         recipe:extend()
     end
 
     --[[@type table<integer, string> ]]
     local mufflers = {"polycrystalline-slab", "alag-grid", "wall-shield", "reinforced-wall-shield"}
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("cridren-enclosure-mk01"):copy(),
         RECIPE("cridren-enclosure-mk02"):copy(),
         RECIPE("cridren-enclosure-mk03"):copy(),
         RECIPE("cridren-enclosure-mk04"):copy(),
     } do
         recipe.name = recipe.name .. "-with-mufflers"
-        recipe:add_ingredient {type = "item", name = mufflers[i], amount = i * 35}--[[@as data.IngredientPrototype]]
+        recipe:add_ingredient{type = "item", name = mufflers[i], amount = i * 35} --[[@as data.IngredientPrototype]]
         recipe:extend()
     end
 end
@@ -93,8 +93,8 @@ return {
                 {"chemical-science-pack",   1},
                 {"py-science-pack-3",       1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -104,7 +104,7 @@ return {
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
                 {type = "unlock-recipe", recipe = "cridren-sixth-layer-ethylene-chlorohydrin"},
-                {type = "unlock-recipe", recipe = "cridren-sixth-layer-organic-acid-anhydride"}
+                {type = "unlock-recipe", recipe = "cridren-sixth-layer-organic-acid-anhydride"},
             },
         },
         {
@@ -117,7 +117,7 @@ return {
                 {old = "cridren-2", new = "cridren-2-neural-cranio", type = "recipe-replacement"},
                 {old = "cridren-3", new = "cridren-3-neural-cranio", type = "recipe-replacement"},
                 {old = "cridren-4", new = "cridren-4-neural-cranio", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "mufflers",
@@ -130,8 +130,8 @@ return {
                 {old = "cridren-enclosure-mk02", new = "cridren-enclosure-mk02-with-mufflers", type = "recipe-replacement"},
                 {old = "cridren-enclosure-mk03", new = "cridren-enclosure-mk03-with-mufflers", type = "recipe-replacement"},
                 {old = "cridren-enclosure-mk04", new = "cridren-enclosure-mk04-with-mufflers", type = "recipe-replacement"},
-            }
-        }
+            },
+        },
     },
-    module_category = "cridren"
+    module_category = "cridren",
 }

@@ -1,4 +1,4 @@
-ENTITY {
+ENTITY{
     type = "resource",
     name = "tuuphra-tuber",
     category = "tuuphra-tuber",
@@ -12,7 +12,7 @@ ENTITY {
         -- mining_particle = "aluminium-ore-particle",
         mining_time = 2,
         results = {
-            {type = "item", name = "tuuphra", amount = 1}
+            {type = "item", name = "tuuphra", amount = 1},
         },
         --fluid_amount = 100,
         --required_fluid = "coal-gas"
@@ -48,5 +48,5 @@ ENTITY {
             scale = 0.5,
             shift = util.by_pixel(0, -16),
         },
-    }
+    },
 }

@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "bio-implants",
     icon = "__pyalienlifegraphics__/graphics/technology/bio-implants.png",
@@ -14,6 +14,6 @@ TECHNOLOGY {
             {"chemical-science-pack",   3},
             {"production-science-pack", 3},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

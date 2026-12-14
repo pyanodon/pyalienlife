@@ -5,7 +5,7 @@
 --mk02--
 --DONE--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arthurian-egg-mk02-gmo",
     categories = {"rc"},
@@ -33,10 +33,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-arthurian",
-    order = "za"
+    order = "za",
 }:add_unlock("arthurian-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arthurian-pup-mk02",
     categories = {"incubator"},
@@ -53,14 +53,14 @@ RECIPE {
     icons =
     {
         {icon = "__pyalienlifegraphics__/graphics/icons/arthurian-pup.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk02.png", scale = 0.25, shift = {-7.5, -7.5}}
+        {icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk02.png", scale = 0.25, shift = {-7.5, -7.5}},
     },
     icon_size = 64,
     subgroup = "py-alienlife-arthurian",
-    order = "za"
+    order = "za",
 }:add_unlock("arthurian-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arthurian-mk02",
     categories = {"arthurian"},
@@ -84,10 +84,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-arthurian",
-    order = "za"
+    order = "za",
 }:add_unlock("arthurian-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arthurian-egg-mk02",
     categories = {"arthurian"},
@@ -110,13 +110,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-arthurian",
-    order = "za"
+    order = "za",
 }:add_unlock("arthurian-mk02")
 
 --MK03--
 --DONE--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arthurian-egg-mk03-gmo",
     categories = {"rc"},
@@ -146,10 +146,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-arthurian",
-    order = "zb"
+    order = "zb",
 }:add_unlock("arthurian-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arthurian-pup-mk03",
     categories = {"incubator"},
@@ -166,14 +166,14 @@ RECIPE {
     icons =
     {
         {icon = "__pyalienlifegraphics__/graphics/icons/arthurian-pup.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk03.png", scale = 0.25, shift = {-7.5, -7.5}}
+        {icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk03.png", scale = 0.25, shift = {-7.5, -7.5}},
     },
     icon_size = 64,
     subgroup = "py-alienlife-arthurian",
-    order = "za"
+    order = "za",
 }:add_unlock("arthurian-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arthurian-mk03",
     categories = {"arthurian"},
@@ -197,10 +197,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-arthurian",
-    order = "za"
+    order = "za",
 }:add_unlock("arthurian-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arthurian-egg-mk03",
     categories = {"arthurian"},
@@ -223,13 +223,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-arthurian",
-    order = "za"
+    order = "za",
 }:add_unlock("arthurian-mk03")
 
 --MK04--
 --DONE--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arthurian-egg-mk04-gmo",
     categories = {"rc"},
@@ -260,10 +260,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-arthurian",
-    order = "zc"
+    order = "zc",
 }:add_unlock("arthurian-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arthurian-pup-mk04",
     categories = {"incubator"},
@@ -280,14 +280,14 @@ RECIPE {
     icons =
     {
         {icon = "__pyalienlifegraphics__/graphics/icons/arthurian-pup.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk04.png", scale = 0.25, shift = {-7.5, -7.5}}
+        {icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk04.png", scale = 0.25, shift = {-7.5, -7.5}},
     },
     icon_size = 64,
     subgroup = "py-alienlife-arthurian",
-    order = "za"
+    order = "za",
 }:add_unlock("arthurian-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arthurian-mk04",
     categories = {"arthurian"},
@@ -311,10 +311,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-arthurian",
-    order = "za"
+    order = "za",
 }:add_unlock("arthurian-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arthurian-egg-mk04",
     categories = {"arthurian"},
@@ -337,5 +337,5 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-arthurian",
-    order = "za"
+    order = "za",
 }:add_unlock("arthurian-mk04")

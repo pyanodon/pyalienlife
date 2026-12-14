@@ -1,6 +1,6 @@
 local tile_count = 529
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kicalk-super-1",
     categories = {"kicalk-farm"},
@@ -14,10 +14,10 @@ RECIPE {
     results = {
         {type = "item", name = "kicalk", amount = tile_count * 1},
     },
-    order = "k-a-a"
+    order = "k-a-a",
 }:add_unlock("mega-farm-kicalk")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kicalk-super-2",
     categories = {"kicalk-farm"},
@@ -32,10 +32,10 @@ RECIPE {
     results = {
         {type = "item", name = "kicalk", amount = tile_count * 2},
     },
-    order = "k-a-b"
+    order = "k-a-b",
 }:add_unlock("mega-farm-kicalk")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kicalk-super-3",
     categories = {"kicalk-farm"},
@@ -51,10 +51,10 @@ RECIPE {
     results = {
         {type = "item", name = "kicalk", amount = tile_count * 3},
     },
-    order = "k-a-c"
+    order = "k-a-c",
 }:add_unlock("mega-farm-kicalk")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kicalk-super-4",
     categories = {"kicalk-farm"},
@@ -72,10 +72,10 @@ RECIPE {
     results = {
         {type = "item", name = "kicalk", amount = tile_count * 4},
     },
-    order = "k-a-d"
+    order = "k-a-d",
 }:add_unlock("mega-farm-kicalk")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kicalk-super-5",
     categories = {"kicalk-farm"},
@@ -94,10 +94,10 @@ RECIPE {
     results = {
         {type = "item", name = "kicalk", amount = tile_count * 5},
     },
-    order = "k-a-e"
+    order = "k-a-e",
 }:add_unlock("mega-farm-kicalk")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kicalk-super-6",
     categories = {"kicalk-farm"},
@@ -116,10 +116,10 @@ RECIPE {
     results = {
         {type = "item", name = "kicalk", amount = tile_count * 6},
     },
-    order = "k-a-f"
+    order = "k-a-f",
 }:add_unlock("mega-farm-kicalk")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kicalk-super-7",
     categories = {"kicalk-farm"},
@@ -138,10 +138,10 @@ RECIPE {
     results = {
         {type = "item", name = "kicalk", amount = tile_count * 7},
     },
-    order = "k-a-g"
+    order = "k-a-g",
 }:add_unlock("mega-farm-kicalk")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kicalk-super-8",
     categories = {"kicalk-farm"},
@@ -160,10 +160,10 @@ RECIPE {
     results = {
         {type = "item", name = "kicalk", amount = tile_count * 8},
     },
-    order = "k-a-h"
+    order = "k-a-h",
 }:add_unlock("mega-farm-kicalk"):replace_ingredient("manure", "urea")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kicalk-super-9",
     categories = {"kicalk-farm"},
@@ -183,10 +183,10 @@ RECIPE {
     results = {
         {type = "item", name = "kicalk", amount = tile_count * 9},
     },
-    order = "k-a-i"
+    order = "k-a-i",
 }:add_unlock("mega-farm-kicalk"):replace_ingredient("manure", "urea")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kicalk-super-10",
     categories = {"kicalk-farm"},
@@ -206,7 +206,7 @@ RECIPE {
     results = {
         {type = "item", name = "kicalk", amount = tile_count * 10},
     },
-    order = "k-a-j"
+    order = "k-a-j",
 }:add_unlock("mega-farm-kicalk"):replace_ingredient("manure", "urea")
 
 py.mod_data.smart_farm.crops["replicator-kicalk"] = {
@@ -222,5 +222,5 @@ py.mod_data.smart_farm.crops["replicator-kicalk"] = {
         ["kicalk-super-8"] = 8,
         ["kicalk-super-9"] = 9,
         ["kicalk-super-10"] = 10,
-    }
+    },
 }

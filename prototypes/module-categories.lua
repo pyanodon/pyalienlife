@@ -2,175 +2,175 @@ data:extend
 {
     {
         type = "module-category",
-        name = "tree"
+        name = "tree",
     },
     {
         type = "module-category",
-        name = "seaweed"
+        name = "seaweed",
     },
     {
         type = "module-category",
-        name = "moss"
+        name = "moss",
     },
     {
         type = "module-category",
-        name = "sap-mk01"
+        name = "sap-mk01",
     },
     {
         type = "module-category",
-        name = "sap-mk02"
+        name = "sap-mk02",
     },
     {
         type = "module-category",
-        name = "sap-mk03"
+        name = "sap-mk03",
     },
     {
         type = "module-category",
-        name = "sap-mk04"
+        name = "sap-mk04",
     },
     {
         type = "module-category",
-        name = "ulric" --!!!
+        name = "ulric", --!!!
     },
     {
         type = "module-category",
-        name = "sponge"
+        name = "sponge",
     },
     {
         type = "module-category",
-        name = "ralesia" --!!!
+        name = "ralesia", --!!!
     },
     {
         type = "module-category",
-        name = "mukmoux" --!!!
+        name = "mukmoux", --!!!
     },
     {
         type = "module-category",
-        name = "tuuphra"
+        name = "tuuphra",
     },
     {
         type = "module-category",
-        name = "arthurian"
+        name = "arthurian",
     },
     {
         type = "module-category",
-        name = "navens"
+        name = "navens",
     },
     {
         type = "module-category",
-        name = "yotoi"
+        name = "yotoi",
     },
     {
         type = "module-category",
-        name = "rennea"
+        name = "rennea",
     },
     {
         type = "module-category",
-        name = "dhilmos"
+        name = "dhilmos",
     },
     {
         type = "module-category",
-        name = "scrondrix"
+        name = "scrondrix",
     },
     {
         type = "module-category",
-        name = "phadai"
+        name = "phadai",
     },
     {
         type = "module-category",
-        name = "auog"
+        name = "auog",
     },
     {
         type = "module-category",
-        name = "fish"
+        name = "fish",
     },
     {
         type = "module-category",
-        name = "yaedols"
+        name = "yaedols",
     },
     {
         type = "module-category",
-        name = "dingrits"
+        name = "dingrits",
     },
     {
         type = "module-category",
-        name = "kmauts"
+        name = "kmauts",
     },
     {
         type = "module-category",
-        name = "vonix"
+        name = "vonix",
     },
     {
         type = "module-category",
-        name = "grod"
+        name = "grod",
     },
     {
         type = "module-category",
-        name = "phagnot"
+        name = "phagnot",
     },
     {
         type = "module-category",
-        name = "bhoddos"
+        name = "bhoddos",
     },
     {
         type = "module-category",
-        name = "arqad"
+        name = "arqad",
     },
     {
         type = "module-category",
-        name = "xeno"
+        name = "xeno",
     },
     {
         type = "module-category",
-        name = "kicalk"
+        name = "kicalk",
     },
     {
         type = "module-category",
-        name = "cridren"
+        name = "cridren",
     },
     {
         type = "module-category",
-        name = "antelope"
+        name = "antelope",
     },
     {
         type = "module-category",
-        name = "zipir"
+        name = "zipir",
     },
     {
         type = "module-category",
-        name = "trits"
+        name = "trits",
     },
     {
         type = "module-category",
-        name = "arum" --!!!
+        name = "arum", --!!!
     },
     {
         type = "module-category",
-        name = "vrauks"
+        name = "vrauks",
     },
     {
         type = "module-category",
-        name = "xyhiphoe" --!!!
+        name = "xyhiphoe", --!!!
     },
     {
         type = "module-category",
-        name = "korlex"
+        name = "korlex",
     },
     {
         type = "module-category",
-        name = "fawogae" --!!!
+        name = "fawogae", --!!!
     },
     {
         type = "module-category",
-        name = "moondrop"
+        name = "moondrop",
     },
     {
         type = "module-category",
-        name = "cottongut"
+        name = "cottongut",
     },
     {
         type = "module-category",
-        name = "guar"
+        name = "guar",
     },
     {
         type = "module-category",
@@ -186,10 +186,10 @@ data:extend
     },
     {
         type = "module-category",
-        name = "digosaurus"
+        name = "digosaurus",
     },
     {
         type = "module-category",
-        name = "sawblade"
+        name = "sawblade",
     },
 }

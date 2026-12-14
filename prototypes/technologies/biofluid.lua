@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "biofluid-mk01",
     icon = "__pyalienlifegraphics2__/graphics/technology/robooport-mk01.png",
@@ -13,13 +13,13 @@ TECHNOLOGY {
             {"py-science-pack-1",       1},
             {"logistic-science-pack",   3},
             {"py-science-pack-2",       1},
-            {"chemical-science-pack",   1}
+            {"chemical-science-pack",   1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "biofluid-mk02",
     icon = "__pyalienlifegraphics2__/graphics/technology/robooport-mk02.png",
@@ -37,11 +37,11 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"py-science-pack-3",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "biofluid-mk03",
     icon = "__pyalienlifegraphics2__/graphics/technology/robooport-mk03.png",
@@ -62,6 +62,6 @@ TECHNOLOGY {
             {"production-science-pack", 3},
             {"py-science-pack-4",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

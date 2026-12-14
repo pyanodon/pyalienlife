@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fish-hydrolysate",
     categories = {"biofactory"},
@@ -8,14 +8,14 @@ RECIPE {
         {type = "fluid", name = "water",            amount = 100},
         {type = "fluid", name = "sulfuric-acid",    amount = 10},
         {type = "item",  name = "fish",             amount = 10},
-        {type = "item",  name = "sodium-hydroxide", amount = 4}
+        {type = "item",  name = "sodium-hydroxide", amount = 4},
     },
     results = {
-        {type = "fluid", name = "fish-hydrolysate", amount = 50}
-    }
+        {type = "fluid", name = "fish-hydrolysate", amount = 50},
+    },
 }:add_unlock("fertilizer-mk02")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "fish-hydrolysate",
     icon = "__pyalienlifegraphics3__/graphics/icons/fish-hydro.png",
@@ -26,5 +26,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alienlife-fluids",
-    order = "f"
+    order = "f",
 }

@@ -1,6 +1,6 @@
 ---WIP---
 ---REDO RECIPE---
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "space-sap-extractor-mk01",
     energy_required = 0.5,
@@ -14,11 +14,11 @@ RECIPE {
         {type = "item", name = "iron-plate",         amount = 30},
     },
     results = {
-        {type = "item", name = "space-sap-extractor-mk01", amount = 1}
-    }
+        {type = "item", name = "space-sap-extractor-mk01", amount = 1},
+    },
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "space-sap-extractor-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/sap-extractor-mk01.png",
@@ -27,10 +27,10 @@ ITEM {
     subgroup = "py-alienlife-buildings-mk01",
     order = "e",
     place_result = "space-sap-extractor-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "space-sap-extractor-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/sap-extractor-mk01.png",
@@ -52,7 +52,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = -15
+            pollution = -15,
         },
     },
     energy_usage = "150kW",
@@ -66,7 +66,7 @@ ENTITY {
                     line_length = 10,
                     frame_count = 100,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(0, -10)
+                    shift = util.by_pixel(0, -10),
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/sap-extractor/i-mask.png",
@@ -76,7 +76,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.3,
                     shift = util.by_pixel(0, -10),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/sap-extractor/shadow.png",
@@ -88,7 +88,7 @@ ENTITY {
                     shift = util.by_pixel(5, -5),
                     draw_as_shadow = true,
                 },
-            }
+            },
         },
     },
 
@@ -96,5 +96,5 @@ ENTITY {
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/sap-extractor.ogg", volume = 0.6},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/sap-extractor.ogg", volume = 0.3},
-    }
+    },
 }

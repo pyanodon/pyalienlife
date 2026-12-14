@@ -1,6 +1,6 @@
 local util = require "util"
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mega-farm",
     energy_required = 0.5,
@@ -19,11 +19,11 @@ RECIPE {
         {type = "item", name = "advanced-circuit", amount = 50},
     },
     results = {
-        {type = "item", name = "mega-farm", amount = 1}
-    }
+        {type = "item", name = "mega-farm", amount = 1},
+    },
 }:add_unlock("mega-farm")
 
-ITEM {
+ITEM{
     type = "item",
     name = "mega-farm",
     icon = "__pyalienlifegraphics__/graphics/icons/mega-farm-ralesia.png",
@@ -32,10 +32,10 @@ ITEM {
     subgroup = "py-alienlife-buildings-others",
     order = "a",
     place_result = "mega-farm",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "rocket-silo",
     name = "mega-farm",
     icon = "__pyalienlifegraphics__/graphics/icons/mega-farm-ralesia.png",
@@ -61,21 +61,21 @@ ENTITY {
     {
         {
             type = "fire",
-            percent = 60
+            percent = 60,
         },
         {
             type = "impact",
-            percent = 60
-        }
+            percent = 60,
+        },
     },
     radius_visualisation_specification = {
         sprite = {
             filename = "__base__/graphics/entity/electric-mining-drill/electric-mining-drill-radius-visualization.png",
             width = 1,
-            height = 1
+            height = 1,
         },
         distance = 13,
-        offset = {0, -15}
+        offset = {0, -15},
     },
     impact_category = "metal-large",
     fluid_boxes = {
@@ -98,7 +98,7 @@ ENTITY {
     energy_source =
     {
         type = "electric",
-        usage_priority = "primary-input"
+        usage_priority = "primary-input",
     },
     energy_usage = "6050kW", --energy usage used when crafting the rocket
     idle_energy_usage = "1500kW",
@@ -115,7 +115,7 @@ ENTITY {
     {
         intensity = 0,
         size = 25,
-        shift = {0, 1.5}
+        shift = {0, 1.5},
     },
 
     shadow_sprite =
@@ -190,7 +190,7 @@ ENTITY {
                 line_length = 7,
                 shift = util.by_pixel(32, 112),
             },
-        }
+        },
     },
 
     base_front_sprite =
@@ -221,7 +221,7 @@ ENTITY {
                 --slice = 2,
                 shift = util.by_pixel(0, 0),
             },
-        }
+        },
     },
     satellite_animation =
     {
@@ -253,7 +253,7 @@ ENTITY {
                 animation_speed = 0.15,
                 shift = util.by_pixel(160, -64),
             },
-        }
+        },
     },
 
     arm_01_back_animation =
@@ -325,7 +325,7 @@ ENTITY {
 	]] --
 }
 
-data:extend {{
+data:extend{{
     type = "cargo-pod",
     name = "dQw4w9WgXcQ",
     hidden = true,
@@ -334,7 +334,7 @@ data:extend {{
     collision_mask = {layers = {}},
 }}
 
-ENTITY {
+ENTITY{
     type = "rocket-silo-rocket",
     name = "mega-farm-invisa-rocket",
     hidden = true,
@@ -356,7 +356,7 @@ ENTITY {
         intensity = 1,
         size = 30,
         shift = {0, 1.5},
-        color = {r = 1.0, g = 1.0, b = 1.0}
+        color = {r = 1.0, g = 1.0, b = 1.0},
     },
 
     rocket_sprite = util.add_shift_offset(util.by_pixel(0, 32 * 3.5), --util.mul_shift(rocket_rise_offset, -1),

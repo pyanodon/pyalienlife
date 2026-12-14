@@ -2,7 +2,7 @@ if not settings.startup["enable-cranes"].value then
     return
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "crane-mk01",
     categories = {"creature-chamber"},
@@ -22,11 +22,11 @@ RECIPE {
         {type = "item", name = "intermetallics",     amount = 5},
     },
     results = {
-        {type = "item", name = "crane-mk01", amount = 1}
-    }
+        {type = "item", name = "crane-mk01", amount = 1},
+    },
 }:add_unlock("railway")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "crane-mk02",
     categories = {"creature-chamber"},
@@ -46,11 +46,11 @@ RECIPE {
         {type = "item",  name = "alien-sample-02",     amount = 1},
     },
     results = {
-        {type = "item", name = "crane-mk02", amount = 2}
-    }
+        {type = "item", name = "crane-mk02", amount = 2},
+    },
 }:add_unlock("railway-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "crane-mk03",
     categories = {"creature-chamber"},
@@ -71,11 +71,11 @@ RECIPE {
         {type = "fluid", name = "arqad-jelly",         amount = 15},
     },
     results = {
-        {type = "item", name = "crane-mk03", amount = 3}
-    }
+        {type = "item", name = "crane-mk03", amount = 3},
+    },
 }:add_unlock("railway-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "crane-mk04",
     categories = {"creature-chamber"},
@@ -95,22 +95,22 @@ RECIPE {
         {type = "item", name = "recombinant-ery",       amount = 35},
     },
     results = {
-        {type = "item", name = "crane-mk04", amount = 4}
-    }
+        {type = "item", name = "crane-mk04", amount = 4},
+    },
 }:add_unlock("railway-mk04")
 
 for i = 1, 4 do
     local name = "crane-mk0" .. i
     local icon = {
         {icon = "__pyalienlifegraphics3__/graphics/entity/crane/inserter-icon-greyscale.png", tint = py.tints[i], icon_size = 64},
-        {icon = "__pyalienlifegraphics__/graphics/icons/meat.png",                            scale = .5,         shift = {16, 16}, icon_size = 32}
+        {icon = "__pyalienlifegraphics__/graphics/icons/meat.png",                            scale = .5,         shift = {16, 16}, icon_size = 32},
     }
     local next
     if i < 4 then
         next = "crane-mk0" .. i + 1
     end
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icons = icon,
@@ -118,9 +118,9 @@ for i = 1, 4 do
         order = "i[" .. name .. "]",
         stack_size = 10,
         place_result = name,
-    }--[[@as data.ItemPrototype]]
+    } --[[@as data.ItemPrototype]]
 
-    ENTITY {
+    ENTITY{
         type = "inserter",
         name = name,
         icons = icon,
@@ -160,7 +160,7 @@ for i = 1, 4 do
             width = 72,
             height = 164,
             scale = 0.3,
-            tint = py.tints[i]
+            tint = py.tints[i],
         },
         hand_closed_picture =
         {
@@ -169,7 +169,7 @@ for i = 1, 4 do
             width = 72,
             height = 164,
             scale = 0.3,
-            tint = py.tints[i]
+            tint = py.tints[i],
         },
         hand_open_picture =
         {
@@ -178,7 +178,7 @@ for i = 1, 4 do
             width = 72,
             height = 164,
             scale = 0.3,
-            tint = py.tints[i]
+            tint = py.tints[i],
         },
         platform_picture =
         {
@@ -190,8 +190,8 @@ for i = 1, 4 do
                 height = 79,
                 shift = util.by_pixel(1.5, 7.5 - 1),
                 scale = 0.75,
-                tint = py.tints[i]
-            }
+                tint = py.tints[i],
+            },
         },
-    }--[[@as data.EntityPrototype]]
+    } --[[@as data.EntityPrototype]]
 end

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "harvester",
     energy_required = 0.5,
@@ -12,11 +12,11 @@ RECIPE {
         --{type = "item", name = "control-unit", amount = 5},
     },
     results = {
-        {type = "item", name = "harvester", amount = 1}
-    }
+        {type = "item", name = "harvester", amount = 1},
+    },
 }:add_unlock("mega-farm")
 
-ITEM {
+ITEM{
     type = "item",
     name = "harvester",
     icon = "__pyalienlifegraphics__/graphics/icons/harvester.png",
@@ -25,10 +25,10 @@ ITEM {
     subgroup = "py-alienlife-buildings-others",
     order = "z",
     place_result = "harvester",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "mining-drill",
     name = "harvester",
     icon = "__pyalienlifegraphics__/graphics/icons/harvester.png",
@@ -49,7 +49,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
     },
     energy_usage = "600kW",
@@ -59,7 +59,7 @@ ENTITY {
     radius_visualisation_picture = {
         filename = "__base__/graphics/entity/electric-mining-drill/electric-mining-drill-radius-visualization.png",
         width = 4,
-        height = 4
+        height = 4,
     },
     circuit_connector = circuit_connector_definitions["harvester"],
     circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
@@ -73,7 +73,7 @@ ENTITY {
                     line_length = 16,
                     frame_count = 100,
                     animation_speed = 0.3,
-                    shift = {-1.5, -0.5}
+                    shift = {-1.5, -0.5},
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/mega-farm/harvester/right.png",
@@ -82,14 +82,14 @@ ENTITY {
                     line_length = 16,
                     frame_count = 100,
                     animation_speed = 0.3,
-                    shift = {2.5, -0.5}
-                }
-            }
+                    shift = {2.5, -0.5},
+                },
+            },
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/harvester.ogg", volume = 0.9},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/harvester.ogg", volume = 0.3},
-    }
+    },
 }

@@ -79,9 +79,10 @@ RECIPE {
         {type = 'item', name = 'utility-science-pack', amount = 1},
     },
 }:add_unlock("pharmacogenomics"):add_ingredient({type = "item", name = "small-parts-03", amount = 100})
-]] --
+]]
+--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "brain-cartridge-01",
     categories = {"genlab"},
@@ -98,7 +99,7 @@ RECIPE {
 
 }:add_unlock("vatbrain-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "brain-cartridge-02",
     categories = {"genlab"},
@@ -118,7 +119,7 @@ RECIPE {
 
 }:add_unlock("vatbrain-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "brain-cartridge-03",
     categories = {"genlab"},
@@ -137,7 +138,7 @@ RECIPE {
 
 }:add_unlock("vatbrain-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "brain-cartridge-04",
     categories = {"genlab"},
@@ -149,7 +150,7 @@ RECIPE {
         {type = "item",  name = "enzyme-pks",            amount = 2},
         {type = "item",  name = "low-density-structure", amount = 1},
         {type = "fluid", name = "psc",                   amount = 50},
-        {type = "fluid", name = "nitrous-oxide",         amount = 100}
+        {type = "fluid", name = "nitrous-oxide",         amount = 100},
     },
     results = {
         {type = "item", name = "brain-cartridge-04", amount = 2},
@@ -157,7 +158,7 @@ RECIPE {
 
 }:add_unlock("vatbrain-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "brain-food-01",
     categories = {"vat"},
@@ -171,10 +172,10 @@ RECIPE {
     icon_size = 64,
     subgroup = "py-alienlife-vatbrain",
     order = "aa",
-    hidden_in_factoriopedia = true
+    hidden_in_factoriopedia = true,
 }:add_unlock("vatbrain-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "brain-food-02",
     categories = {"vat"},
@@ -188,10 +189,10 @@ RECIPE {
     icon_size = 64,
     subgroup = "py-alienlife-vatbrain",
     order = "ab",
-    hidden_in_factoriopedia = true
+    hidden_in_factoriopedia = true,
 }:add_unlock("vatbrain-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "brain-food-03",
     categories = {"vat"},
@@ -205,10 +206,10 @@ RECIPE {
     icon_size = 64,
     subgroup = "py-alienlife-vatbrain",
     order = "ac",
-    hidden_in_factoriopedia = true
+    hidden_in_factoriopedia = true,
 }:add_unlock("vatbrain-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "brain-food-04",
     categories = {"vat"},
@@ -222,5 +223,5 @@ RECIPE {
     icon_size = 64,
     subgroup = "py-alienlife-vatbrain",
     order = "ad",
-    hidden_in_factoriopedia = true
+    hidden_in_factoriopedia = true,
 }:add_unlock("vatbrain-mk04")

@@ -5,7 +5,7 @@
 --mk02--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kmauts-mk02",
     categories = {"rc"},
@@ -34,13 +34,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-kmauts",
-    order = "za"
+    order = "za",
 }:add_unlock("kmauts-mk02")
 
 --mk03--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kmauts-mk03",
     categories = {"rc"},
@@ -70,13 +70,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-kmauts",
-    order = "zb"
+    order = "zb",
 }:add_unlock("kmauts-mk03")
 
 --mk04--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kmauts-mk04",
     categories = {"rc"},
@@ -106,12 +106,12 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-kmauts",
-    order = "zc"
+    order = "zc",
 }:add_unlock("kmauts-mk04")
 
 --MK02 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kmauts-mk02r",
     categories = {"bio-printer"},
@@ -140,10 +140,10 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-kmauts",
-    order = "za"
+    order = "za",
 }:add_unlock("kmauts-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-kmauts-codex",
     categories = {"data-array"},
@@ -161,7 +161,7 @@ RECIPE {
 
 --MK03 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kmauts-mk03r",
     categories = {"bio-printer"},
@@ -190,11 +190,11 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-kmauts",
-    order = "za"
+    order = "za",
 }:add_unlock("kmauts-mk03")
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-kmauts-im",
     categories = {"data-array"},
@@ -212,7 +212,7 @@ RECIPE {
 
 --MK04 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kmauts-mk04r",
     categories = {"bio-printer"},
@@ -241,10 +241,10 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-kmauts",
-    order = "za"
-}:add_unlock("kmauts-mk04"):add_ingredient {type = "fluid", name = "crude-enzyme", amount = 50}
+    order = "za",
+}:add_unlock("kmauts-mk04"):add_ingredient{type = "fluid", name = "crude-enzyme", amount = 50}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-kmauts-ai",
     categories = {"data-array"},

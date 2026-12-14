@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "creature-chamber-mk01",
     energy_required = 1,
@@ -14,11 +14,11 @@ RECIPE {
         {type = "item", name = "titanium-plate",     amount = 40},
     },
     results = {
-        {type = "item", name = "creature-chamber-mk01", amount = 1}
-    }
+        {type = "item", name = "creature-chamber-mk01", amount = 1},
+    },
 }:add_unlock("biotech-machines-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "creature-chamber-mk02",
     energy_required = 1,
@@ -34,11 +34,11 @@ RECIPE {
         {type = "item", name = "neuroprocessor",        amount = 10},
     },
     results = {
-        {type = "item", name = "creature-chamber-mk02", amount = 1}
-    }
+        {type = "item", name = "creature-chamber-mk02", amount = 1},
+    },
 }:add_unlock("biotech-machines-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "creature-chamber-mk03",
     energy_required = 1,
@@ -52,11 +52,11 @@ RECIPE {
         {type = "item", name = "processing-unit",       amount = 40},
     },
     results = {
-        {type = "item", name = "creature-chamber-mk03", amount = 1}
-    }
+        {type = "item", name = "creature-chamber-mk03", amount = 1},
+    },
 }:add_unlock("biotech-machines-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "creature-chamber-mk04",
     energy_required = 1,
@@ -70,8 +70,8 @@ RECIPE {
         {type = "item", name = "control-unit",          amount = 5},
     },
     results = {
-        {type = "item", name = "creature-chamber-mk04", amount = 1}
-    }
+        {type = "item", name = "creature-chamber-mk04", amount = 1},
+    },
 }:add_unlock("biotech-machines-mk04")
 
 for i = 1, 4 do
@@ -79,7 +79,7 @@ for i = 1, 4 do
     local icon = "__pyalienlifegraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -88,10 +88,10 @@ for i = 1, 4 do
         subgroup = "py-alienlife-buildings-mk0" .. i,
         order = "a",
         place_result = "creature-chamber-mk0" .. i,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -114,7 +114,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = i * 4
+                pollution = i * 4,
             },
         },
         energy_usage = i .. "MW",
@@ -128,7 +128,7 @@ for i = 1, 4 do
                         line_length = 5,
                         frame_count = 80,
                         animation_speed = 0.3,
-                        shift = util.by_pixel(16, 160)
+                        shift = util.by_pixel(16, 160),
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/creature-chamber/a1.png",
@@ -137,7 +137,7 @@ for i = 1, 4 do
                         line_length = 16,
                         frame_count = 80,
                         animation_speed = 0.3,
-                        shift = util.by_pixel(-112, -16)
+                        shift = util.by_pixel(-112, -16),
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/creature-chamber/a1-mask.png",
@@ -147,7 +147,7 @@ for i = 1, 4 do
                         frame_count = 80,
                         animation_speed = 0.3,
                         shift = util.by_pixel(-112, -16),
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/creature-chamber/a2.png",
@@ -156,7 +156,7 @@ for i = 1, 4 do
                         line_length = 16,
                         frame_count = 80,
                         animation_speed = 0.3,
-                        shift = util.by_pixel(16, -16)
+                        shift = util.by_pixel(16, -16),
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/creature-chamber/a2-mask.png",
@@ -166,7 +166,7 @@ for i = 1, 4 do
                         frame_count = 80,
                         animation_speed = 0.3,
                         shift = util.by_pixel(16, -16),
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/creature-chamber/a3.png",
@@ -175,7 +175,7 @@ for i = 1, 4 do
                         line_length = 16,
                         frame_count = 80,
                         animation_speed = 0.3,
-                        shift = util.by_pixel(144, -16)
+                        shift = util.by_pixel(144, -16),
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/creature-chamber/a3-mask.png",
@@ -185,9 +185,9 @@ for i = 1, 4 do
                         frame_count = 80,
                         animation_speed = 0.3,
                         shift = util.by_pixel(144, -16),
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
-                }
+                },
             },
         },
         fluid_boxes_off_when_no_fluid_recipe = true,
@@ -199,7 +199,7 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 volume = 100,
                 pipe_connections = {{flow_direction = "input", position = {0.0, -5.0}, direction = defines.direction.north}},
-                secondary_draw_orders = {north = -1}
+                secondary_draw_orders = {north = -1},
             },
             {
                 production_type = "input",
@@ -207,7 +207,7 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 volume = 100,
                 pipe_connections = {{flow_direction = "input", position = {-2.0, -5.0}, direction = defines.direction.north}},
-                secondary_draw_orders = {north = -1}
+                secondary_draw_orders = {north = -1},
             },
             {
                 production_type = "input",
@@ -215,7 +215,7 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 volume = 100,
                 pipe_connections = {{flow_direction = "input", position = {2.0, -5.0}, direction = defines.direction.north}},
-                secondary_draw_orders = {north = -1}
+                secondary_draw_orders = {north = -1},
             },
             {
                 production_type = "output",
@@ -223,7 +223,7 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 volume = 100,
                 pipe_connections = {{flow_direction = "output", position = {0.0, 5.0}, direction = defines.direction.south}},
-                secondary_draw_orders = {north = -1}
+                secondary_draw_orders = {north = -1},
             },
             {
                 production_type = "output",
@@ -231,7 +231,7 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 volume = 100,
                 pipe_connections = {{flow_direction = "output", position = {-2.0, 5.0}, direction = defines.direction.south}},
-                secondary_draw_orders = {north = -1}
+                secondary_draw_orders = {north = -1},
             },
             {
                 production_type = "output",
@@ -239,7 +239,7 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 volume = 100,
                 pipe_connections = {{flow_direction = "output", position = {2.0, 5.0}, direction = defines.direction.south}},
-                secondary_draw_orders = {north = -1}
+                secondary_draw_orders = {north = -1},
             },
         },
 
@@ -247,6 +247,6 @@ for i = 1, 4 do
         working_sound = {
             sound = {filename = "__pyalienlifegraphics__/sounds/creature-chamber.ogg", volume = 0.7},
             idle_sound = {filename = "__pyalienlifegraphics__/sounds/creature-chamber.ogg", volume = 0.3},
-        }
+        },
     }
 end

@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "immunosupressants",
     icon = "__pyalienlifegraphics__/graphics/technology/immunosupressants.png",
@@ -16,6 +16,6 @@ TECHNOLOGY {
             {"chemical-science-pack",   2},
             {"py-science-pack-3",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

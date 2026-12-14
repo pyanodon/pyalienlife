@@ -1,7 +1,7 @@
 local item_icon = "__pyalienlifegraphics3__/graphics/icons/dig-osaur.png"
 local time_taken_for_digosaurus_to_mine = 15 -- seconds
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "digosaurus",
     energy_required = 120,
@@ -14,10 +14,10 @@ RECIPE {
         {type = "item",  name = "titanium-plate",       amount = 50},
         {type = "fluid", name = "water-saline",         amount = 1000},
     },
-    results = {{type = "item", name = "digosaurus", amount = 1}}
-}:add_unlock {"nexelit-mk01"}
+    results = {{type = "item", name = "digosaurus", amount = 1}},
+}:add_unlock{"nexelit-mk01"}
 
-ITEM {
+ITEM{
     type = "module",
     name = "digosaurus",
     icon = item_icon,
@@ -33,7 +33,7 @@ ITEM {
     tier = 1,
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dino-dig-site",
     enabled = false,
@@ -46,11 +46,11 @@ RECIPE {
         {type = "item", name = "small-parts-01",     amount = 100},
     },
     results = {
-        {type = "item", name = "dino-dig-site", amount = 1}
-    }
-}:add_unlock {"nexelit-mk01"}
+        {type = "item", name = "dino-dig-site", amount = 1},
+    },
+}:add_unlock{"nexelit-mk01"}
 
-ITEM {
+ITEM{
     type = "item",
     name = "dino-dig-site",
     icon = "__pyalienlifegraphics3__/graphics/icons/outpost-mining.png",
@@ -59,7 +59,7 @@ ITEM {
     subgroup = "py-alienlife-buildings-others",
     order = "z-a",
     place_result = "dino-dig-site",
-    stack_size = 10
+    stack_size = 10,
 }
 
 local running_animation = {
@@ -72,7 +72,7 @@ local running_animation = {
             frame_count = 18,
             direction_count = 8,
             animation_speed = 1,
-            scale = 0.8
+            scale = 0.8,
         },
         {
             filename = "__pyalienlifegraphics3__/graphics/entity/dig-osaur/walk-sh.png",
@@ -83,9 +83,9 @@ local running_animation = {
             direction_count = 8,
             animation_speed = 1,
             draw_as_shadow = true,
-            scale = 0.8
-        }
-    }
+            scale = 0.8,
+        },
+    },
 }
 
 local mining_animation = {
@@ -95,13 +95,13 @@ local mining_animation = {
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/dig-osaur/mining-1.png",
                     width_in_frames = 17,
-                    height_in_frames = 8
+                    height_in_frames = 8,
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/dig-osaur/mining-2.png",
                     width_in_frames = 18,
-                    height_in_frames = 8
-                }
+                    height_in_frames = 8,
+                },
             },
             width = 128,
             height = 128,
@@ -109,20 +109,20 @@ local mining_animation = {
             frame_count = 35,
             direction_count = 8,
             animation_speed = 1,
-            scale = 0.8
+            scale = 0.8,
         },
         {
             stripes = {
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/dig-osaur/mining-sh1.png",
                     width_in_frames = 17,
-                    height_in_frames = 8
+                    height_in_frames = 8,
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/dig-osaur/mining-sh2.png",
                     width_in_frames = 18,
-                    height_in_frames = 8
-                }
+                    height_in_frames = 8,
+                },
             },
             width = 128,
             height = 128,
@@ -131,12 +131,12 @@ local mining_animation = {
             direction_count = 8,
             animation_speed = 1,
             draw_as_shadow = true,
-            scale = 0.8
-        }
-    }
+            scale = 0.8,
+        },
+    },
 }
 
-ENTITY {
+ENTITY{
     type = "unit",
     tall = true,
     name = "digosaurus",
@@ -155,7 +155,7 @@ ENTITY {
         cooldown = 30,
         ammo_category = "melee",
         ammo_type = _G.make_unit_melee_ammo_type(1),
-        animation = mining_animation
+        animation = mining_animation,
     },
     --selectable_in_game = false,
     selection_box = {{-0.5, -0.5}, {0.5, 0.5}},
@@ -169,7 +169,7 @@ ENTITY {
     dying_explosion = "blood-explosion-small",
     has_belt_immunity = true,
     affected_by_tiles = true,
-    run_animation = running_animation
+    run_animation = running_animation,
 }
 
 local dig_site_graphic = {
@@ -179,7 +179,7 @@ local dig_site_graphic = {
             priority = "high",
             width = 224,
             height = 320,
-            shift = util.by_pixel(0, -48)
+            shift = util.by_pixel(0, -48),
         },
         {
             filename = "__pyalienlifegraphics3__/graphics/entity/outpost-mining/outpost-mining-mask.png",
@@ -187,12 +187,12 @@ local dig_site_graphic = {
             width = 224,
             height = 320,
             shift = util.by_pixel(0, -48),
-            tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
-        }
-    }
+            tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
+        },
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "digosaurus-hidden-recipe",
     ingredients = {},
@@ -201,10 +201,10 @@ RECIPE {
     enabled = false,
     localised_name = {"entity-name.ore-nexelit"},
     hidden = true,
-    energy_required = 1
-}:add_unlock {"nexelit-mk01"}
+    energy_required = 1,
+}:add_unlock{"nexelit-mk01"}
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "dino-dig-site",
     trash_inventory_size = 1,
@@ -232,7 +232,7 @@ ENTITY {
         type = "electric",
         usage_priority = "primary-input",
         buffer_capacity = "400kJ",
-        drain = "400kW"
+        drain = "400kW",
     },
     graphics_set = {
         animation = {
@@ -246,21 +246,21 @@ ENTITY {
         sprite = {
             filename = "__base__/graphics/entity/electric-mining-drill/electric-mining-drill-radius-visualization.png",
             width = 10,
-            height = 10
+            height = 10,
         },
         distance = 12.5,
-        offset = {0, -16}
+        offset = {0, -16},
     },
     module_slots = 4,
     allowed_effects = {"speed", "productivity", "consumption", "pollution", "quality"},
 }
 
-data:extend {{
+data:extend{{
     type = "module-category",
-    name = "digosaurus"
+    name = "digosaurus",
 }}
 
-ENTITY {
+ENTITY{
     name = "pipette-dino-dig-site",
     type = "mining-drill",
     localised_name = {"entity-name.dino-dig-site"},
@@ -279,10 +279,10 @@ ENTITY {
     vector_to_place_result = {0, 0},
     resource_searching_radius = 1.0,
     mining_speed = 0,
-    resource_categories = {"ore-nexelit"}
-}--[[@as data.EntityPrototype]]
+    resource_categories = {"ore-nexelit"},
+} --[[@as data.EntityPrototype]]
 
-ITEM {
+ITEM{
     type = "item",
     name = "pipette-dino-dig-site",
     localised_name = {"?", {"item-name.dino-dig-site"}, {"entity-name.dino-dig-site"}},
@@ -294,10 +294,10 @@ ITEM {
     subgroup = "other",
     order = "z-a",
     place_result = "pipette-dino-dig-site",
-    stack_size = 1
+    stack_size = 1,
 }
 
-ENTITY {
+ENTITY{
     type = "container",
     localised_name = {"entity-name.dino-dig-site"},
     localised_description = {"entity-description.dino-dig-site"},
@@ -313,11 +313,11 @@ ENTITY {
     picture = {
         filename = "__core__/graphics/empty.png",
         width = 1,
-        height = 1
+        height = 1,
     },
     selectable_in_game = false,
     remove_decoratives = "false",
-    inventory_type = "with_filters_and_bar"
+    inventory_type = "with_filters_and_bar",
 }
 
 local sound =
@@ -328,35 +328,35 @@ local sound =
         aggregation =
         {
             max_count = 3,
-            remove = true
+            remove = true,
         },
         variations =
         {
             {
                 filename = "__core__/sound/axe-mining-ore-1.ogg",
-                volume = 0.4
+                volume = 0.4,
             },
             {
                 filename = "__core__/sound/axe-mining-ore-2.ogg",
-                volume = 0.4
+                volume = 0.4,
             },
             {
                 filename = "__core__/sound/axe-mining-ore-3.ogg",
-                volume = 0.4
+                volume = 0.4,
             },
             {
                 filename = "__core__/sound/axe-mining-ore-4.ogg",
-                volume = 0.4
+                volume = 0.4,
             },
             {
                 filename = "__core__/sound/axe-mining-ore-5.ogg",
-                volume = 0.4
-            }
-        }
-    }
+                volume = 0.4,
+            },
+        },
+    },
 }
 
-ENTITY {
+ENTITY{
     type = "simple-entity",
     name = "digosaurus-mineable-proxy",
     localised_name = "",
@@ -373,16 +373,16 @@ ENTITY {
     picture = {
         filename = "__core__/graphics/empty.png",
         width = 1,
-        height = 1
+        height = 1,
     },
     attack_reaction = {{
         range = 150,
         action = {
             action_delivery = {
                 source_effects = {sound},
-                type = "instant"
+                type = "instant",
             },
-            type = "direct"
-        }
-    }}
+            type = "direct",
+        },
+    }},
 }

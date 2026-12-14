@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sap-extractor-mk01",
     energy_required = 0.5,
@@ -13,11 +13,11 @@ RECIPE {
         {type = "item", name = "iron-plate",         amount = 30},
     },
     results = {
-        {type = "item", name = "sap-extractor-mk01", amount = 1}
-    }
+        {type = "item", name = "sap-extractor-mk01", amount = 1},
+    },
 }:add_unlock("sap-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sap-extractor-mk02",
     energy_required = 0.5,
@@ -32,11 +32,11 @@ RECIPE {
         {type = "item", name = "steel-plate",        amount = 40},
     },
     results = {
-        {type = "item", name = "sap-extractor-mk02", amount = 1}
-    }
-}:add_unlock("botany-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 15}
+        {type = "item", name = "sap-extractor-mk02", amount = 1},
+    },
+}:add_unlock("botany-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 15}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sap-extractor-mk03",
     energy_required = 0.5,
@@ -51,11 +51,11 @@ RECIPE {
         {type = "item", name = "nichrome",             amount = 40},
     },
     results = {
-        {type = "item", name = "sap-extractor-mk03", amount = 1}
-    }
-}:add_unlock("botany-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 50}
+        {type = "item", name = "sap-extractor-mk03", amount = 1},
+    },
+}:add_unlock("botany-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 50}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sap-extractor-mk04",
     energy_required = 0.5,
@@ -69,8 +69,8 @@ RECIPE {
         {type = "item", name = "nenbit-matrix",      amount = 40},
     },
     results = {
-        {type = "item", name = "sap-extractor-mk04", amount = 1}
-    }
+        {type = "item", name = "sap-extractor-mk04", amount = 1},
+    },
 }:add_unlock("botany-mk04")
 
 local FULL_CRAFTING_SPEED = 1 -- crafting speed when full of mk01 modules
@@ -81,7 +81,7 @@ for i = 1, 4 do
     local icon_size = 64
     local MODULE_SLOTS = 2 * i
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -90,10 +90,10 @@ for i = 1, 4 do
         subgroup = "py-alienlife-farm-buildings-mk0" .. i,
         order = "e",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -116,7 +116,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = -15 * i
+                pollution = -15 * i,
             },
         },
         energy_usage = (150 * i) .. "kW",
@@ -130,7 +130,7 @@ for i = 1, 4 do
                         line_length = 10,
                         frame_count = 100,
                         animation_speed = 0.3,
-                        shift = util.by_pixel(0, -10)
+                        shift = util.by_pixel(0, -10),
                     },
                     {
                         filename = "__pyalienlifegraphics2__/graphics/entity/sap-extractor/i-mask.png",
@@ -140,7 +140,7 @@ for i = 1, 4 do
                         frame_count = 100,
                         animation_speed = 0.3,
                         shift = util.by_pixel(0, -10),
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pyalienlifegraphics2__/graphics/entity/sap-extractor/shadow.png",
@@ -152,7 +152,7 @@ for i = 1, 4 do
                         shift = util.by_pixel(5, -5),
                         draw_as_shadow = true,
                     },
-                }
+                },
             },
         },
         fluid_boxes_off_when_no_fluid_recipe = true,
@@ -164,7 +164,7 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 volume = 100,
                 pipe_connections = {{flow_direction = "input", position = {0.0, -2.0}, direction = defines.direction.north}},
-                secondary_draw_orders = {north = -1}
+                secondary_draw_orders = {north = -1},
             },
         },
         impact_category = "metal-large",
@@ -182,6 +182,6 @@ for i = 1, 4 do
         legacy.name = name .. "-legacy"
         legacy.hidden = true
         legacy.localised_name = {"", {"entity-name." .. name}, " (Legacy)"}
-        data:extend {legacy}
+        data:extend{legacy}
     end
 end

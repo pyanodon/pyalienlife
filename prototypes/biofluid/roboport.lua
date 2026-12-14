@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "land-bot",
     energy_required = 4,
@@ -7,12 +7,12 @@ RECIPE {
     {
         {type = "item", name = "engine-unit",        amount = 20},
         {type = "item", name = "electronic-circuit", amount = 10},
-        {type = "item", name = "steel-plate",        amount = 30}
+        {type = "item", name = "steel-plate",        amount = 30},
     },
-    results = {{type = "item", name = "land-bot", amount = 1}}
+    results = {{type = "item", name = "land-bot", amount = 1}},
 } --:add_unlock("domestication")
 
-ITEM {
+ITEM{
     type = "item-with-entity-data",
     name = "land-bot",
     icon = "__pyalienlifegraphics__/graphics/icons/land-beetle.png",
@@ -20,7 +20,7 @@ ITEM {
     subgroup = "transport",
     order = "a",
     place_result = "land-bot",
-    stack_size = 10
+    stack_size = 10,
 }
 
 data:extend
@@ -95,8 +95,8 @@ data:extend
                         direction_count = 16,
                         scale = 0.5,
                         draw_as_shadow = true,
-                    }
-                }
+                    },
+                },
             },
         },
         vision_distance = 30,
@@ -146,10 +146,10 @@ data:extend
                     direction_count = 16,
                     scale = 0.5,
                     draw_as_shadow = true,
-                }
-            }
+                },
+            },
         },
-    }
+    },
     --[[
 	caravan.add_arthur_die_animation(scale, --small_biter_tint1, small_biter_tint2,
 	{

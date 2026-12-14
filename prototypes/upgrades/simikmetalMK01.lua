@@ -21,8 +21,8 @@ return {
                 {"chemical-science-pack",   1},
                 {"py-science-pack-3",       1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -31,7 +31,7 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {recipe = "simik-iron", type = "unlock-recipe"}
+                {recipe = "simik-iron", type = "unlock-recipe"},
             },
         },
         {
@@ -40,8 +40,8 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {recipe = "simik-copper", type = "unlock-recipe"}
-            }
+                {recipe = "simik-copper", type = "unlock-recipe"},
+            },
         },
         {
             name = "simik-quartz",
@@ -49,8 +49,8 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {recipe = "simik-quartz", type = "unlock-recipe"}
-            }
-        }
-    }
+                {recipe = "simik-quartz", type = "unlock-recipe"},
+            },
+        },
+    },
 }

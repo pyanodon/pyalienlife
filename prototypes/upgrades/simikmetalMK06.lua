@@ -28,7 +28,7 @@ return {
             },
             time = 45,
         },
-        effects = {{type = "unlock-recipe", recipe = "simik-den-mk04"}}
+        effects = {{type = "unlock-recipe", recipe = "simik-den-mk04"}},
     },
     sub_techs = {
         {
@@ -37,7 +37,7 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {recipe = "simik-silver", type = "unlock-recipe"}
+                {recipe = "simik-silver", type = "unlock-recipe"},
             },
         },
         {
@@ -46,8 +46,8 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {recipe = "simik-gold", type = "unlock-recipe"}
-            }
+                {recipe = "simik-gold", type = "unlock-recipe"},
+            },
         },
         {
             name = "simik-uranium",
@@ -55,8 +55,8 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {recipe = "simik-uranium", type = "unlock-recipe"}
-            }
-        }
-    }
+                {recipe = "simik-uranium", type = "unlock-recipe"},
+            },
+        },
+    },
 }

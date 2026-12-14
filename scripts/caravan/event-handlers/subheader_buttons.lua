@@ -20,7 +20,7 @@ gui_events[defines.events.on_gui_click]["py_caravan_rename_button"] = function(e
         textfield.text = label.caption
     else
         -- clicking on the rename button acts as a confirm
-        label.caption = textfield.text 
+        label.caption = textfield.text
         caravan_data.name = textfield.text
     end
 end
@@ -35,7 +35,7 @@ gui_events[defines.events.on_gui_confirmed]["py_caravan_rename_textfield"] = fun
 
     textfield.visible = false
     label.visible = true
-    label.caption = textfield.text 
+    label.caption = textfield.text
     caravan_data.name = textfield.text
 end
 

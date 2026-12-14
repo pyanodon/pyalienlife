@@ -8,7 +8,7 @@ local idle = {
                 "__pyalienlifegraphics3__/graphics/entity/ulric-man/idle-1.png",
                 "__pyalienlifegraphics3__/graphics/entity/ulric-man/idle-2.png",
                 "__pyalienlifegraphics3__/graphics/entity/ulric-man/idle-3.png",
-                "__pyalienlifegraphics3__/graphics/entity/ulric-man/idle-4.png"
+                "__pyalienlifegraphics3__/graphics/entity/ulric-man/idle-4.png",
             },
             slice = 10,
             lines_per_file = 10,
@@ -19,14 +19,14 @@ local idle = {
             direction_count = 8,
             animation_speed = 0.25,
             shift = util.mul_shift(util.by_pixel(-0, -20)),
-            scale = 0.7
+            scale = 0.7,
         },
         {
             filenames = {
                 "__pyalienlifegraphics3__/graphics/entity/ulric-man/idle-1-mask.png",
                 "__pyalienlifegraphics3__/graphics/entity/ulric-man/idle-2-mask.png",
                 "__pyalienlifegraphics3__/graphics/entity/ulric-man/idle-3-mask.png",
-                "__pyalienlifegraphics3__/graphics/entity/ulric-man/idle-4-mask.png"
+                "__pyalienlifegraphics3__/graphics/entity/ulric-man/idle-4-mask.png",
             },
             slice = 10,
             lines_per_file = 10,
@@ -39,14 +39,14 @@ local idle = {
             shift = util.mul_shift(util.by_pixel(-0, -20)),
             scale = 0.7,
             apply_runtime_tint = true,
-            tint = {a = 0.2}
+            tint = {a = 0.2},
         },
         {
             filenames = {
                 "__pyalienlifegraphics3__/graphics/entity/ulric-man/idle-sh-01.png",
                 "__pyalienlifegraphics3__/graphics/entity/ulric-man/idle-sh-02.png",
                 "__pyalienlifegraphics3__/graphics/entity/ulric-man/idle-sh-03.png",
-                "__pyalienlifegraphics3__/graphics/entity/ulric-man/idle-sh-04.png"
+                "__pyalienlifegraphics3__/graphics/entity/ulric-man/idle-sh-04.png",
             },
             slice = 10,
             lines_per_file = 10,
@@ -58,9 +58,9 @@ local idle = {
             animation_speed = 0.25,
             shift = util.mul_shift(util.by_pixel(25, 10)),
             scale = 0.7,
-            draw_as_shadow = true
-        }
-    }
+            draw_as_shadow = true,
+        },
+    },
 }
 
 local running = {
@@ -68,7 +68,7 @@ local running = {
         {
             filenames = {
                 "__pyalienlifegraphics3__/graphics/entity/ulric-man/run-01.png",
-                "__pyalienlifegraphics3__/graphics/entity/ulric-man/run-02.png"
+                "__pyalienlifegraphics3__/graphics/entity/ulric-man/run-02.png",
             },
             slice = 10,
             lines_per_file = 10,
@@ -79,12 +79,12 @@ local running = {
             direction_count = 8,
             animation_speed = 0.3,
             shift = util.mul_shift(util.by_pixel(-0, -20)),
-            scale = 0.7
+            scale = 0.7,
         },
         {
             filenames = {
                 "__pyalienlifegraphics3__/graphics/entity/ulric-man/run-01-mask.png",
-                "__pyalienlifegraphics3__/graphics/entity/ulric-man/run-02-mask.png"
+                "__pyalienlifegraphics3__/graphics/entity/ulric-man/run-02-mask.png",
             },
             slice = 10,
             lines_per_file = 10,
@@ -97,12 +97,12 @@ local running = {
             shift = util.mul_shift(util.by_pixel(-0, -20)),
             scale = 0.7,
             apply_runtime_tint = true,
-            tint = {a = 0.5}
+            tint = {a = 0.5},
         },
         {
             filenames = {
                 "__pyalienlifegraphics3__/graphics/entity/ulric-man/run-01-sh.png",
-                "__pyalienlifegraphics3__/graphics/entity/ulric-man/run-02-sh.png"
+                "__pyalienlifegraphics3__/graphics/entity/ulric-man/run-02-sh.png",
             },
             slice = 10,
             lines_per_file = 10,
@@ -114,9 +114,9 @@ local running = {
             animation_speed = 0.3,
             shift = util.mul_shift(util.by_pixel(15, -8)),
             scale = 0.7,
-            draw_as_shadow = true
-        }
-    }
+            draw_as_shadow = true,
+        },
+    },
 }
 
 local attack = {
@@ -155,7 +155,7 @@ local attack = {
             shift = util.mul_shift(util.by_pixel(-0, -20)),
             scale = 0.75,
             apply_runtime_tint = true,
-            tint = {a = 0.5}
+            tint = {a = 0.5},
         },
         {
             filenames = {
@@ -175,7 +175,7 @@ local attack = {
             scale = 0.75,
             draw_as_shadow = true,
         },
-    }
+    },
 }
 
 data:extend
@@ -196,9 +196,9 @@ data:extend
                 height = 22,
                 shift = util.by_pixel(0.25, 0.25 + 5),
                 variation_count = 8,
-                scale = 1
-            }
-        }
+                scale = 1,
+            },
+        },
     },
     {
         type = "character",
@@ -211,15 +211,15 @@ data:extend
         resistances = {
             {
                 type = "impact",
-                percent = 100
+                percent = 100,
             },
             {
                 type = "acid",
-                percent = 80
-            }
+                percent = 80,
+            },
         },
-        max_health = data.raw.character.character.max_health--[[@cast -?]] * 5,
-        healing_per_tick = data.raw.character.character.healing_per_tick--[[@cast -?]] * 5,
+        max_health = data.raw.character.character.max_health --[[@cast -?]] * 5,
+        healing_per_tick = data.raw.character.character.healing_per_tick --[[@cast -?]] * 5,
         collision_box = {{-0.2, -0.2}, {0.2, 0.2}},
         selection_box = {{-0.4, -1.4}, {0.4, 0.2}},
         hit_visualization_box = {{-0.2, -1.1}, {0.2, 0.2}},
@@ -233,7 +233,7 @@ data:extend
         reach_distance = data.raw.character.character.reach_distance * 3,
         item_pickup_distance = data.raw.character.character.item_pickup_distance * 3,
         loot_pickup_distance = data.raw.character.character.loot_pickup_distance * 3,
-        enter_vehicle_distance = data.raw.character.character.enter_vehicle_distance--[[@cast -?]] * 3,
+        enter_vehicle_distance = data.raw.character.character.enter_vehicle_distance --[[@cast -?]] * 3,
         reach_resource_distance = 2.7,
         ticks_to_keep_gun = 600,
         ticks_to_keep_aiming_direction = 100,
@@ -247,8 +247,8 @@ data:extend
         order = "a",
         heartbeat = {
             {
-                filename = "__base__/sound/heartbeat.ogg"
-            }
+                filename = "__base__/sound/heartbeat.ogg",
+            },
         },
         tool_attack_result = {
             {
@@ -258,21 +258,21 @@ data:extend
                     type = "instant",
                     target_effects = {
                         type = "damage",
-                        damage = {amount = 1400, type = "impact"}
+                        damage = {amount = 1400, type = "impact"},
                     },
-                }
+                },
             },
             {
                 action_delivery = {
                     target_effects = {{
                         ---@diagnostic disable-next-line: need-check-nil
                         sound = data.raw.capsule["cluster-grenade"].capsule_action.attack_parameters.ammo_type.action[2].action_delivery.target_effects[1].sound,
-                        type = "play-sound"
+                        type = "play-sound",
                     }},
-                    type = "instant"
+                    type = "instant",
                 },
-                type = "direct"
-            }
+                type = "direct",
+            },
         },
         animations = {
             {
@@ -309,7 +309,7 @@ data:extend
                             direction_count = 18,
                             animation_speed = 0.3,
                             shift = util.mul_shift(util.by_pixel(-0, -20)),
-                            scale = 0.7
+                            scale = 0.7,
                         },
                         {
                             stripes = {
@@ -341,7 +341,7 @@ data:extend
                             shift = util.mul_shift(util.by_pixel(-0, -20)),
                             scale = 0.7,
                             apply_runtime_tint = true,
-                            tint = {a = 0.5}
+                            tint = {a = 0.5},
                         },
                         {
                             stripes = {
@@ -372,19 +372,19 @@ data:extend
                             animation_speed = 0.3,
                             shift = util.mul_shift(util.by_pixel(15, -8)),
                             scale = 0.7,
-                            draw_as_shadow = true
+                            draw_as_shadow = true,
                         },
-                    }
+                    },
                 },
-                running = running
-            }
+                running = running,
+            },
         },
         light = {
             {
                 minimum_darkness = 0.3,
                 intensity = 0.6,
                 size = 50,
-                color = {r = 1.0, g = 1.0, b = 1.0}
+                color = {r = 1.0, g = 1.0, b = 1.0},
             },
             {
                 type = "oriented",
@@ -395,13 +395,13 @@ data:extend
                     flags = {"light"},
                     scale = 2,
                     width = 200,
-                    height = 200
+                    height = 200,
                 },
                 shift = {0, -11 * 1.5 - 4},
                 size = 3,
                 intensity = 0.8,
-                color = {r = 1.0, g = 1.0, b = 1.0}
-            }
+                color = {r = 1.0, g = 1.0, b = 1.0},
+            },
         },
         mining_speed = 10000,
         mining_with_tool_particles_animation_positions = {19},
@@ -426,16 +426,16 @@ data:extend
                     "red-desert-1",
                     "red-desert-2",
                     "red-desert-3",
-                    "landfill"
+                    "landfill",
                 },
-                particle_name = "ulric-character-footprint-particle"
+                particle_name = "ulric-character-footprint-particle",
             },
             -- no particle by default so that both (synced_)footstep_particle_triggers are consistently not defined for tiles by default
             {
                 tiles = {},
                 use_as_default = true,
-                particle_name = nil
-            }
+                particle_name = nil,
+            },
         },
         right_footprint_frames = {10, 21},
         left_footprint_frames = {5, 16}, --{ 5 },
@@ -451,16 +451,16 @@ data:extend
                 height = 19,
                 shift = util.by_pixel(0, 67 * 0.5),
                 scale = 5,
-                variation_count = 1
+                variation_count = 1,
             },
             rotate = false,
-            orientation_to_variation = false
-        }
-    }
+            orientation_to_variation = false,
+        },
+    },
 }
 
 
-ENTITY {
+ENTITY{
     type = "character-corpse",
     name = "ulric-man-corpse",
     icon = "__pyalienlifegraphics3__/graphics/entity/ulric-man/corpse.png",
@@ -479,7 +479,7 @@ ENTITY {
                 width = 224,
                 height = 224,
                 shift = util.by_pixel(-7.0, -5.0),
-                frame_count = 2
+                frame_count = 2,
             },
             {
                 filename = "__pyalienlifegraphics3__/graphics/entity/ulric-man/corpse-mask.png",
@@ -488,14 +488,14 @@ ENTITY {
                 shift = util.by_pixel(-7.0, -5.0),
                 frame_count = 2,
                 apply_runtime_tint = true,
-                tint = {a = 0.5}
+                tint = {a = 0.5},
             },
-        }
+        },
     },
-    localised_name = {"entity-name.character-corpse"}
+    localised_name = {"entity-name.character-corpse"},
 }
 
-ITEM {
+ITEM{
     type = "capsule",
     name = "ulric-infusion",
     icon = "__pyalienlifegraphics2__/graphics/icons/ulric-infusion.png",
@@ -512,17 +512,17 @@ ITEM {
             ammo_category = "ulric-infusion",
             ammo_type = {
                 target_type = "position",
-            }
-        }
-    }
+            },
+        },
+    },
 }
 
-data:extend {{
+data:extend{{
     type = "ammo-category",
     name = "ulric-infusion",
 }}
 
-data:extend {{
+data:extend{{
     type = "movement-bonus-equipment",
     name = "ulric-infusion-equipment",
     localised_name = {"item-name.ulric-infusion-equipment"},
@@ -531,18 +531,18 @@ data:extend {{
     movement_bonus = 0,
     energy_source = {
         type = "electric",
-        usage_priority = "secondary-input"
+        usage_priority = "secondary-input",
     },
     categories = {"armor"},
     shape = {type = "full", width = 2, height = 2},
     sprite = {
         width = 64,
         height = 64,
-        filename = "__pyalienlifegraphics3__/graphics/icons/ulric-infusion-equipment.png"
-    }
+        filename = "__pyalienlifegraphics3__/graphics/icons/ulric-infusion-equipment.png",
+    },
 }}
 
-ITEM {
+ITEM{
     type = "item",
     name = "ulric-infusion-equipment",
     icon = "__pyalienlifegraphics3__/graphics/icons/ulric-infusion-equipment.png",
@@ -550,10 +550,10 @@ ITEM {
     subgroup = "py-alienlife-ulric",
     order = "y[symbiosis]-b[ulric-infusion-equipment]",
     stack_size = 10,
-    place_as_equipment_result = "ulric-infusion-equipment"
+    place_as_equipment_result = "ulric-infusion-equipment",
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ulric-infusion-equipment",
     energy_required = 10,
@@ -566,11 +566,11 @@ RECIPE {
         {type = "item", name = "small-electric-pole", amount = 1},
     },
     results = {
-        {type = "item", name = "ulric-infusion-equipment", amount = 1}
-    }
+        {type = "item", name = "ulric-infusion-equipment", amount = 1},
+    },
 }:add_unlock("symbiosis-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ulric-infusion",
     categories = {"genlab"},
@@ -594,25 +594,25 @@ RECIPE {
     },
 }:add_unlock("symbiosis-mk01")
 
-data:extend {{
+data:extend{{
     type = "sound",
     name = "ulric-man-transform",
     filename = "__pyalienlifegraphics3__/graphics/entity/ulric-man/ulric-man-transform.ogg",
     aggregation = {
         max_count = 1,
-        remove = false
+        remove = false,
     },
     category = "alert",
-    volume = 2
+    volume = 2,
 }}
 
-data:extend {{
+data:extend{{
     type = "sound",
     name = "ulric-man-untransform",
     filename = "__pyalienlifegraphics3__/graphics/entity/ulric-man/ulric-man-untransform.wav",
     aggregation = {
         max_count = 1,
-        remove = false
+        remove = false,
     },
-    category = "alert"
+    category = "alert",
 }}

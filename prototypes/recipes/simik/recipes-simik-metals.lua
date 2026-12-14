@@ -1,6 +1,6 @@
 ----iron----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-iron",
     categories = {"simik"},
@@ -19,12 +19,12 @@ RECIPE {
     },
     main_product = "unslimed-iron",
     subgroup = "py-alienlife-simik",
-    order = "c"
+    order = "c",
 }
 
 ----copper----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-copper",
     categories = {"simik"},
@@ -43,12 +43,12 @@ RECIPE {
     },
     main_product = "high-grade-copper",
     subgroup = "py-alienlife-simik",
-    order = "c"
+    order = "c",
 }
 
 ----quartz----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-quartz",
     categories = {"simik"},
@@ -70,12 +70,12 @@ RECIPE {
     icon_size = 32,
     main_product = "glass-core",
     subgroup = "py-alienlife-simik",
-    order = "c"
+    order = "c",
 }
 
 ----coal----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-coal",
     categories = {"simik"},
@@ -96,12 +96,12 @@ RECIPE {
     },
     main_product = "coal-pulp-03-barrel",
     subgroup = "py-alienlife-simik",
-    order = "c"
+    order = "c",
 }
 
 ----tin----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-tin",
     categories = {"simik"},
@@ -121,12 +121,12 @@ RECIPE {
     },
     main_product = "tin-concentrate",
     subgroup = "py-alienlife-simik",
-    order = "c"
+    order = "c",
 }
 
 ----aluminium----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-aluminium",
     categories = {"simik"},
@@ -148,12 +148,12 @@ RECIPE {
     },
     main_product = "crystalized-sodium-aluminate",
     subgroup = "py-alienlife-simik",
-    order = "c"
+    order = "c",
 }
 
 ----boron----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-boron",
     categories = {"simik"},
@@ -174,12 +174,12 @@ RECIPE {
     },
     main_product = "boron-trioxide",
     subgroup = "py-alienlife-simik",
-    order = "c"
+    order = "c",
 }
 
 ----chromium----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-chromium",
     categories = {"simik"},
@@ -201,12 +201,12 @@ RECIPE {
     },
     main_product = "high-chromite",
     subgroup = "py-alienlife-simik",
-    order = "c"
+    order = "c",
 }
 
 ----molybdenum----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-molybdenum",
     categories = {"simik"},
@@ -226,12 +226,12 @@ RECIPE {
     },
     main_product = "molybdenum-pulp-barrel",
     subgroup = "py-alienlife-simik",
-    order = "c"
+    order = "c",
 }
 
 ----zinc----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-zinc",
     categories = {"simik"},
@@ -254,12 +254,12 @@ RECIPE {
     },
     main_product = "concentrated-zinc",
     subgroup = "py-alienlife-simik",
-    order = "c"
+    order = "c",
 }
 
 ----nickel----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-nickel",
     categories = {"simik"},
@@ -281,12 +281,12 @@ RECIPE {
     },
     main_product = "nickel-pulp-03-barrel",
     subgroup = "py-alienlife-simik",
-    order = "c"
+    order = "c",
 }
 
 ----lead----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-lead",
     categories = {"simik"},
@@ -309,12 +309,12 @@ RECIPE {
     },
     main_product = "pbsb-alloy",
     subgroup = "py-alienlife-simik",
-    order = "c"
+    order = "c",
 }
 
 ----titanium----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-titanium",
     categories = {"simik"},
@@ -335,12 +335,12 @@ RECIPE {
     },
     main_product = "ticl4",
     subgroup = "py-alienlife-simik",
-    order = "c"
+    order = "c",
 }
 
 ----niobium----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-niobium",
     categories = {"simik"},
@@ -361,12 +361,12 @@ RECIPE {
     },
     main_product = "lithium-niobate",
     subgroup = "py-alienlife-simik",
-    order = "c"
+    order = "c",
 }
 
 ----nexelit----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-nexelit",
     categories = {"simik"},
@@ -387,12 +387,12 @@ RECIPE {
     },
     main_product = "nexelit-matrix",
     subgroup = "py-alienlife-simik",
-    order = "c"
+    order = "c",
 }
 
 ----silver----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-silver",
     categories = {"simik"},
@@ -413,12 +413,12 @@ RECIPE {
     },
     main_product = "silver-foam",
     subgroup = "py-alienlife-simik",
-    order = "c"
+    order = "c",
 }
 
 ----gold----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-gold",
     categories = {"simik"},
@@ -439,12 +439,12 @@ RECIPE {
     },
     main_product = "heavy-fermion",
     subgroup = "py-alienlife-simik",
-    order = "c"
+    order = "c",
 }
 
 ----uranium----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-uranium",
     categories = {"simik"},
@@ -467,5 +467,5 @@ RECIPE {
     },
     main_product = "yellow-cake",
     subgroup = "py-alienlife-simik",
-    order = "c"
+    order = "c",
 }

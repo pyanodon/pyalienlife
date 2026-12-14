@@ -23,13 +23,13 @@ py.on_event(py.events.on_built(), function(event)
     local tags = event.tags or (inventory and not inventory.is_empty() and inventory[1].valid_for_read and inventory[1].is_item_with_tags and inventory[1].tags) or nil
 
     if tags and tags.unit_number and storage.caravans[tags.unit_number] then
-        local caravan_data = storage.caravans[tags.unit_number --[[@as uint]]]
+        local caravan_data = storage.caravans[ tags.unit_number --[[@as uint]] ]
         caravan_data.itemised = nil
         caravan_data.unit_number = entity.unit_number --[[@cast entity.unit_number -?]]
         caravan_data.entity = entity
         CaravanImpl.stop_actions(caravan_data)
         storage.caravans[entity.unit_number] = caravan_data
-        storage.caravans[tags.unit_number --[[@as uint]]] = nil
+        storage.caravans[ tags.unit_number --[[@as uint]] ] = nil
     else
         CaravanImpl.instantiate_caravan(entity)
     end
@@ -48,14 +48,14 @@ py.on_event(py.events.on_destroyed(), function(event)
     local buffer = event.buffer
     if buffer then
         buffer[1].tags = {unit_number = entity.unit_number --[[@as uint]]}
-        local caravan_data = storage.caravans[entity.unit_number --[[@as uint]]]
+        local caravan_data = storage.caravans[ entity.unit_number --[[@as uint]] ]
         if caravan_data then
             buffer[1].custom_description = {
                 "",
                 {"caravan-gui.hello-my-name-is", Utils.get_name(caravan_data)},
                 Utils.get_inventory_tooltip(caravan_data),
                 "\n",
-                entity.prototype.localised_description
+                entity.prototype.localised_description,
             }
         end
     end
@@ -104,10 +104,10 @@ end)
 local function restore_controller(player, last_opened)
     if not last_opened or not last_opened.controller_type then return end
     if last_opened.controller_type == defines.controllers.character and (not player.character or not player.character.valid) then return end
-    player.set_controller {
+    player.set_controller{
         type = last_opened.controller_type,
         character = player.character,
-        position = last_opened.camera_position
+        position = last_opened.camera_position,
     }
     player.zoom = last_opened.zoom
 end
@@ -122,7 +122,7 @@ py.on_event(defines.events.on_player_cursor_stack_changed, function(event)
     local stack = player.cursor_stack
     if stack and stack.valid_for_read and stack.name == "caravan-control" then return end
     local ghost = player.cursor_ghost
-    if ghost and ghost.name--[[@cast -?]].name == "caravan-control" then return end
+    if ghost and ghost.name --[[@cast -?]].name == "caravan-control" then return end
     restore_controller(player, last_opened)
     if last_opened.caravan then
         local caravan_data = storage.caravans[last_opened.caravan]
@@ -156,10 +156,10 @@ local function on_carrot_used(player, cursor_position)
         schedule = interrupt_data.schedule
     end
 
-    local entity = player.selected or player.surface.find_entities_filtered {
+    local entity = player.selected or player.surface.find_entities_filtered{
         position = cursor_position,
         limit = 1,
-        collision_mask = {object = true, player = true, train = true, resource = true, floor = true, transport_belt = true, ghost = true}
+        collision_mask = {object = true, player = true, train = true, resource = true, floor = true, transport_belt = true, ghost = true},
     }[1]
 
     if last_opened.action_id then
@@ -225,7 +225,7 @@ local function on_carrot_used(player, cursor_position)
             entity = entity,
             position = entity.position,
             player_index = player_index,
-            actions = {}
+            actions = {},
         }
     elseif not only_outpost then
         local position = cursor_position
@@ -234,7 +234,7 @@ local function on_carrot_used(player, cursor_position)
             localised_name = {"caravan-gui.map-position", math.floor(position.x), math.floor(position.y)},
             position = position,
             player_index = nil,
-            actions = {}
+            actions = {},
         }
     else
         return
@@ -328,10 +328,10 @@ py.on_event(defines.events.on_ai_command_completed, function(event)
     else
         local entity = caravan_data.entity
         CaravanImpl.begin_action(caravan_data, 1)
-        entity.commandable.set_command {
+        entity.commandable.set_command{
             type = defines.command.stop,
             distraction = defines.distraction.none,
-            pathfind_flags = {}
+            pathfind_flags = {},
         }
         local prototype = caravan_prototypes[entity.name]
         if prototype.requeue_required then
@@ -459,5 +459,5 @@ remote.add_interface("caravans", {
             end
         end
         return result
-    end
+    end,
 })

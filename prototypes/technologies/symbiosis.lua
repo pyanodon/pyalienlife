@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "symbiosis-mk01",
     icon = "__pyalienlifegraphics3__/graphics/technology/symbiosis-mk01.png",
@@ -15,6 +15,6 @@ TECHNOLOGY {
             {"py-science-pack-2",       1},
             {"chemical-science-pack",   1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

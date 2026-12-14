@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "antelope",
     categories = {"creature-chamber"},
@@ -20,10 +20,10 @@ RECIPE {
     results = {
         {type = "item", name = "antelope", amount = 1},
     },
-    icons = py.composite_icon("antelope", "antelope-codex")
+    icons = py.composite_icon("antelope", "antelope-codex"),
 }:add_unlock("schrodinger-antelope")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "antelope-codex",
     categories = {"crafting"},
@@ -39,7 +39,7 @@ RECIPE {
     },
 }:add_unlock("schrodinger-antelope")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "earth-antelope-sample",
     categories = {"data-array"},
@@ -72,7 +72,7 @@ RECIPE {
 
 ---caged---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cage-antelope",
     categories = {"crafting"},
@@ -91,7 +91,7 @@ RECIPE {
     order = "c",
 }:add_unlock("schrodinger-antelope")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "caged-antelope",
     categories = {"crafting"},
@@ -106,7 +106,7 @@ RECIPE {
     },
 }:add_unlock("schrodinger-antelope")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "uncage-antelope",
     categories = {"crafting"},

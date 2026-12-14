@@ -1,7 +1,7 @@
 --------------------------CADAVERIC ARUM-----------------------
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cadaveric-arum-sample",
     categories = {"nursery"},
@@ -22,7 +22,7 @@ RECIPE {
     },
 }:add_unlock("cadaveric-arum")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cadaveric-arum-codex",
     categories = {"crafting"},
@@ -41,7 +41,7 @@ RECIPE {
 
 -----SEEDS----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cadaveric-arum-seeds",
     categories = {"nursery"},
@@ -51,13 +51,13 @@ RECIPE {
         {type = "item", name = "cadaveric-arum", amount = 4},
     },
     results = {
-        {type = "item", name = "cadaveric-arum-seeds", amount = 8}
+        {type = "item", name = "cadaveric-arum-seeds", amount = 8},
     },
 }:add_unlock("cadaveric-arum")
 
 ------RECIPES------
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cadaveric-processing-01",
     categories = {"nursery"},
@@ -68,12 +68,12 @@ RECIPE {
     },
     results = {
         {type = "fluid", name = "dms",                  amount = 25},
-        {type = "item",  name = "cadaveric-arum-seeds", amount = 2}
+        {type = "item",  name = "cadaveric-arum-seeds", amount = 2},
     },
-    main_product = "dms"
+    main_product = "dms",
 }:add_unlock("cadaveric-arum-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cadaveric-processing-02",
     categories = {"nursery"},
@@ -85,12 +85,12 @@ RECIPE {
     },
     results = {
         {type = "fluid", name = "dms",                  amount = 70},
-        {type = "item",  name = "cadaveric-arum-seeds", amount = 2}
+        {type = "item",  name = "cadaveric-arum-seeds", amount = 2},
     },
-    main_product = "dms"
+    main_product = "dms",
 }:add_unlock("cadaveric-arum-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cadaveric-processing-03",
     categories = {"nursery"},
@@ -106,7 +106,7 @@ RECIPE {
     main_product = "dms",
 }:add_unlock("cadaveric-arum-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cadaveric-acidgas-01",
     categories = {"nursery"},
@@ -117,13 +117,13 @@ RECIPE {
     },
     results = {
         {type = "fluid", name = "acidgas",              amount = 100},
-        {type = "item",  name = "cadaveric-arum-seeds", amount = 2}
+        {type = "item",  name = "cadaveric-arum-seeds", amount = 2},
     },
-    main_product = "acidgas"
+    main_product = "acidgas",
 }:add_unlock("cadaveric-arum")
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "replicator-cadaveric-arum",
     categories = {"advanced-crafting"},
@@ -142,7 +142,7 @@ RECIPE {
     results = {
         {type = "item", name = "replicator-cadaveric-arum", amount = 1},
     },
-}:add_unlock("mega-farm-cadaveric-arum"):add_ingredient {type = "item", name = "nems", amount = 10}:add_ingredient {type = "item", name = "carbon-nanotube", amount = 10}
+}:add_unlock("mega-farm-cadaveric-arum"):add_ingredient{type = "item", name = "nems", amount = 10}:add_ingredient{type = "item", name = "carbon-nanotube", amount = 10}
 
 py.mod_data.smart_farm.crops["replicator-cadaveric-arum"] = {
     resource = "arum",
@@ -157,5 +157,5 @@ py.mod_data.smart_farm.crops["replicator-cadaveric-arum"] = {
         ["arum-super-8"] = 8,
         ["arum-super-9"] = 9,
         ["arum-super-10"] = 10,
-    }
+    },
 }

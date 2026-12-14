@@ -1,6 +1,6 @@
 local MODULE_SLOTS = 99
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yotoi-aloe-orchard-mk03",
     energy_required = 1,
@@ -14,11 +14,11 @@ RECIPE {
         {type = "item", name = "latex",                   amount = 100},
     },
     results = {
-        {type = "item", name = "yotoi-aloe-orchard-mk03", amount = 1}
-    }
+        {type = "item", name = "yotoi-aloe-orchard-mk03", amount = 1},
+    },
 }:add_unlock("botany-mk03")
 
-ITEM {
+ITEM{
     type = "item",
     name = "yotoi-aloe-orchard-mk03",
     icon = "__pyalienlifegraphics__/graphics/icons/yotoi-aloe-orchard-mk03.png",
@@ -27,10 +27,10 @@ ITEM {
     subgroup = "py-alienlife-farm-buildings-mk03",
     order = "e",
     place_result = "yotoi-aloe-orchard-mk03",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "yotoi-aloe-orchard-mk03",
     icon = "__pyalienlifegraphics__/graphics/icons/yotoi-aloe-orchard-mk03.png",
@@ -53,7 +53,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = -3
+            pollution = -3,
         },
     },
     energy_usage = "1300kW",
@@ -67,7 +67,7 @@ ENTITY {
                     line_length = 5,
                     frame_count = 100,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(16, 128)
+                    shift = util.by_pixel(16, 128),
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/yotoi-aloe-orchard/a1-mask.png",
@@ -77,7 +77,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.4,
                     shift = util.by_pixel(16, 128),
-                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0}
+                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/yotoi-aloe-orchard/a2.png",
@@ -86,7 +86,7 @@ ENTITY {
                     line_length = 5,
                     frame_count = 100,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(16, 32)
+                    shift = util.by_pixel(16, 32),
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/yotoi-aloe-orchard/a2-mask.png",
@@ -96,7 +96,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.4,
                     shift = util.by_pixel(16, 32),
-                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0}
+                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/yotoi-aloe-orchard/a3.png",
@@ -105,7 +105,7 @@ ENTITY {
                     line_length = 5,
                     frame_count = 100,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(16, -64)
+                    shift = util.by_pixel(16, -64),
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/yotoi-aloe-orchard/a3-mask.png",
@@ -115,7 +115,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.4,
                     shift = util.by_pixel(16, -64),
-                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0}
+                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/yotoi-aloe-orchard/a4.png",
@@ -124,7 +124,7 @@ ENTITY {
                     line_length = 5,
                     frame_count = 100,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(16, -160)
+                    shift = util.by_pixel(16, -160),
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/yotoi-aloe-orchard/a4-mask.png",
@@ -134,9 +134,9 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.4,
                     shift = util.by_pixel(16, -160),
-                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0}
+                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0},
                 },
-            }
+            },
         },
     },
 
@@ -148,33 +148,33 @@ ENTITY {
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {-5.0, 0.0}, direction = defines.direction.west}}
+            pipe_connections = {{flow_direction = "input", position = {-5.0, 0.0}, direction = defines.direction.west}},
         },
         {
             production_type = "input",
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {5.0, 0.0}, direction = defines.direction.east}}
+            pipe_connections = {{flow_direction = "input", position = {5.0, 0.0}, direction = defines.direction.east}},
         },
         {
             production_type = "output",
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {0.0, -5.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "output", position = {0.0, -5.0}, direction = defines.direction.north}},
         },
         {
             production_type = "output",
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {0.0, 5.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "output", position = {0.0, 5.0}, direction = defines.direction.south}},
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/yotoi-aloe-orchard.ogg", volume = 1.9},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/yotoi-aloe-orchard.ogg", volume = 0.3},
-    }
+    },
 }

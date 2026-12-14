@@ -49,7 +49,7 @@ mod_data.recipe_gui = {
         ["rc-mk02"] = true,
         ["rc-mk03"] = true,
         ["rc-mk04"] = true,
-        ["mega-farm"] = true
+        ["mega-farm"] = true,
     },
     alt_icons = {
         ["zipir"] = "zipir1",
@@ -60,5 +60,5 @@ mod_data.recipe_gui = {
         ["yotoi-super"] = "yotoi",
         ["yotoi-fruit-super"] = "yotoi-fruit",
         ["bioreserve-super"] = "native-flora",
-    }
+    },
 }
