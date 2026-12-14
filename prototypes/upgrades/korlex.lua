@@ -1,5 +1,5 @@
 if data then
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("korlex-milk-1"):copy(),
         RECIPE("korlex-milk-2"):copy(),
         RECIPE("korlex-milk-3"):copy(),
@@ -10,11 +10,11 @@ if data then
         recipe:multiply_ingredient_amount("empty-barrel-milk", 2)
         recipe:multiply_result_amount("barrel", 2)
         recipe:multiply_result_amount("barrel-milk", 2)
-        recipe.energy_required = recipe.energy_required--[[@cast -?]] * 2
+        recipe.energy_required = recipe.energy_required --[[@cast -?]] * 2
         recipe:extend()
     end
 
-    data:extend {{
+    data:extend{{
         name = "kimberlite-into-lime",
         type = "recipe",
         categories = {"crusher"},
@@ -30,41 +30,41 @@ if data then
         main_product = "lime",
     }}
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("korlex-1"):copy(),
         RECIPE("korlex-2"):copy(),
         RECIPE("korlex-3"):copy(),
         RECIPE("korlex-4"):copy(),
     } do
         recipe.name = recipe.name .. "-slowed"
-        recipe:add_ingredient {type = "item", name = "barrel-milk", amount = i}
-        recipe:add_result {type = "item", name = "empty-barrel-milk", amount = i}
-        recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 1.3)
+        recipe:add_ingredient{type = "item", name = "barrel-milk", amount = i}
+        recipe:add_result{type = "item", name = "empty-barrel-milk", amount = i}
+        recipe.energy_required = math.ceil(recipe.energy_required --[[@cast -?]] * 1.3)
         recipe:extend()
     end
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("korlex-milk-1"):copy(),
         RECIPE("korlex-milk-2"):copy(),
         RECIPE("korlex-milk-3"):copy(),
         RECIPE("korlex-milk-4"):copy(),
     } do
         recipe.name = recipe.name .. "-pressured"
-        recipe:add_ingredient {type = "fluid", name = "pressured-hydrogen", amount = 20}
-        recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 0.7)
-        recipe:add_result {type = "item", name = "kimberlite-grade3", amount_min = i * 11, amount_max = i * 16}
+        recipe:add_ingredient{type = "fluid", name = "pressured-hydrogen", amount = 20}
+        recipe.energy_required = math.ceil(recipe.energy_required --[[@cast -?]] * 0.7)
+        recipe:add_result{type = "item", name = "kimberlite-grade3", amount_min = i * 11, amount_max = i * 16}
         recipe.main_product = "kimberlite-grade3"
         recipe:extend()
     end
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("ez-ranch-mk01"):copy(),
         RECIPE("ez-ranch-mk02"):copy(),
         RECIPE("ez-ranch-mk03"):copy(),
         RECIPE("ez-ranch-mk04"):copy(),
     } do
         recipe.name = recipe.name .. "-with-nexelit"
-        recipe:add_ingredient {type = "item", name = "saturated-nexelit-cartridge", amount = 10 * i}
+        recipe:add_ingredient{type = "item", name = "saturated-nexelit-cartridge", amount = 10 * i}
         recipe:extend()
     end
 end
@@ -90,8 +90,8 @@ return {
                 {"chemical-science-pack",   1},
                 {"py-science-pack-3",       1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -121,7 +121,7 @@ return {
                 {old = "korlex-milk-2",  new = "korlex-milk-2-pressured", type = "recipe-replacement"},
                 {old = "korlex-milk-3",  new = "korlex-milk-3-pressured", type = "recipe-replacement"},
                 {old = "korlex-milk-4",  new = "korlex-milk-4-pressured", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "nx-heat-pump",
@@ -134,8 +134,8 @@ return {
                 {old = "ez-ranch-mk02", new = "ez-ranch-mk02-with-nexelit", type = "recipe-replacement"},
                 {old = "ez-ranch-mk03", new = "ez-ranch-mk03-with-nexelit", type = "recipe-replacement"},
                 {old = "ez-ranch-mk04", new = "ez-ranch-mk04-with-nexelit", type = "recipe-replacement"},
-            }
-        }
+            },
+        },
     },
-    module_category = "korlex"
+    module_category = "korlex",
 }

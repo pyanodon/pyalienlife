@@ -1,4 +1,4 @@
-ENTITY {
+ENTITY{
     type = "resource",
     name = "rennea-flowers",
     category = "rennea-flowers",
@@ -12,7 +12,7 @@ ENTITY {
         -- mining_particle = "aluminium-ore-particle",
         mining_time = 2,
         results = {
-            {type = "item", name = "rennea", amount = 1}
+            {type = "item", name = "rennea", amount = 1},
         },
         --fluid_amount = 100,
         --required_fluid = "coal-gas"
@@ -45,7 +45,7 @@ ENTITY {
             height = 128,
             frame_count = 8,
             variation_count = 1,
-            scale = 0.5
-        }
-    }
+            scale = 0.5,
+        },
+    },
 }

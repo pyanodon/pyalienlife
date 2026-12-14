@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mega-farm-kicalk",
     icon = "__pyalienlifegraphics__/graphics/technology/mega-farm-kicalk.png",
@@ -16,6 +16,6 @@ TECHNOLOGY {
             {"production-science-pack", 3},
             {"utility-science-pack",    3},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

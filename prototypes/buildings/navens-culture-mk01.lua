@@ -1,6 +1,6 @@
 local MODULE_SLOTS = 4
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "navens-culture-mk01",
     energy_required = 1,
@@ -16,11 +16,11 @@ RECIPE {
         {type = "item", name = "tin-plate",        amount = 50},
     },
     results = {
-        {type = "item", name = "navens-culture-mk01", amount = 1}
-    }
-}:add_unlock("navens"):add_ingredient {type = "item", name = "small-parts-01", amount = 30}
+        {type = "item", name = "navens-culture-mk01", amount = 1},
+    },
+}:add_unlock("navens"):add_ingredient{type = "item", name = "small-parts-01", amount = 30}
 
-ITEM {
+ITEM{
     type = "item",
     name = "navens-culture-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/navens-culture-mk01.png",
@@ -29,10 +29,10 @@ ITEM {
     subgroup = "py-alienlife-farm-buildings-mk01",
     order = "b",
     place_result = "navens-culture-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "navens-culture-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/navens-culture-mk01.png",
@@ -55,7 +55,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = -1
+            pollution = -1,
         },
     },
     energy_usage = "400kW",
@@ -69,7 +69,7 @@ ENTITY {
                     line_length = 5,
                     frame_count = 120,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(16, 128)
+                    shift = util.by_pixel(16, 128),
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/navens-culture/a1-mask.png",
@@ -79,7 +79,7 @@ ENTITY {
                     frame_count = 120,
                     animation_speed = 0.4,
                     shift = util.by_pixel(16, 128),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/navens-culture/a2.png",
@@ -88,7 +88,7 @@ ENTITY {
                     line_length = 5,
                     frame_count = 120,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(16, 64)
+                    shift = util.by_pixel(16, 64),
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/navens-culture/a2-mask.png",
@@ -98,7 +98,7 @@ ENTITY {
                     frame_count = 120,
                     animation_speed = 0.4,
                     shift = util.by_pixel(16, 64),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/navens-culture/a3.png",
@@ -107,7 +107,7 @@ ENTITY {
                     line_length = 5,
                     frame_count = 120,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(16, 0)
+                    shift = util.by_pixel(16, 0),
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/navens-culture/a3-mask.png",
@@ -117,7 +117,7 @@ ENTITY {
                     frame_count = 120,
                     animation_speed = 0.4,
                     shift = util.by_pixel(16, 0),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/navens-culture/a4.png",
@@ -126,7 +126,7 @@ ENTITY {
                     line_length = 5,
                     frame_count = 120,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(16, -64)
+                    shift = util.by_pixel(16, -64),
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/navens-culture/a4-mask.png",
@@ -136,7 +136,7 @@ ENTITY {
                     frame_count = 120,
                     animation_speed = 0.4,
                     shift = util.by_pixel(16, -64),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/navens-culture/a5.png",
@@ -145,7 +145,7 @@ ENTITY {
                     line_length = 5,
                     frame_count = 120,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(16, -128)
+                    shift = util.by_pixel(16, -128),
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/navens-culture/a5-mask.png",
@@ -155,7 +155,7 @@ ENTITY {
                     frame_count = 120,
                     animation_speed = 0.4,
                     shift = util.by_pixel(16, -128),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/navens-culture/a6.png",
@@ -164,9 +164,9 @@ ENTITY {
                     line_length = 5,
                     frame_count = 120,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(16, -176)
+                    shift = util.by_pixel(16, -176),
                 },
-            }
+            },
         },
     },
 
@@ -178,33 +178,33 @@ ENTITY {
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {1.5, -4.5}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {1.5, -4.5}, direction = defines.direction.north}},
         },
         {
             production_type = "input",
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {-1.5, -4.5}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {-1.5, -4.5}, direction = defines.direction.north}},
         },
         {
             production_type = "output",
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {1.5, 4.5}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "output", position = {1.5, 4.5}, direction = defines.direction.south}},
         },
         {
             production_type = "output",
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {-1.5, 4.5}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "output", position = {-1.5, 4.5}, direction = defines.direction.south}},
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/navens-culture.ogg", volume = 1.8},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/navens-culture.ogg", volume = 0.3},
-    }
+    },
 }

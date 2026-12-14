@@ -1,4 +1,4 @@
-py.autorecipes {
+py.autorecipes{
     name = "bhoddos",
     categories = {"bhoddos"},
     subgroup = "py-alienlife-bhoddos",
@@ -14,13 +14,13 @@ py.autorecipes {
                 {name = "fungal-substrate-02", amount = 1},
                 {name = "biomass",             amount = 10},
                 {name = "water",               amount = 100, fluidbox_index = 1},
-			}--[[@as data.IngredientPrototype[] ]],
+            } --[[@as data.IngredientPrototype[] ]],
             results =
             {
-                {name = "bhoddos", amount = 5}
-			}--[[@as data.ProductPrototype[] ]],
+                {name = "bhoddos", amount = 5},
+            } --[[@as data.ProductPrototype[] ]],
             crafting_speed = 130,
-            tech = "bhoddos"
+            tech = "bhoddos",
         },
         --py
         {
@@ -32,10 +32,10 @@ py.autorecipes {
             },
             results =
             {
-                {name = "bhoddos", add_amount = 5}
+                {name = "bhoddos", add_amount = 5},
             },
             crafting_speed = 100,
-            tech = "bhoddos-mk02"
+            tech = "bhoddos-mk02",
         },
         --chem
         {
@@ -49,10 +49,10 @@ py.autorecipes {
             },
             results =
             {
-                {name = "bhoddos", add_amount = 5}
+                {name = "bhoddos", add_amount = 5},
             },
             crafting_speed = 70,
-            tech = "bhoddos-mk03"
+            tech = "bhoddos-mk03",
         },
         --prod
         {
@@ -67,11 +67,11 @@ py.autorecipes {
             results =
             {
                 {name = "bhoddos", add_amount = 10},
-                {name = "barrel",  amount = 1}
+                {name = "barrel",  amount = 1},
             },
             crafting_speed = 40,
             tech = "bhoddos-mk04",
-            main_product = "bhoddos"
+            main_product = "bhoddos",
         },
-    }
+    },
 }

@@ -7,7 +7,7 @@ local function new_fluid_boxes()
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
             pipe_connections = {{flow_direction = "input", position = {0.0, -5.0}, direction = defines.direction.north}},
-            secondary_draw_orders = {north = -1}
+            secondary_draw_orders = {north = -1},
         },
         {
             production_type = "input",
@@ -15,7 +15,7 @@ local function new_fluid_boxes()
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
             pipe_connections = {{flow_direction = "input", position = {0.0, 5.0}, direction = defines.direction.south}},
-            secondary_draw_orders = {north = -1}
+            secondary_draw_orders = {north = -1},
         },
         {
             production_type = "output",
@@ -23,7 +23,7 @@ local function new_fluid_boxes()
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
             pipe_connections = {{flow_direction = "input-output", position = {5.0, -1.0}, direction = defines.direction.east}},
-            secondary_draw_orders = {north = -1}
+            secondary_draw_orders = {north = -1},
         },
         {
             production_type = "output",
@@ -31,7 +31,7 @@ local function new_fluid_boxes()
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
             pipe_connections = {{flow_direction = "input-output", position = {-5.0, 1.0}, direction = defines.direction.west}},
-            secondary_draw_orders = {north = -1}
+            secondary_draw_orders = {north = -1},
         },
         {
             production_type = "output",
@@ -39,7 +39,7 @@ local function new_fluid_boxes()
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
             pipe_connections = {{flow_direction = "input-output", position = {-5.0, -1.0}, direction = defines.direction.west}},
-            secondary_draw_orders = {north = -1}
+            secondary_draw_orders = {north = -1},
         },
         {
             production_type = "output",
@@ -47,7 +47,7 @@ local function new_fluid_boxes()
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
             pipe_connections = {{flow_direction = "input-output", position = {5.0, 1.0}, direction = defines.direction.east}},
-            secondary_draw_orders = {north = -1}
+            secondary_draw_orders = {north = -1},
         },
     }
 end
@@ -66,11 +66,11 @@ local function add_new_fish_farm(i)
     entity.energy_usage = (i * 5) .. "MW"
     table.insert(entity.flags, "not-in-made-in")
     entity.fluid_boxes = new_fluid_boxes()
-    data:extend {entity}
+    data:extend{entity}
 end
 
 if data then
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("breed-fish-1"):copy(),
         RECIPE("breed-fish-2"):copy(),
         RECIPE("breed-fish-3"):copy(),
@@ -78,28 +78,28 @@ if data then
     } do
         recipe.name = recipe.name .. "-agressive-selection"
         recipe:add_result_amount("fish", -i)
-        recipe:add_result {type = "item", name = "fish-food-01", amount = i}
-        recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 0.9)
+        recipe:add_result{type = "item", name = "fish-food-01", amount = i}
+        recipe.energy_required = math.ceil(recipe.energy_required --[[@cast -?]] * 0.9)
         recipe:extend()
     end
 
-    local ingredients = table.deepcopy(data.raw.recipe["fish-hydrolysate"].ingredients)--[[@as data.IngredientPrototype[] ]]
+    local ingredients = table.deepcopy(data.raw.recipe["fish-hydrolysate"].ingredients) --[[@as data.IngredientPrototype[] ]]
     ingredients[#ingredients + 1] = {type = "item", name = "cooling-tower-mk01", amount = 1}
-    data:extend {{
+    data:extend{{
         type = "recipe",
         categories = data.raw.recipe["fish-hydrolysate"].categories,
-        energy_required = data.raw.recipe["fish-hydrolysate"].energy_required--[[@cast -?]] * 2,
+        energy_required = data.raw.recipe["fish-hydrolysate"].energy_required --[[@cast -?]] * 2,
         results = {
             {type = "item",  name = "cooling-tower-mk01", amount = 1,  independent_probability = 0.999},
-            {type = "fluid", name = "fish-hydrolysate",   amount = 300}
+            {type = "fluid", name = "fish-hydrolysate",   amount = 300},
         },
         ingredients = ingredients,
         main_product = "fish-hydrolysate",
         enabled = false,
-        name = "fish-hydrolysate-cooling"
+        name = "fish-hydrolysate-cooling",
     }}
 
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "cyanic-acid-from-fish-hydrolysate",
         categories = {"reformer"},
@@ -120,7 +120,7 @@ if data then
         allow_productivity = true,
     }
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("breed-fish-egg-1"):copy(),
         RECIPE("breed-fish-egg-2"):copy(),
         RECIPE("breed-fish-egg-3"):copy(),
@@ -128,31 +128,31 @@ if data then
     } do
         recipe.name = recipe.name .. "-doused"
         recipe:multiply_result_amount("fish-egg", 0.8)
-        for _, ingredient in pairs(recipe.ingredients--[[@cast -?]]) do
+        for _, ingredient in pairs(recipe.ingredients --[[@cast -?]]) do
             if ingredient.name == "water-saline" then
                 ingredient.name = "pressured-water"
                 break
             end
         end
-        for _, result in pairs(recipe.results--[[@cast -?]]) do
+        for _, result in pairs(recipe.results --[[@cast -?]]) do
             if result.name == "waste-water" then
                 result.fluidbox_index = 1
                 break
             end
         end
 
-        
+
         local path_three_dousing_byproducts = {
             {type = "fluid", name = "fish-oil",         amount = 10 + i * 5, fluidbox_index = 2},
             {type = "fluid", name = "fish-hydrolysate", amount = 5 + i * 5,  fluidbox_index = 3},
             {type = "item",  name = "fishmeal",         amount = 5},
             {type = "fluid", name = "fish-emulsion",    amount = 0 + i * 5,  fluidbox_index = 4},
-        }--[[@as table<int, data.ProductPrototype> ]]
+        } --[[@as table<int, data.ProductPrototype> ]]
 
         for j = 1, i do
             recipe:add_result(path_three_dousing_byproducts[j])
         end
-        recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 0.9)
+        recipe.energy_required = math.ceil(recipe.energy_required --[[@cast -?]] * 0.9)
         recipe:extend()
     end
 
@@ -180,8 +180,8 @@ return {
                 {"automation-science-pack", 1},
                 {"py-science-pack-1",       1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -204,7 +204,7 @@ return {
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
                 {type = "recipe-replacement", old = "fish-hydrolysate",                    new = "fish-hydrolysate-cooling"},
                 {type = "unlock-recipe",      recipe = "cyanic-acid-from-fish-hydrolysate"},
-            }
+            },
         },
         {
             name = "dosing-pump",
@@ -220,8 +220,8 @@ return {
                 {old = "breed-fish-egg-2",     new = "breed-fish-egg-2-doused", type = "recipe-replacement"},
                 {old = "breed-fish-egg-3",     new = "breed-fish-egg-3-doused", type = "recipe-replacement"},
                 {old = "breed-fish-egg-4",     new = "breed-fish-egg-4-doused", type = "recipe-replacement"},
-            }
-        }
+            },
+        },
     },
-    module_category = "fish"
+    module_category = "fish",
 }

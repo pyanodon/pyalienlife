@@ -5,7 +5,7 @@
 --mk02--
 --DONE--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "auog-mk02",
     categories = {"rc"},
@@ -32,10 +32,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-auog",
-    order = "za"
+    order = "za",
 }:add_unlock("auog-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "auog-mk02-breeder",
     categories = {"auog"},
@@ -61,10 +61,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-auog",
-    order = "za"
+    order = "za",
 }:add_unlock("auog-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "auog-pup-mk02-breeder",
     categories = {"auog"},
@@ -92,13 +92,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-auog",
-    order = "za"
+    order = "za",
 }:add_unlock("auog-mk02")
 
 --MK03--
 --DONE--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "auog-mk03",
     categories = {"rc"},
@@ -125,10 +125,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-auog",
-    order = "za"
+    order = "za",
 }:add_unlock("auog-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "auog-mk03-breeder",
     categories = {"auog"},
@@ -154,10 +154,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-auog",
-    order = "za"
+    order = "za",
 }:add_unlock("auog-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "auog-pup-mk03-breeder",
     categories = {"auog"},
@@ -185,13 +185,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-auog",
-    order = "za"
+    order = "za",
 }:add_unlock("auog-mk03")
 
 --MK04--
 --DONE--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "auog-mk04",
     categories = {"rc"},
@@ -218,10 +218,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-auog",
-    order = "za"
+    order = "za",
 }:add_unlock("auog-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "auog-mk04-breeder",
     categories = {"auog"},
@@ -247,10 +247,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-auog",
-    order = "za"
+    order = "za",
 }:add_unlock("auog-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "auog-pup-mk04-breeder",
     categories = {"auog"},
@@ -278,5 +278,5 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-auog",
-    order = "za"
+    order = "za",
 }:add_unlock("auog-mk04")

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "micro-mine-mk03",
     energy_required = 0.5,
@@ -12,11 +12,11 @@ RECIPE {
         {type = "item", name = "nichrome",             amount = 30},
     },
     results = {
-        {type = "item", name = "micro-mine-mk03", amount = 1}
-    }
-}:add_unlock("biotech-machines-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 30}
+        {type = "item", name = "micro-mine-mk03", amount = 1},
+    },
+}:add_unlock("biotech-machines-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 30}
 
-ITEM {
+ITEM{
     type = "item",
     name = "micro-mine-mk03",
     icon = "__pyalienlifegraphics__/graphics/icons/micro-mine-mk03.png",
@@ -25,10 +25,10 @@ ITEM {
     subgroup = "py-alienlife-buildings-mk03",
     order = "a",
     place_result = "micro-mine-mk03",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "micro-mine-mk03",
     icon = "__pyalienlifegraphics__/graphics/icons/micro-mine-mk03.png",
@@ -50,7 +50,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 2
+            pollution = 2,
         },
     },
     energy_usage = "550kW",
@@ -64,7 +64,7 @@ ENTITY {
                     line_length = 21,
                     frame_count = 125,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(-64, -46)
+                    shift = util.by_pixel(-64, -46),
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/micro-mine/a1-mask.png",
@@ -74,7 +74,7 @@ ENTITY {
                     frame_count = 125,
                     animation_speed = 0.4,
                     shift = util.by_pixel(-64, -46),
-                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0}
+                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/micro-mine/a2.png",
@@ -83,7 +83,7 @@ ENTITY {
                     line_length = 21,
                     frame_count = 125,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(32, -46)
+                    shift = util.by_pixel(32, -46),
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/micro-mine/a2-mask.png",
@@ -93,7 +93,7 @@ ENTITY {
                     frame_count = 125,
                     animation_speed = 0.4,
                     shift = util.by_pixel(32, -46),
-                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0}
+                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/micro-mine/a3.png",
@@ -102,7 +102,7 @@ ENTITY {
                     line_length = 21,
                     frame_count = 125,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(112, -46)
+                    shift = util.by_pixel(112, -46),
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/micro-mine/a3-mask.png",
@@ -112,14 +112,14 @@ ENTITY {
                     frame_count = 125,
                     animation_speed = 0.4,
                     shift = util.by_pixel(112, -46),
-                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0}
+                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0},
                 },
-            }
+            },
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/micro-mine.ogg", volume = 1.5},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/micro-mine.ogg", volume = 0.3},
-    }
+    },
 }

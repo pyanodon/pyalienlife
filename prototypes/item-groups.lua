@@ -1,150 +1,150 @@
-data:extend {
+data:extend{
     {
         type = "item-group",
         name = "py-alienlife",
         order = "v",
         icon = "__pyalienlifegraphics__/graphics/technology/item-group.png",
-        icon_size = 64
+        icon_size = 64,
     },
     -- buildings
     {
         type = "item-subgroup",
         name = "py-alienlife-buildings-mk01",
         group = "py-alienlife",
-        order = "a-a"
+        order = "a-a",
     },
     {
         type = "item-subgroup",
         name = "py-alienlife-farm-buildings-mk01",
         group = "py-alienlife",
-        order = "a-a-b"
+        order = "a-a-b",
     },
     {
         type = "item-subgroup",
         name = "py-alienlife-buildings-mk02",
         group = "py-alienlife",
-        order = "a-b"
+        order = "a-b",
     },
     {
         type = "item-subgroup",
         name = "py-alienlife-farm-buildings-mk02",
         group = "py-alienlife",
-        order = "a-b-b"
+        order = "a-b-b",
     },
     {
         type = "item-subgroup",
         name = "py-alienlife-buildings-mk03",
         group = "py-alienlife",
-        order = "a-c"
+        order = "a-c",
     },
     {
         type = "item-subgroup",
         name = "py-alienlife-farm-buildings-mk03",
         group = "py-alienlife",
-        order = "a-c-b"
+        order = "a-c-b",
     },
     {
         type = "item-subgroup",
         name = "py-alienlife-buildings-mk04",
         group = "py-alienlife",
-        order = "a-d"
+        order = "a-d",
     },
     {
         type = "item-subgroup",
         name = "py-alienlife-farm-buildings-mk04",
         group = "py-alienlife",
-        order = "a-d-b"
+        order = "a-d-b",
     },
     {
         type = "item-subgroup",
         name = "py-alienlife-buildings-others",
         group = "py-alienlife",
-        order = "a-e"
+        order = "a-e",
     },
     {
         type = "item-subgroup",
         name = "py-alienlife-special-creatures",
         group = "py-alienlife",
-        order = "a-ef"
+        order = "a-ef",
     },
     {
         type = "item-subgroup",
         name = "py-alienlife-biofluid-network",
         group = "py-alienlife",
-        order = "a-eg"
+        order = "a-eg",
     },
     -- solids
     {
         type = "item-subgroup",
         name = "py-alienlife-science",
         group = "py-alienlife",
-        order = "ba"
+        order = "ba",
     },
     {
         type = "item-subgroup",
         name = "py-alienlife-vatbrain",
         group = "production",
-        order = "fb"
+        order = "fb",
     },
     {
         type = "item-subgroup",
         name = "py-alienlife-items",
         group = "py-alienlife",
-        order = "bb"
+        order = "bb",
     },
     {
         type = "item-subgroup",
         name = "py-alienlife-phytomining",
         group = "py-rawores",
-        order = "xd"
+        order = "xd",
     },
     {
         type = "item-subgroup",
         name = "py-alienlife-replicators",
         group = "py-alienlife",
-        order = "bc"
+        order = "bc",
     },
     {
         type = "item-subgroup",
         name = "py-alienlife-native-flora-smartfarm",
         group = "py-alienlife",
-        order = "bc-b"
+        order = "bc-b",
     },
     {
         type = "item-subgroup",
         name = "py-alienlife-genetics",
         group = "py-alienlife",
-        order = "bd"
+        order = "bd",
     },
     {
         type = "item-subgroup",
         name = "py-alienlife-food",
         group = "py-alienlife",
-        order = "be"
+        order = "be",
     },
     {
         type = "item-subgroup",
         name = "py-alienlife-used",
         group = "py-alienlife",
-        order = "bf"
+        order = "bf",
     },
     {
         type = "item-subgroup",
         name = "py-alienlife-creature-product",
         group = "py-alienlife",
-        order = "bbb"
+        order = "bbb",
     },
     {
         type = "item-subgroup",
         name = "py-alienlife-fertilizer",
         group = "py-alienlife",
-        order = "bbc"
+        order = "bbc",
     },
     {
         type = "item-subgroup",
         name = "py-alienlife-anorganics",
         group = "py-alienlife",
-        order = "bba"
+        order = "bba",
     },
 
 
@@ -153,25 +153,25 @@ data:extend {
         type = "item-subgroup",
         name = "py-alienlife-fluids",
         group = "py-alienlife",
-        order = "ca"
+        order = "ca",
     },
     {
         type = "item-subgroup",
         name = "py-alienlife-gases",
         group = "py-alienlife",
-        order = "cc"
+        order = "cc",
     },
     {
         type = "item-subgroup",
         name = "py-alienlife-psc-chelator",
         group = "py-alienlife",
-        order = "caa"
+        order = "caa",
     },
     {
         type = "item-subgroup",
         name = "py-alienlife-xenogenic",
         group = "py-alienlife",
-        order = "cab"
+        order = "cab",
     },
 
     -- codex
@@ -179,31 +179,31 @@ data:extend {
         type = "item-subgroup",
         name = "py-alienlife-samples",
         group = "py-alienlife",
-        order = "da"
+        order = "da",
     },
     {
         type = "item-subgroup",
         name = "py-alienlife-codex",
         group = "py-alienlife",
-        order = "db"
+        order = "db",
     },
     {
         type = "item-subgroup",
         name = "py-alienlife-codex-mk02",
         group = "py-alienlife",
-        order = "dc"
+        order = "dc",
     },
     {
         type = "item-subgroup",
         name = "py-alienlife-codex-mk03",
         group = "py-alienlife",
-        order = "dd"
+        order = "dd",
     },
     {
         type = "item-subgroup",
         name = "py-alienlife-codex-mk04",
         group = "py-alienlife",
-        order = "df"
+        order = "df",
     },
 
     -- animals
@@ -361,13 +361,13 @@ data:extend {
         type = "item-subgroup",
         name = "py-alienlife-plants",
         group = "py-alienlife",
-        order = "f"
+        order = "f",
     },
     {
         type = "item-subgroup",
         name = "py-alienlife-latex",
         group = "py-alienlife",
-        order = "f-aa"
+        order = "f-aa",
     },
     {
         type = "item-subgroup",
@@ -379,7 +379,7 @@ data:extend {
         type = "item-subgroup",
         name = "py-alienlife-ralesia-smartfarm",
         group = "py-alienlife",
-        order = "f-aa"
+        order = "f-aa",
     },
     {
         type = "item-subgroup",
@@ -391,7 +391,7 @@ data:extend {
         type = "item-subgroup",
         name = "py-alienlife-rennea-smartfarm",
         group = "py-alienlife",
-        order = "f-ba"
+        order = "f-ba",
     },
     {
         type = "item-subgroup",
@@ -421,7 +421,7 @@ data:extend {
         type = "item-subgroup",
         name = "py-alienlife-tuuphra-smartfarm",
         group = "py-alienlife",
-        order = "f-da"
+        order = "f-da",
     },
     {
         type = "item-subgroup",
@@ -433,7 +433,7 @@ data:extend {
         type = "item-subgroup",
         name = "py-alienlife-grod-smartfarm",
         group = "py-alienlife",
-        order = "f-ea"
+        order = "f-ea",
     },
     {
         type = "item-subgroup",
@@ -481,7 +481,7 @@ data:extend {
         type = "item-subgroup",
         name = "py-alienlife-fungi",
         group = "py-alienlife",
-        order = "g"
+        order = "g",
     },
     {
         type = "item-subgroup",
@@ -511,7 +511,7 @@ data:extend {
         type = "item-subgroup",
         name = "py-alienlife-moon",
         group = "py-alienlife",
-        order = "g-ea"
+        order = "g-ea",
     },
     {
         type = "item-subgroup",
@@ -541,12 +541,12 @@ data:extend {
         type = "item-subgroup",
         name = "py-alienlife-turd-modules",
         group = "py-alienlife",
-        order = "z-b"
+        order = "z-b",
     },
     {
         type = "item-subgroup",
         name = "py-alienlife-compost",
         group = "py-alienlife",
-        order = "z-c"
+        order = "z-c",
     },
 }

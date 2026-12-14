@@ -2,7 +2,7 @@ local P = {}
 
 local no_fuel_map_tag = {
     type = "virtual",
-    name = "no-fuel"
+    name = "no-fuel",
 }
 
 ---Is this caravan currently doing anything?
@@ -45,8 +45,8 @@ function P.remove_alert(entity)
             -- You could use train alerts which have the wrong notification string but *do* stack
             -- player.remove_alert({prototype = prototype, type = defines.alert_type.train_out_of_fuel})
             -- If we specify more than one criteria here, it'll only pay attention to one for some reason
-            player.remove_alert {
-                entity = entity
+            player.remove_alert{
+                entity = entity,
             }
         end
     end

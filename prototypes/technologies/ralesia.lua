@@ -16,9 +16,9 @@ TECHNOLOGY {
     }
 }
 ]]
-TECHNOLOGY("ralesia"):set_fields {icon = "__pyalienlifegraphics__/graphics/technology/ralesia-mk01.png"}
+TECHNOLOGY("ralesia"):set_fields{icon = "__pyalienlifegraphics__/graphics/technology/ralesia-mk01.png"}
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "ralesia-mk02",
     icon = "__pyalienlifegraphics__/graphics/technology/ralesia-mk02.png",
@@ -34,11 +34,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"py-science-pack-2",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "ralesia-mk03",
     icon = "__pyalienlifegraphics__/graphics/technology/ralesia-mk03.png",
@@ -56,11 +56,11 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"py-science-pack-3",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "ralesia-mk04",
     icon = "__pyalienlifegraphics__/graphics/technology/ralesia-mk04.png",
@@ -80,6 +80,6 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"py-science-pack-4",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

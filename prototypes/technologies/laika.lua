@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "laika",
     icon = "__pyalienlifegraphics3__/graphics/technology/laika.png",
@@ -19,6 +19,6 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"py-science-pack-4",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

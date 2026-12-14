@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "botany-mk01",
     icon = "__pyalienlifegraphics__/graphics/technology/botany-mk01.png",
@@ -11,11 +11,11 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "botany-mk02",
     icon = "__pyalienlifegraphics__/graphics/technology/botany-mk02.png",
@@ -30,11 +30,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"py-science-pack-2",       1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "botany-mk03",
     icon = "__pyalienlifegraphics__/graphics/technology/botany-mk03.png",
@@ -50,11 +50,11 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"production-science-pack", 1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "botany-mk04",
     icon = "__pyalienlifegraphics__/graphics/technology/botany-mk04.png",
@@ -72,6 +72,6 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"utility-science-pack",    1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

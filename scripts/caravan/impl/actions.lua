@@ -21,7 +21,7 @@ local function get_outpost_inventory(outpost)
     elseif type == "spider-vehicle" then
         return outpost.get_inventory(defines.inventory.spider_trunk)
     elseif caravan_prototypes[outpost.name] then
-        local caravan_data = storage.caravans[outpost.unit_number--[[@as int]]]
+        local caravan_data = storage.caravans[ outpost.unit_number --[[@as int]] ]
         return caravan_data.inventory
     end
 end
@@ -50,18 +50,18 @@ local function transfer_filtered_items(input_inventory, output_inventory, item, 
     if inventory_count == goal then
         return true
     elseif inventory_count > goal then
-        local inserted_count = output_inventory.insert {name = item, count = inventory_count - goal}
-        if inserted_count ~= 0 then input_inventory.remove {name = item, count = inserted_count} end
+        local inserted_count = output_inventory.insert{name = item, count = inventory_count - goal}
+        if inserted_count ~= 0 then input_inventory.remove{name = item, count = inserted_count} end
         input_inventory.sort_and_merge()
         output_inventory.sort_and_merge()
         return inserted_count == inventory_count - goal
     elseif inventory_count < goal then
-        local removed_count = output_inventory.remove {name = item, count = goal - inventory_count}
+        local removed_count = output_inventory.remove{name = item, count = goal - inventory_count}
         if removed_count ~= 0 then
-            local inserted_count = input_inventory.insert {name = item, count = removed_count}
+            local inserted_count = input_inventory.insert{name = item, count = removed_count}
             local couldnt_fit = removed_count - inserted_count
             if couldnt_fit ~= 0 then
-                output_inventory.insert {name = item, count = couldnt_fit}; return false
+                output_inventory.insert{name = item, count = couldnt_fit}; return false
             end
         end
         input_inventory.sort_and_merge()
@@ -76,13 +76,13 @@ local function transfer_filtered_items_1(input_inventory, output_inventory, item
     if inventory_count >= goal then
         return true
     else
-        local removed_count = output_inventory.remove {name = item, count = goal - inventory_count}
+        local removed_count = output_inventory.remove{name = item, count = goal - inventory_count}
         local inserted_count = 0
         if removed_count ~= 0 then
-            inserted_count = input_inventory.insert {name = item, count = removed_count}
+            inserted_count = input_inventory.insert{name = item, count = removed_count}
             local couldnt_fit = removed_count - inserted_count
             if couldnt_fit ~= 0 then
-                output_inventory.insert {name = item, count = couldnt_fit}
+                output_inventory.insert{name = item, count = couldnt_fit}
             end
         end
         input_inventory.sort_and_merge()
@@ -97,13 +97,13 @@ local function transfer_filtered_items_2(input_inventory, output_inventory, item
     if inventory_count <= goal then
         return true
     else
-        local removed_count = output_inventory.remove {name = item, count = inventory_count - goal}
+        local removed_count = output_inventory.remove{name = item, count = inventory_count - goal}
         local inserted_count = 0
         if removed_count ~= 0 then
-            inserted_count = input_inventory.insert {name = item, count = removed_count}
+            inserted_count = input_inventory.insert{name = item, count = removed_count}
             local couldnt_fit = removed_count - inserted_count
             if couldnt_fit ~= 0 then
-                output_inventory.insert {name = item, count = couldnt_fit}
+                output_inventory.insert{name = item, count = couldnt_fit}
             end
         end
         input_inventory.sort_and_merge()
@@ -122,11 +122,11 @@ local function transfer_fluid_to_caravan(caravan_data, outpost, fluid, action, m
     local output = caravan_data.fluid or {amount = 0, temperature = 15, name = ""}
 
     local total_output_volume = caravan_prototypes[caravan_data.entity.name].max_volume
-    local remaining_space = total_output_volume--[[@cast -?]] - output.amount
+    local remaining_space = total_output_volume --[[@cast -?]] - output.amount
     local goal = math.min(max_transfer, remaining_space)
     if goal <= 0 then return true end
 
-    local amount_to_transfer = outpost.extract_fluid({name = input.name, amount = goal})
+    local amount_to_transfer = outpost.extract_fluid{name = input.name, amount = goal}
 
     output.temperature = math.floor((output.amount * output.temperature + amount_to_transfer * input.temperature) / (output.amount + amount_to_transfer))
     output.amount = output.amount + amount_to_transfer
@@ -158,11 +158,11 @@ local function transfer_fluid_from_caravan(caravan_data, outpost, fluid, action,
     local goal = math.min(max_transfer, input.amount)
     if goal <= 0 then return true end
 
-    local amount_transfered = outpost.insert_fluid({
+    local amount_transfered = outpost.insert_fluid{
         amount = goal,
         name = input.name,
-        temperature = input.temperature
-    })
+        temperature = input.temperature,
+    }
 
     input.amount = input.amount - amount_transfered
     if input.amount == 0 then
@@ -193,7 +193,7 @@ end
 
 local target_offset = {0, -0.3}
 function P.render_altmode_icon(caravan_data)
-    caravan_data.alt_mode_light = rendering.draw_sprite {
+    caravan_data.alt_mode_light = rendering.draw_sprite{
         sprite = "utility/entity_info_dark_background",
         target = caravan_data.entity,
         target_offset = target_offset,
@@ -201,9 +201,9 @@ function P.render_altmode_icon(caravan_data)
         render_layer = "wires-above",
         only_in_alt_mode = true,
         x_scale = 0.9,
-        y_scale = 0.9
+        y_scale = 0.9,
     }.id
-    caravan_data.alt_mode = rendering.draw_sprite {
+    caravan_data.alt_mode = rendering.draw_sprite{
         sprite = "fluid/" .. caravan_data.fluid.name,
         target = caravan_data.entity,
         target_offset = target_offset,
@@ -211,7 +211,7 @@ function P.render_altmode_icon(caravan_data)
         render_layer = "wires-above",
         only_in_alt_mode = true,
         x_scale = 1.2,
-        y_scale = 1.2
+        y_scale = 1.2,
     }.id
 end
 
@@ -409,12 +409,12 @@ end
 
 function P.detonate(caravan_data, schedule, action)
     local entity = caravan_data.entity
-    entity.surface.create_entity {
+    entity.surface.create_entity{
         name = "atomic-rocket",
         position = entity.position,
         target = entity,
         speed = 1,
-        max_range = 0.1
+        max_range = 0.1,
     }
     entity.die("enemy", entity)
     return "nuke"
@@ -827,7 +827,7 @@ Caravan.free_actions = { -- actions that don't use fuel
     ["store-specific-food"] = true,
     ["detonate"] = true,
     ["circuit-condition"] = true,
-    ["circuit-condition-static"] = true
+    ["circuit-condition-static"] = true,
 }
 
 return P

@@ -1,7 +1,7 @@
 local MODULE_SLOTS = 3
 local FULL_CRAFTING_SPEED = .6 -- crafting speed when full of mk01 modules
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "antelope-enclosure-mk01",
     energy_required = 1,
@@ -15,11 +15,11 @@ RECIPE {
         {type = "item", name = "processing-unit",       amount = 40},
     },
     results = {
-        {type = "item", name = "antelope-enclosure-mk01", amount = 1}
-    }
+        {type = "item", name = "antelope-enclosure-mk01", amount = 1},
+    },
 }:add_unlock("schrodinger-antelope")
 
-ITEM {
+ITEM{
     type = "item",
     name = "antelope-enclosure-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/antelope-enclosure-mk01.png",
@@ -28,10 +28,10 @@ ITEM {
     subgroup = "py-alienlife-buildings-others",
     order = "d",
     place_result = "antelope-enclosure-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "antelope-enclosure-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/antelope-enclosure-mk01.png",
@@ -54,7 +54,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 3
+            pollution = 3,
         },
     },
     energy_usage = "5MW",
@@ -73,7 +73,7 @@ ENTITY {
                     height = 160,
                     draw_as_glow = true,
                     animation_speed = 0.25,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(-32, -128),
@@ -88,7 +88,7 @@ ENTITY {
                     height = 160,
                     draw_as_glow = true,
                     animation_speed = 0.25,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(128, -128),
@@ -103,7 +103,7 @@ ENTITY {
                     height = 160,
                     draw_as_glow = true,
                     animation_speed = 0.25,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(240, -128),
@@ -118,7 +118,7 @@ ENTITY {
                     height = 160,
                     draw_as_glow = true,
                     animation_speed = 0.25,
-                }
+                },
             },
             --circle
             {
@@ -134,7 +134,7 @@ ENTITY {
                     height = 512,
                     draw_as_glow = true,
                     animation_speed = 0.4,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(-192, -208),
@@ -149,7 +149,7 @@ ENTITY {
                     height = 512,
                     draw_as_glow = true,
                     animation_speed = 0.4,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(-96, -208),
@@ -164,7 +164,7 @@ ENTITY {
                     height = 512,
                     draw_as_glow = true,
                     animation_speed = 0.4,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(0, -208),
@@ -179,7 +179,7 @@ ENTITY {
                     height = 512,
                     draw_as_glow = true,
                     animation_speed = 0.4,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(96, -208),
@@ -194,7 +194,7 @@ ENTITY {
                     height = 512,
                     draw_as_glow = true,
                     animation_speed = 0.4,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(192, -208),
@@ -209,7 +209,7 @@ ENTITY {
                     height = 512,
                     draw_as_glow = true,
                     animation_speed = 0.4,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(288, -208),
@@ -224,7 +224,7 @@ ENTITY {
                     height = 512,
                     draw_as_glow = true,
                     animation_speed = 0.4,
-                }
+                },
             },
 
             --gazels
@@ -241,7 +241,7 @@ ENTITY {
                     height = 160,
                     draw_as_glow = true,
                     animation_speed = 0.25,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(-32, -448),
@@ -256,7 +256,7 @@ ENTITY {
                     height = 160,
                     draw_as_glow = true,
                     animation_speed = 0.25,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(128, -448),
@@ -271,7 +271,7 @@ ENTITY {
                     height = 160,
                     draw_as_glow = true,
                     animation_speed = 0.25,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(-192, -288),
@@ -286,7 +286,7 @@ ENTITY {
                     height = 160,
                     draw_as_glow = true,
                     animation_speed = 0.25,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(-32, -288),
@@ -301,7 +301,7 @@ ENTITY {
                     height = 160,
                     draw_as_glow = true,
                     animation_speed = 0.25,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(128, -288),
@@ -316,7 +316,7 @@ ENTITY {
                     height = 160,
                     draw_as_glow = true,
                     animation_speed = 0.25,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(240, -288),
@@ -331,7 +331,7 @@ ENTITY {
                     height = 160,
                     draw_as_glow = true,
                     animation_speed = 0.25,
-                }
+                },
             },
 
             {
@@ -347,7 +347,7 @@ ENTITY {
                     height = 96,
                     draw_as_glow = true,
                     animation_speed = 0.25,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(-32, -0),
@@ -362,7 +362,7 @@ ENTITY {
                     height = 96,
                     draw_as_glow = true,
                     animation_speed = 0.25,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(128, -0),
@@ -377,7 +377,7 @@ ENTITY {
                     height = 96,
                     draw_as_glow = true,
                     animation_speed = 0.25,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(128, 16),
@@ -392,7 +392,7 @@ ENTITY {
                     height = 96,
                     draw_as_glow = true,
                     animation_speed = 0.25,
-                }
+                },
             },
 
         },
@@ -402,20 +402,20 @@ ENTITY {
                     filename = "__pyalienlifegraphics__/graphics/entity/antelope-enclosure/r.png",
                     width = 544,
                     height = 800,
-                    shift = util.by_pixel(0, -128)
+                    shift = util.by_pixel(0, -128),
                 },
                 {
                     filename = "__pyalienlifegraphics__/graphics/entity/antelope-enclosure/m.png",
                     width = 544,
                     height = 800,
                     shift = util.by_pixel(0, -128),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics__/graphics/entity/antelope-enclosure/ao.png",
                     width = 608,
                     height = 832,
-                    shift = util.by_pixel(0, -112)
+                    shift = util.by_pixel(0, -112),
                 },
                 {
                     filename = "__pyalienlifegraphics__/graphics/entity/antelope-enclosure/l.png",
@@ -438,5 +438,5 @@ ENTITY {
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/antelope-enclosure.ogg", volume = 0.8},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/antelope-enclosure.ogg", volume = 0.3},
-    }
+    },
 }

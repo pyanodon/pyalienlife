@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kmauts",
     categories = {"creature-chamber"},
@@ -19,10 +19,10 @@ RECIPE {
     results = {
         {type = "item", name = "kmauts", amount = 1},
     },
-    icons = py.composite_icon("kmauts", "kmauts-codex")
+    icons = py.composite_icon("kmauts", "kmauts-codex"),
 }:add_unlock("kmauts")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kmauts-codex",
     categories = {"crafting"},
@@ -84,7 +84,8 @@ RECIPE {
     subgroup = 'py-alienlife-kmauts',
     order = 'a',
 }:add_unlock("growth-hormone")
-]] --
+]]
+--
 
 
 
@@ -92,7 +93,7 @@ RECIPE {
 
 
 ---caged---
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "caged-kmauts",
     categories = {"crafting"},
@@ -107,7 +108,7 @@ RECIPE {
     },
 }:add_unlock("kmauts")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "uncaged-kmauts",
     categories = {"crafting"},

@@ -2,7 +2,7 @@
 --------------------------SEA WEED-----------------------
 data.raw.planet.nauvis.map_gen_settings.autoplace_settings.entity.settings.seaweed = {}
 
-data:extend {
+data:extend{
     {
         type = "fish",
         name = "seaweed",
@@ -22,34 +22,34 @@ data:extend {
                 priority = "extra-high",
                 blend_mode = "additive-soft",
                 width = 32,
-                height = 32
+                height = 32,
             },
             {
                 filename = "__pyalienlifegraphics2__/graphics/icons/seaweed-water-02.png",
                 priority = "extra-high",
                 blend_mode = "additive-soft",
                 width = 32,
-                height = 32
+                height = 32,
             },
             {
                 filename = "__pyalienlifegraphics2__/graphics/icons/seaweed-water-02.png",
                 priority = "extra-high",
                 blend_mode = "additive-soft",
                 width = 32,
-                height = 32
+                height = 32,
             },
             {
                 filename = "__pyalienlifegraphics2__/graphics/icons/seaweed-water-02.png",
                 priority = "extra-high",
                 blend_mode = "additive-soft",
                 width = 32,
-                height = 32
-            }
+                height = 32,
+            },
         },
         autoplace = {
             probability_expression = 0.004,
-            order = "seaweed"
+            order = "seaweed",
         },
-        protected_from_tile_building = false
-    }
+        protected_from_tile_building = false,
+    },
 }

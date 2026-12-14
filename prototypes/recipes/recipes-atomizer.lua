@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "blood-to-iron",
     categories = {"atomizer"},
@@ -14,7 +14,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "meat-to-iron",
     categories = {"atomizer"},
@@ -30,7 +30,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "meat-and-gut-to-copper",
     categories = {"atomizer"},
@@ -47,7 +47,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arthropod-blood-to-copper",
     categories = {"atomizer"},
@@ -63,7 +63,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tuuphra-to-copper",
     categories = {"atomizer"},
@@ -79,7 +79,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "meat-to-copper",
     categories = {"atomizer"},
@@ -95,7 +95,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "guts-to-copper",
     categories = {"atomizer"},
@@ -111,7 +111,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fish-to-iron",
     categories = {"atomizer"},
@@ -127,7 +127,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tuupha-to-iron",
     categories = {"atomizer"},
@@ -143,7 +143,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fawogae-to-iron",
     categories = {"atomizer"},
@@ -159,7 +159,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fish-oil-to-tin",
     categories = {"atomizer"},
@@ -175,7 +175,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "meat-to-nitrogen",
     categories = {"atomizer"},
@@ -191,7 +191,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "guts-to-chlorine",
     categories = {"atomizer"},
@@ -207,7 +207,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "blood-to-chlorine",
     categories = {"atomizer"},
@@ -223,7 +223,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "brain-guts-to-zinc",
     categories = {"atomizer"},
@@ -240,7 +240,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "grod-to-zinc",
     categories = {"atomizer"},
@@ -256,7 +256,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "blood-to-zinc",
     categories = {"atomizer"},
@@ -272,7 +272,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bhoddos-to-ti",
     categories = {"atomizer"},
@@ -288,7 +288,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "navens-to-ti",
     categories = {"atomizer"},
@@ -304,7 +304,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yaedol-to-sulfur",
     categories = {"atomizer"},
@@ -320,7 +320,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fawogae-to-sulfur",
     categories = {"atomizer"},
@@ -336,7 +336,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rennea-to-copper",
     categories = {"atomizer"},
@@ -352,7 +352,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yaedols-to-copper",
     categories = {"atomizer"},
@@ -368,7 +368,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "brain-to-zinc",
     categories = {"atomizer"},
@@ -384,7 +384,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "guts-to-zinc",
     categories = {"atomizer"},
@@ -400,7 +400,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "carapace-to-al",
     categories = {"atomizer"},
@@ -416,7 +416,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "spikes-to-mo",
     categories = {"atomizer"},
@@ -432,7 +432,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tuuphra-to-mo",
     categories = {"atomizer"},
@@ -448,7 +448,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cridren-seeds-to-mo",
     categories = {"atomizer"},
@@ -464,7 +464,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yotoi-leaves-to-chromium",
     categories = {"atomizer"},
@@ -480,7 +480,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yotoi-fruit-to-chromium",
     categories = {"atomizer"},
@@ -496,7 +496,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "meat-to-chromium",
     categories = {"atomizer"},
@@ -512,7 +512,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yotoi-seed-to-chromium",
     categories = {"atomizer"},
@@ -528,7 +528,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "meat-to-tin",
     categories = {"atomizer"},
@@ -544,7 +544,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fish-to-tin",
     categories = {"atomizer"},
@@ -560,7 +560,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yotoi-fruit-to-tin",
     categories = {"atomizer"},
@@ -576,7 +576,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "grod-to-tin",
     categories = {"atomizer"},
@@ -592,7 +592,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "navens-to-tin",
     categories = {"atomizer"},
@@ -608,7 +608,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "manure-to-nitrogen",
     categories = {"atomizer"},
@@ -624,7 +624,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-scales-to-uranium",
     categories = {"atomizer"},
@@ -640,7 +640,7 @@ RECIPE {
     --main_product = 'cocoon',
 }:add_unlock("molecular-decohesion-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-poop-to-borax",
     categories = {"atomizer"},
@@ -658,7 +658,7 @@ RECIPE {
 
 if mods.pyalternativeenergy then
     -- DEPRECATE: probably deprecate this in next major py update in favor of chain in breaking changes branch
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "chitin-to-geothermal-water",
         categories = {"atomizer"},

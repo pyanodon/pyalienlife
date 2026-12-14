@@ -31,7 +31,7 @@ Biofluid.type = {
     ---@class Biofluid.type.provider
     provider = 3,
     ---@class Biofluid.type.requester
-    requester = 4
+    requester = 4,
 }
 
 ---@enum Biofluid.biorobot_status
@@ -41,7 +41,7 @@ Biofluid.biorobot_status = {
     ---@class Biofluid.biorobot_status.dropping_off
     dropping_off = 2,
     ---@class Biofluid.biorobot_status.returning
-    returning = 3
+    returning = 3,
 }
 
 ---@enum Biofluid.bioport_status
@@ -55,7 +55,7 @@ Biofluid.bioport_status = {
     ---@class Biofluid.bioport_status.full_output
     full_output = 4,
     ---@class Biofluid.bioport_status.working
-    working = 5
+    working = 5,
 }
 
 Biofluid.bioport_status_locale = {
@@ -63,7 +63,7 @@ Biofluid.bioport_status_locale = {
     [Biofluid.bioport_status.no_creature] = {"entity-status.no-creature"},
     [Biofluid.bioport_status.no_biofluid_network] = {"entity-status.no-biofluid-network"},
     [Biofluid.bioport_status.full_output] = {"entity-status.full-output"},
-    [Biofluid.bioport_status.working] = {"entity-status.working"}
+    [Biofluid.bioport_status.working] = {"entity-status.working"},
 }
 
 Biofluid.status_image = {
@@ -71,14 +71,14 @@ Biofluid.status_image = {
     [Biofluid.bioport_status.no_creature] = "utility/status_not_working",
     [Biofluid.bioport_status.no_biofluid_network] = "utility/status_yellow",
     [Biofluid.bioport_status.full_output] = "utility/status_yellow",
-    [Biofluid.bioport_status.working] = "utility/status_working"
+    [Biofluid.bioport_status.working] = "utility/status_working",
 }
 
 Biofluid.status_icons = {
     [Biofluid.bioport_status.no_food] = "utility.fuel_icon",
     [Biofluid.bioport_status.no_creature] = "no_module_animal",
     [Biofluid.bioport_status.no_biofluid_network] = "utility.too_far_from_roboport_icon",
-    [Biofluid.bioport_status.full_output] = "utility.warning_icon"
+    [Biofluid.bioport_status.full_output] = "utility.warning_icon",
 }
 
 Biofluid.diode_colors = {
@@ -86,7 +86,7 @@ Biofluid.diode_colors = {
     [Biofluid.bioport_status.no_creature] = defines.entity_status_diode.red,
     [Biofluid.bioport_status.no_biofluid_network] = defines.entity_status_diode.yellow,
     [Biofluid.bioport_status.full_output] = defines.entity_status_diode.yellow,
-    [Biofluid.bioport_status.working] = defines.entity_status_diode.green
+    [Biofluid.bioport_status.working] = defines.entity_status_diode.green,
 }
 
 Biofluid.equality_operators = {"=", ">", "≥", "<", "≤", "≠"}
@@ -94,7 +94,7 @@ Biofluid.equality_operators = {"=", ">", "≥", "<", "≤", "≠"}
 Biofluid.tank_size = 100000
 Biofluid.max_request_size = 100000
 
-py.assert_type (
+py.assert_type(
     mod_data.biofluid,
     "table",
     "ERROR: pY mod data [biofluid] is invalid"

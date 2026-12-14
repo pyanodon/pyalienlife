@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mining-with-fluid",
     icon = "__pyalienlifegraphics2__/graphics/technology/mining-with-fluid.png",
@@ -11,6 +11,6 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
         },
-        time = 30
-    }
+        time = 30,
+    },
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rc-mk01",
     energy_required = 10,
@@ -15,11 +15,11 @@ RECIPE {
         {type = "item", name = "steam-engine",       amount = 3},
     },
     results = {
-        {type = "item", name = "rc-mk01", amount = 1}
-    }
+        {type = "item", name = "rc-mk01", amount = 1},
+    },
 }:add_unlock("biotech-machines-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rc-mk02",
     energy_required = 10,
@@ -37,11 +37,11 @@ RECIPE {
         {type = "item", name = "neuroprocessor",   amount = 20},
     },
     results = {
-        {type = "item", name = "rc-mk02", amount = 1}
-    }
+        {type = "item", name = "rc-mk02", amount = 1},
+    },
 }:add_unlock("biotech-machines-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rc-mk03",
     energy_required = 10,
@@ -59,11 +59,11 @@ RECIPE {
         {type = "item", name = "small-parts-03",       amount = 100},
     },
     results = {
-        {type = "item", name = "rc-mk03", amount = 1}
-    }
+        {type = "item", name = "rc-mk03", amount = 1},
+    },
 }:add_unlock("biotech-machines-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rc-mk04",
     energy_required = 10,
@@ -81,8 +81,8 @@ RECIPE {
         {type = "item", name = "low-density-structure", amount = 100},
     },
     results = {
-        {type = "item", name = "rc-mk04", amount = 1}
-    }
+        {type = "item", name = "rc-mk04", amount = 1},
+    },
 }:add_unlock("biotech-machines-mk04")
 
 for i = 1, 4 do
@@ -91,7 +91,7 @@ for i = 1, 4 do
     local icon_size = 64
     local module_slots = 2 * i
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -100,10 +100,10 @@ for i = 1, 4 do
         subgroup = "py-alienlife-buildings-mk0" .. i,
         order = "h",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -122,7 +122,7 @@ for i = 1, 4 do
         icons_positioning = {{
             inventory_index = defines.inventory.crafter_modules,
             scale = 1.7,
-            shift = util.by_pixel(-22, -110)
+            shift = util.by_pixel(-22, -110),
         }},
         module_slots = module_slots,
         allowed_effects = {"speed", "consumption", "pollution", "productivity"},
@@ -133,7 +133,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 0.5 * i
+                pollution = 0.5 * i,
             },
         },
         energy_usage = (500 * i) .. "kW",
@@ -152,8 +152,8 @@ for i = 1, 4 do
                         height = 192,
                         line_length = 10,
                         animation_speed = 0.3,
-                        priority = "medium"
-                    }
+                        priority = "medium",
+                    },
                 },
                 {
                     north_position = util.by_pixel(-112, 48),
@@ -167,8 +167,8 @@ for i = 1, 4 do
                         height = 160,
                         line_length = 10,
                         animation_speed = 0.5,
-                        priority = "medium"
-                    }
+                        priority = "medium",
+                    },
                 },
                 {
                     north_position = util.by_pixel(160, -176),
@@ -182,8 +182,8 @@ for i = 1, 4 do
                         height = 160,
                         line_length = 10,
                         animation_speed = 0.5,
-                        priority = "medium"
-                    }
+                        priority = "medium",
+                    },
                 },
                 {
                     north_position = util.by_pixel(-48, -192),
@@ -198,8 +198,8 @@ for i = 1, 4 do
                         line_length = 20,
                         animation_speed = 0.3,
                         draw_as_glow = true,
-                        priority = "medium"
-                    }
+                        priority = "medium",
+                    },
                 },
                 {
                     north_position = util.by_pixel(-48, -192),
@@ -214,8 +214,8 @@ for i = 1, 4 do
                         line_length = 20,
                         animation_speed = 0.3,
                         draw_as_glow = true,
-                        priority = "medium"
-                    }
+                        priority = "medium",
+                    },
                 },
             },
             animation = {
@@ -256,7 +256,7 @@ for i = 1, 4 do
                         priority = "extra-high",
                         shift = util.by_pixel(0, -0),
                     },
-                }
+                },
             },
         },
         fluid_boxes_off_when_no_fluid_recipe = true,
@@ -267,35 +267,35 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {4.5, 10.5}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "input", position = {4.5, 10.5}, direction = defines.direction.south}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {6.5, 10.5}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "input", position = {6.5, 10.5}, direction = defines.direction.south}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {0.5, 10.5}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "input", position = {0.5, 10.5}, direction = defines.direction.south}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 pipe_covers = py.pipe_covers(true, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-1.5, 10.5}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {-1.5, 10.5}, direction = defines.direction.south}},
             },
         },
         impact_category = "metal",
         working_sound = {
-            sound = {filename = "__pyalienlifegraphics2__/sounds/rc.ogg", volume = 0.7, audible_distance_modifier = 1,},
-            idle_sound = {filename = "__pyalienlifegraphics2__/sounds/rc.ogg", volume = 0.4, audible_distance_modifier = 1,},
+            sound = {filename = "__pyalienlifegraphics2__/sounds/rc.ogg", volume = 0.7, audible_distance_modifier = 1},
+            idle_sound = {filename = "__pyalienlifegraphics2__/sounds/rc.ogg", volume = 0.4, audible_distance_modifier = 1},
             max_sounds_per_prototype = 1,
-        }
+        },
     }
 end

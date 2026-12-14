@@ -1,255 +1,255 @@
 local modules = {
     ["arqad-hive-mk01"] = {
-        "arqad"
+        "arqad",
     },
     ["arqad-hive-mk02"] = {
-        "arqad"
+        "arqad",
     },
     ["arqad-hive-mk03"] = {
-        "arqad"
+        "arqad",
     },
     ["arqad-hive-mk04"] = {
-        "arqad"
+        "arqad",
     },
     ["arthurian-pen-mk01"] = {
-        "arthurian"
+        "arthurian",
     },
     ["arthurian-pen-mk02"] = {
-        "arthurian"
+        "arthurian",
     },
     ["arthurian-pen-mk03"] = {
-        "arthurian"
+        "arthurian",
     },
     ["arthurian-pen-mk04"] = {
-        "arthurian"
+        "arthurian",
     },
     ["auog-paddock-mk01"] = {
-        "auog"
+        "auog",
     },
     ["auog-paddock-mk02"] = {
-        "auog"
+        "auog",
     },
     ["auog-paddock-mk03"] = {
-        "auog"
+        "auog",
     },
     ["auog-paddock-mk04"] = {
-        "auog"
+        "auog",
     },
     ["bhoddos-culture-mk01"] = {
-        "bhoddos"
+        "bhoddos",
     },
     ["bhoddos-culture-mk02"] = {
-        "bhoddos"
+        "bhoddos",
     },
     ["bhoddos-culture-mk03"] = {
-        "bhoddos"
+        "bhoddos",
     },
     ["bhoddos-culture-mk04"] = {
-        "bhoddos"
+        "bhoddos",
     },
     ["cridren-enclosure-mk01"] = {
-        "cridren"
+        "cridren",
     },
     ["cridren-enclosure-mk02"] = {
-        "cridren"
+        "cridren",
     },
     ["cridren-enclosure-mk03"] = {
-        "cridren"
+        "cridren",
     },
     ["cridren-enclosure-mk04"] = {
-        "cridren"
+        "cridren",
     },
     ["dhilmos-pool-mk01"] = {
-        "dhilmos"
+        "dhilmos",
     },
     ["dhilmos-pool-mk02"] = {
-        "dhilmos"
+        "dhilmos",
     },
     ["dhilmos-pool-mk03"] = {
-        "dhilmos"
+        "dhilmos",
     },
     ["dhilmos-pool-mk04"] = {
-        "dhilmos"
+        "dhilmos",
     },
     ["dingrits-pack-mk01"] = {
-        "dingrits"
+        "dingrits",
     },
     ["dingrits-pack-mk02"] = {
-        "dingrits"
+        "dingrits",
     },
     ["dingrits-pack-mk03"] = {
-        "dingrits"
+        "dingrits",
     },
     ["dingrits-pack-mk04"] = {
-        "dingrits"
+        "dingrits",
     },
     ["ez-ranch-mk01"] = {
-        "korlex"
+        "korlex",
     },
     ["ez-ranch-mk02"] = {
-        "korlex"
+        "korlex",
     },
     ["ez-ranch-mk03"] = {
-        "korlex"
+        "korlex",
     },
     ["ez-ranch-mk04"] = {
-        "korlex"
+        "korlex",
     },
     ["fawogae-plantation-mk01"] = {
-        "fawogae"
+        "fawogae",
     },
     ["fawogae-plantation-mk02"] = {
-        "fawogae"
+        "fawogae",
     },
     ["fawogae-plantation-mk03"] = {
-        "fawogae"
+        "fawogae",
     },
     ["fawogae-plantation-mk04"] = {
-        "fawogae"
+        "fawogae",
     },
     ["fish-farm-mk01"] = {
-        "fish"
+        "fish",
     },
     ["fish-farm-mk02"] = {
-        "fish"
+        "fish",
     },
     ["fish-farm-mk03"] = {
-        "fish"
+        "fish",
     },
     ["fish-farm-mk04"] = {
-        "fish"
+        "fish",
     },
     ["fwf-mk01"] = {
-        "tree"
+        "tree",
     },
     ["fwf-mk02"] = {
-        "tree"
+        "tree",
     },
     ["fwf-mk03"] = {
-        "tree"
+        "tree",
     },
     ["fwf-mk04"] = {
-        "tree"
+        "tree",
     },
     ["grods-swamp-mk01"] = {
-        "grod"
+        "grod",
     },
     ["grods-swamp-mk02"] = {
-        "grod"
+        "grod",
     },
     ["grods-swamp-mk03"] = {
-        "grod"
+        "grod",
     },
     ["grods-swamp-mk04"] = {
-        "grod"
+        "grod",
     },
     ["guar-gum-plantation"] = {
-        "guar"
+        "guar",
     },
     ["guar-gum-plantation-mk02"] = {
-        "guar"
+        "guar",
     },
     ["guar-gum-plantation-mk03"] = {
-        "guar"
+        "guar",
     },
     ["guar-gum-plantation-mk04"] = {
-        "guar"
+        "guar",
     },
     ["kmauts-enclosure-mk01"] = {
-        "kmauts"
+        "kmauts",
     },
     ["kmauts-enclosure-mk02"] = {
-        "kmauts"
+        "kmauts",
     },
     ["kmauts-enclosure-mk03"] = {
-        "kmauts"
+        "kmauts",
     },
     ["kmauts-enclosure-mk04"] = {
-        "kmauts"
+        "kmauts",
     },
     ["moss-farm-mk01"] = {
-        "moss"
+        "moss",
     },
     ["moss-farm-mk02"] = {
-        "moss"
+        "moss",
     },
     ["moss-farm-mk03"] = {
-        "moss"
+        "moss",
     },
     ["moss-farm-mk04"] = {
-        "moss"
+        "moss",
     },
     ["mukmoux-pasture-mk01"] = {
-        "mukmoux"
+        "mukmoux",
     },
     ["mukmoux-pasture-mk02"] = {
-        "mukmoux"
+        "mukmoux",
     },
     ["mukmoux-pasture-mk03"] = {
-        "mukmoux"
+        "mukmoux",
     },
     ["mukmoux-pasture-mk04"] = {
-        "mukmoux"
+        "mukmoux",
     },
     ["navens-culture-mk01"] = {
-        "navens"
+        "navens",
     },
     ["navens-culture-mk02"] = {
-        "navens"
+        "navens",
     },
     ["navens-culture-mk03"] = {
-        "navens"
+        "navens",
     },
     ["navens-culture-mk04"] = {
-        "navens"
+        "navens",
     },
     ["phadai-enclosure-mk01"] = {
-        "phadai"
+        "phadai",
     },
     ["phadai-enclosure-mk02"] = {
-        "phadai"
+        "phadai",
     },
     ["phadai-enclosure-mk03"] = {
-        "phadai"
+        "phadai",
     },
     ["phadai-enclosure-mk04"] = {
-        "phadai"
+        "phadai",
     },
     ["phagnot-corral-mk01"] = {
-        "phagnot"
+        "phagnot",
     },
     ["phagnot-corral-mk02"] = {
-        "phagnot"
+        "phagnot",
     },
     ["phagnot-corral-mk03"] = {
-        "phagnot"
+        "phagnot",
     },
     ["phagnot-corral-mk04"] = {
-        "phagnot"
+        "phagnot",
     },
     ["prandium-lab-mk01"] = {
-        "cottongut"
+        "cottongut",
     },
     ["prandium-lab-mk02"] = {
-        "cottongut"
+        "cottongut",
     },
     ["prandium-lab-mk03"] = {
-        "cottongut"
+        "cottongut",
     },
     ["prandium-lab-mk04"] = {
-        "cottongut"
+        "cottongut",
     },
     ["ralesia-plantation-mk01"] = {
-        "ralesia"
+        "ralesia",
     },
     ["ralesia-plantation-mk02"] = {
-        "ralesia"
+        "ralesia",
     },
     ["ralesia-plantation-mk03"] = {
-        "ralesia"
+        "ralesia",
     },
     ["ralesia-plantation-mk04"] = {
-        "ralesia"
+        "ralesia",
     },
     ["rc-mk01"] = {
         "arqad",
@@ -340,16 +340,16 @@ local modules = {
         "zipir",
     },
     ["rennea-plantation-mk01"] = {
-        "rennea"
+        "rennea",
     },
     ["rennea-plantation-mk02"] = {
-        "rennea"
+        "rennea",
     },
     ["rennea-plantation-mk03"] = {
-        "rennea"
+        "rennea",
     },
     ["rennea-plantation-mk04"] = {
-        "rennea"
+        "rennea",
     },
     ["sap-extractor-mk01"] = {
         "sap-mk01",
@@ -376,172 +376,172 @@ local modules = {
         "sap-mk04",
     },
     ["scrondrix-pen-mk01"] = {
-        "scrondrix"
+        "scrondrix",
     },
     ["scrondrix-pen-mk02"] = {
-        "scrondrix"
+        "scrondrix",
     },
     ["scrondrix-pen-mk03"] = {
-        "scrondrix"
+        "scrondrix",
     },
     ["scrondrix-pen-mk04"] = {
-        "scrondrix"
+        "scrondrix",
     },
     ["seaweed-crop-mk01"] = {
-        "seaweed"
+        "seaweed",
     },
     ["seaweed-crop-mk02"] = {
-        "seaweed"
+        "seaweed",
     },
     ["seaweed-crop-mk03"] = {
-        "seaweed"
+        "seaweed",
     },
     ["seaweed-crop-mk04"] = {
-        "seaweed"
+        "seaweed",
     },
     ["simik-den-mk01"] = {
-        "simik"
+        "simik",
     },
     ["simik-den-mk02"] = {
-        "simik"
+        "simik",
     },
     ["simik-den-mk03"] = {
-        "simik"
+        "simik",
     },
     ["simik-den-mk04"] = {
-        "simik"
+        "simik",
     },
     ["sponge-culture-mk01"] = {
-        "sponge"
+        "sponge",
     },
     ["sponge-culture-mk02"] = {
-        "sponge"
+        "sponge",
     },
     ["sponge-culture-mk03"] = {
-        "sponge"
+        "sponge",
     },
     ["sponge-culture-mk04"] = {
-        "sponge"
+        "sponge",
     },
     ["trits-reef-mk01"] = {
-        "trits"
+        "trits",
     },
     ["trits-reef-mk02"] = {
-        "trits"
+        "trits",
     },
     ["trits-reef-mk03"] = {
-        "trits"
+        "trits",
     },
     ["trits-reef-mk04"] = {
-        "trits"
+        "trits",
     },
     ["tuuphra-plantation-mk01"] = {
-        "tuuphra"
+        "tuuphra",
     },
     ["tuuphra-plantation-mk02"] = {
-        "tuuphra"
+        "tuuphra",
     },
     ["tuuphra-plantation-mk03"] = {
-        "tuuphra"
+        "tuuphra",
     },
     ["tuuphra-plantation-mk04"] = {
-        "tuuphra"
+        "tuuphra",
     },
     ["ulric-corral-mk01"] = {
-        "ulric"
+        "ulric",
     },
     ["ulric-corral-mk02"] = {
-        "ulric"
+        "ulric",
     },
     ["ulric-corral-mk03"] = {
-        "ulric"
+        "ulric",
     },
     ["ulric-corral-mk04"] = {
-        "ulric"
+        "ulric",
     },
     ["vonix-den-mk01"] = {
-        "vonix"
+        "vonix",
     },
     ["vonix-den-mk02"] = {
-        "vonix"
+        "vonix",
     },
     ["vonix-den-mk03"] = {
-        "vonix"
+        "vonix",
     },
     ["vonix-den-mk04"] = {
-        "vonix"
+        "vonix",
     },
     ["vrauks-paddock-mk01"] = {
-        "vrauks"
+        "vrauks",
     },
     ["vrauks-paddock-mk02"] = {
-        "vrauks"
+        "vrauks",
     },
     ["vrauks-paddock-mk03"] = {
-        "vrauks"
+        "vrauks",
     },
     ["vrauks-paddock-mk04"] = {
-        "vrauks"
+        "vrauks",
     },
     ["xenopen-mk01"] = {
-        "xeno"
+        "xeno",
     },
     ["xenopen-mk02"] = {
-        "xeno"
+        "xeno",
     },
     ["xenopen-mk03"] = {
-        "xeno"
+        "xeno",
     },
     ["xenopen-mk04"] = {
-        "xeno"
+        "xeno",
     },
     ["xyhiphoe-pool-mk01"] = {
-        "xyhiphoe"
+        "xyhiphoe",
     },
     ["xyhiphoe-pool-mk02"] = {
-        "xyhiphoe"
+        "xyhiphoe",
     },
     ["xyhiphoe-pool-mk03"] = {
-        "xyhiphoe"
+        "xyhiphoe",
     },
     ["xyhiphoe-pool-mk04"] = {
-        "xyhiphoe"
+        "xyhiphoe",
     },
     ["yaedols-culture-mk01"] = {
-        "yaedols"
+        "yaedols",
     },
     ["yaedols-culture-mk02"] = {
-        "yaedols"
+        "yaedols",
     },
     ["yaedols-culture-mk03"] = {
-        "yaedols"
+        "yaedols",
     },
     ["yaedols-culture-mk04"] = {
-        "yaedols"
+        "yaedols",
     },
     ["yotoi-aloe-orchard-mk01"] = {
-        "yotoi"
+        "yotoi",
     },
     ["yotoi-aloe-orchard-mk02"] = {
-        "yotoi"
+        "yotoi",
     },
     ["yotoi-aloe-orchard-mk03"] = {
-        "yotoi"
+        "yotoi",
     },
     ["yotoi-aloe-orchard-mk04"] = {
-        "yotoi"
+        "yotoi",
     },
     ["zipir-reef-mk01"] = {
-        "zipir"
+        "zipir",
     },
     ["zipir-reef-mk02"] = {
-        "zipir"
+        "zipir",
     },
     ["zipir-reef-mk03"] = {
-        "zipir"
+        "zipir",
     },
     ["zipir-reef-mk04"] = {
-        "zipir"
+        "zipir",
     },
 }
 
@@ -549,43 +549,43 @@ if mods["pyhightech"] then
     modules = table.merge(modules,
         {
             ["antelope-enclosure-mk01"] = {
-                "antelope"
+                "antelope",
             },
             ["cadaveric-arum-mk01"] = {
-                "arum"
+                "arum",
             },
             ["cadaveric-arum-mk02"] = {
-                "arum"
+                "arum",
             },
             ["cadaveric-arum-mk03"] = {
-                "arum"
+                "arum",
             },
             ["cadaveric-arum-mk04"] = {
-                "arum"
+                "arum",
             },
             ["kicalk-plantation-mk01"] = {
-                "kicalk"
+                "kicalk",
             },
             ["kicalk-plantation-mk02"] = {
-                "kicalk"
+                "kicalk",
             },
             ["kicalk-plantation-mk03"] = {
-                "kicalk"
+                "kicalk",
             },
             ["kicalk-plantation-mk04"] = {
-                "kicalk"
+                "kicalk",
             },
             ["moondrop-greenhouse-mk01"] = {
-                "moondrop"
+                "moondrop",
             },
             ["moondrop-greenhouse-mk02"] = {
-                "moondrop"
+                "moondrop",
             },
             ["moondrop-greenhouse-mk03"] = {
-                "moondrop"
+                "moondrop",
             },
             ["moondrop-greenhouse-mk04"] = {
-                "moondrop"
+                "moondrop",
             },
         })
     local new_modules = {}
@@ -600,29 +600,29 @@ if mods["pyalternativeenergy"] then
     modules = table.merge(modules,
         {
             ["zungror-lair-mk01"] = {
-                "zungror"
+                "zungror",
             },
             ["zungror-lair-mk02"] = {
-                "zungror"
+                "zungror",
             },
             ["zungror-lair-mk03"] = {
-                "zungror"
+                "zungror",
             },
             ["zungror-lair-mk04"] = {
-                "zungror"
+                "zungror",
             },
             ["numal-reef-mk01"] = {
-                "numal"
+                "numal",
             },
             ["numal-reef-mk02"] = {
-                "numal"
+                "numal",
             },
             ["numal-reef-mk03"] = {
-                "numal"
+                "numal",
             },
             ["numal-reef-mk04"] = {
-                "numal"
-            }
+                "numal",
+            },
         })
     local new_modules = {"zungror", "numal"}
     for i = 1, 4, 1 do

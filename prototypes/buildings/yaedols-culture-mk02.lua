@@ -1,6 +1,6 @@
 local MODULE_SLOTS = 6
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yaedols-culture-mk02",
     energy_required = 1,
@@ -15,11 +15,11 @@ RECIPE {
         {type = "item", name = "neuroprocessor",       amount = 50},
     },
     results = {
-        {type = "item", name = "yaedols-culture-mk02", amount = 1}
-    }
+        {type = "item", name = "yaedols-culture-mk02", amount = 1},
+    },
 }:add_unlock("mycology-mk03")
 
-ITEM {
+ITEM{
     type = "item",
     name = "yaedols-culture-mk02",
     icon = "__pyalienlifegraphics__/graphics/icons/yaedols-culture-mk02.png",
@@ -28,10 +28,10 @@ ITEM {
     subgroup = "py-alienlife-farm-buildings-mk02",
     order = "b",
     place_result = "yaedols-culture-mk02",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "yaedols-culture-mk02",
     icon = "__pyalienlifegraphics__/graphics/icons/yaedols-culture-mk02.png",
@@ -54,7 +54,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 3
+            pollution = 3,
         },
     },
     energy_usage = "600kW",
@@ -71,8 +71,8 @@ ENTITY {
                     line_length = 30,
                     width = 64,
                     height = 384,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(-80, -16),
@@ -85,8 +85,8 @@ ENTITY {
                     line_length = 30,
                     width = 64,
                     height = 384,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(-16, -16),
@@ -99,8 +99,8 @@ ENTITY {
                     line_length = 30,
                     width = 64,
                     height = 384,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(48, -16),
@@ -113,8 +113,8 @@ ENTITY {
                     line_length = 30,
                     width = 64,
                     height = 384,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(112, -16),
@@ -127,8 +127,8 @@ ENTITY {
                     line_length = 30,
                     width = 64,
                     height = 384,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(160, -16),
@@ -141,8 +141,8 @@ ENTITY {
                     line_length = 30,
                     width = 32,
                     height = 384,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
         },
         animation = {
@@ -153,7 +153,7 @@ ENTITY {
                     height = 384,
                     frame_count = 1,
                     line_length = 1,
-                    shift = util.by_pixel(0, -16)
+                    shift = util.by_pixel(0, -16),
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/yaedols-culture/off-mask.png",
@@ -162,7 +162,7 @@ ENTITY {
                     frame_count = 1,
                     line_length = 1,
                     shift = util.by_pixel(0, -16),
-                    tint = {r = 1.0, g = 0.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 0.0, b = 0.0, a = 1.0},
                 },
             },
         },
@@ -177,33 +177,33 @@ ENTITY {
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {1.0, -5.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {1.0, -5.0}, direction = defines.direction.north}},
         },
         {
             production_type = "input",
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {-1.0, -5.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {-1.0, -5.0}, direction = defines.direction.north}},
         },
         {
             production_type = "output",
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {1.0, 5.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "output", position = {1.0, 5.0}, direction = defines.direction.south}},
         },
         {
             production_type = "output",
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {-1.0, 5.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "output", position = {-1.0, 5.0}, direction = defines.direction.south}},
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/yaedols-culture.ogg", volume = 1.2},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/yaedols-culture.ogg", volume = 0.3},
-    }
+    },
 }

@@ -6,7 +6,7 @@ local function allowed_module_categories()
     return allowed_module_categories
 end
 
-ENTITY {
+ENTITY{
     type = "beacon",
     name = "hidden-beacon-vatbrain",
     icon = "__pycoalprocessinggraphics__/graphics/empty.png",
@@ -31,7 +31,7 @@ ENTITY {
     order = "a",
 }
 
-ENTITY {
+ENTITY{
     type = "beacon",
     name = "hidden-beacon-turd",
     icon = "__pyalienlifegraphics3__/graphics/technology/updates/restart.png",

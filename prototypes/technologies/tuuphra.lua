@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "tuuphra",
     icon = "__pyalienlifegraphics__/graphics/technology/tuuphra.png",
@@ -13,11 +13,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"py-science-pack-1",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "tuuphra-mk02",
     icon = "__pyalienlifegraphics__/graphics/technology/tuuphra-mk02.png",
@@ -34,11 +34,11 @@ TECHNOLOGY {
             --{"chemical-science-pack", 1},
             {"py-science-pack-2",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "tuuphra-mk03",
     icon = "__pyalienlifegraphics__/graphics/technology/tuuphra-mk03.png",
@@ -56,12 +56,12 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"py-science-pack-3",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "tuuphra-mk04",
     icon = "__pyalienlifegraphics__/graphics/technology/tuuphra-mk04.png",
@@ -81,6 +81,6 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"py-science-pack-4",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

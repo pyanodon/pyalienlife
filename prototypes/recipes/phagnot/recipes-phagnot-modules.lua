@@ -5,7 +5,7 @@
 --mk02--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phagnot-mk02",
     categories = {"rc"},
@@ -32,10 +32,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-phagnot",
-    order = "za"
+    order = "za",
 }:add_unlock("phagnot-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phagnot-mk02-breeder",
     categories = {"phagnot"},
@@ -53,16 +53,16 @@ RECIPE {
         {type = "item", name = "phagnot-cub-mk02", amount = 1,     independent_probability = 0.5},
         {type = "item", name = "barrel",           amount = 5},
         {type = "item", name = "phagnot-cub",      amount = 1,     independent_probability = 0.5},
-        {type = "item", name = "phagnot-mk02",     amount_min = 0, amount_max = 2,   ignored_by_productivity = 2}
+        {type = "item", name = "phagnot-mk02",     amount_min = 0, amount_max = 2,               ignored_by_productivity = 2},
     },
     main_product = "phagnot-mk02",
     icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk02.png",
     icon_size = 64,
     subgroup = "py-alienlife-phagnot",
-    order = "za"
+    order = "za",
 }:add_unlock("phagnot-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phagnot-mature-basic-mk02",
     categories = {"phagnot"},
@@ -76,7 +76,7 @@ RECIPE {
     },
     results = {
         {type = "item", name = "phagnot-mk02",      amount = 1},
-        {type = "item", name = "empty-barrel-milk", amount = 1}
+        {type = "item", name = "empty-barrel-milk", amount = 1},
     },
     main_product = "phagnot-mk02",
     subgroup = "py-alienlife-phagnot",
@@ -86,7 +86,7 @@ RECIPE {
 --mk03--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phagnot-mk03",
     categories = {"rc"},
@@ -114,10 +114,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-phagnot",
-    order = "zb"
+    order = "zb",
 }:add_unlock("phagnot-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phagnot-mk03-breeder",
     categories = {"phagnot"},
@@ -131,7 +131,7 @@ RECIPE {
         {type = "item", name = "water-barrel",    amount = 5},
     },
     results = {
-        {type = "item", name = "phagnot-mk03",     amount_min = 0, amount_max = 2,    ignored_by_productivity = 2},
+        {type = "item", name = "phagnot-mk03",     amount_min = 0, amount_max = 2,                ignored_by_productivity = 2},
         {type = "item", name = "phagnot-cub-mk03", amount = 1},
         {type = "item", name = "phagnot-cub-mk03", amount = 1,     independent_probability = 0.5},
         {type = "item", name = "phagnot-cub-mk02", amount = 1,     independent_probability = 0.25},
@@ -142,10 +142,10 @@ RECIPE {
     icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk03.png",
     icon_size = 64,
     subgroup = "py-alienlife-phagnot",
-    order = "zb"
+    order = "zb",
 }:add_unlock("phagnot-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phagnot-mature-basic-mk03",
     categories = {"phagnot"},
@@ -159,7 +159,7 @@ RECIPE {
     },
     results = {
         {type = "item", name = "phagnot-mk03",      amount = 1},
-        {type = "item", name = "empty-barrel-milk", amount = 1}
+        {type = "item", name = "empty-barrel-milk", amount = 1},
     },
     main_product = "phagnot-mk03",
     subgroup = "py-alienlife-phagnot",
@@ -169,7 +169,7 @@ RECIPE {
 --mk04--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phagnot-mk04",
     categories = {"rc"},
@@ -197,10 +197,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-phagnot",
-    order = "zc"
+    order = "zc",
 }:add_unlock("phagnot-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phagnot-mk04-breeder",
     categories = {"phagnot"},
@@ -215,7 +215,7 @@ RECIPE {
         {type = "item", name = "water-barrel",         amount = 5},
     },
     results = {
-        {type = "item", name = "phagnot-mk04",     amount_min = 0, amount_max = 2,    ignored_by_productivity = 2},
+        {type = "item", name = "phagnot-mk04",     amount_min = 0, amount_max = 2,                ignored_by_productivity = 2},
         {type = "item", name = "phagnot-cub-mk04", amount = 1},
         {type = "item", name = "phagnot-cub-mk04", amount = 1,     independent_probability = 0.5},
         {type = "item", name = "phagnot-cub-mk03", amount = 1,     independent_probability = 0.4},
@@ -227,10 +227,10 @@ RECIPE {
     icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk04.png",
     icon_size = 64,
     subgroup = "py-alienlife-phagnot",
-    order = "zc"
+    order = "zc",
 }:add_unlock("phagnot-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phagnot-mature-basic-mk04",
     categories = {"phagnot"},
@@ -244,7 +244,7 @@ RECIPE {
     },
     results = {
         {type = "item", name = "phagnot-mk04",      amount = 1},
-        {type = "item", name = "empty-barrel-milk", amount = 1}
+        {type = "item", name = "empty-barrel-milk", amount = 1},
     },
     main_product = "phagnot-mk04",
     subgroup = "py-alienlife-phagnot",

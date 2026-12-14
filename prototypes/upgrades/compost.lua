@@ -1,7 +1,7 @@
 if data then
     data.raw.fluid["sweet-syrup"].default_temperature = 0
-    data.raw.recipe["sweet-syrup"].results--[[@cast -?]][1]--[[@cast -?]].temperature = 10
-    data.raw.recipe["empty-sweet-syrup-barrel"].results--[[@cast -?]][2]--[[@cast -?]].temperature = 10
+    data.raw.recipe["sweet-syrup"].results --[[@cast -?]][1] --[[@cast -?]].temperature = 10
+    data.raw.recipe["empty-sweet-syrup-barrel"].results --[[@cast -?]][2] --[[@cast -?]].temperature = 10
     for i = 1, 4 do
         local name = "compost-plant-mk0" .. i
         local entity = table.deepcopy(data.raw["furnace"][name])
@@ -14,15 +14,15 @@ if data then
         entity.placeable_by = {item = name, count = 1}
         entity.effect_receiver = {
             base_effect = {
-                productivity = i * 0.05
-            }
+                productivity = i * 0.05,
+            },
         }
         entity.localised_description = entity.localised_description or {"entity-description." .. name}
-        table.insert(entity.flags--[[@cast -?]], "not-in-made-in")
+        table.insert(entity.flags --[[@cast -?]], "not-in-made-in")
         entity.energy_source = {
             type = "fluid",
             emissions_per_minute = {
-                pollution = -1
+                pollution = -1,
             },
             fluid_box = {
                 volume = 100,
@@ -40,23 +40,23 @@ if data then
             burns_fluid = false,
             scale_fluid_usage = true,
             maximum_temperature = 10,
-            effectivity = 1000
+            effectivity = 1000,
         }
         entity.energy_usage = i .. "MW"
         entity.subgroup = data.raw.item[name].subgroup
         entity.order = data.raw.item[name].order
-        table.insert(entity.fluid_boxes--[[@cast -?]], {
+        table.insert(entity.fluid_boxes --[[@cast -?]], {
             production_type = "output",
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
             pipe_connections = {{flow_direction = "output", position = {0.0, 5.0}, direction = defines.direction.south}},
-            secondary_draw_orders = {north = -1}
+            secondary_draw_orders = {north = -1},
         })
-        data:extend {entity}
+        data:extend{entity}
     end
 
-    data:extend {{
+    data:extend{{
         type = "recipe",
         name = "cheap-retrovirus",
         categories = {"incubator"},
@@ -72,7 +72,7 @@ if data then
         enabled = false,
     }}
 
-    data:extend {{
+    data:extend{{
         type = "item",
         name = "worm",
         icon = "__pyalienlifegraphics2__/graphics/icons/worm.png",
@@ -80,17 +80,17 @@ if data then
         flags = {},
         subgroup = "py-alienlife-items",
         order = "q",
-        stack_size = 500
+        stack_size = 500,
     }}
 
-    data:extend {{
+    data:extend{{
         type = "item-subgroup",
         name = "py-alienlife-worm",
         group = "py-alienlife",
-        order = "bc"
+        order = "bc",
     }}
 
-    data:extend {{
+    data:extend{{
         type = "recipe",
         name = "worm",
         categories = {"biofactory"},
@@ -105,10 +105,10 @@ if data then
         },
         main_product = "worm",
         subgroup = "py-alienlife-worm",
-        order = "a"
+        order = "a",
     }}
 
-    data:extend {{
+    data:extend{{
         type = "recipe",
         name = "biomass-destruction",
         categories = {"distilator"},
@@ -129,10 +129,10 @@ if data then
     }}
 
     if mods["pyhightech"] then
-        RECIPE("biomass-destruction"):add_result {type = "fluid", name = "methane", amount = 40}
+        RECIPE("biomass-destruction"):add_result{type = "fluid", name = "methane", amount = 40}
     end
 
-    data:extend {{
+    data:extend{{
         type = "recipe",
         name = "worm-stone",
         categories = {"agitator"},
@@ -146,10 +146,10 @@ if data then
             {type = "item", name = "stone", amount = 4},
         },
         subgroup = "py-alienlife-worm",
-        order = "ba"
+        order = "ba",
     }}
 
-    data:extend {{
+    data:extend{{
         type = "recipe",
         name = "worm-wood",
         categories = {"agitator"},
@@ -163,10 +163,10 @@ if data then
             {type = "item", name = "wood-seeds", amount = 2},
         },
         subgroup = "py-alienlife-worm",
-        order = "bb"
+        order = "bb",
     }}
 
-    data:extend {{
+    data:extend{{
         type = "recipe",
         name = "worm-coarse",
         categories = {"agitator"},
@@ -180,10 +180,10 @@ if data then
             {type = "item", name = "coarse", amount = 2},
         },
         subgroup = "py-alienlife-worm",
-        order = "bc"
+        order = "bc",
     }}
 
-    data:extend {{
+    data:extend{{
         type = "recipe",
         name = "worm-manure",
         categories = {"agitator"},
@@ -197,29 +197,29 @@ if data then
             {type = "item", name = "manure", amount = 2},
         },
         subgroup = "py-alienlife-worm",
-        order = "bd"
+        order = "bd",
     }}
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("compost-plant-mk01"):copy(),
         RECIPE("compost-plant-mk02"):copy(),
         RECIPE("compost-plant-mk03"):copy(),
         RECIPE("compost-plant-mk04"):copy(),
     } do
         recipe.name = recipe.name .. "-with-pump"
-        recipe:add_ingredient {type = "item", name = "offshore-pump", amount = 2 * i}
+        recipe:add_ingredient{type = "item", name = "offshore-pump", amount = 2 * i}
         recipe:extend()
     end
 
     local fine_powdered_biomass = RECIPE("fine-powdered-biomass"):copy("fine-powdered-biomass-irragration"):extend()
-    fine_powdered_biomass:add_ingredient {type = "fluid", name = "water", amount = 250}
+    fine_powdered_biomass:add_ingredient{type = "fluid", name = "water", amount = 250}
     fine_powdered_biomass:replace_category("screener", "washer")
     fine_powdered_biomass.energy_required = 3
     fine_powdered_biomass.main_product = "steam"
-    fine_powdered_biomass:add_result {type = "fluid", name = "steam", amount = 250, temperature = 250}
-    fine_powdered_biomass:add_result {type = "item", name = "dried-biomass", amount = 4}
+    fine_powdered_biomass:add_result{type = "fluid", name = "steam", amount = 250, temperature = 250}
+    fine_powdered_biomass:add_result{type = "item", name = "dried-biomass", amount = 4}
 
-    py.allow_productivity {"worm-wood", "cheap-retrovirus", "fine-powdered-biomass-irragration"}
+    py.allow_productivity{"worm-wood", "cheap-retrovirus", "fine-powdered-biomass-irragration"}
 end
 
 return {
@@ -242,8 +242,8 @@ return {
                 {"logistic-science-pack",   1},
                 {"military-science-pack",   1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -274,7 +274,7 @@ return {
                 {type = "unlock-recipe",       recipe = "biomass-destruction"},
                 {recipe = "sweet-syrup",       type = "unlock-recipe",        also_unlocked_by_techs = true},
                 {recipe = "a-molasse",         type = "unlock-recipe",        also_unlocked_by_techs = true},
-            }
+            },
         },
         {
             name = "worm-hotel",
@@ -287,8 +287,8 @@ return {
                 {type = "unlock-recipe", recipe = "worm-wood"},
                 {type = "unlock-recipe", recipe = "worm-coarse"},
                 {type = "unlock-recipe", recipe = "worm-manure"},
-            }
-        }
+            },
+        },
     },
     module_category = "compost-plant",
 }

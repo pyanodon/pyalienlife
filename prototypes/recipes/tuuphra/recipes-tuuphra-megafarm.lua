@@ -1,6 +1,6 @@
 local tile_count = 529
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tuuphra-super-1",
     categories = {"tuuphra-farm"},
@@ -15,10 +15,10 @@ RECIPE {
     results = {
         {type = "item", name = "tuuphra", amount = tile_count * 1},
     },
-    order = "ta-a"
+    order = "ta-a",
 }:add_unlock("mega-farm-tuuphra")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tuuphra-super-2",
     categories = {"tuuphra-farm"},
@@ -34,10 +34,10 @@ RECIPE {
     results = {
         {type = "item", name = "tuuphra", amount = tile_count * 2},
     },
-    order = "ta-b"
+    order = "ta-b",
 }:add_unlock("mega-farm-tuuphra")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tuuphra-super-3",
     categories = {"tuuphra-farm"},
@@ -54,10 +54,10 @@ RECIPE {
     results = {
         {type = "item", name = "tuuphra", amount = tile_count * 3},
     },
-    order = "ta-c"
+    order = "ta-c",
 }:add_unlock("mega-farm-tuuphra")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tuuphra-super-4",
     categories = {"tuuphra-farm"},
@@ -75,10 +75,10 @@ RECIPE {
     results = {
         {type = "item", name = "tuuphra", amount = tile_count * 4},
     },
-    order = "ta-d"
+    order = "ta-d",
 }:add_unlock("mega-farm-tuuphra")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tuuphra-super-5",
     categories = {"tuuphra-farm"},
@@ -96,10 +96,10 @@ RECIPE {
     results = {
         {type = "item", name = "tuuphra", amount = tile_count * 5},
     },
-    order = "ta-e"
+    order = "ta-e",
 }:add_unlock("mega-farm-tuuphra")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tuuphra-super-6",
     categories = {"tuuphra-farm"},
@@ -118,10 +118,10 @@ RECIPE {
     results = {
         {type = "item", name = "tuuphra", amount = tile_count * 6},
     },
-    order = "ta-f"
+    order = "ta-f",
 }:add_unlock("mega-farm-tuuphra")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tuuphra-super-7",
     categories = {"tuuphra-farm"},
@@ -139,10 +139,10 @@ RECIPE {
     results = {
         {type = "item", name = "tuuphra", amount = tile_count * 7},
     },
-    order = "ta-g"
+    order = "ta-g",
 }:add_unlock("mega-farm-tuuphra")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tuuphra-super-10",
     categories = {"tuuphra-farm"},
@@ -161,5 +161,5 @@ RECIPE {
     results = {
         {type = "item", name = "tuuphra", amount = tile_count * 10},
     },
-    order = "ta-j"
+    order = "ta-j",
 }:add_unlock("mega-farm-tuuphra")

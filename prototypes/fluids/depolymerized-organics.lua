@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "depolymerized-organics",
     categories = {"gas-separator"},
@@ -13,7 +13,7 @@ RECIPE {
     },
 }:add_unlock("cottongut-science-mk01"):replace_category("gas-separator", "reformer")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "depolymerized-organics",
     icon = "__pyalienlifegraphics__/graphics/icons/depoly.png",
@@ -24,5 +24,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alienlife-fluids",
-    order = "f"
+    order = "f",
 }

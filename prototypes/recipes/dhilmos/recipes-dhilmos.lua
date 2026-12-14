@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dhilmos",
     categories = {"creature-chamber"},
@@ -21,10 +21,10 @@ RECIPE {
     results = {
         {type = "item", name = "dhilmos", amount = 1},
     },
-    icons = py.composite_icon("dhilmos", "dhilmos-codex")
+    icons = py.composite_icon("dhilmos", "dhilmos-codex"),
 }:add_unlock("dhilmos")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dhilmos-codex",
     categories = {"crafting"},
@@ -47,7 +47,7 @@ RECIPE {
 
 ---growing---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dhilmos-grow-01",
     categories = {"incubator"},
@@ -105,11 +105,12 @@ RECIPE {
     subgroup = 'py-alienlife-dhilmos',
     order = 'a',
 }:add_unlock("growth-hormone")
-]] --
+]]
+--
 
 ----food----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dhilmos-food-01",
     categories = {"crafting-with-fluid"},
@@ -124,14 +125,14 @@ RECIPE {
         {type = "item",  name = "skin",         amount = 3},
         {type = "item",  name = "guar-gum",     amount = 1},
         {type = "item",  name = "native-flora", amount = 10},
-        {type = "fluid", name = "steam",        amount = 100}
+        {type = "fluid", name = "steam",        amount = 100},
     },
     results = {
         {type = "item", name = "dhilmos-food-01", amount = 6},
     },
 }:add_unlock("dhilmos-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dhilmos-food-02",
     categories = {"crafting-with-fluid"},

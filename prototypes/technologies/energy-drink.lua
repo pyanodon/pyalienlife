@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "energy-drink",
     icon = "__pyalienlifegraphics__/graphics/technology/energy-drink.png",
@@ -14,6 +14,6 @@ TECHNOLOGY {
             {"logistic-science-pack",   2},
             {"py-science-pack-2",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

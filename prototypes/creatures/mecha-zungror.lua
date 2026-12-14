@@ -6,7 +6,7 @@ zungror.icon_tintables = nil
 zungror.icon_tintable_masks = nil
 zungror.icon_tintable_mask = "__pyalienlifegraphics__/graphics/icons/mount-mask.png"
 
-RECIPE {
+RECIPE{
     name = "spidertron",
     type = "recipe",
     categories = {"creature-chamber"},
@@ -29,7 +29,7 @@ RECIPE {
         {type = "item",  name = "nanofibrils",                                                                  amount = 8},
         {type = "item",  name = mods.pyalternativeenergy and "dieletric-layer" or "iron-plate",                 amount = 8},
         {type = "item",  name = "high-grade-lead",                                                              amount = 8},
-        {type = "item",  name = mods.pyalternativeenergy and "zungror-codex" or "electronic-circuit",           amount = 1}
+        {type = "item",  name = mods.pyalternativeenergy and "zungror-codex" or "electronic-circuit",           amount = 1},
     },
     results = {
         {type = "item", name = "spidertron", amount = 1},
@@ -43,7 +43,7 @@ zungror.energy_source = {
     type = "burner",
     fuel_categories = {"gastrocapacitor"},
     effectivity = 1,
-    fuel_inventory_size = 4
+    fuel_inventory_size = 4,
 }
 zungror.movement_energy_consumption = "8MW"
 zungror.equipment_grid = "mount-grid-10x8"
@@ -51,5 +51,5 @@ zungror.healing_per_tick = 0.08
 zungror.minimap_representation = {
     filename = "__pyalienlifegraphics2__/graphics/icons/caravan-map-tag-mk02.png",
     flags = {"icon"},
-    size = {64, 64}
+    size = {64, 64},
 }

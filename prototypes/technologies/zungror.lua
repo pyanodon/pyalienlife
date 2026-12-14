@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "zungror",
     icon = "__pyalienlifegraphics3__/graphics/technology/zungror.png",
@@ -17,11 +17,11 @@ TECHNOLOGY {
             {"chemical-science-pack",   3},
             {"py-science-pack-3",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "zungror-mk02",
     icon = "__pyalienlifegraphics3__/graphics/technology/zungror-mk02.png",
@@ -41,11 +41,11 @@ TECHNOLOGY {
             {"py-science-pack-3",       1},
             {"production-science-pack", 3},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "zungror-mk03",
     icon = "__pyalienlifegraphics3__/graphics/technology/zungror-mk03.png",
@@ -67,6 +67,6 @@ TECHNOLOGY {
             --{"utility-science-pack", 3},
             {"py-science-pack-4",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

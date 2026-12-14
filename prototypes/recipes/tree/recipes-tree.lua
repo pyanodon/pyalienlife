@@ -12,7 +12,7 @@
 --     },
 -- }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tree",
     categories = {"nursery"},
@@ -23,6 +23,6 @@ RECIPE {
         {type = "item", name = "planter-box",   amount = 1},
     },
     results = {
-        {type = "item", name = "tree-mk01", amount = 1}
+        {type = "item", name = "tree-mk01", amount = 1},
     },
 }:add_unlock("wood-processing")

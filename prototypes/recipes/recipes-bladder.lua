@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gas-bladder-to-acetylene",
     categories = {"gas-separator"},
@@ -8,12 +8,12 @@ RECIPE {
         {type = "item", name = "gas-bladder", amount = 1},
     },
     results = {
-        {type = "fluid", name = "acetylene", amount = 40}
-    }
+        {type = "fluid", name = "acetylene", amount = 40},
+    },
 }:add_unlock("phagnot-mk02"):replace_category("gas-separator", "gas-refinery")
 
 if mods["pyhightech"] then
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "gas-bladder-to-phophine-gas",
         categories = {"gas-separator"},
@@ -23,12 +23,12 @@ if mods["pyhightech"] then
             {type = "item", name = "gas-bladder", amount = 1},
         },
         results = {
-            {type = "fluid", name = "phosphine-gas", amount = 30}
-        }
+            {type = "fluid", name = "phosphine-gas", amount = 30},
+        },
     }:add_unlock("phagnot-mk02"):replace_category("gas-separator", "gas-refinery")
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gas-bladder-to-rich-gas",
     categories = {"gas-separator"},
@@ -38,11 +38,11 @@ RECIPE {
         {type = "item", name = "gas-bladder", amount = 1},
     },
     results = {
-        {type = "fluid", name = "rich-gas", amount = 30}
-    }
+        {type = "fluid", name = "rich-gas", amount = 30},
+    },
 }:add_unlock("phagnot-mk04"):replace_category("gas-separator", "gas-refinery")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gas-bladder-to-helium",
     categories = {"gas-separator"},
@@ -52,11 +52,11 @@ RECIPE {
         {type = "item", name = "gas-bladder", amount = 1},
     },
     results = {
-        {type = "fluid", name = "helium", amount = 10}
-    }
+        {type = "fluid", name = "helium", amount = 10},
+    },
 }:add_unlock("phagnot-mk04"):replace_category("gas-separator", "gas-refinery")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gas-bladder-to-co2",
     categories = {"gas-separator"},
@@ -66,11 +66,11 @@ RECIPE {
         {type = "item", name = "gas-bladder", amount = 1},
     },
     results = {
-        {type = "fluid", name = "carbon-dioxide", amount = 50}
-    }
+        {type = "fluid", name = "carbon-dioxide", amount = 50},
+    },
 }:add_unlock("phagnot"):replace_category("gas-separator", "gas-refinery")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gas-bladder-to-chlorine",
     categories = {"gas-separator"},
@@ -80,11 +80,11 @@ RECIPE {
         {type = "item", name = "gas-bladder", amount = 1},
     },
     results = {
-        {type = "fluid", name = "chlorine", amount = 50}
-    }
+        {type = "fluid", name = "chlorine", amount = 50},
+    },
 }:add_unlock("phagnot-mk03"):replace_category("gas-separator", "gas-refinery")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gas-bladder-to-hydrogen",
     categories = {"gas-separator"},
@@ -94,11 +94,11 @@ RECIPE {
         {type = "item", name = "gas-bladder", amount = 1},
     },
     results = {
-        {type = "fluid", name = "hydrogen", amount = 200}
-    }
+        {type = "fluid", name = "hydrogen", amount = 200},
+    },
 }:add_unlock("phagnot-mk03"):replace_category("gas-separator", "gas-refinery")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gas-bladder-to-hot-air",
     categories = {"gas-separator"},
@@ -108,6 +108,6 @@ RECIPE {
         {type = "item", name = "gas-bladder", amount = 1},
     },
     results = {
-        {type = "fluid", name = "hot-air", amount = 300}
-    }
+        {type = "fluid", name = "hot-air", amount = 300},
+    },
 }:add_unlock("phagnot-mk03"):replace_category("gas-separator", "gas-refinery")

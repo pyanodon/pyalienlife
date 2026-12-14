@@ -8,8 +8,8 @@ local CaravanScheduleGui = require "__pyalienlife__/scripts/caravan/gui/schedule
 local EditInterruptGui = require "__pyalienlife__/scripts/caravan/gui/edit_interrupt"
 
 gui_events[defines.events.on_gui_click]["py_caravan_add_interrupt_close_button"] = function(event)
-    local player = game.get_player(event.player_index)--[[@as LuaPlayer]]
-    local gui = player.gui.screen.add_interrupt_gui 
+    local player = game.get_player(event.player_index) --[[@as LuaPlayer]]
+    local gui = player.gui.screen.add_interrupt_gui
     if gui then gui.destroy() end
 end
 
@@ -30,13 +30,13 @@ local function on_add_interrupt_confirmed(event)
             conditions = {},
             conditions_operators = {},
             schedule = {},
-            inside_interrupt = false
+            inside_interrupt = false,
         }
     end
     table.insert(caravan_data.interrupts, name)
-    local window_location = {x=0, y=0}--[[@as GuiLocation?]]
+    local window_location = {x = 0, y = 0} --[[@as GuiLocation?]]
 
-    local player = game.get_player(event.player_index)--[[@as LuaPlayer]]
+    local player = game.get_player(event.player_index) --[[@as LuaPlayer]]
     if player.gui.screen.add_interrupt_gui then
         window_location = player.gui.screen.add_interrupt_gui.location
         player.gui.screen.add_interrupt_gui.destroy()
@@ -275,7 +275,7 @@ gui_events[defines.events.on_gui_click]["py_edit_interrupt_condition_select_outp
     -- else reassign
     local last_opened = {
         caravan = gui.tags.unit_number,
-        action_id = element.tags.condition_id
+        action_id = element.tags.condition_id,
     }
     CaravanImpl.select_destination(player, last_opened, is_valid and condition.entity or condition.position)
 end
@@ -313,7 +313,7 @@ end
 
 gui_events[defines.events.on_gui_click]["py_edit_interrupt_close_button"] = function(event)
     storage.edited_interrupts[event.player_index] = nil
-    local player = game.get_player(event.player_index)--[[@as LuaPlayer]]
+    local player = game.get_player(event.player_index) --[[@as LuaPlayer]]
     if player.gui.screen.py_caravan_action_number_selection_frame then -- slider/edit frame
         player.gui.screen.py_caravan_action_number_selection_frame.destroy()
     end
@@ -323,7 +323,7 @@ gui_events[defines.events.on_gui_click]["py_edit_interrupt_close_button"] = func
 end
 
 gui_events[defines.events.on_gui_click]["py_edit_interrupt_confirm_button"] = function(event)
-    local player = game.get_player(event.player_index)--[[@as LuaPlayer]]
+    local player = game.get_player(event.player_index) --[[@as LuaPlayer]]
     local edited_interrupt = storage.edited_interrupts[event.player_index]
 
     if CaravanGuiComponents.get_slider_frame(player) then return end -- you're not done editing!
@@ -348,7 +348,7 @@ gui_events[defines.events.on_gui_click]["py_edit_interrupt_confirm_button"] = fu
 end
 
 gui_events[defines.events.on_gui_click]["py_duplicate_interrupt_button"] = function(event)
-    local player = game.get_player(event.player_index)--[[@as LuaPlayer]]
+    local player = game.get_player(event.player_index) --[[@as LuaPlayer]]
     local edited_interrupt = storage.edited_interrupts[event.player_index]
 
     -- edge case: need to check the rename textfield when 'Duplicate interrupt' is pressed instead of enter
@@ -468,7 +468,7 @@ gui_events[defines.events.on_gui_click]["py_edit_interrupt_condition_delete_butt
     local edited_interrupt = storage.edited_interrupts[event.player_index]
     local conditions = edited_interrupt.conditions
     local operators = edited_interrupt.conditions_operators
-    local condition_id = event.element.tags.condition_id--[[@as int]]
+    local condition_id = event.element.tags.condition_id --[[@as int]]
 
     if #conditions > 1 then
         table.remove(operators, math.max(1, condition_id - 1))

@@ -1,73 +1,73 @@
 ------------------CUB MAKER------------------
 
-py.autorecipes {
-	name = "kmauts-cub",
-	categories = {"rc"},
-	allowed_module_categories = {"kmauts"},
-	subgroup = "py-alienlife-kmauts",
-	order = "c",
-	main_product = "kmauts-cub",
-	number_icons = true,
-	mats =
-	{
-		{
-			ingredients =
-			{
-				--{name='kmauts', amount = 2},
-				{name = "caged-ulric",  amount = 1},
-				{name = "rennea",       amount = 10},
-				{name = "water-barrel", amount = 4, return_barrel = true},
-				{name = "bedding",      amount = 1},
-			}--[[@as data.IngredientPrototype[] ]],
-			results =
-			{
-				--{name='kmauts', amount = 2, independent_probability = 0.999},
-				{name = "kmauts-cub", amount = 2},
-				{name = "cage",       amount = 1},
-			}--[[@as data.ProductPrototype[] ]],
-			crafting_speed = 15,
-			tech = "kmauts"
-		},
-		--food 1
-		{
-			ingredients =
-			{
-				{name = "kmauts-ration", amount = 2},
-			},
-			results =
-			{
-				{name = "kmauts-cub", add_amount = 3},
-			},
-			crafting_speed = 12,
-			tech = "kmauts-mk02"
-		},
-		--rennea
-		{
-			ingredients =
-			{
-				{name = "rennea", add_amount = 10},
-			},
-			results =
-			{
-				{name = "kmauts-cub", add_amount = 4},
-			},
-			crafting_speed = 10,
-			tech = "kmauts-mk03"
-		},
-		--tuuphra
-		{
-			ingredients =
-			{
-				{name = "tuuphra", amount = 10},
-			},
-			results =
-			{
-				{name = "kmauts-cub", add_amount = 5},
-			},
-			crafting_speed = 8,
-			tech = "kmauts-mk04"
-		},
-	}
+py.autorecipes{
+    name = "kmauts-cub",
+    categories = {"rc"},
+    allowed_module_categories = {"kmauts"},
+    subgroup = "py-alienlife-kmauts",
+    order = "c",
+    main_product = "kmauts-cub",
+    number_icons = true,
+    mats =
+    {
+        {
+            ingredients =
+            {
+                --{name='kmauts', amount = 2},
+                {name = "caged-ulric",  amount = 1},
+                {name = "rennea",       amount = 10},
+                {name = "water-barrel", amount = 4, return_barrel = true},
+                {name = "bedding",      amount = 1},
+            } --[[@as data.IngredientPrototype[] ]],
+            results =
+            {
+                --{name='kmauts', amount = 2, independent_probability = 0.999},
+                {name = "kmauts-cub", amount = 2},
+                {name = "cage",       amount = 1},
+            } --[[@as data.ProductPrototype[] ]],
+            crafting_speed = 15,
+            tech = "kmauts",
+        },
+        --food 1
+        {
+            ingredients =
+            {
+                {name = "kmauts-ration", amount = 2},
+            },
+            results =
+            {
+                {name = "kmauts-cub", add_amount = 3},
+            },
+            crafting_speed = 12,
+            tech = "kmauts-mk02",
+        },
+        --rennea
+        {
+            ingredients =
+            {
+                {name = "rennea", add_amount = 10},
+            },
+            results =
+            {
+                {name = "kmauts-cub", add_amount = 4},
+            },
+            crafting_speed = 10,
+            tech = "kmauts-mk03",
+        },
+        --tuuphra
+        {
+            ingredients =
+            {
+                {name = "tuuphra", amount = 10},
+            },
+            results =
+            {
+                {name = "kmauts-cub", add_amount = 5},
+            },
+            crafting_speed = 8,
+            tech = "kmauts-mk04",
+        },
+    },
 }
 --[[
 		-----------------------PHEROMONES-----------------------------
@@ -134,79 +134,80 @@ py.autorecipes {
 		},
 	}
 }
-]] --
+]]
+--
 
 --raising
 
-py.autorecipes {
-	name = "kmauts",
-	categories = {"kmauts"},
-	subgroup = "py-alienlife-kmauts",
-	order = "b",
-	main_product = "kmauts",
-	number_icons = true,
-	mats =
-	{
-		--logistic
-		{
-			ingredients =
-			{
-				{name = "kmauts-cub",   amount = 2},
-				{name = "caged-ulric",  amount = 1},
-				{name = "water-barrel", amount = 4, return_barrel = true},
-			}--[[@as data.IngredientPrototype[] ]],
-			results =
-			{
-				{name = "kmauts", amount = 1},
-				{name = "cage",   amount = 1},
-			}--[[@as data.ProductPrototype[] ]],
-			crafting_speed = 150,
-			tech = "kmauts"
-		},
-		--py
-		{
-			ingredients =
-			{
-				{name = "kmauts-cub",    add_amount = 2},
-				{name = "kmauts-ration", amount = 2},
-			},
-			results =
-			{
-				{name = "kmauts", add_amount = 2},
-			},
-			crafting_speed = 130,
-			tech = "kmauts-mk02"
-		},
-		--chem
-		{
-			ingredients =
-			{
-				{name = "kmauts-cub", add_amount = 2},
-				{name = "rennea",     amount = 3},
-				{name = "bedding",    amount = 1},
-			},
-			results =
-			{
-				{name = "kmauts", add_amount = 2},
-			},
-			crafting_speed = 110,
-			tech = "kmauts-mk03"
-		},
-		--prod
-		{
-			ingredients =
-			{
-				{name = "kmauts-cub", add_amount = 2},
-				{name = "tuuphra",    amount = 10},
-			},
-			results =
-			{
-				{name = "kmauts", add_amount = 3},
-			},
-			crafting_speed = 90,
-			tech = "kmauts-mk04"
-		},
-	}
+py.autorecipes{
+    name = "kmauts",
+    categories = {"kmauts"},
+    subgroup = "py-alienlife-kmauts",
+    order = "b",
+    main_product = "kmauts",
+    number_icons = true,
+    mats =
+    {
+        --logistic
+        {
+            ingredients =
+            {
+                {name = "kmauts-cub",   amount = 2},
+                {name = "caged-ulric",  amount = 1},
+                {name = "water-barrel", amount = 4, return_barrel = true},
+            } --[[@as data.IngredientPrototype[] ]],
+            results =
+            {
+                {name = "kmauts", amount = 1},
+                {name = "cage",   amount = 1},
+            } --[[@as data.ProductPrototype[] ]],
+            crafting_speed = 150,
+            tech = "kmauts",
+        },
+        --py
+        {
+            ingredients =
+            {
+                {name = "kmauts-cub",    add_amount = 2},
+                {name = "kmauts-ration", amount = 2},
+            },
+            results =
+            {
+                {name = "kmauts", add_amount = 2},
+            },
+            crafting_speed = 130,
+            tech = "kmauts-mk02",
+        },
+        --chem
+        {
+            ingredients =
+            {
+                {name = "kmauts-cub", add_amount = 2},
+                {name = "rennea",     amount = 3},
+                {name = "bedding",    amount = 1},
+            },
+            results =
+            {
+                {name = "kmauts", add_amount = 2},
+            },
+            crafting_speed = 110,
+            tech = "kmauts-mk03",
+        },
+        --prod
+        {
+            ingredients =
+            {
+                {name = "kmauts-cub", add_amount = 2},
+                {name = "tuuphra",    amount = 10},
+            },
+            results =
+            {
+                {name = "kmauts", add_amount = 3},
+            },
+            crafting_speed = 90,
+            tech = "kmauts-mk04",
+        },
+    },
 }
 
 --[[
@@ -402,4 +403,5 @@ py.autorecipes {
 		},
 	}
 }
-]] --
+]]
+--

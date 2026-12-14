@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "xyhiphoe",
     categories = {"creature-chamber"},
@@ -21,10 +21,10 @@ RECIPE {
     results = {
         {type = "item", name = "xyhiphoe", amount = 1},
     },
-    icons = py.composite_icon("xyhiphoe", "xyhiphoe-codex")
+    icons = py.composite_icon("xyhiphoe", "xyhiphoe-codex"),
 }:add_unlock("water-invertebrates-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "xyhiphoe-codex",
     categories = {"crafting"},
@@ -84,4 +84,5 @@ RECIPE {
     subgroup = 'py-alienlife-xyhiphoe',
     order = 'a',
 }:add_unlock("growth-hormone")
-]] --
+]]
+--

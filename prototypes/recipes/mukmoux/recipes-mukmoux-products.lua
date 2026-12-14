@@ -1,6 +1,6 @@
 --MANURE
 
-py.autorecipes {
+py.autorecipes{
     name = "mukmoux-manure",
     categories = {"mukmoux"},
     main_product = "manure",
@@ -18,15 +18,15 @@ py.autorecipes {
                 {name = "mukmoux-food-01", amount = 2},
                 {name = "bedding",         amount = 2},
                 {name = "water-barrel",    amount = 15},
-			}--[[@as data.IngredientPrototype[] ]],
+            } --[[@as data.IngredientPrototype[] ]],
             results =
             {
                 {name = "manure",                 amount = 5},
                 {name = "barrel",                 amount = 14},
                 {name = "manure-bacteria-barrel", amount = 1},
-			}--[[@as data.ProductPrototype[] ]],
+            } --[[@as data.ProductPrototype[] ]],
             crafting_speed = 90,
-            tech = "mukmoux"
+            tech = "mukmoux",
         },
         --py
         {
@@ -42,7 +42,7 @@ py.autorecipes {
                 {name = "manure-bacteria-barrel", add_amount = 1},
             },
             crafting_speed = 80,
-            tech = "mukmoux-mk02"
+            tech = "mukmoux-mk02",
         },
         --chem
         {
@@ -59,7 +59,7 @@ py.autorecipes {
                 {name = "manure-bacteria-barrel", add_amount = 1},
             },
             crafting_speed = 60,
-            tech = "mukmoux-mk03"
+            tech = "mukmoux-mk03",
         },
         --prod
         {
@@ -74,7 +74,7 @@ py.autorecipes {
                 {name = "manure-bacteria-barrel", add_amount = 1},
             },
             crafting_speed = 50,
-            tech = "mukmoux-mk04"
+            tech = "mukmoux-mk04",
         },
-    }
+    },
 }

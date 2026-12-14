@@ -13,7 +13,7 @@ CaravanGui = P
 local interactable_controllers = {
     [defines.controllers.character] = true,
     [defines.controllers.god] = true,
-    [defines.controllers.editor] = true
+    [defines.controllers.editor] = true,
 }
 
 local function can_view_cargo_tab(player, caravan_data)
@@ -37,7 +37,7 @@ local relative_gui_types = {
     ["electric-pole"] = defines.relative_gui_type.electric_network_gui,
     ["storage-tank"] = defines.relative_gui_type.pipe_gui,
     ["character"] = defines.relative_gui_type.other_player_gui,
-    ["unit"] = defines.relative_gui_type.script_inventory_gui
+    ["unit"] = defines.relative_gui_type.script_inventory_gui,
 }
 
 ---Guesses the GUI type that a given entity shows when opened
@@ -106,7 +106,7 @@ end
 function P.refocus(gui, target)
     local camera = gui.entity_frame.camera_frame.camera
     local refocus_button = gui.entity_frame.subheader_frame.contents_flow.py_refocus -- reverts camera to the GUI's entity
-    local caravan_unit = storage.caravans[gui.tags.unit_number--[[@as int]]].entity
+    local caravan_unit = storage.caravans[ gui.tags.unit_number --[[@as int]] ].entity
     -- reset
     if target == nil then
         camera.entity = caravan_unit
@@ -128,7 +128,7 @@ function P.refocus(gui, target)
 end
 
 py.on_event(defines.events.on_gui_closed, function(event)
-    local player = game.get_player(event.player_index)--[[@as LuaPlayer]]
+    local player = game.get_player(event.player_index) --[[@as LuaPlayer]]
     local gui = event.element
 
     if not gui then -- not modded UI, the only thing we care to do is check for the relative frame

@@ -26,7 +26,7 @@ else
 end
 
 if data then
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("arqad-egg-1"):copy(),
         RECIPE("arqad-egg-2"):copy(),
         RECIPE("arqad-egg-3"):copy(),
@@ -34,8 +34,8 @@ if data then
         RECIPE("arqad-egg-5"):copy(),
     } do
         recipe.name = recipe.name .. "-cold"
-        recipe:add_ingredient {type = "fluid", name = "purest-nitrogen-gas", amount = 100}
-        for _, result in pairs(recipe.results--[[@cast -?]]) do
+        recipe:add_ingredient{type = "fluid", name = "purest-nitrogen-gas", amount = 100}
+        for _, result in pairs(recipe.results --[[@cast -?]]) do
             if result.name == "arqad-queen" then
                 result.independent_probability = 0.995
                 break
@@ -44,7 +44,7 @@ if data then
         recipe:extend()
     end
 
-    for result_name, recipe in pairs {
+    for result_name, recipe in pairs{
         ["wax"] = RECIPE("wax"):copy(),
         ["lubricant"] = RECIPE("wax-to-lube"):copy(),
         ["arqad-honey"] = RECIPE("honey-comb"):copy(),
@@ -54,14 +54,14 @@ if data then
         recipe:extend()
     end
 
-    data:extend {
+    data:extend{
         {
             type = "item",
             name = "cags",
             icon = "__pyalienlifegraphics3__/graphics/icons/cags.png",
             icon_size = 64,
             stack_size = 50,
-            subgroup = "py-alienlife-arqad"
+            subgroup = "py-alienlife-arqad",
         },
         {
             type = "recipe",
@@ -80,39 +80,39 @@ if data then
             },
             categories = {"crafting-with-fluid"},
             energy_required = 10,
-            enabled = false
-        }
+            enabled = false,
+        },
     }
 
     if is_pyse then
-        for i, machine_recipe in pairs {
+        for i, machine_recipe in pairs{
             RECIPE("arqad-hive-mk01"):copy(),
             RECIPE("arqad-hive-mk02"):copy(),
             RECIPE("arqad-hive-mk03"):copy(),
             RECIPE("arqad-hive-mk04"):copy(),
         } do
             machine_recipe.name = machine_recipe.name .. "-with-cags"
-            machine_recipe:add_ingredient {name = "cags", amount = 10 * i, type = "item"}
-            machine_recipe:add_ingredient {name = "hydrangeaceae", amount = 1, type = "item"}
+            machine_recipe:add_ingredient{name = "cags", amount = 10 * i, type = "item"}
+            machine_recipe:add_ingredient{name = "hydrangeaceae", amount = 1, type = "item"}
             machine_recipe:extend()
         end
     else
-        for i, machine_recipe in pairs {
+        for i, machine_recipe in pairs{
             RECIPE("arqad-hive-mk01"):copy(),
             RECIPE("arqad-hive-mk02"):copy(),
             RECIPE("arqad-hive-mk03"):copy(),
             RECIPE("arqad-hive-mk04"):copy(),
         } do
             machine_recipe.name = machine_recipe.name .. "-with-cags"
-            machine_recipe:add_ingredient {name = "cags", amount = 10 * i, type = "item"}
+            machine_recipe:add_ingredient{name = "cags", amount = 10 * i, type = "item"}
             machine_recipe:extend()
         end
     end
 
     local ez_queen = RECIPE("arqad"):copy("ez-queen")
     ez_queen:remove_result("arqad")
-    ez_queen:add_result {type = "item", name = "arqad-queen", amount = 1}
-    ez_queen.energy_required = ez_queen.energy_required--[[@cast -?]] * 2
+    ez_queen:add_result{type = "item", name = "arqad-queen", amount = 1}
+    ez_queen.energy_required = ez_queen.energy_required --[[@cast -?]] * 2
     ez_queen.main_product = "arqad-queen"
     ez_queen:extend()
 end
@@ -136,8 +136,8 @@ return {
                 {"automation-science-pack", 1},
                 {"logistic-science-pack",   1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -161,7 +161,7 @@ return {
             icon = "__pyalienlifegraphics3__/graphics/technology/cags.png",
             icon_size = 128,
             order = "c-a",
-            effects = cags_effects
+            effects = cags_effects,
         },
         {
             name = "drone",
@@ -169,9 +169,9 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {recipe = "ez-queen", type = "unlock-recipe"}
-            }
-        }
+                {recipe = "ez-queen", type = "unlock-recipe"},
+            },
+        },
     },
-    module_category = "arqad"
+    module_category = "arqad",
 }

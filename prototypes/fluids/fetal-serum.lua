@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "fetal-serum",
     icon = "__pyalienlifegraphics__/graphics/icons/fetal-serum.png",
@@ -9,5 +9,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alienlife-fluids",
-    order = "f"
+    order = "f",
 }

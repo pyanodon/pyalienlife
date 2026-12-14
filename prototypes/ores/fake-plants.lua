@@ -1,11 +1,11 @@
 for _, ore in pairs(data.raw.resource) do
-    if string.match(ore.icon--[[@as string]], "__pyalienlife") ~= nil then
+    if string.match(ore.icon --[[@as string]], "__pyalienlife") ~= nil then
         if ore.name == "ore-bioreserve" then
             local x = 0
             local y = 0
             for i = 1, 704 do
                 --log(i)
-                data:extend {
+                data:extend{
                     {
                         type = "sprite",
                         name = "bio-tree-" .. i,
@@ -17,7 +17,7 @@ for _, ore in pairs(data.raw.resource) do
                         y = y,
                         --flags = {"gui-icon"},
                         --scale = 0.5
-                    }
+                    },
                 }
                 x = x + 128
                 if x == 8192 then
@@ -28,7 +28,7 @@ for _, ore in pairs(data.raw.resource) do
         end
 
         if ore.stages == nil or ore.stages.sheet == nil then error() end
-        data:extend {
+        data:extend{
             {
                 type = "tree",
                 name = ore.name .. "-fake",
@@ -40,7 +40,7 @@ for _, ore in pairs(data.raw.resource) do
                     count = 4,
                     mining_particle = "wooden-particle",
                     mining_time = 0.5,
-                    result = "wood"
+                    result = "wood",
                 },
                 selectable_in_game = false,
                 emissions_per_second = {pollution = -0.001},
@@ -64,9 +64,9 @@ for _, ore in pairs(data.raw.resource) do
                         variation_count = ore.stages.sheet.variation_count,
                         scale = ore.stages.sheet.scale,
                         shift = ore.stages.sheet.shift or nil,
-                    }
-                }
-            }
+                    },
+                },
+            },
         }
     end
 end

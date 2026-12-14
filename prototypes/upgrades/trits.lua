@@ -1,5 +1,5 @@
 if data then
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("trits-cub-1"):copy(),
         RECIPE("trits-cub-2"):copy(),
         RECIPE("trits-cub-3"):copy(),
@@ -10,26 +10,26 @@ if data then
         recipe:extend()
     end
 
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("trits-1"):copy(),
         RECIPE("trits-2"):copy(),
         RECIPE("trits-3"):copy(),
         RECIPE("trits-4"):copy(),
     } do
         recipe.name = recipe.name .. "-dc"
-        recipe.energy_required = recipe.energy_required--[[@cast -?]] * 2
+        recipe.energy_required = recipe.energy_required --[[@cast -?]] * 2
         recipe:multiply_result_amount("trits", 1.5)
         recipe:extend()
     end
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("trits-reef-mk01"):copy(),
         RECIPE("trits-reef-mk02"):copy(),
         RECIPE("trits-reef-mk03"):copy(),
         RECIPE("trits-reef-mk04"):copy(),
     } do
         recipe.name = recipe.name .. "-with-nexelit"
-        recipe:add_ingredient {type = "item", name = "high-grade-nexelit", amount = i * 100}
+        recipe:add_ingredient{type = "item", name = "high-grade-nexelit", amount = i * 100}
         recipe:extend()
     end
 end
@@ -59,8 +59,8 @@ return {
                 {"py-science-pack-3",       1},
                 {"production-science-pack", 1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -85,7 +85,7 @@ return {
                 {old = "trits-2", new = "trits-2-dc", type = "recipe-replacement"},
                 {old = "trits-3", new = "trits-3-dc", type = "recipe-replacement"},
                 {old = "trits-4", new = "trits-4-dc", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "nexelit-axis",
@@ -98,8 +98,8 @@ return {
                 {old = "trits-reef-mk02", new = "trits-reef-mk02-with-nexelit", type = "recipe-replacement"},
                 {old = "trits-reef-mk03", new = "trits-reef-mk03-with-nexelit", type = "recipe-replacement"},
                 {old = "trits-reef-mk04", new = "trits-reef-mk04-with-nexelit", type = "recipe-replacement"},
-            }
-        }
+            },
+        },
     },
-    module_category = "trits"
+    module_category = "trits",
 }

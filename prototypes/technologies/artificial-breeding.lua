@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "artificial-breeding",
     icon = "__pyalienlifegraphics__/graphics/technology/artificial-breeding.png",
@@ -14,6 +14,6 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"py-science-pack-3",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

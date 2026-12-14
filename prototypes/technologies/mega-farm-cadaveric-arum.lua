@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mega-farm-cadaveric-arum",
     icon = "__pyalienlifegraphics__/graphics/technology/mega-farm-cadaveric-arum.png",
@@ -16,6 +16,6 @@ TECHNOLOGY {
             {"production-science-pack", 3},
             {"utility-science-pack",    3},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

@@ -5,29 +5,29 @@ local pipes = {
         filename = "__pycoalprocessinggraphics__/graphics/entity/ralesia-plantation/top.png",
         priority = "low",
         width = 224,
-        height = 230
+        height = 230,
     },
     south = {
         filename = "__pycoalprocessinggraphics__/graphics/entity/ralesia-plantation/bottom.png",
         priority = "extra-high",
         width = 224,
-        height = 230
+        height = 230,
     },
     west = {
         filename = "__pycoalprocessinggraphics__/graphics/entity/ralesia-plantation/left.png",
         priority = "extra-high",
         width = 224,
-        height = 230
+        height = 230,
     },
     east = {
         filename = "__pycoalprocessinggraphics__/graphics/entity/ralesia-plantation/right.png",
         priority = "extra-high",
         width = 224,
-        height = 230
-    }
+        height = 230,
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "space-ralesia-plantation-mk01",
     energy_required = 1,
@@ -40,14 +40,14 @@ RECIPE {
         {type = "item", name = "iron-plate",         amount = 30},
         {type = "item", name = "duralumin",          amount = 10},
         {type = "item", name = "treated-wood",       amount = 50},
-        {type = "item", name = "small-lamp",         amount = 20}
+        {type = "item", name = "small-lamp",         amount = 20},
     },
     results = {
-        {type = "item", name = "space-ralesia-plantation-mk01", amount = 1}
-    }
+        {type = "item", name = "space-ralesia-plantation-mk01", amount = 1},
+    },
 }:add_unlock("ralesia")
 
-ITEM {
+ITEM{
     type = "item",
     name = "space-ralesia-plantation-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/ralesia-plantation-mk01.png",
@@ -56,10 +56,10 @@ ITEM {
     subgroup = "py-alienlife-buildings-mk01",
     order = "e",
     place_result = "space-ralesia-plantation-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "space-ralesia-plantation-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/ralesia-plantation-mk01.png",
@@ -80,7 +80,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = -4
+            pollution = -4,
         },
     },
     energy_usage = "400kW",
@@ -93,7 +93,7 @@ ENTITY {
             line_length = 8,
             animation_speed = 0.5,
             run_mode = "forward-then-backward",
-            shift = {0.0, -0.163}
+            shift = {0.0, -0.163},
         },
     },
     fluid_boxes = {
@@ -103,21 +103,21 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", {-0.0, 3.837}, {-0.0, -3.837}, {4.0, 0.0}, {-4.0, 0.0}, pipes),
             pipe_covers = py.pipe_covers(true, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {0.0, 3.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "input", position = {0.0, 3.0}, direction = defines.direction.south}},
         },
         {
             production_type = "input",
             pipe_picture = py.pipe_pictures("assembling-machine-3", {-0.0, 3.837}, {-0.0, -3.837}, {4.0, 0.0}, {-4.0, 0.0}, pipes),
             pipe_covers = py.pipe_covers(true, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {0.0, -3.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {0.0, -3.0}, direction = defines.direction.north}},
         },
         {
             production_type = "output",
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", {-0.0, 3.837}, {-0.0, -3.837}, {4.0, 0.0}, {-4.0, 0.0}, pipes),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {3.0, 0.0}, direction = defines.direction.east}}
+            pipe_connections = {{flow_direction = "output", position = {3.0, 0.0}, direction = defines.direction.east}},
         },
     },
     fluid_boxes_off_when_no_fluid_recipe = true,
@@ -125,5 +125,5 @@ ENTITY {
     working_sound = {
         sound = {filename = "__pycoalprocessinggraphics__/sounds/ralesia-plantation.ogg", volume = 1.2},
         idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/ralesia-plantation.ogg", volume = 0.3},
-    }
+    },
 }

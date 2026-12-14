@@ -5,7 +5,7 @@
 --mk02--
 --DONE--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arqad-mk02",
     categories = {"rc"},
@@ -21,7 +21,7 @@ RECIPE {
     results = {
         {type = "item", name = "arqad-mk02", independent_probability = 0.005, amount = 1},
         {type = "item", name = "arqad",      independent_probability = 0.8,   amount = 1},
-        {type = "item", name = "barrel",     amount = 7,          ignored_by_productivity = 7, ignored_by_stats = 7},
+        {type = "item", name = "barrel",     amount = 7,                      ignored_by_productivity = 7, ignored_by_stats = 7},
     },
     --main_product = "arqad-mk02",
     icons =
@@ -31,10 +31,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-arqad",
-    order = "za"
+    order = "za",
 }:add_unlock("arqad-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arqad-mk02-breeding",
     categories = {"arqad"},
@@ -58,10 +58,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-arqad",
-    order = "za"
+    order = "za",
 }:add_unlock("arqad-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arqad-mk02-incubating",
     categories = {"ulric"},
@@ -85,10 +85,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-arqad",
-    order = "za"
+    order = "za",
 }:add_unlock("arqad-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arqad-mk02-hatching",
     categories = {"incubator"},
@@ -109,10 +109,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-arqad",
-    order = "za"
+    order = "za",
 }:add_unlock("arqad-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arqad-mk02-maturing",
     categories = {"arqad"},
@@ -135,13 +135,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-arqad",
-    order = "za"
+    order = "za",
 }:add_unlock("arqad-mk02")
 
 --MK03--
 --DONE--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arqad-mk03",
     categories = {"rc"},
@@ -158,7 +158,7 @@ RECIPE {
         {type = "item", name = "arqad-mk03", independent_probability = 0.005, amount = 1},
         {type = "item", name = "arqad-mk02", independent_probability = 0.4,   amount = 1},
         {type = "item", name = "arqad",      independent_probability = 0.4,   amount = 1},
-        {type = "item", name = "barrel",     amount = 14,         ignored_by_productivity = 14, ignored_by_stats = 14},
+        {type = "item", name = "barrel",     amount = 14,                     ignored_by_productivity = 14, ignored_by_stats = 14},
     },
     --main_product = "arqad-mk03",
     icons =
@@ -168,10 +168,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-arqad",
-    order = "zb"
+    order = "zb",
 }:add_unlock("arqad-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arqad-mk03-breeding",
     categories = {"arqad"},
@@ -195,10 +195,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-arqad",
-    order = "zb"
+    order = "zb",
 }:add_unlock("arqad-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arqad-mk03-incubating",
     categories = {"korlex"},
@@ -221,10 +221,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-arqad",
-    order = "zb"
+    order = "zb",
 }:add_unlock("arqad-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arqad-mk03-hatching",
     categories = {"incubator"},
@@ -246,10 +246,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-arqad",
-    order = "zb"
+    order = "zb",
 }:add_unlock("arqad-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arqad-mk03-maturing",
     categories = {"arqad"},
@@ -272,13 +272,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-arqad",
-    order = "zb"
+    order = "zb",
 }:add_unlock("arqad-mk03")
 
 --MK04--
 --DONE--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arqad-mk04",
     categories = {"rc"},
@@ -296,7 +296,7 @@ RECIPE {
         {type = "item", name = "arqad-mk03", independent_probability = 0.3,   amount = 1},
         {type = "item", name = "arqad-mk02", independent_probability = 0.3,   amount = 1},
         {type = "item", name = "arqad",      independent_probability = 0.2,   amount = 1},
-        {type = "item", name = "barrel",     amount = 28,         ignored_by_productivity = 28, ignored_by_stats = 28},
+        {type = "item", name = "barrel",     amount = 28,                     ignored_by_productivity = 28, ignored_by_stats = 28},
     },
     --main_product = "arqad-mk04",
     icons =
@@ -306,10 +306,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-arqad",
-    order = "zb"
+    order = "zb",
 }:add_unlock("arqad-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arqad-mk04-breeding",
     categories = {"arqad"},
@@ -333,10 +333,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-arqad",
-    order = "zb"
+    order = "zb",
 }:add_unlock("arqad-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arqad-mk04-incubating",
     categories = {"phadai"},
@@ -360,10 +360,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-arqad",
-    order = "zb"
+    order = "zb",
 }:add_unlock("arqad-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arqad-mk04-hatching",
     categories = {"incubator"},
@@ -385,10 +385,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-arqad",
-    order = "zb"
+    order = "zb",
 }:add_unlock("arqad-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arqad-mk04-maturing",
     categories = {"arqad"},
@@ -411,5 +411,5 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-arqad",
-    order = "zb"
+    order = "zb",
 }:add_unlock("arqad-mk04")

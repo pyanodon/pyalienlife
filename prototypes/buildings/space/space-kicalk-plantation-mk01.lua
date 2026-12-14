@@ -6,10 +6,10 @@ local pipe = {
         priority = "extra-high",
         width = 229,
         height = 235,
-    }
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "space-kicalk-plantation-mk01",
     energy_required = 0.5,
@@ -21,11 +21,11 @@ RECIPE {
         {type = "item", name = "steel-plate",       amount = 25},
     },
     results = {
-        {type = "item", name = "space-kicalk-plantation-mk01", amount = 1}
-    }
+        {type = "item", name = "space-kicalk-plantation-mk01", amount = 1},
+    },
 }:add_unlock("kicalk")
 
-ITEM {
+ITEM{
     type = "item",
     name = "space-kicalk-plantation-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/kicalk-plantation-mk01.png",
@@ -34,10 +34,10 @@ ITEM {
     subgroup = "py-alienlife-buildings-mk01",
     order = "e",
     place_result = "space-kicalk-plantation-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "space-kicalk-plantation-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/kicalk-plantation-mk01.png",
@@ -58,7 +58,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = -35
+            pollution = -35,
         },
     },
     energy_usage = "900kW",
@@ -84,7 +84,7 @@ ENTITY {
                     frame_count = 50,
                     animation_speed = 0.4,
                     shift = util.by_pixel(0, -5),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics__/graphics/entity/kicalk-plantation/shadow.png",
@@ -97,7 +97,7 @@ ENTITY {
                     shift = util.by_pixel(18, -1),
                     draw_as_shadow = true,
                 },
-            }
+            },
         },
     },
     fluid_boxes_off_when_no_fluid_recipe = true,
@@ -108,33 +108,33 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.1, -4.1}, nil, nil, pipe),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {0.0, 3.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "input", position = {0.0, 3.0}, direction = defines.direction.south}},
         },
         {
             production_type = "input",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.1, -4.1}, nil, nil, pipe),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {0.0, -3.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {0.0, -3.0}, direction = defines.direction.north}},
         },
         {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.1, -4.1}, nil, nil, pipe),
             pipe_covers = py.pipe_covers(false, false, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {-3.0, 0.0}, direction = defines.direction.west}}
+            pipe_connections = {{flow_direction = "output", position = {-3.0, 0.0}, direction = defines.direction.west}},
         },
         {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.1, -4.1}, nil, nil, pipe),
             pipe_covers = py.pipe_covers(false, false, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {3.0, 0.0}, direction = defines.direction.east}}
+            pipe_connections = {{flow_direction = "output", position = {3.0, 0.0}, direction = defines.direction.east}},
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/kicalk-plantation.ogg", volume = 1.5},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/kicalk-plantation.ogg", volume = 0.3},
-    }
+    },
 }

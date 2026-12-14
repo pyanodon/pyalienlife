@@ -1,6 +1,6 @@
 local MODULE_SLOTS = 20
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vrauks-paddock-mk02",
     energy_required = 1,
@@ -14,11 +14,11 @@ RECIPE {
         {type = "item", name = "niobium-plate",       amount = 20},
     },
     results = {
-        {type = "item", name = "vrauks-paddock-mk02", amount = 1}
-    }
-}:add_unlock("land-animals-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 30}
+        {type = "item", name = "vrauks-paddock-mk02", amount = 1},
+    },
+}:add_unlock("land-animals-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 30}
 
-ITEM {
+ITEM{
     type = "item",
     name = "vrauks-paddock-mk02",
     icon = "__pyalienlifegraphics__/graphics/icons/vrauks-paddock-mk02.png",
@@ -27,10 +27,10 @@ ITEM {
     subgroup = "py-alienlife-farm-buildings-mk02",
     order = "d",
     place_result = "vrauks-paddock-mk02",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "vrauks-paddock-mk02",
     icon = "__pyalienlifegraphics__/graphics/icons/vrauks-paddock-mk02.png",
@@ -52,7 +52,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 1
+            pollution = 1,
         },
     },
     energy_usage = "450kW",
@@ -69,8 +69,8 @@ ENTITY {
                     line_length = 9,
                     width = 128,
                     height = 160,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = {3.0, -3.0},
@@ -83,8 +83,8 @@ ENTITY {
                     line_length = 9,
                     width = 128,
                     height = 128,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = {0.0, 3.1},
@@ -97,8 +97,8 @@ ENTITY {
                     line_length = 9,
                     width = 160,
                     height = 128,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = {2.2, 0.7},
@@ -111,8 +111,8 @@ ENTITY {
                     line_length = 10,
                     width = 128,
                     height = 128,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = {-4.0, 1.7},
@@ -125,8 +125,8 @@ ENTITY {
                     line_length = 10,
                     width = 96,
                     height = 64,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = {-2.5, 1.6},
@@ -139,8 +139,8 @@ ENTITY {
                     line_length = 18,
                     width = 64,
                     height = 96,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
         },
         animation = {
@@ -150,9 +150,9 @@ ENTITY {
                     width = 448,
                     height = 448,
                     frame_count = 1,
-                    shift = util.by_pixel(16, -16)
+                    shift = util.by_pixel(16, -16),
                 },
-            }
+            },
         },
     },
 
@@ -160,5 +160,5 @@ ENTITY {
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/vrauks-paddock.ogg", volume = 0.8},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/vrauks-paddock.ogg", volume = 0.3},
-    }
+    },
 }

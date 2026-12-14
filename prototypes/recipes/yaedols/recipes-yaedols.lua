@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yaedols-sample",
     categories = {"nursery"},
@@ -22,10 +22,10 @@ RECIPE {
     results = {
         {type = "item", name = "yaedols", amount = 1},
     },
-    icons = py.composite_icon("yaedols", "yaedols-codex")
+    icons = py.composite_icon("yaedols", "yaedols-codex"),
 }:add_unlock("yaedols")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yaedols-codex",
     categories = {"crafting"},
@@ -41,7 +41,7 @@ RECIPE {
     },
 }:add_unlock("yaedols")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yaedols-spores",
     categories = {"spore"},

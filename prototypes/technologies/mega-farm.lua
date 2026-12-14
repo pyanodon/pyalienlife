@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mega-farm",
     icon = "__pyalienlifegraphics__/graphics/technology/mega-farm.png",
@@ -16,13 +16,13 @@ TECHNOLOGY {
             --{"production-science-pack", 1},
             --{'utility-science-pack', 3},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
 -------SPECIFICS-----
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mega-farm-ralesia",
     icon = "__pyalienlifegraphics__/graphics/technology/mega-farm-ralesia.png",
@@ -40,11 +40,11 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"utility-science-pack",    3},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mega-farm-rennea",
     icon = "__pyalienlifegraphics__/graphics/technology/mega-farm-rennea.png",
@@ -62,11 +62,11 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"utility-science-pack",    3},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mega-farm-tuuphra",
     icon = "__pyalienlifegraphics__/graphics/technology/mega-farm-tuuphra.png",
@@ -84,11 +84,11 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"utility-science-pack",    3},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mega-farm-grod",
     icon = "__pyalienlifegraphics__/graphics/technology/mega-farm-grod.png",
@@ -106,11 +106,11 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"utility-science-pack",    3},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mega-farm-yotoi",
     icon = "__pyalienlifegraphics__/graphics/technology/mega-farm-yotoi.png",
@@ -128,11 +128,11 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"utility-science-pack",    3},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mega-farm-bioreserve",
     icon = "__pyalienlifegraphics__/graphics/technology/mega-farm-bioreserve.png",
@@ -150,6 +150,6 @@ TECHNOLOGY {
             --{"production-science-pack", 1},
             --{'utility-science-pack', 3},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

@@ -5,17 +5,17 @@
 --mk02--
 --DONE--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "moss-mk02",
     categories = {"moss"},
     enabled = true,
     energy_required = 25,
     ingredients = {
-        {type = "fluid", name = "muddy-sludge", amount = 200},
-        {type = "item",  name = "sodium-alginate",   amount = 1},
-        {type = "item",  name = "moss",              amount = 5},
-        {type = "item",  name = "wood",              amount = 5},
+        {type = "fluid", name = "muddy-sludge",    amount = 200},
+        {type = "item",  name = "sodium-alginate", amount = 1},
+        {type = "item",  name = "moss",            amount = 5},
+        {type = "item",  name = "wood",            amount = 5},
     },
     results = {
         {type = "item", name = "moss-mk02", amount = 1, independent_probability = 0.02},
@@ -26,22 +26,22 @@ RECIPE {
         {icon = "__pyalienlifegraphics3__/graphics/icons/mip/moss-01.png", icon_size = 64, scale = 0.35},
     },
     icon_size = 64,
-}:add_unlock("moss-mk02"):add_ingredient {type = "item", name = "urea", amount = 1}
+}:add_unlock("moss-mk02"):add_ingredient{type = "item", name = "urea", amount = 1}
 
 --mk03--
 --DONE--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "moss-mk03",
     categories = {"moss"},
     enabled = true,
     energy_required = 25,
     ingredients = {
-        {type = "fluid", name = "tailings", amount = 200},
-        {type = "item",  name = "fertilizer",        amount = 10},
-        {type = "item",  name = "moss-mk02",         amount = 5},
-        {type = "item",  name = "tuuphra-seeds",     amount = 5},
+        {type = "fluid", name = "tailings",      amount = 200},
+        {type = "item",  name = "fertilizer",    amount = 10},
+        {type = "item",  name = "moss-mk02",     amount = 5},
+        {type = "item",  name = "tuuphra-seeds", amount = 5},
     },
     results = {
         {type = "item", name = "moss-mk03", amount = 1, independent_probability = 0.02},
@@ -57,7 +57,7 @@ RECIPE {
 --mk04--
 --DONE--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "moss-mk04",
     categories = {"moss"},
@@ -83,7 +83,7 @@ RECIPE {
 
 --MK02 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "moss-mk02r",
     categories = {"nursery"},
@@ -108,12 +108,12 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-moss",
-    order = "za"
+    order = "za",
 }:add_unlock("moss-mk02")
 
 --MK03 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "moss-mk03r",
     categories = {"nursery"},
@@ -138,12 +138,12 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-moss",
-    order = "za"
+    order = "za",
 }:add_unlock("moss-mk03")
 
 --MK04 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "moss-mk04r",
     categories = {"nursery"},
@@ -168,5 +168,5 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-moss",
-    order = "za"
+    order = "za",
 }:add_unlock("moss-mk04")

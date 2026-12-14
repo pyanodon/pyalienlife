@@ -1,7 +1,7 @@
 ---@diagnostic disable: missing-parameter
 local util = require "util"
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fluidflyavan",
     energy_required = 50,
@@ -22,12 +22,12 @@ RECIPE {
         {type = "fluid", name = "hydrogen",          amount = 500},
         {type = "item",  name = "small-parts-01",    amount = 100},
         {type = "item",  name = "py-tank-10000",     amount = 1},
-        {type = "item",  name = "pump",              amount = 2}
+        {type = "item",  name = "pump",              amount = 2},
     },
-    results = {{type = "item", name = "fluidflyavan", amount = 1}}
+    results = {{type = "item", name = "fluidflyavan", amount = 1}},
 }:add_unlock("domestication-mk03")
 
-ITEM {
+ITEM{
     type = "item-with-tags",
     name = "fluidflyavan",
     icon = "__pyalienlifegraphics2__/graphics/icons/fluid-flyavan.png",
@@ -36,7 +36,7 @@ ITEM {
     order = "a",
     place_result = "fluidflyavan",
     stack_size = 1,
-    flags = {"not-stackable"}
+    flags = {"not-stackable"},
 }
 
 data:extend
@@ -135,8 +135,8 @@ data:extend
                         direction_count = 16,
                         scale = 0.8,
                         draw_as_shadow = true,
-                    }
-                }
+                    },
+                },
             },
         },
         vision_distance = 0,
@@ -217,9 +217,9 @@ data:extend
                     scale = 0.8,
                     draw_as_shadow = true,
                 },
-            }
+            },
         },
-    }
+    },
     --[[
 	fluid-flyavan.add_arthur_die_animation(scale, --small_biter_tint1, small_biter_tint2,
 	{

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mutant-enzymes",
     categories = {"biofactory"},
@@ -14,7 +14,7 @@ RECIPE {
     },
 }:add_unlock("chitin")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "mutant-enzymes",
     icon = "__pyalienlifegraphics__/graphics/icons/mutant-enzymes.png",
@@ -25,5 +25,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alienlife-fluids",
-    order = "f"
+    order = "f",
 }

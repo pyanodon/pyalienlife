@@ -1,6 +1,6 @@
 local collision_mask_util = require "__core__/lualib/collision-mask-util"
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "requester-tank",
     energy_required = 40,
@@ -15,11 +15,11 @@ RECIPE {
         {type = "fluid", name = "fetal-serum",          amount = 10},
     },
     results = {
-        {type = "item", name = "requester-tank", amount = 1}
-    }
+        {type = "item", name = "requester-tank", amount = 1},
+    },
 }:add_unlock("biofluid-mk01")
 
-ITEM {
+ITEM{
     type = "item",
     name = "requester-tank",
     icon = "__pyalienlifegraphics__/graphics/icons/chest-request.png",
@@ -28,7 +28,7 @@ ITEM {
     subgroup = "py-alienlife-biofluid-network",
     order = "c",
     place_result = "requester-tank",
-    stack_size = 50
+    stack_size = 50,
 }
 
 local graphic = {
@@ -38,11 +38,11 @@ local graphic = {
         width = 69,
         height = 67,
         shift = util.by_pixel(1.75, 0),
-        scale = 0.5
-    }}
+        scale = 0.5,
+    }},
 }
 
-ENTITY {
+ENTITY{
     name = "requester-tank",
     type = "furnace",
     bottleneck_ignore = true,
@@ -66,7 +66,7 @@ ENTITY {
             pipe_connections = {
                 {flow_direction = "output", position = {0, 0}, direction = defines.direction.north, connection_category = "default"},
             },
-            production_type = "output"
+            production_type = "output",
         },
         {
             volume = 1,
@@ -75,8 +75,8 @@ ENTITY {
             pipe_connections = {
                 {flow_direction = "input", position = {0, 0}, direction = defines.direction.south, connection_category = "biofluid"},
             },
-            production_type = "input"
-        }
+            production_type = "input",
+        },
     },
     graphics_set = {
         animation = {
@@ -96,5 +96,5 @@ ENTITY {
     show_recipe_icon_on_map = false,
     circuit_connector = circuit_connector_definitions["py-valves"],
     circuit_wire_max_distance = data.raw["storage-tank"]["storage-tank"].circuit_wire_max_distance,
-    collision_mask = collision_mask_util.get_default_mask("furnace")
+    collision_mask = collision_mask_util.get_default_mask("furnace"),
 }

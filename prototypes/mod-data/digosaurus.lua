@@ -19,36 +19,36 @@ local mod_data = py.mod_data --[[@as pyModData]]
 ---@field dig_sites {[data.EntityID]: DigSitePrototype}
 
 mod_data.digosaurus = {
-  creatures = {},
-  foods = {},
-  resource_categories = {},
-  dig_sites = {}
+    creatures = {},
+    foods = {},
+    resource_categories = {},
+    dig_sites = {},
 }
 
 mod_data.digosaurus.creatures = {
     ["digosaurus"] = {
         proxy = "digosaurus-mineable-proxy",
-        mining_bonus = 1
+        mining_bonus = 1,
     },
     ["digosaurus-turd"] = {
         proxy = "digosaurus-mineable-proxy",
-        mining_bonus = 1
+        mining_bonus = 1,
     },
     ["thikat"] = {
         proxy = "thikats-mineable-proxy",
-        mining_bonus = 2
+        mining_bonus = 2,
     },
     ["thikat-turd"] = {
         proxy = "thikats-mineable-proxy",
-        mining_bonus = 2
+        mining_bonus = 2,
     },
     ["work-o-dile"] = {
         proxy = "work-o-dile-mineable-proxy",
-        mining_bonus = 3
+        mining_bonus = 3,
     },
     ["work-o-dile-turd"] = {
         proxy = "work-o-dile-mineable-proxy",
-        mining_bonus = 3
+        mining_bonus = 3,
     },
 }
 
@@ -62,7 +62,7 @@ mod_data.digosaurus.foods = {
 }
 
 mod_data.digosaurus.resource_categories = {
-    ["ore-nexelit"] = true
+    ["ore-nexelit"] = true,
 }
 
 mod_data.digosaurus.dig_sites = {
@@ -72,15 +72,15 @@ mod_data.digosaurus.dig_sites = {
             [defines.direction.north] = {x = 0, y = -16},
             [defines.direction.south] = {x = 0, y = 16},
             [defines.direction.east] = {x = 16, y = 0},
-            [defines.direction.west] = {x = -16, y = 0}
+            [defines.direction.west] = {x = -16, y = 0},
         },
         spawn_point = {
             [defines.direction.north] = {x = 0, y = -2.5},
             [defines.direction.south] = {x = 0, y = 2.5},
             [defines.direction.east] = {x = 2.5, y = 0},
-            [defines.direction.west] = {x = -2.5, y = 0}
-        }
-    }
+            [defines.direction.west] = {x = -2.5, y = 0},
+        },
+    },
 }
 
 if helpers.stage == "prototype" then
@@ -96,20 +96,20 @@ if helpers.stage == "prototype" then
         for food_name, food_bonus in pairs(mod_data.digosaurus.foods) do
             for creature, creature_data in pairs(dig_creatures) do
                 -- The creature is looped in the recipe to make it only available after the creature is available
-                RECIPE {
+                RECIPE{
                     type = "recipe",
                     name = "nexelit-from-" .. food_name .. "-" .. creature,
                     energy_required = data.raw["simple-entity"][creature_data.proxy].max_health * data.raw.unit[creature].attack_parameters.cooldown / 60,
                     ingredients = {
                         {type = "item", name = food_name, amount = 4},
-                        {type = "item", name = creature,      amount = 4}
+                        {type = "item", name = creature,  amount = 4},
                     },
                     results = {
                         {type = "item", name = "nexelit-ore", amount = food_bonus * creature_data.mining_bonus * 4},
-                        {type = "item", name = creature,          amount = 4}
+                        {type = "item", name = creature,      amount = 4},
                     },
                     main_product = "nexelit-ore",
-                    categories = {"dino-dig-site"}
+                    categories = {"dino-dig-site"},
                 }
             end
         end

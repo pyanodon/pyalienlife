@@ -5,7 +5,7 @@
 --mk02--
 --DONE--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rennea-mk02",
     categories = {"rennea"},
@@ -20,7 +20,7 @@ RECIPE {
         {type = "fluid", name = "water",            amount = 1000, fluidbox_index = 1},
     },
     results = {
-        {type = "item", name = "rennea-seeds-mk02", amount_min = 1, amount_max = 20,  independent_probability = 0.005},
+        {type = "item", name = "rennea-seeds-mk02", amount_min = 1, amount_max = 20,              independent_probability = 0.005},
         {type = "item", name = "rennea-seeds",      amount = 1,     independent_probability = 0.5},
     },
     main_product = "rennea-seeds-mk02",
@@ -31,10 +31,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-rennea",
-    order = "za"
+    order = "za",
 }:add_unlock("rennea-mk02"):replace_ingredient("filtration-media", "stone-wool")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rennea-mk02-dingrit-pup-digestion",
     categories = {"dingrits"},
@@ -58,10 +58,10 @@ RECIPE {
     icon_size = 64,
     allow_productivity = true,
     subgroup = "py-alienlife-rennea",
-    order = "za"
+    order = "za",
 }:add_unlock("rennea-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "abraded-rennea-seed-filtering-mk02",
     categories = {"bio-reactor"},
@@ -84,10 +84,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-rennea",
-    order = "za"
+    order = "za",
 }:add_unlock("rennea-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rennea-mk02-breeding",
     categories = {"rennea"},
@@ -114,10 +114,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-rennea",
-    order = "za"
+    order = "za",
 }:add_unlock("rennea-mk02"):replace_ingredient("filtration-media", "stone-wool")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rennea-mk02-seed-seperation",
     categories = {"leaching"},
@@ -129,7 +129,7 @@ RECIPE {
     results = {
         {type = "item",  name = "rennea-seeds-mk02", amount_min = 10, amount_max = 15},
         {type = "fluid", name = "light-oil",         amount = 10},
-        {type = "fluid", name = "tar",               amount = 10}
+        {type = "fluid", name = "tar",               amount = 10},
     },
     main_product = "rennea-seeds-mk02",
     icons =
@@ -139,13 +139,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-rennea",
-    order = "za"
+    order = "za",
 }:add_unlock("rennea-mk02")
 
 --mk03--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rennea-mk03",
     categories = {"rennea"},
@@ -160,7 +160,7 @@ RECIPE {
         {type = "fluid", name = "water",            amount = 1000, fluidbox_index = 1},
     },
     results = {
-        {type = "item", name = "rennea-seeds-mk03", amount_min = 1, amount_max = 20,  independent_probability = 0.005},
+        {type = "item", name = "rennea-seeds-mk03", amount_min = 1, amount_max = 20,              independent_probability = 0.005},
         {type = "item", name = "rennea-seeds",      amount = 1,     independent_probability = 0.5},
     },
     main_product = "rennea-seeds-mk03",
@@ -171,10 +171,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-rennea",
-    order = "za"
+    order = "za",
 }:add_unlock("rennea-mk03"):replace_ingredient("filtration-media", "stone-wool")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rennea-mk03-dingrit-pup-digestion",
     categories = {"dingrits"},
@@ -198,10 +198,10 @@ RECIPE {
     icon_size = 64,
     allow_productivity = true,
     subgroup = "py-alienlife-rennea",
-    order = "za"
+    order = "za",
 }:add_unlock("rennea-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "abraded-rennea-seed-filtering-mk03",
     categories = {"bio-reactor"},
@@ -224,10 +224,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-rennea",
-    order = "za"
+    order = "za",
 }:add_unlock("rennea-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rennea-mk03-breeding",
     categories = {"rennea"},
@@ -254,10 +254,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-rennea",
-    order = "za"
+    order = "za",
 }:add_unlock("rennea-mk03"):replace_ingredient("filtration-media", "stone-wool")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rennea-mk03-seed-seperation",
     categories = {"leaching"},
@@ -269,7 +269,7 @@ RECIPE {
     results = {
         {type = "item",  name = "rennea-seeds-mk03", amount_min = 10, amount_max = 15},
         {type = "fluid", name = "light-oil",         amount = 10},
-        {type = "fluid", name = "tar",               amount = 10}
+        {type = "fluid", name = "tar",               amount = 10},
     },
     main_product = "rennea-seeds-mk03",
     icons =
@@ -279,13 +279,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-rennea",
-    order = "za"
+    order = "za",
 }:add_unlock("rennea-mk03")
 
 --mk04--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rennea-mk04",
     categories = {"rennea"},
@@ -300,7 +300,7 @@ RECIPE {
         {type = "fluid", name = "water",            amount = 1000, fluidbox_index = 1},
     },
     results = {
-        {type = "item", name = "rennea-seeds-mk04", amount_min = 1, amount_max = 20,  independent_probability = 0.005},
+        {type = "item", name = "rennea-seeds-mk04", amount_min = 1, amount_max = 20,              independent_probability = 0.005},
         {type = "item", name = "rennea-seeds",      amount = 1,     independent_probability = 0.5},
     },
     main_product = "rennea-seeds-mk04",
@@ -311,10 +311,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-rennea",
-    order = "za"
+    order = "za",
 }:add_unlock("rennea-mk04"):replace_ingredient("filtration-media", "stone-wool")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rennea-mk04-dingrit-pup-digestion",
     categories = {"dingrits"},
@@ -338,10 +338,10 @@ RECIPE {
     icon_size = 64,
     allow_productivity = true,
     subgroup = "py-alienlife-rennea",
-    order = "za"
+    order = "za",
 }:add_unlock("rennea-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "abraded-rennea-seed-filtering-mk04",
     categories = {"bio-reactor"},
@@ -364,10 +364,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-rennea",
-    order = "za"
+    order = "za",
 }:add_unlock("rennea-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rennea-mk04-breeding",
     categories = {"rennea"},
@@ -394,10 +394,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-rennea",
-    order = "za"
+    order = "za",
 }:add_unlock("rennea-mk04"):replace_ingredient("filtration-media", "stone-wool")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rennea-mk04-seed-seperation",
     categories = {"leaching"},
@@ -409,7 +409,7 @@ RECIPE {
     results = {
         {type = "item",  name = "rennea-seeds-mk04", amount_min = 10, amount_max = 15},
         {type = "fluid", name = "light-oil",         amount = 10},
-        {type = "fluid", name = "tar",               amount = 10}
+        {type = "fluid", name = "tar",               amount = 10},
     },
     main_product = "rennea-seeds-mk04",
     icons =
@@ -419,5 +419,5 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-rennea",
-    order = "za"
+    order = "za",
 }:add_unlock("rennea-mk04")

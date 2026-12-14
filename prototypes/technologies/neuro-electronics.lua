@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "neuro-electronics-mk01",
     icon = "__pyalienlifegraphics2__/graphics/technology/neuro-electronics-mk01.png",
@@ -12,11 +12,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"py-science-pack-2",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "neuro-electronics-mk02",
     icon = "__pyalienlifegraphics2__/graphics/technology/neuro-electronics-mk02.png",
@@ -34,6 +34,6 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"py-science-pack-3",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

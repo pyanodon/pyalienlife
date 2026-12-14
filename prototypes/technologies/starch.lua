@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "starch-mk01",
     icon = "__pyalienlifegraphics2__/graphics/technology/starch-mk01.png",
@@ -9,13 +9,13 @@ TECHNOLOGY {
         count = 100,
         ingredients = {
             {"automation-science-pack", 1},
-            {"py-science-pack-1",       1}
+            {"py-science-pack-1",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "starch-mk02",
     icon = "__pyalienlifegraphics2__/graphics/technology/starch-mk02.png",
@@ -32,12 +32,12 @@ TECHNOLOGY {
             {"py-science-pack-2",       1},
             {"chemical-science-pack",   1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
 if mods["pyhightech"] then
-    TECHNOLOGY {
+    TECHNOLOGY{
         type = "technology",
         name = "starch-mk03",
         icon = "__pyalienlifegraphics2__/graphics/technology/starch-mk03.png",
@@ -53,9 +53,9 @@ if mods["pyhightech"] then
                 {"logistic-science-pack",   1},
                 {"py-science-pack-2",       1},
                 {"chemical-science-pack",   1},
-                {"py-science-pack-3",       1}
+                {"py-science-pack-3",       1},
             },
-            time = 50
-        }
+            time = 50,
+        },
     }
 end

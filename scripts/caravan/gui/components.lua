@@ -30,4 +30,4 @@ mod = table.merge(mod, comparator_components)
 ---@field update_cargo_pane function
 CaravanGuiComponents = mod
 
-return mod--[[@as CaravanGuiComponents]]
+return mod --[[@as CaravanGuiComponents]]

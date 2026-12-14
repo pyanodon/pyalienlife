@@ -1,5 +1,5 @@
 if data then
-    data:extend {{
+    data:extend{{
         type = "recipe",
         name = "aeroorgan-ink",
         enabled = false,
@@ -12,14 +12,14 @@ if data then
         results = {
             {type = "fluid", name = "numal-ink",     amount = 12},
             {type = "fluid", name = "sb-final-conc", amount = 1},
-            {type = "item",  name = "mukmoux-fat",   amount = 2}
+            {type = "item",  name = "mukmoux-fat",   amount = 2},
         },
-        main_product = "sb-final-conc"
+        main_product = "sb-final-conc",
     }}
 
     RECIPE("aeroorgan"):copy("aeroorgan-buffed"):extend():multiply_result_amount("aeroorgan", 3)
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("numal-raising-1"):copy(),
         RECIPE("numal-raising-2"):copy(),
         RECIPE("numal-raising-3"):copy(),
@@ -28,22 +28,22 @@ if data then
         RECIPE("numal-raising-6"):copy(),
     } do
         recipe.name = recipe.name .. "-deuterium"
-        recipe:add_ingredient {name = "deuterium", amount = i * 2, type = "fluid"}
+        recipe:add_ingredient{name = "deuterium", amount = i * 2, type = "fluid"}
         recipe:extend()
     end
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("numal"):copy(),
         RECIPE("numal-mk02"):copy(),
         RECIPE("numal-mk03"):copy(),
         RECIPE("numal-mk04"):copy(),
     } do
         recipe.name = recipe.name .. "-neutron"
-        recipe:add_ingredient {name = "neutron", amount = 500 * i, type = "fluid"}
+        recipe:add_ingredient{name = "neutron", amount = 500 * i, type = "fluid"}
         recipe:extend()
     end
 
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("numal-egg-1"):copy(),
         RECIPE("numal-egg-2"):copy(),
         RECIPE("numal-egg-3"):copy(),
@@ -52,9 +52,9 @@ if data then
         RECIPE("numal-egg-6"):copy(),
     } do
         recipe.name = recipe.name .. "-neutron"
-        for _, result in pairs(recipe.results--[[@cast -?]]) do
+        for _, result in pairs(recipe.results --[[@cast -?]]) do
             if result.name == "numal-egg" then
-                local amount = result.amount--[[@as number]]
+                local amount = result.amount --[[@as number]]
                 result.amount = nil
                 result.amount_min = math.ceil(amount / 2)
                 result.amount_max = math.ceil(amount * 2)
@@ -65,7 +65,7 @@ if data then
 
     local recipe = RECIPE("ex-gut-num"):copy("ex-gut-num-neodymium"):extend()
     recipe.localised_name = {"recipe-name.ex-gut-num"}
-    recipe:add_ingredient {type = "item", name = "neodymium-nitrate", amount = 4}
+    recipe:add_ingredient{type = "item", name = "neodymium-nitrate", amount = 4}
     recipe:multiply_result_amount("numal-ink", 2)
 end
 
@@ -95,8 +95,8 @@ return {
                 {"production-science-pack", 1},
                 {"py-science-pack-4",       1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -131,7 +131,7 @@ return {
                 {old = "numal-egg-4", new = "numal-egg-4-neutron", type = "recipe-replacement"},
                 {old = "numal-egg-5", new = "numal-egg-5-neutron", type = "recipe-replacement"},
                 {old = "numal-egg-6", new = "numal-egg-6-neutron", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "neutron-bombardment",
@@ -140,8 +140,8 @@ return {
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
                 {old = "ex-gut-num", new = "ex-gut-num-neodymium", type = "recipe-replacement"},
-            }
-        }
+            },
+        },
     },
-    module_category = "numal"
+    module_category = "numal",
 }

@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "bmp",
     icon = "__pyalienlifegraphics__/graphics/technology/bmp.png",
@@ -15,6 +15,6 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"military-science-pack",   1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

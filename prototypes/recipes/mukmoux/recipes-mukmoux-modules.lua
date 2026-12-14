@@ -5,7 +5,7 @@
 --mk02--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mukmoux-mk02",
     categories = {"rc"},
@@ -33,13 +33,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-mukmoux",
-    order = "za"
+    order = "za",
 }:add_unlock("mukmoux-mk02")
 
 --mk03--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mukmoux-mk03",
     categories = {"rc"},
@@ -68,13 +68,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-mukmoux",
-    order = "zb"
+    order = "zb",
 }:add_unlock("mukmoux-mk03")
 
 --mk04--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mukmoux-mk04",
     categories = {"rc"},
@@ -103,13 +103,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-mukmoux",
-    order = "zc"
+    order = "zc",
 }:add_unlock("mukmoux-mk04")
 
 
 --MK02 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mukmoux-mk02r",
     categories = {"bio-printer"},
@@ -136,10 +136,10 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-mukmoux",
-    order = "za"
-}:add_unlock("mukmoux-mk02"):add_ingredient {type = "fluid", name = "fatty-acids", amount = 20}
+    order = "za",
+}:add_unlock("mukmoux-mk02"):add_ingredient{type = "fluid", name = "fatty-acids", amount = 20}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-mukmoux-codex",
     categories = {"data-array"},
@@ -157,7 +157,7 @@ RECIPE {
 
 --MK03 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mukmoux-mk03r",
     categories = {"bio-printer"},
@@ -186,11 +186,11 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-mukmoux",
-    order = "za"
+    order = "za",
 }:add_unlock("mukmoux-mk03")
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-mukmoux-im",
     categories = {"data-array"},
@@ -208,7 +208,7 @@ RECIPE {
 
 --MK04 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mukmoux-mk04r",
     categories = {"bio-printer"},
@@ -235,10 +235,10 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-mukmoux",
-    order = "za"
-}:add_unlock("mukmoux-mk04"):add_ingredient {type = "fluid", name = "clean-organic-pulp", amount = 50}:add_ingredient {type = "item", name = "resilin", amount = 1}:add_ingredient {type = "item", name = "nanocarrier", amount = 1}
+    order = "za",
+}:add_unlock("mukmoux-mk04"):add_ingredient{type = "fluid", name = "clean-organic-pulp", amount = 50}:add_ingredient{type = "item", name = "resilin", amount = 1}:add_ingredient{type = "item", name = "nanocarrier", amount = 1}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-mukmoux-ai",
     categories = {"data-array"},

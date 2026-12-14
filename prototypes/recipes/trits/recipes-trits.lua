@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "trits",
     categories = {"creature-chamber"},
@@ -22,10 +22,10 @@ RECIPE {
     results = {
         {type = "item", name = "trits", amount = 1},
     },
-    icons = py.composite_icon("trits", "trits-codex")
+    icons = py.composite_icon("trits", "trits-codex"),
 }:add_unlock("trits")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "trits-codex",
     categories = {"crafting"},
@@ -83,4 +83,5 @@ RECIPE {
     subgroup = 'py-alienlife-trits',
     order = 'a',
 }:add_unlock("growth-hormone")
-]] --
+]]
+--

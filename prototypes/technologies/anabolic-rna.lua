@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "anabolic-rna",
     icon = "__pyalienlifegraphics__/graphics/technology/anabolic-rna.png",
@@ -18,6 +18,6 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"military-science-pack",   1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

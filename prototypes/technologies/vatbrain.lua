@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "vatbrain-mk01",
     icon = "__pyalienlifegraphics2__/graphics/technology/vatbrain-mk01.png",
@@ -14,11 +14,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"py-science-pack-2",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "vatbrain-mk02",
     icon = "__pyalienlifegraphics2__/graphics/technology/vatbrain-mk02.png",
@@ -34,11 +34,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "vatbrain-mk03",
     icon = "__pyalienlifegraphics2__/graphics/technology/vatbrain-mk03.png",
@@ -54,13 +54,13 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"py-science-pack-2",       1},
             {"chemical-science-pack",   1},
-            {"production-science-pack", 1}
+            {"production-science-pack", 1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "vatbrain-mk04",
     icon = "__pyalienlifegraphics2__/graphics/technology/vatbrain-mk04.png",
@@ -78,8 +78,8 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"py-science-pack-3",       1},
             {"production-science-pack", 1},
-            {"utility-science-pack",    1}
+            {"utility-science-pack",    1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

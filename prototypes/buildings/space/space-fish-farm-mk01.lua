@@ -1,6 +1,6 @@
 ---WIP---
 ---REDO RECIPE---
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "space-fish-farm-mk01",
     energy_required = 1,
@@ -17,11 +17,11 @@ RECIPE {
         {type = "item", name = "lead-plate",         amount = 40},
     },
     results = {
-        {type = "item", name = "space-fish-farm-mk01", amount = 1}
-    }
+        {type = "item", name = "space-fish-farm-mk01", amount = 1},
+    },
 }:add_unlock("water-animals-mk01")
 
-ITEM {
+ITEM{
     type = "item",
     name = "space-fish-farm-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/fish-farm-mk01.png",
@@ -30,10 +30,10 @@ ITEM {
     subgroup = "py-alienlife-buildings-mk01",
     order = "d",
     place_result = "space-fish-farm-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "space-fish-farm-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/fish-farm-mk01.png",
@@ -54,7 +54,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 0.5
+            pollution = 0.5,
         },
     },
     energy_usage = "1000kW",
@@ -71,8 +71,8 @@ ENTITY {
                     line_length = 21,
                     width = 96,
                     height = 256,
-                    animation_speed = 0.35
-                }
+                    animation_speed = 0.35,
+                },
             },
             {
                 north_position = util.by_pixel(-32, -16),
@@ -85,8 +85,8 @@ ENTITY {
                     line_length = 21,
                     width = 96,
                     height = 256,
-                    animation_speed = 0.35
-                }
+                    animation_speed = 0.35,
+                },
             },
             {
                 north_position = util.by_pixel(64, -16),
@@ -99,8 +99,8 @@ ENTITY {
                     line_length = 21,
                     width = 96,
                     height = 256,
-                    animation_speed = 0.35
-                }
+                    animation_speed = 0.35,
+                },
             },
             {
                 north_position = util.by_pixel(144, -16),
@@ -113,8 +113,8 @@ ENTITY {
                     line_length = 21,
                     width = 64,
                     height = 256,
-                    animation_speed = 0.35
-                }
+                    animation_speed = 0.35,
+                },
             },
         },
         animation = {
@@ -125,7 +125,7 @@ ENTITY {
                     height = 384,
                     frame_count = 1,
                     line_length = 1,
-                    shift = util.by_pixel(16, -16)
+                    shift = util.by_pixel(16, -16),
                 },
                 {
                     filename = "__pyalienlifegraphics__/graphics/entity/fish-farm/off-mask.png",
@@ -134,9 +134,9 @@ ENTITY {
                     frame_count = 1,
                     line_length = 1,
                     shift = util.by_pixel(16, -16),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
-            }
+            },
         },
     },
 
@@ -149,7 +149,7 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
             pipe_connections = {{flow_direction = "input", position = {0.0, -5.0}, direction = defines.direction.north}},
-            secondary_draw_orders = {north = -1}
+            secondary_draw_orders = {north = -1},
         },
         {
             production_type = "input",
@@ -157,7 +157,7 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
             pipe_connections = {{flow_direction = "input", position = {0.0, 5.0}, direction = defines.direction.south}},
-            secondary_draw_orders = {north = -1}
+            secondary_draw_orders = {north = -1},
         },
         {
             production_type = "output",
@@ -165,7 +165,7 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
             pipe_connections = {{flow_direction = "output", position = {5.0, 0.0}, direction = defines.direction.east}},
-            secondary_draw_orders = {north = -1}
+            secondary_draw_orders = {north = -1},
         },
         {
             production_type = "output",
@@ -173,7 +173,7 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
             pipe_connections = {{flow_direction = "output", position = {-5.0, 0.0}, direction = defines.direction.west}},
-            secondary_draw_orders = {north = -1}
+            secondary_draw_orders = {north = -1},
         },
     },
 
@@ -181,5 +181,5 @@ ENTITY {
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/fish-farm.ogg", volume = 0.65},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/fish-farm.ogg", volume = 0.3},
-    }
+    },
 }

@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "bio-oil",
     icon = "__pyalienlifegraphics__/graphics/icons/bio-oil.png",
@@ -9,10 +9,10 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alienlife-fluids",
-    order = "f"
+    order = "f",
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bio-oil",
     categories = {"gasifier"},

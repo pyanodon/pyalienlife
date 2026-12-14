@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "water-invertebrates-mk01",
     icon = "__pyalienlifegraphics__/graphics/technology/water-invertebrates-mk01.png",
@@ -12,11 +12,11 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "water-invertebrates-mk02",
     icon = "__pyalienlifegraphics__/graphics/technology/water-invertebrates-mk02.png",
@@ -32,11 +32,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   2},
             {"py-science-pack-2",       3},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "water-invertebrates-mk03",
     icon = "__pyalienlifegraphics__/graphics/technology/water-invertebrates-mk03.png",
@@ -54,11 +54,11 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"py-science-pack-3",       3},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "water-invertebrates-mk04",
     icon = "__pyalienlifegraphics__/graphics/technology/water-invertebrates-mk04.png",
@@ -78,6 +78,6 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"py-science-pack-4",       3},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

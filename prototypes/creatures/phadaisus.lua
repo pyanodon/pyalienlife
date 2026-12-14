@@ -1,7 +1,7 @@
 local util = require "util"
 
 -- https://github.com/pyanodon/pybugreports/issues/612
-data:extend {{
+data:extend{{
     type = "belt-immunity-equipment",
     name = "phadaisus-hidden-belt-immunity-equipment",
     hidden = true,
@@ -14,13 +14,13 @@ data:extend {{
     },
     energy_source = {
         type = "electric",
-        usage_priority = "primary-input"
+        usage_priority = "primary-input",
     },
     categories = {"armor"},
-    factoriopedia_alternative = "belt-immunity-equipment"
+    factoriopedia_alternative = "belt-immunity-equipment",
 }}
 
-ITEM {
+ITEM{
     type = "item",
     name = "phadaisus-hidden-belt-immunity-equipment",
     hidden = true,
@@ -30,7 +30,7 @@ ITEM {
     stack_size = 1,
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phadaisus",
     energy_required = 60,
@@ -57,12 +57,12 @@ RECIPE {
         {type = "item",  name = "phadai-codex-mk04",                                                    amount = 5},
         {type = "item",  name = "earth-tiger-sample",                                                   amount = 4},
         {type = "fluid", name = "artificial-blood",                                                     amount = 400},
-        {type = "fluid", name = "gta",                                                                  amount = 500}
+        {type = "fluid", name = "gta",                                                                  amount = 500},
     },
-    results = {{type = "item", name = "phadaisus", amount = 1}}
+    results = {{type = "item", name = "phadaisus", amount = 1}},
 }:add_unlock("mounts-mk04")
 
-ITEM {
+ITEM{
     type = "item-with-entity-data",
     name = "phadaisus",
     icon = "__pyalienlifegraphics__/graphics/icons/phadaisus.png",
@@ -75,7 +75,7 @@ ITEM {
     icon_tintable_mask = "__pyalienlifegraphics__/graphics/icons/mount-mask.png",
 }
 
-data:extend {{
+data:extend{{
     type = "spider-vehicle",
     name = "phadaisus",
     icon = "__pyalienlifegraphics__/graphics/icons/phadaisus.png",
@@ -93,28 +93,28 @@ data:extend {{
         {
             type = "fire",
             decrease = 15,
-            percent = 60
+            percent = 60,
         },
         {
             type = "physical",
             decrease = 15,
-            percent = 60
+            percent = 60,
         },
         {
             type = "impact",
             decrease = 20,
-            percent = 100
+            percent = 100,
         },
         {
             type = "explosion",
             decrease = 20,
-            percent = 100
+            percent = 100,
         },
         {
             type = "acid",
             decrease = 0,
-            percent = 70
-        }
+            percent = 70,
+        },
     },
     selection_priority = 51,
     collision_box = {{0, 0}, {0, 0}},
@@ -126,7 +126,7 @@ data:extend {{
         type = "burner",
         fuel_categories = {"phadai-food"},
         effectivity = 1,
-        fuel_inventory_size = 4
+        fuel_inventory_size = 4,
     },
     movement_energy_consumption = "800kW",
     --terrain_friction_modifier = 0.01,
@@ -182,19 +182,19 @@ data:extend {{
                 "__pyalienlifegraphics3__/graphics/entity/phadaisus/a36.png",
                 "__pyalienlifegraphics3__/graphics/entity/phadaisus/a37.png",
                 "__pyalienlifegraphics3__/graphics/entity/phadaisus/a38.png",
-                "__pyalienlifegraphics3__/graphics/entity/phadaisus/a39.png"
-            }
-        }
+                "__pyalienlifegraphics3__/graphics/entity/phadaisus/a39.png",
+            },
+        },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {
             filename = "__pyalienlifegraphics3__/sounds/phadaisus-breath.ogg",
-            volume = 0.25
+            volume = 0.25,
         },
         match_speed_to_activity = false,
         activity_to_speed_modifiers = {minimum = 0.05},
-        activity_to_volume_modifiers ={multiplier = 0.8}
+        activity_to_volume_modifiers = {multiplier = 0.8},
     },
     open_sound = {filename = "__pyalienlifegraphics3__/sounds/phadaisus-in.ogg", volume = 0.7},
     close_sound = {filename = "__pyalienlifegraphics3__/sounds/phadaisus-out.ogg", volume = 0.5},
@@ -215,14 +215,14 @@ data:extend {{
                 ground_position = {0, 0},
                 leg = "py-fake-spidertron-leg",
                 mount_position = {0, 0},
-            }
-        }
+            },
+        },
     },
     trash_inventory_size = 30,
     minimap_representation = {
         filename = "__pyalienlifegraphics2__/graphics/icons/caravan-map-tag-mk04.png",
         flags = {"icon"},
-        size = {64, 64}
+        size = {64, 64},
     },
 }}
 
@@ -237,7 +237,7 @@ vehicle_leg.movement_based_position_selection_distance = 1.5 -- I have no idea w
 vehicle_leg.initial_movement_speed = 1
 vehicle_leg.movement_acceleration = 0
 vehicle_leg.walking_sound_volume_modifier = 0
-data:extend {vehicle_leg}
+data:extend{vehicle_leg}
 
 local flamethrower = table.deepcopy(data.raw["gun"]["tank-flamethrower"])
 flamethrower.name = "dragon-breath"
@@ -247,9 +247,9 @@ flamethrower.attack_parameters.ammo_category = "dragon-breath"
 flamethrower.attack_parameters.gun_center_shift = {-0.17, -0.2}
 flamethrower.attack_parameters.range = 35
 flamethrower.subgroup = "py-alienlife-items"
-data:extend {flamethrower}
+data:extend{flamethrower}
 
-RECIPE {
+RECIPE{
     name = "dragon-breath-ammo",
     type = "recipe",
     energy_required = 20,
@@ -266,7 +266,7 @@ RECIPE {
     crafting_machine_tint = table.deepcopy(data.raw["recipe"]["flamethrower-ammo"].crafting_machine_tint),
 }:add_unlock("mounts-mk04")
 
-ITEM {
+ITEM{
     name = "dragon-breath-ammo",
     type = "ammo",
     icon = "__pyalienlifegraphics__/graphics/icons/dragon-breath-ammo.png",
@@ -276,13 +276,13 @@ ITEM {
         action = {
             action_delivery = {
                 stream = "dragon-breath",
-                type = "stream"
+                type = "stream",
             },
-            type = "direct"
+            type = "direct",
         },
         clamp_position = true,
         consumption_modifier = 1,
-        target_type = "position"
+        target_type = "position",
     },
     magazine_size = 1000000,
     flags = {"not-stackable"},
@@ -300,19 +300,19 @@ stream.action = {{
                 apply_damage_to_trees = true,
                 damage = {
                     amount = 70,
-                    type = "fire"
+                    type = "fire",
                 },
-                type = "damage"
-            }
+                type = "damage",
+            },
         },
-        type = "instant"
+        type = "instant",
     },
     radius = 6,
-    type = "area"
+    type = "area",
 }}
-data:extend {stream}
+data:extend{stream}
 
-data:extend {{
+data:extend{{
     type = "ammo-category",
-    name = "dragon-breath"
+    name = "dragon-breath",
 }}

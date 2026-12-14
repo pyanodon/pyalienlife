@@ -1,5 +1,5 @@
 ---@diagnostic disable
-local util = require '__core__.lualib.util'
+local util = require "__core__.lualib.util"
 local SECONDS = 60
 -- recreate beacons to reflect the new radius
 
@@ -11,7 +11,7 @@ local function search_area(surface, position, square_width)
     local bottom_right = {position.x + radius, position.y + radius}
     return surface.find_entities_filtered{
         area = {top_left, bottom_right},
-        type = "lab"
+        type = "lab",
     }
 end
 
@@ -30,7 +30,7 @@ for _, unit_number in pairs(storage.vatbrains) do
                 old_receivers[recipient.unit_number] = recipient
             end
         end
-        local new_beacon = surface.create_entity {
+        local new_beacon = surface.create_entity{
             name = "hidden-beacon-vatbrain",
             position = vatbrain.position,
             force = vatbrain.force,
@@ -58,7 +58,7 @@ end
 
 if table_size(migrated_storage) ~= 0 then
     local conditionalmsg = haschanged and "Any labs with changed coverage are noted above." or "None of your existing labs have changed coverage."
-    game.print({"command-output.update-note", {"mod-name.pyalienlife"}, "[entity=vat-brain] had their off-center coverage fixed in this update. " .. conditionalmsg})
+    game.print{"command-output.update-note", {"mod-name.pyalienlife"}, "[entity=vat-brain] had their off-center coverage fixed in this update. " .. conditionalmsg}
 end
 
 storage.vatbrains = migrated_storage

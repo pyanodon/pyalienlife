@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compost-plant-mk01",
     energy_required = 0.5,
@@ -12,11 +12,11 @@ RECIPE {
         {type = "item", name = "iron-gear-wheel",    amount = 50},
     },
     results = {
-        {type = "item", name = "compost-plant-mk01", amount = 1}
-    }
+        {type = "item", name = "compost-plant-mk01", amount = 1},
+    },
 }:add_unlock("compost")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compost-plant-mk02",
     energy_required = 0.5,
@@ -31,11 +31,11 @@ RECIPE {
         {type = "item", name = "neuroprocessor",     amount = 20},
     },
     results = {
-        {type = "item", name = "compost-plant-mk02", amount = 1}
-    }
-}:add_unlock("biotech-machines-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 30}
+        {type = "item", name = "compost-plant-mk02", amount = 1},
+    },
+}:add_unlock("biotech-machines-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 30}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compost-plant-mk03",
     energy_required = 0.5,
@@ -50,11 +50,11 @@ RECIPE {
         {type = "item", name = "ticocr-alloy",         amount = 20},
     },
     results = {
-        {type = "item", name = "compost-plant-mk03", amount = 1}
-    }
-}:add_unlock("biotech-machines-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 30}
+        {type = "item", name = "compost-plant-mk03", amount = 1},
+    },
+}:add_unlock("biotech-machines-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 30}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compost-plant-mk04",
     energy_required = 0.5,
@@ -69,8 +69,8 @@ RECIPE {
         {type = "item", name = "science-coating",    amount = 30},
     },
     results = {
-        {type = "item", name = "compost-plant-mk04", amount = 1}
-    }
+        {type = "item", name = "compost-plant-mk04", amount = 1},
+    },
 }:add_unlock("biotech-machines-mk04")
 
 for i = 1, 4 do
@@ -78,7 +78,7 @@ for i = 1, 4 do
     local icon = "__pyalienlifegraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -87,10 +87,10 @@ for i = 1, 4 do
         subgroup = "py-alienlife-buildings-mk0" .. i,
         order = "d",
         place_result = "compost-plant-mk0" .. i,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "furnace",
         name = name,
         icon = icon,
@@ -115,7 +115,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = -i
+                pollution = -i,
             },
         },
         energy_usage = (500 * i) .. "kW",
@@ -129,7 +129,7 @@ for i = 1, 4 do
                         height = 32,
                         frame_count = 1,
                         line_length = 1,
-                        shift = util.by_pixel(16, 160)
+                        shift = util.by_pixel(16, 160),
                     },
                     {
                         filename = "__pyalienlifegraphics2__/graphics/entity/compost-plant/off.png",
@@ -137,7 +137,7 @@ for i = 1, 4 do
                         height = 512,
                         frame_count = 1,
                         line_length = 1,
-                        shift = util.by_pixel(16, -112)
+                        shift = util.by_pixel(16, -112),
                     },
                     {
                         filename = "__pyalienlifegraphics2__/graphics/entity/compost-plant/off-mask.png",
@@ -146,7 +146,7 @@ for i = 1, 4 do
                         frame_count = 1,
                         line_length = 1,
                         shift = util.by_pixel(16, -112),
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                 },
             },
@@ -162,8 +162,8 @@ for i = 1, 4 do
                         line_length = 32,
                         width = 64,
                         height = 512,
-                        animation_speed = 0.4
-                    }
+                        animation_speed = 0.4,
+                    },
                 },
                 {
                     north_position = util.by_pixel(-144, -112),
@@ -177,8 +177,8 @@ for i = 1, 4 do
                         width = 64,
                         height = 512,
                         animation_speed = 0.4,
-                        tint = py.tints[i]
-                    }
+                        tint = py.tints[i],
+                    },
                 },
                 {
                     north_position = util.by_pixel(-80, -112),
@@ -191,8 +191,8 @@ for i = 1, 4 do
                         line_length = 32,
                         width = 64,
                         height = 512,
-                        animation_speed = 0.4
-                    }
+                        animation_speed = 0.4,
+                    },
                 },
                 {
                     north_position = util.by_pixel(-80, -112),
@@ -206,8 +206,8 @@ for i = 1, 4 do
                         width = 64,
                         height = 512,
                         animation_speed = 0.4,
-                        tint = py.tints[i]
-                    }
+                        tint = py.tints[i],
+                    },
                 },
                 {
                     north_position = util.by_pixel(-16, -112),
@@ -220,8 +220,8 @@ for i = 1, 4 do
                         line_length = 32,
                         width = 64,
                         height = 512,
-                        animation_speed = 0.4
-                    }
+                        animation_speed = 0.4,
+                    },
                 },
                 {
                     north_position = util.by_pixel(-16, -112),
@@ -235,8 +235,8 @@ for i = 1, 4 do
                         width = 64,
                         height = 512,
                         animation_speed = 0.4,
-                        tint = py.tints[i]
-                    }
+                        tint = py.tints[i],
+                    },
                 },
                 {
                     north_position = util.by_pixel(48, -112),
@@ -249,8 +249,8 @@ for i = 1, 4 do
                         line_length = 32,
                         width = 64,
                         height = 512,
-                        animation_speed = 0.4
-                    }
+                        animation_speed = 0.4,
+                    },
                 },
                 {
                     north_position = util.by_pixel(48, -112),
@@ -264,8 +264,8 @@ for i = 1, 4 do
                         width = 64,
                         height = 512,
                         animation_speed = 0.4,
-                        tint = py.tints[i]
-                    }
+                        tint = py.tints[i],
+                    },
                 },
                 {
                     north_position = util.by_pixel(112, -112),
@@ -278,8 +278,8 @@ for i = 1, 4 do
                         line_length = 32,
                         width = 64,
                         height = 512,
-                        animation_speed = 0.4
-                    }
+                        animation_speed = 0.4,
+                    },
                 },
                 {
                     north_position = util.by_pixel(112, -112),
@@ -293,8 +293,8 @@ for i = 1, 4 do
                         width = 64,
                         height = 512,
                         animation_speed = 0.4,
-                        tint = py.tints[i]
-                    }
+                        tint = py.tints[i],
+                    },
                 },
             },
         },
@@ -306,7 +306,7 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 volume = 1000,
                 pipe_connections = {{flow_direction = "input", position = {0.0, -5.0}, direction = defines.direction.north}},
-                secondary_draw_orders = {north = -1}
+                secondary_draw_orders = {north = -1},
             },
             --[[
         {
@@ -324,6 +324,6 @@ for i = 1, 4 do
         working_sound = {
             sound = {filename = "__pyalienlifegraphics3__/sounds/compost-plant.ogg", volume = 1.2},
             idle_sound = {filename = "__pyalienlifegraphics3__/sounds/compost-plant.ogg", volume = 0.3},
-        }
+        },
     }
 end

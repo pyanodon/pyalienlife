@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "manure-bacteria",
     categories = {"incubator"},
@@ -15,7 +15,7 @@ RECIPE {
     --main_product = "cocoon",
 }:add_unlock("microbiology-mk02")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "manure-bacteria",
     icon = "__pyalienlifegraphics__/graphics/icons/manure-bacteria.png",
@@ -26,5 +26,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alienlife-genetics",
-    order = "a"
+    order = "a",
 }

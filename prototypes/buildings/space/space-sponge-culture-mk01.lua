@@ -1,6 +1,6 @@
 ---WIP---
 ---REDO RECIPE---
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "space-sponge-culture-mk01",
     energy_required = 1,
@@ -16,11 +16,11 @@ RECIPE {
         {type = "item", name = "iron-gear-wheel",    amount = 20},
     },
     results = {
-        {type = "item", name = "space-sponge-culture-mk01", amount = 1}
-    }
+        {type = "item", name = "space-sponge-culture-mk01", amount = 1},
+    },
 }:add_unlock("water-invertebrates-mk01")
 
-ITEM {
+ITEM{
     type = "item",
     name = "space-sponge-culture-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/sponge-culture-mk01.png",
@@ -29,10 +29,10 @@ ITEM {
     subgroup = "py-alienlife-buildings-mk01",
     order = "d",
     place_result = "space-sponge-culture-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "space-sponge-culture-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/sponge-culture-mk01.png",
@@ -53,7 +53,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 1
+            pollution = 1,
         },
     },
     energy_usage = "400kW",
@@ -66,7 +66,7 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
             pipe_connections = {{flow_direction = "input", position = {0.0, -5.0}, direction = defines.direction.north}},
-            secondary_draw_orders = {north = -1}
+            secondary_draw_orders = {north = -1},
         },
         {
             production_type = "input",
@@ -74,7 +74,7 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
             pipe_connections = {{flow_direction = "input", position = {0.0, 5.0}, direction = defines.direction.south}},
-            secondary_draw_orders = {north = -1}
+            secondary_draw_orders = {north = -1},
         },
         {
             production_type = "output",
@@ -82,7 +82,7 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
             pipe_connections = {{flow_direction = "output", position = {5.0, 0.0}, direction = defines.direction.east}},
-            secondary_draw_orders = {north = -1}
+            secondary_draw_orders = {north = -1},
         },
         {
             production_type = "output",
@@ -90,7 +90,7 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
             pipe_connections = {{flow_direction = "output", position = {-5.0, 0.0}, direction = defines.direction.west}},
-            secondary_draw_orders = {north = -1}
+            secondary_draw_orders = {north = -1},
         },
     },
     graphics_set = {
@@ -103,7 +103,7 @@ ENTITY {
                     line_length = 5,
                     frame_count = 100,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(8, 128)
+                    shift = util.by_pixel(8, 128),
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/sponge-culture/a1-mask.png",
@@ -113,7 +113,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.4,
                     shift = util.by_pixel(8, 128),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/sponge-culture/a2.png",
@@ -122,7 +122,7 @@ ENTITY {
                     line_length = 5,
                     frame_count = 100,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(8, 32)
+                    shift = util.by_pixel(8, 32),
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/sponge-culture/a2-mask.png",
@@ -132,7 +132,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.4,
                     shift = util.by_pixel(8, 32),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/sponge-culture/a3.png",
@@ -141,7 +141,7 @@ ENTITY {
                     line_length = 5,
                     frame_count = 100,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(8, -64)
+                    shift = util.by_pixel(8, -64),
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/sponge-culture/a3-mask.png",
@@ -151,7 +151,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.4,
                     shift = util.by_pixel(8, -64),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/sponge-culture/a4.png",
@@ -160,7 +160,7 @@ ENTITY {
                     line_length = 5,
                     frame_count = 100,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(8, -160)
+                    shift = util.by_pixel(8, -160),
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/sponge-culture/a4-mask.png",
@@ -170,7 +170,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.4,
                     shift = util.by_pixel(8, -160),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/sponge-culture/a5.png",
@@ -179,14 +179,14 @@ ENTITY {
                     line_length = 5,
                     frame_count = 100,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(8, -192)
+                    shift = util.by_pixel(8, -192),
                 },
-            }
+            },
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/sponge-culture.ogg", volume = 1.4},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/sponge-culture.ogg", volume = 0.3},
-    }
+    },
 }

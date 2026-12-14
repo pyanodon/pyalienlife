@@ -1,6 +1,6 @@
 local util = require "util"
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fluidavan",
     energy_required = 50,
@@ -13,12 +13,12 @@ RECIPE {
         {type = "item",  name = "earth-generic-sample", amount = 1},
         {type = "fluid", name = "water-saline",         amount = 100},
         {type = "item",  name = "py-tank-4000",         amount = 1},
-        {type = "item",  name = "pump",                 amount = 2}
+        {type = "item",  name = "pump",                 amount = 2},
     },
-    results = {{type = "item", name = "fluidavan", amount = 1}}
+    results = {{type = "item", name = "fluidavan", amount = 1}},
 }:add_unlock("zoology")
 
-ITEM {
+ITEM{
     type = "item-with-tags",
     name = "fluidavan",
     icon = "__pyalienlifegraphics2__/graphics/icons/fluid-caravan.png",
@@ -27,10 +27,10 @@ ITEM {
     order = "a",
     place_result = "fluidavan",
     stack_size = 1,
-    flags = {"not-stackable"}
+    flags = {"not-stackable"},
 }
 
-data:extend {{
+data:extend{{
     type = "unit",
     tall = true,
     ai_settings = {do_separation = false},
@@ -70,7 +70,7 @@ data:extend {{
                         "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-05.png",
                         "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-06.png",
                         "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-07.png",
-                        "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-08.png"
+                        "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-08.png",
                     },
                     slice = 8,
                     lines_per_file = 8,
@@ -91,7 +91,7 @@ data:extend {{
                         "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-05-mask.png",
                         "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-06-mask.png",
                         "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-07-mask.png",
-                        "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-08-mask.png"
+                        "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-08-mask.png",
                     },
                     slice = 8,
                     tint = {r = 0.1, g = 0.1, b = 1.0, a = 1.0},
@@ -113,7 +113,7 @@ data:extend {{
                         "__pyalienlifegraphics2__/graphics/entity/caravan/sh-caravan-walk-05.png",
                         "__pyalienlifegraphics2__/graphics/entity/caravan/sh-caravan-walk-06.png",
                         "__pyalienlifegraphics2__/graphics/entity/caravan/sh-caravan-walk-07.png",
-                        "__pyalienlifegraphics2__/graphics/entity/caravan/sh-caravan-walk-08.png"
+                        "__pyalienlifegraphics2__/graphics/entity/caravan/sh-caravan-walk-08.png",
                     },
                     slice = 8,
                     lines_per_file = 8,
@@ -126,9 +126,9 @@ data:extend {{
                     --scale = scale,
                     draw_as_shadow = true,
                     flags = {"no-scale"},
-                }
-            }
-        }
+                },
+            },
+        },
     },
     vision_distance = 30,
     movement_speed = 0.1 * 1.4,
@@ -151,7 +151,7 @@ data:extend {{
                     "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-05.png",
                     "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-06.png",
                     "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-07.png",
-                    "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-08.png"
+                    "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-08.png",
                 },
                 slice = 8,
                 lines_per_file = 8,
@@ -172,7 +172,7 @@ data:extend {{
                     "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-05-mask.png",
                     "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-06-mask.png",
                     "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-07-mask.png",
-                    "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-08-mask.png"
+                    "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-08-mask.png",
                 },
                 slice = 8,
                 tint = {r = 0.1, g = 0.1, b = 1.0, a = 1.0},
@@ -194,7 +194,7 @@ data:extend {{
                     "__pyalienlifegraphics2__/graphics/entity/caravan/sh-caravan-walk-05.png",
                     "__pyalienlifegraphics2__/graphics/entity/caravan/sh-caravan-walk-06.png",
                     "__pyalienlifegraphics2__/graphics/entity/caravan/sh-caravan-walk-07.png",
-                    "__pyalienlifegraphics2__/graphics/entity/caravan/sh-caravan-walk-08.png"
+                    "__pyalienlifegraphics2__/graphics/entity/caravan/sh-caravan-walk-08.png",
                 },
                 slice = 8,
                 lines_per_file = 8,
@@ -206,7 +206,7 @@ data:extend {{
                 direction_count = 16,
                 draw_as_shadow = true,
                 flags = {"no-scale"},
-            }
-        }
-    }
+            },
+        },
+    },
 }}

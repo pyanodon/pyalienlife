@@ -44,7 +44,7 @@ if data then
         },
     }
 
-    data:extend {{
+    data:extend{{
         type = "module-category",
         name = "sawblade",
     }}
@@ -53,7 +53,7 @@ if data then
         local MODULE_SLOTS = 3 * i
         local FULL_CRAFTING_SPEED = 1
 
-        ITEM {
+        ITEM{
             type = "module",
             name = "py-sawblade-module-mk0" .. i,
             subgroup = "py-alienlife-tree",
@@ -65,11 +65,11 @@ if data then
             icon_size = 64,
             icons = {
                 {icon = "__pyalienlifegraphics__/graphics/icons/sawblade.png"},
-                i ~= 1 and {icon = "__pyalienlifegraphics__/graphics/icons/over-mk0" .. i .. ".png"} or nil
+                i ~= 1 and {icon = "__pyalienlifegraphics__/graphics/icons/over-mk0" .. i .. ".png"} or nil,
             },
         }
 
-        local recipe = RECIPE {
+        local recipe = RECIPE{
             type = "recipe",
             name = "py-sawblade-module-mk0" .. i,
             enabled = false,
@@ -83,7 +83,7 @@ if data then
             categories = {"crafting-with-fluid"},
         }
 
-        for _, ingredient in pairs(sawblade_ingredients[i]--[[@cast -?]]) do
+        for _, ingredient in pairs(sawblade_ingredients[i] --[[@cast -?]]) do
             recipe:add_ingredient(ingredient)
         end
 
@@ -98,15 +98,15 @@ if data then
         entity.order = data.raw.item[name].order
         entity.allowed_module_categories = {"sawblade"}
         if i ~= 4 then entity.next_upgrade = "wpu-mk0" .. (i + 1) .. "-turd" end
-        table.insert(entity.flags--[[@cast -?]], "not-in-made-in")
+        table.insert(entity.flags --[[@cast -?]], "not-in-made-in")
         entity.module_slots = MODULE_SLOTS
         entity.allowed_effects = {"speed", "productivity", "pollution"}
         entity.effect_receiver = {base_effect = {speed = -1}, speed_limits = {low = -0.9999}}
         entity.crafting_speed = i == 1 and py.farm_speed(MODULE_SLOTS, FULL_CRAFTING_SPEED) or py.farm_speed_derived(MODULE_SLOTS, "wpu-mk01-turd")
-        data:extend {entity}
+        data:extend{entity}
     end
 
-    ITEM {
+    ITEM{
         name = "lacquer-resin",
         type = "item",
         icon = "__pyalienlifegraphics3__/graphics/icons/mip/lacquer-resin-1.png",
@@ -122,10 +122,10 @@ if data then
         flags = {},
         subgroup = "py-alienlife-tree",
         order = "y[lacquer-resin]",
-        stack_size = 50
+        stack_size = 50,
     }
 
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "lacquer-resin",
         categories = {"wpu"},
@@ -140,7 +140,7 @@ if data then
         main_product = "lacquer-resin",
     }
 
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "lacquer-resin-to-formica",
         categories = {"pulp"},
@@ -155,9 +155,9 @@ if data then
         },
     }
 
-    RECIPE("phenolicboard"):copy("phenolicboard-with-laquer"):extend():add_ingredient {type = "item", name = "lacquer-resin", amount = 20}:multiply_result_amount("phenolicboard", 2)
+    RECIPE("phenolicboard"):copy("phenolicboard-with-laquer"):extend():add_ingredient{type = "item", name = "lacquer-resin", amount = 20}:multiply_result_amount("phenolicboard", 2)
 
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "high-distillate-to-anthracene-oil",
         categories = {"tar"},
@@ -184,7 +184,7 @@ if data then
         },
     }
 
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("wood-seedling"):copy(),
         RECIPE("wood-seedling-mk02"):copy(),
         RECIPE("wood-seedling-mk03"):copy(),
@@ -194,11 +194,11 @@ if data then
         recipe = RECIPE(recipe)
         recipe:remove_ingredient("moss")
         recipe:remove_ingredient("chelator")
-        recipe:add_ingredient {type = "fluid", name = "anthracene-oil", amount = 35}
+        recipe:add_ingredient{type = "fluid", name = "anthracene-oil", amount = 35}
         recipe:extend()
     end
 
-    RECIPE {
+    RECIPE{
         name = "biosynthetic-nylon",
         type = "recipe",
         categories = {"wpu"},
@@ -213,7 +213,7 @@ if data then
         results = {
             {type = "item", name = "nylon", amount = 30},
         },
-        allow_productivity = true
+        allow_productivity = true,
     }
 
     for _, recipe in pairs(data.raw.recipe) do
@@ -245,8 +245,8 @@ return {
                 {"logistic-science-pack",   1},
                 {"py-science-pack-2",       1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -268,7 +268,7 @@ return {
                 {type = "unlock-recipe",       recipe = "py-sawblade-module-mk02"},
                 {type = "unlock-recipe",       recipe = "py-sawblade-module-mk03"},
                 {type = "unlock-recipe",       recipe = "py-sawblade-module-mk04"},
-                {type = "machine-replacement", old = "wpu-mk01",                       new = "wpu-mk01-turd"},
+                {type = "machine-replacement", old = "wpu-mk01",                  new = "wpu-mk01-turd"},
                 {type = "machine-replacement", old = "wpu-mk02",                  new = "wpu-mk02-turd"},
                 {type = "machine-replacement", old = "wpu-mk03",                  new = "wpu-mk03-turd"},
                 {type = "machine-replacement", old = "wpu-mk04",                  new = "wpu-mk04-turd"},
@@ -289,7 +289,7 @@ return {
                 {type = "unlock-recipe",      recipe = "phenolicboard-with-laquer"},
                 {type = "unlock-recipe",      recipe = "high-distillate-to-anthracene-oil"},
             },
-        }
+        },
     },
-    module_category = "sawblade"
+    module_category = "sawblade",
 }

@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "grod-sample",
     categories = {"nursery"},
@@ -20,10 +20,10 @@ RECIPE {
     results = {
         {type = "item", name = "grod", amount = 1},
     },
-    icons = py.composite_icon("grod", "grod-codex")
+    icons = py.composite_icon("grod", "grod-codex"),
 }:add_unlock("grod")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "grod-codex",
     categories = {"crafting"},
@@ -40,7 +40,7 @@ RECIPE {
     },
 }:add_unlock("grod")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "earth-jute-sample",
     categories = {"data-array"},
@@ -61,7 +61,7 @@ RECIPE {
 
 -----SEEDS----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "grod-seeds",
     categories = {"nursery"},
@@ -71,12 +71,12 @@ RECIPE {
         {type = "item", name = "grod", amount = 2},
     },
     results = {
-        {type = "item", name = "grod-seeds", amount = 4}
+        {type = "item", name = "grod-seeds", amount = 4},
     },
 }:add_unlock("grod")
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "replicator-grod",
     categories = {"advanced-crafting"},
@@ -95,4 +95,4 @@ RECIPE {
     results = {
         {type = "item", name = "replicator-grod", amount = 1},
     },
-}:add_unlock("mega-farm-grod"):add_ingredient {type = "item", name = "nems", amount = 10}:add_ingredient {type = "item", name = "carbon-nanotube", amount = 10}
+}:add_unlock("mega-farm-grod"):add_ingredient{type = "item", name = "nems", amount = 10}:add_ingredient{type = "item", name = "carbon-nanotube", amount = 10}

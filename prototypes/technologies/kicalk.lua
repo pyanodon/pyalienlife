@@ -1,5 +1,5 @@
 if not mods["pyhightech"] then
-    TECHNOLOGY {
+    TECHNOLOGY{
         type = "technology",
         name = "kicalk",
         icon = "__pyalienlifegraphics__/graphics/technology/kicalk.png",
@@ -14,17 +14,17 @@ if not mods["pyhightech"] then
                 --{"logistic-science-pack", 1},
                 {"py-science-pack-1",       1},
             },
-            time = 50
-        }
+            time = 50,
+        },
     }
 else
-    TECHNOLOGY("kicalk"):set_fields {icon = "__pyalienlifegraphics__/graphics/technology/kicalk.png"}
+    TECHNOLOGY("kicalk"):set_fields{icon = "__pyalienlifegraphics__/graphics/technology/kicalk.png"}
     TECHNOLOGY("kicalk"):add_prereq("botany-mk01")
     TECHNOLOGY("kicalk"):add_pack("py-science-pack-1")
     TECHNOLOGY("kicalk"):add_pack("logistic-science-pack")
 end
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "kicalk-mk02",
     icon = "__pyalienlifegraphics__/graphics/technology/kicalk-mk02.png",
@@ -40,11 +40,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"py-science-pack-2",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "kicalk-mk03",
     icon = "__pyalienlifegraphics__/graphics/technology/kicalk-mk03.png",
@@ -63,11 +63,11 @@ TECHNOLOGY {
             {"py-science-pack-3",       1},
 
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "kicalk-mk04",
     icon = "__pyalienlifegraphics__/graphics/technology/kicalk-mk04.png",
@@ -87,6 +87,6 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"py-science-pack-4",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "stochastic-cortex",
     icon = "__pyalienlifegraphics__/graphics/technology/stochastic-cortex.png",
@@ -17,6 +17,6 @@ TECHNOLOGY {
             {"py-science-pack-3",       1},
             {"production-science-pack", 1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

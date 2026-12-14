@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pyphoon-bay",
     energy_required = 0.5,
@@ -13,11 +13,11 @@ RECIPE {
         {type = "item", name = "iron-gear-wheel",    amount = 50},
     },
     results = {
-        {type = "item", name = "pyphoon-bay", amount = 1}
-    }
+        {type = "item", name = "pyphoon-bay", amount = 1},
+    },
 }:add_unlock("domestication")
 
-ITEM {
+ITEM{
     type = "item",
     name = "pyphoon-bay",
     icon = "__pyalienlifegraphics__/graphics/icons/pyphoon-bay.png",
@@ -26,10 +26,10 @@ ITEM {
     subgroup = "py-alienlife-buildings-others",
     order = "z",
     place_result = "pyphoon-bay",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "pyphoon-bay",
     icon = "__pyalienlifegraphics__/graphics/icons/pyphoon-bay.png",
@@ -51,7 +51,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = -0.1
+            pollution = -0.1,
         },
     },
     energy_usage = "100kW",
@@ -69,8 +69,8 @@ ENTITY {
                     line_length = 32,
                     width = 64,
                     height = 349,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(-64, -16),
@@ -83,8 +83,8 @@ ENTITY {
                     line_length = 32,
                     width = 64,
                     height = 349,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(-0, -16),
@@ -97,8 +97,8 @@ ENTITY {
                     line_length = 32,
                     width = 64,
                     height = 349,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(64, -16),
@@ -111,8 +111,8 @@ ENTITY {
                     line_length = 32,
                     width = 64,
                     height = 349,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(128, -16),
@@ -125,8 +125,8 @@ ENTITY {
                     line_length = 32,
                     width = 64,
                     height = 349,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
         },
         animation = {
@@ -137,9 +137,9 @@ ENTITY {
                     width = 320,
                     height = 349,
                     frame_count = 1,
-                    shift = util.by_pixel(-0, -16)
+                    shift = util.by_pixel(-0, -16),
                 },
-            }
+            },
         },
     },
     impact_category = "metal-large",
@@ -155,9 +155,9 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
             pipe_connections = {
-                {flow_direction = "output", position = {1.5, -4.5}, direction = defines.direction.north}
+                {flow_direction = "output", position = {1.5, -4.5}, direction = defines.direction.north},
             },
-            secondary_draw_orders = {north = -1}
+            secondary_draw_orders = {north = -1},
         },
         {
             production_type = "output",
@@ -165,9 +165,9 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
             pipe_connections = {
-                {flow_direction = "output", position = {-1.5, -4.5}, direction = defines.direction.north}
+                {flow_direction = "output", position = {-1.5, -4.5}, direction = defines.direction.north},
             },
-            secondary_draw_orders = {north = -1}
+            secondary_draw_orders = {north = -1},
         },
     },
 }

@@ -22,8 +22,8 @@ return {
                 {"py-science-pack-3",       1},
                 {"production-science-pack", 1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -32,7 +32,7 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {recipe = "simik-boron", type = "unlock-recipe"}
+                {recipe = "simik-boron", type = "unlock-recipe"},
             },
         },
         {
@@ -41,8 +41,8 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {recipe = "simik-chromium", type = "unlock-recipe"}
-            }
+                {recipe = "simik-chromium", type = "unlock-recipe"},
+            },
         },
         {
             name = "simik-molybdenum",
@@ -50,8 +50,8 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {recipe = "simik-molybdenum", type = "unlock-recipe"}
-            }
-        }
-    }
+                {recipe = "simik-molybdenum", type = "unlock-recipe"},
+            },
+        },
+    },
 }

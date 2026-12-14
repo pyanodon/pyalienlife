@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "sap-mk01",
     icon = "__pyalienlifegraphics2__/graphics/technology/sap-mk01.png",
@@ -11,12 +11,12 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
         },
-        time = 30
-    }
+        time = 30,
+    },
 }
 
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "sap-mk02",
     icon = "__pyalienlifegraphics2__/graphics/technology/sap-mk02.png",
@@ -31,11 +31,11 @@ TECHNOLOGY {
             {"py-science-pack-1",       1},
             {"logistic-science-pack",   1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "sap-mk03",
     icon = "__pyalienlifegraphics2__/graphics/technology/sap-mk03.png",
@@ -51,11 +51,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"py-science-pack-2",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "sap-mk04",
     icon = "__pyalienlifegraphics2__/graphics/technology/sap-mk04.png",
@@ -73,6 +73,6 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"py-science-pack-3",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

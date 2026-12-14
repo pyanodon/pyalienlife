@@ -1,21 +1,21 @@
 if data then
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("caged-xeno-1"):copy(),
         RECIPE("caged-xeno-2"):copy(),
         RECIPE("caged-xeno-3"):copy(),
         RECIPE("caged-xeno-4"):copy(),
     } do
-        recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] / 2)
+        recipe.energy_required = math.ceil(recipe.energy_required --[[@cast -?]] / 2)
         recipe.name = recipe.name .. "-dna-polymerase"
         if i == 1 or i == 3 then
-            recipe:add_result {name = "dna-polymerase", amount = i * 20, type = "item"}
+            recipe:add_result{name = "dna-polymerase", amount = i * 20, type = "item"}
         else
-            recipe:add_result {name = "chimeric-proteins", amount = i * 20, type = "item"}
+            recipe:add_result{name = "chimeric-proteins", amount = i * 20, type = "item"}
         end
         recipe:extend()
     end
 
-    data:extend {{
+    data:extend{{
         type = "recipe",
         name = "xeno-rc-breeding",
         enabled = false,
@@ -38,7 +38,7 @@ if data then
         allowed_module_categories = {"xeno"},
     }}
 
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("xeno-egg-1"):copy(),
         RECIPE("xeno-egg-2"):copy(),
         RECIPE("xeno-egg-3"):copy(),
@@ -47,7 +47,7 @@ if data then
         recipe.name = recipe.name .. "-cheap"
         recipe:remove_ingredient("bones")
         recipe:remove_ingredient("fish")
-        recipe:add_ingredient {type = "item", name = "hydrofluoric-acid-barrel", amount = 5}
+        recipe:add_ingredient{type = "item", name = "hydrofluoric-acid-barrel", amount = 5}
         recipe:add_result_amount("barrel", 5)
         recipe:multiply_result_amount("xeno-egg", 10)
         recipe:extend()
@@ -77,8 +77,8 @@ return {
                 {"production-science-pack", 1},
                 {"py-science-pack-4",       1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -105,7 +105,7 @@ return {
                 {old = "xeno-egg-2",          new = "xeno-egg-2-cheap", type = "recipe-replacement"},
                 {old = "xeno-egg-3",          new = "xeno-egg-3-cheap", type = "recipe-replacement"},
                 {old = "xeno-egg-4",          new = "xeno-egg-4-cheap", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "hive",
@@ -114,8 +114,8 @@ return {
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
                 {consumption = 6.66, productivity = 6.66, speed = -0.95, type = "module-effects"},
-            }
-        }
+            },
+        },
     },
-    module_category = "xeno"
+    module_category = "xeno",
 }

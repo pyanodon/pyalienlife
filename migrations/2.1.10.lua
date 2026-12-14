@@ -11,13 +11,13 @@ for _, caravan_data in pairs(storage.caravans) do
         local entity = caravan_data.entity
         local _, player = next(game.connected_players)
         player = player or game.players[1]
-        entity.surface.create_entity {
+        entity.surface.create_entity{
             name = entity.name,
             position = player.position,
             force = entity.force_index,
             player = player,
             create_build_effect_smoke = false,
-            raise_built = true
+            raise_built = true,
         }
         entity.destroy()
         migrated = migrated + 1

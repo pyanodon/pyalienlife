@@ -86,7 +86,7 @@ local function on_search(search_key, gui, player)
             local tech_upgrade = tech_upgrades[element.tags.name]
             local name = tech_upgrade.master_tech.name:lower()
             local translated_name = ""
-            if(storage.technology_locale[player.locale]) then
+            if (storage.technology_locale[player.locale]) then
                 translated_name = (storage.technology_locale[player.locale][name] or ""):lower()
             else
                 translate_upgrades(player)
@@ -143,18 +143,18 @@ local function defunctionize_effect_table(sub_tech)
 end
 
 local function create_turd_page(gui, player)
-    local textbox_frame = gui.add {type = "frame", direction = "vertical", name = "textbox_frame"}
+    local textbox_frame = gui.add{type = "frame", direction = "vertical", name = "textbox_frame"}
     textbox_frame.style.horizontally_stretchable = true
-    local label = textbox_frame.add {type = "label", caption = {"pywiki-descriptions.turd"}, style = "label_with_left_padding"}
+    local label = textbox_frame.add{type = "label", caption = {"pywiki-descriptions.turd"}, style = "label_with_left_padding"}
     label.style.single_line = false
 
     local resets = storage.turd_reset_remaining[player.force_index] or 0
     if resets ~= 0 then
-        local reset_label = textbox_frame.add {type = "label", caption = {"turd.resets-left", resets}, style = "label_with_left_padding", name = "py_resets_left"}
+        local reset_label = textbox_frame.add{type = "label", caption = {"turd.resets-left", resets}, style = "label_with_left_padding", name = "py_resets_left"}
         reset_label.style.single_line = false
     end
 
-    local py_select_view = textbox_frame.add {type = "drop-down", name = "py_select_view", items = views, selected_index = storage.turd_views[player.index] or 1}
+    local py_select_view = textbox_frame.add{type = "drop-down", name = "py_select_view", items = views, selected_index = storage.turd_views[player.index] or 1}
     py_select_view.style.width = 200
     py_select_view.style.top_margin = 10
 
@@ -163,61 +163,61 @@ local function create_turd_page(gui, player)
     local researched_technologies = player.force.technologies
 
     for name, tech_upgrade in pairs(tech_upgrades) do
-        local frame = gui.add {type = "frame", direction = "vertical"}
+        local frame = gui.add{type = "frame", direction = "vertical"}
         frame.style.horizontally_stretchable = true
         frame.tags = {name = name}
 
-        local header_flow = frame.add {type = "flow", direction = "horizontal", name = "header_flow"}
+        local header_flow = frame.add{type = "flow", direction = "horizontal", name = "header_flow"}
         header_flow.style.vertical_align = "center"
         header_flow.style.horizontal_spacing = 10
-        local sprite = header_flow.add {type = "choose-elem-button", elem_type = "technology", style = "transparent_slot"}
+        local sprite = header_flow.add{type = "choose-elem-button", elem_type = "technology", style = "transparent_slot"}
         sprite.elem_value = name
         sprite.locked = true
-        header_flow.add {type = "label", caption = {"", "[font=default-semibold][color=255,230,192]", {"technology-name." .. name}, "[/color][/font]"}}
-        header_flow.add {type = "empty-widget", style = "py_empty_widget"}
+        header_flow.add{type = "label", caption = {"", "[font=default-semibold][color=255,230,192]", {"technology-name." .. name}, "[/color][/font]"}}
+        header_flow.add{type = "empty-widget", style = "py_empty_widget"}
 
-        header_flow.add {type = "label", caption = {"", "[font=default-semibold][color=255,230,192]", {"turd.affected-buildings"}, ":[/color][/font]"}}
+        header_flow.add{type = "label", caption = {"", "[font=default-semibold][color=255,230,192]", {"turd.affected-buildings"}, ":[/color][/font]"}}
         for affected_entity in pairs(tech_upgrade.affected_entities) do
-            local sprite = header_flow.add {type = "choose-elem-button", elem_type = "entity", style = "transparent_slot"}
+            local sprite = header_flow.add{type = "choose-elem-button", elem_type = "entity", style = "transparent_slot"}
             sprite.elem_value = affected_entity
             sprite.locked = true
         end
 
-        header_flow.add {
+        header_flow.add{
             name = "py_turd_randomize_button", type = "sprite-button", style = "frame_action_button", tooltip = {"turd.randomize"},
-            sprite = "random-white", hovered_sprite = "random-black", clicked_sprite = "random-black"
+            sprite = "random-white", hovered_sprite = "random-black", clicked_sprite = "random-black",
         }.visible = false
-        header_flow.add {
+        header_flow.add{
             name = "py_open_turd_techtree", type = "sprite-button", style = "frame_action_button", tooltip = {"turd.open-in-tech-tree"},
-            sprite = "utility/technology_white", hovered_sprite = "utility/technology_white", clicked_sprite = "utility/technology_white"
+            sprite = "utility/technology_white", hovered_sprite = "utility/technology_white", clicked_sprite = "utility/technology_white",
         }
-        header_flow.add {name = "py_minimize_turd", type = "sprite-button", style = "frame_action_button", sprite = "down-white", hovered_sprite = "down-black", clicked_sprite = "down-black"}
+        header_flow.add{name = "py_minimize_turd", type = "sprite-button", style = "frame_action_button", sprite = "down-white", hovered_sprite = "down-black", clicked_sprite = "down-black"}
 
-        local sub_tech_flow = frame.add {type = "flow", name = "sub_tech_flow", direction = "vertical"}
+        local sub_tech_flow = frame.add{type = "flow", name = "sub_tech_flow", direction = "vertical"}
         sub_tech_flow.style.top_margin = 5
         sub_tech_flow.visible = false
         sub_tech_flow.style.vertical_spacing = 10
         for _, sub_tech in pairs(tech_upgrade.sub_techs) do
-            local content_frame = sub_tech_flow.add {type = "frame", direction = "vertical", style = "inside_deep_frame"}
+            local content_frame = sub_tech_flow.add{type = "frame", direction = "vertical", style = "inside_deep_frame"}
             content_frame.style.padding = {5, 10, 5, 10}
             content_frame.style.horizontally_stretchable = true
-            content_frame.add {type = "label", caption = {"", "[font=default-semibold][color=255,230,192]❬ ", {"technology-name." .. sub_tech.name}, " ❭[/color][/font]"}}
+            content_frame.add{type = "label", caption = {"", "[font=default-semibold][color=255,230,192]❬ ", {"technology-name." .. sub_tech.name}, " ❭[/color][/font]"}}
 
-            local description_flow = content_frame.add {type = "flow", direction = "horizontal"}
-            description_flow.add {type = "sprite", sprite = sub_tech.name}
-            description_flow.add {type = "label", caption = {"technology-description." .. sub_tech.name}}.style.single_line = false
+            local description_flow = content_frame.add{type = "flow", direction = "horizontal"}
+            description_flow.add{type = "sprite", sprite = sub_tech.name}
+            description_flow.add{type = "label", caption = {"technology-description." .. sub_tech.name}}.style.single_line = false
 
-            content_frame.add {type = "line", direction = "horizontal"}.style.margin = {5, 0, 5, 0}
-            content_frame.add {type = "label", caption = {"", "[font=default-semibold][color=255,230,192]", {"gui-technology-preview.effects"}, "[/color][/font]"}}
+            content_frame.add{type = "line", direction = "horizontal"}.style.margin = {5, 0, 5, 0}
+            content_frame.add{type = "label", caption = {"", "[font=default-semibold][color=255,230,192]", {"gui-technology-preview.effects"}, "[/color][/font]"}}
 
-            local info_flow = content_frame.add {type = "flow", direction = "horizontal", name = "info_flow"}
-            local effects_scroll_pane = info_flow.add {type = "scroll-pane", style = "scroll_pane_under_subheader", vertical_scroll_policy = "never", horizontal_scroll_policy = "dont-show-but-allow-scrolling"}
-            local effects_flow = effects_scroll_pane.add {type = "flow", direction = "horizontal"}
+            local info_flow = content_frame.add{type = "flow", direction = "horizontal", name = "info_flow"}
+            local effects_scroll_pane = info_flow.add{type = "scroll-pane", style = "scroll_pane_under_subheader", vertical_scroll_policy = "never", horizontal_scroll_policy = "dont-show-but-allow-scrolling"}
+            local effects_flow = effects_scroll_pane.add{type = "flow", direction = "horizontal"}
             effects_flow.style.vertical_align = "center"
             defunctionize_effect_table(sub_tech)
             for _, effect in pairs(sub_tech.effects) do
                 if effect.type == "module-effects" then
-                    local sprite = effects_flow.add {type = "choose-elem-button", elem_type = "item", style = "transparent_slot"}
+                    local sprite = effects_flow.add{type = "choose-elem-button", elem_type = "item", style = "transparent_slot"}
                     local module_name = sub_tech.name .. "-module"
                     if not item_prototypes[module_name] then module_name = module_name .. "-mk01" end
                     if not item_prototypes[module_name] then
@@ -227,7 +227,7 @@ local function create_turd_page(gui, player)
                     sprite.elem_value = module_name
                     sprite.locked = true
                 elseif effect.type == "unlock-recipe" then
-                    local sprite = effects_flow.add {type = "choose-elem-button", elem_type = "recipe", style = "transparent_slot"}
+                    local sprite = effects_flow.add{type = "choose-elem-button", elem_type = "recipe", style = "transparent_slot"}
                     if not recipe_prototypes[effect.recipe] then
                         game.print("Turd: Recipe " .. effect.recipe .. " does not exist!")
                         goto continue
@@ -244,34 +244,34 @@ local function create_turd_page(gui, player)
                         goto continue
                     end
 
-                    local old = effects_flow.add {type = "choose-elem-button", elem_type = "recipe", style = "transparent_slot"}
+                    local old = effects_flow.add{type = "choose-elem-button", elem_type = "recipe", style = "transparent_slot"}
                     old.elem_value = effect.old
                     old.locked = true
 
-                    effects_flow.add {type = "label", caption = "[font=default-semibold]➜[/font]", ignored_by_interaction = true}.style.margin = {0, -10, 0, -10}
+                    effects_flow.add{type = "label", caption = "[font=default-semibold]➜[/font]", ignored_by_interaction = true}.style.margin = {0, -10, 0, -10}
 
-                    local new = effects_flow.add {type = "choose-elem-button", elem_type = "recipe", style = "transparent_slot"}
+                    local new = effects_flow.add{type = "choose-elem-button", elem_type = "recipe", style = "transparent_slot"}
                     new.elem_value = effect.new
                     new.locked = true
                 elseif effect.type == "machine-replacement" then
-                    local old = effects_flow.add {type = "choose-elem-button", elem_type = "entity", style = "transparent_slot"}
+                    local old = effects_flow.add{type = "choose-elem-button", elem_type = "entity", style = "transparent_slot"}
                     old.elem_value = effect.old
                     old.locked = true
 
-                    effects_flow.add {type = "label", caption = "[font=default-semibold]➜[/font]", ignored_by_interaction = true}.style.margin = {0, -10, 0, -10}
+                    effects_flow.add{type = "label", caption = "[font=default-semibold]➜[/font]", ignored_by_interaction = true}.style.margin = {0, -10, 0, -10}
 
-                    local new = effects_flow.add {type = "choose-elem-button", elem_type = "entity", style = "transparent_slot"}
+                    local new = effects_flow.add{type = "choose-elem-button", elem_type = "entity", style = "transparent_slot"}
                     new.elem_value = effect.new
                     new.locked = true
                 end
                 ::continue::
             end
 
-            info_flow.add {type = "empty-widget", style = "py_empty_widget"}
-            local confirm_button = info_flow.add {type = "button", name = "py_turd_confirm_button"}
+            info_flow.add{type = "empty-widget", style = "py_empty_widget"}
+            local confirm_button = info_flow.add{type = "button", name = "py_turd_confirm_button"}
             confirm_button.tags = {
                 master_tech_name = name,
-                sub_tech_name = sub_tech.name
+                sub_tech_name = sub_tech.name,
             }
             update_confirm_button(confirm_button, player, researched_technologies)
         end
@@ -279,7 +279,7 @@ local function create_turd_page(gui, player)
         ::continue::
     end
 
-    local search_key = remote.call("pywiki", "get_page_searchbar", player)--[[@cast -?]].text
+    local search_key = remote.call("pywiki", "get_page_searchbar", player) --[[@cast -?]].text
     on_search(search_key, gui, player)
 end
 
@@ -287,7 +287,7 @@ gui_events[defines.events.on_gui_selection_state_changed]["py_select_view"] = fu
     local player = game.get_player(event.player_index)
     local element = event.element
     storage.turd_views[event.player_index] = element.selected_index
-    local search_key = remote.call("pywiki", "get_page_searchbar", player)--[[@cast -?]].text
+    local search_key = remote.call("pywiki", "get_page_searchbar", player) --[[@cast -?]].text
     on_search(search_key, element.parent.parent, player)
 end
 
@@ -304,7 +304,7 @@ gui_events[defines.events.on_gui_click]["py_minimize_turd"] = function(event)
     local player = game.get_player(event.player_index) --[[@as LuaPlayer]]
     local tech_name = frame.tags.name
     local selected_upgrade = storage.turd_bonuses[player.force_index][tech_name] or NOT_SELECTED
-    local is_researched = player.force.technologies--[[@cast -?]][tech_name].researched
+    local is_researched = player.force.technologies --[[@cast -?]][tech_name].researched
 
     for _, tech_upgrade_element in pairs(gui.children) do
         local sub_tech_flow = tech_upgrade_element.sub_tech_flow
@@ -346,7 +346,7 @@ local function handle_removed_items(surface, force, machine, removed_items)
         end
         --if items left drop on ground
         if item.count ~= 0 then
-            surface.spill_item_stack {position = machine.position, stack = item, enable_looted = true, force = force, allow_belts = false}
+            surface.spill_item_stack{position = machine.position, stack = item, enable_looted = true, force = force, allow_belts = false}
         end
     end
 end
@@ -371,7 +371,7 @@ end
 local function create_hidden_beacon(machine, module_name, item_prototypes)
     local beacon = storage.turd_beaconed_machines[machine.unit_number]
     if not beacon or not beacon.valid then
-        beacon = machine.surface.create_entity {name = "hidden-beacon-turd", position = machine.position, force = machine.force}
+        beacon = machine.surface.create_entity{name = "hidden-beacon-turd", position = machine.position, force = machine.force}
         beacon.destructible = false
         beacon.operable = false
         beacon.minable_flag = false
@@ -380,7 +380,7 @@ local function create_hidden_beacon(machine, module_name, item_prototypes)
     local inventory = beacon.get_module_inventory()
     inventory.clear()
     if not item_prototypes[module_name] then module_name = module_name .. "-mk0" .. farm_building_tiers[machine.name] end
-    inventory.insert {name = module_name, count = 1}
+    inventory.insert{name = module_name, count = 1}
     storage.turd_beaconed_machines[machine.unit_number] = beacon
 end
 
@@ -407,10 +407,10 @@ local function machine_replacement(old_machine_name, new_machine_name, assemblin
         if old_name == old_machine_name then
             -- this could be a table but we're checking the new machine type below as well just in case we do some very strange TURD replacements
             local surface = old_machine.surface
-            local mirroring = old_machine.mirroring -- universal
+            local mirroring = old_machine.mirroring                                    -- universal
             local crafting_progress, bonus_progress, result_quality, products_finished -- CraftingMachine specific
-            local recipe, recipe_locked -- AssemblingMachine specific
-            local use_transitional_requests, rocket_parts -- RocketSilo specific
+            local recipe, recipe_locked                                                -- AssemblingMachine specific
+            local use_transitional_requests, rocket_parts                              -- RocketSilo specific
             -- set up placement params
             local parameters = {
                 name = is_ghost and "entity-ghost" or new_machine_name,
@@ -422,12 +422,12 @@ local function machine_replacement(old_machine_name, new_machine_name, assemblin
                 raise_built = true,
             }
             -- we can skip a bunch of manual work in this case
-            if surface.can_fast_replace({
-                name = new_machine_name,
-                position = parameters.position,
-                direction = parameters.direction,
-                force = parameters.force
-            }) then
+            if surface.can_fast_replace{
+                    name = new_machine_name,
+                    position = parameters.position,
+                    direction = parameters.direction,
+                    force = parameters.force,
+                } then
                 parameters.fast_replace = true
                 parameters.spill = false
             end
@@ -441,14 +441,14 @@ local function machine_replacement(old_machine_name, new_machine_name, assemblin
                     rocket_parts = old_machine.rocket_parts
                 end
                 crafting_progress = old_machine.crafting_progress
-                bonus_progress = math.max(0, old_machine.bonus_progress) --TODO: See if Wube fixes this post-2.1.26
+                bonus_progress = math.max(0, old_machine.bonus_progress)            --TODO: See if Wube fixes this post-2.1.26
                 result_quality = not is_ghost and old_machine.result_quality or nil -- doesn't work on ghosts
                 products_finished = old_machine.products_finished
             end
             -- if we can't fast replace, we pull out items and then discard the placement item as we only want to transfer the craft ingredients/outputs/trash
             if not parameters.fast_replace then
                 local items_to_place_this = old_machine.prototype.items_to_place_this
-                old_machine.mine {inventory = temp_inventory, force = true, raise_destroyed = false, ignore_minable = true}
+                old_machine.mine{inventory = temp_inventory, force = true, raise_destroyed = false, ignore_minable = true}
                 for _, item_to_place in pairs(items_to_place_this or {}) do
                     temp_inventory.remove(item_to_place)
                 end
@@ -498,11 +498,11 @@ end
 local function find_all_assembling_machines(force, include_ghosts)
     local assembling_machine_list = {}
     for _, surface in pairs(game.surfaces) do
-        for _, machine in pairs(surface.find_entities_filtered {type = {"assembling-machine", "furnace"}, force = force}) do
+        for _, machine in pairs(surface.find_entities_filtered{type = {"assembling-machine", "furnace"}, force = force}) do
             assembling_machine_list[#assembling_machine_list + 1] = machine
         end
-        for _, ghost in pairs(surface.find_entities_filtered {type = "entity-ghost", ghost_type = {"assembling-machine", "furnace"}, force = force}) do
-            assembling_machine_list[#assembling_machine_list+1] = ghost
+        for _, ghost in pairs(surface.find_entities_filtered{type = "entity-ghost", ghost_type = {"assembling-machine", "furnace"}, force = force}) do
+            assembling_machine_list[#assembling_machine_list + 1] = ghost
         end
     end
     return assembling_machine_list
@@ -588,7 +588,7 @@ gui_events[defines.events.on_gui_click]["py_turd_randomize_button"] = function(e
     local random_choice = math.random(#sub_tech_flow.children)
     local sub_tech = sub_tech_flow.children[random_choice]
     local confirm_button = sub_tech.info_flow.py_turd_confirm_button
-    gui_events[defines.events.on_gui_click]["py_turd_confirm_button"] {element = confirm_button, player_index = event.player_index}
+    gui_events[defines.events.on_gui_click]["py_turd_confirm_button"]{element = confirm_button, player_index = event.player_index}
 end
 
 local new_turd = function(event)
@@ -621,7 +621,7 @@ local new_turd = function(event)
     storage.turd_unlocked_modules[force_index] = storage.turd_unlocked_modules[force_index] or {}
     local selection = turd_bonuses[master_tech_name] or NOT_SELECTED
     if selection == NOT_SELECTED then
-        force.print {"turd.font", {"turd.selected-alert", {"technology-name." .. master_tech_name}, {"technology-name." .. sub_tech_name}, player.name, player.color.r, player.color.g, player.color.b}}
+        force.print{"turd.font", {"turd.selected-alert", {"technology-name." .. master_tech_name}, {"technology-name." .. sub_tech_name}, player.name, player.color.r, player.color.g, player.color.b}}
         turd_bonuses[master_tech_name] = sub_tech_name
         apply_turd_bonus(force, master_tech_name, tech_upgrades[master_tech_name], find_all_assembling_machines(force))
         if not skip_gui then
@@ -632,7 +632,7 @@ local new_turd = function(event)
         if storage.turd_reset_remaining[force_index] <= 0 and not has_turd_migration(force_index, sub_tech_name) then
             return
         end
-        force.print {"turd.font", {"turd.unselected-alert", {"technology-name." .. master_tech_name}, {"technology-name." .. sub_tech_name}, player.name, player.color.r, player.color.g, player.color.b}}
+        force.print{"turd.font", {"turd.unselected-alert", {"technology-name." .. master_tech_name}, {"technology-name." .. sub_tech_name}, player.name, player.color.r, player.color.g, player.color.b}}
         turd_bonuses[master_tech_name] = NOT_SELECTED
         if has_turd_migration(force_index, sub_tech_name) then
             storage.turd_migrations[force_index][sub_tech_name] = 0
@@ -773,7 +773,7 @@ local on_turd_built = function(event)
         end
     end
 
-    local base_variant = turd_machines[name] -- non-turd machine if `name` is a turd machine, nil otherwise
+    local base_variant = turd_machines[name]                                        -- non-turd machine if `name` is a turd machine, nil otherwise
     local force_replacements = storage.turd_machine_replacements[force_index] or {} -- replacements that apply to this force
     if force_replacements[name] then
         machine_replacement(name, force_replacements[name], {entity})
@@ -879,7 +879,7 @@ remote.add_interface("pywiki_turd_page", {
     get_unlocked_module = get_unlocked_module,
     -- Tech upgrade data getters
     get_tech_upgrades = get_tech_upgrades,
-    get_tech_upgrade = get_tech_upgrade
+    get_tech_upgrade = get_tech_upgrade,
 })
 
 
@@ -992,5 +992,5 @@ remote.add_interface("fp-integration-pyalienlife", {
     end),
     machine_substitutions = (function(force_index)
         return {version = 1, substitutions = turd_machine_substitutions(force_index)}
-    end)
+    end),
 })

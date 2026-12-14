@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "pesticides-mk01",
     icon = "__pyalienlifegraphics3__/graphics/technology/pesticides-mk01.png",
@@ -16,11 +16,11 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"py-science-pack-3",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "pesticides-mk02",
     icon = "__pyalienlifegraphics3__/graphics/technology/pesticides-mk02.png",
@@ -39,6 +39,6 @@ TECHNOLOGY {
             {"py-science-pack-3",       1},
             {"production-science-pack", 1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

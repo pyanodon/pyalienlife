@@ -37,19 +37,19 @@ TECHNOLOGY("ralesia"):add_pack("py-science-pack-1")
 ----------------------------------------------------------------------------------------------------
 
 for food, value in pairs(data.raw["mod-data"].pyanodons.data.digosaurus.foods) do
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "digosaurus-helmod-recipe-" .. food,
         enabled = false,
         energy_required = 10,
         ingredients = {
-            {type = "item", name = food, amount = 1}
+            {type = "item", name = food, amount = 1},
         },
         results = {
-            {type = "item", name = "nexelit-ore", amount = value}
+            {type = "item", name = "nexelit-ore", amount = value},
         },
         categories = {"dino-dig-site"},
-        hide_from_player_crafting = true
+        hide_from_player_crafting = true,
     }
 end
 
@@ -59,7 +59,7 @@ end
 
 data.raw.item.fawogae = nil
 
-for _, player_type in pairs {"character", "god-controller"} do
+for _, player_type in pairs{"character", "god-controller"} do
     for _, player in pairs(data.raw[player_type]) do
         player.crafting_categories = player.crafting_categories or {}
         table.insert(player.crafting_categories, "wpu-handcrafting")
@@ -115,11 +115,11 @@ local farm_building_order = {
     ["navens-culture"] = "b[fungi]",
     ["yaedols-culture"] = "b[fungi]",
     ["zungror-lair"] = "c[animal]",
-    ["numal-reef"] = "d[aquatic]"
+    ["numal-reef"] = "d[aquatic]",
 }
 
 for building, order in pairs(farm_building_order) do
-    for _, name in pairs {building, building .. "-mk01", building .. "-mk02", building .. "-mk03", building .. "-mk04"} do
+    for _, name in pairs{building, building .. "-mk01", building .. "-mk02", building .. "-mk03", building .. "-mk04"} do
         if data.raw.item[name] then
             data.raw.item[name].order = order .. "-b[" .. building .. "]"
         end
@@ -129,7 +129,7 @@ for building, order in pairs(farm_building_order) do
     end
 end
 
-for i, mount in pairs {"crawdad", "dingrido", "spidertron", "phadaisus"} do
+for i, mount in pairs{"crawdad", "dingrido", "spidertron", "phadaisus"} do
     local item = data.raw["item-with-entity-data"][mount]
     item.subgroup = "py-alienlife-farm-buildings-mk0" .. i
     item.order = "c[animal]-c[mount]-[" .. i .. "]"
@@ -195,12 +195,12 @@ require "prototypes.module-restrictions"
 ----------------------------------------------------------------------------------------------------
 
 --Fix up the milk barrel recipes with new ingredients and icons
-RECIPE("milk-barrel"):remove_unlock("fluid-handling"):add_unlock("korlex"):replace_ingredient("barrel", "empty-barrel-milk"):set_fields {results = {{type = "item", name = "barrel-milk", amount = 1}}}
+RECIPE("milk-barrel"):remove_unlock("fluid-handling"):add_unlock("korlex"):replace_ingredient("barrel", "empty-barrel-milk"):set_fields{results = {{type = "item", name = "barrel-milk", amount = 1}}}
 RECIPE("milk-barrel").icons = {{icon = "__pyalienlifegraphics__/graphics/icons/barrel-milk.png", icon_size = 64}}
-RECIPE("empty-milk-barrel"):remove_unlock("fluid-handling"):add_unlock("korlex"):replace_ingredient("milk-barrel", "barrel-milk"):set_fields {results = {{type = "item", name = "empty-barrel-milk", amount = 1}, {type = "fluid", name = "milk", amount = 50}}}
+RECIPE("empty-milk-barrel"):remove_unlock("fluid-handling"):add_unlock("korlex"):replace_ingredient("milk-barrel", "barrel-milk"):set_fields{results = {{type = "item", name = "empty-barrel-milk", amount = 1}, {type = "fluid", name = "milk", amount = 50}}}
 RECIPE("empty-milk-barrel").icons = {{icon = "__pyalienlifegraphics__/graphics/icons/empty-barrel-milk-recipe.png", icon_size = 64}}
 --Fix the sweet syrup unbarreling recipe to return correct temperature fluid
-RECIPE("empty-sweet-syrup-barrel"):set_fields {results = {{type = "item", name = "barrel", amount = 1}, {type = "fluid", name = "sweet-syrup", amount = 50, temperature = 10}}}
+RECIPE("empty-sweet-syrup-barrel"):set_fields{results = {{type = "item", name = "barrel", amount = 1}, {type = "fluid", name = "sweet-syrup", amount = 50, temperature = 10}}}
 
 --copy`s of combustion recipes with biomass
 for _, recipe in pairs(data.raw.recipe) do
@@ -214,18 +214,18 @@ for _, recipe in pairs(data.raw.recipe) do
                     local locale
                     local type
                     local temp
-                    for _, ingred in pairs(recipe.ingredients--[[@cast -?]]) do
+                    for _, ingred in pairs(recipe.ingredients --[[@cast -?]]) do
                         if ingred.name ~= "water" and ingred.name ~= "coke" then
                             locale = ingred.name
                             type = ingred.type
                         end
                     end
-                    for _, result in pairs(recipe.results--[[@cast -?]]) do
+                    for _, result in pairs(recipe.results --[[@cast -?]]) do
                         if result.name == "combustion-mixture1" then
                             temp = result.temperature
                         end
                     end
-                    RECIPE {
+                    RECIPE{
                         type = "recipe",
                         name = name .. "-biomass",
                         categories = {"combustion"},
@@ -237,7 +237,7 @@ for _, recipe in pairs(data.raw.recipe) do
                         icon_size = recipe_copy.icon_size,
                         subgroup = recipe_copy.subgroup,
                         order = recipe_copy.order,
-                        localised_name = {"recipe-name.biomass-combustion", {type .. "-name." .. locale}, tostring(temp)}
+                        localised_name = {"recipe-name.biomass-combustion", {type .. "-name." .. locale}, tostring(temp)},
                     }
                     for _, tech in pairs(data.raw.technology) do
                         if tech.effects ~= nil then
@@ -270,7 +270,7 @@ local caravan_walkable_types = {
     ["pipe"] = true,
     ["pipe-to-ground"] = true,
     ["electric-pole"] = true,
-    ["inserter"] = true
+    ["inserter"] = true,
 }
 
 for _, prototype in pairs(collision_mask_util.collect_prototypes_with_layer("object")) do

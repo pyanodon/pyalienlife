@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "biofactory-mk01",
     energy_required = 1,
@@ -13,11 +13,11 @@ RECIPE {
         {type = "item", name = "iron-gear-wheel",    amount = 20},
     },
     results = {
-        {type = "item", name = "biofactory-mk01", amount = 1}
-    }
+        {type = "item", name = "biofactory-mk01", amount = 1},
+    },
 }:add_unlock("plastics")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "biofactory-mk02",
     energy_required = 1,
@@ -33,11 +33,11 @@ RECIPE {
         {type = "item", name = "neuroprocessor",   amount = 10},
     },
     results = {
-        {type = "item", name = "biofactory-mk02", amount = 1}
-    }
-}:add_unlock("biotech-machines-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 50}
+        {type = "item", name = "biofactory-mk02", amount = 1},
+    },
+}:add_unlock("biotech-machines-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 50}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "biofactory-mk03",
     energy_required = 1,
@@ -52,11 +52,11 @@ RECIPE {
         {type = "item", name = "nichrome",             amount = 25},
     },
     results = {
-        {type = "item", name = "biofactory-mk03", amount = 1}
-    }
-}:add_unlock("biotech-machines-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 50}
+        {type = "item", name = "biofactory-mk03", amount = 1},
+    },
+}:add_unlock("biotech-machines-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 50}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "biofactory-mk04",
     energy_required = 1,
@@ -70,8 +70,8 @@ RECIPE {
         {type = "item", name = "super-steel",     amount = 100},
     },
     results = {
-        {type = "item", name = "biofactory-mk04", amount = 1}
-    }
+        {type = "item", name = "biofactory-mk04", amount = 1},
+    },
 }:add_unlock("biotech-machines-mk04")
 
 local base_craft_speed = 1
@@ -85,7 +85,7 @@ for tier = 1, 4 do
     local module_slots = module_slots_per_tier * tier
     local craft_speed = base_craft_speed * tier
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = "__pyalienlifegraphics__/graphics/icons/" .. name .. ".png",
@@ -94,10 +94,10 @@ for tier = 1, 4 do
         subgroup = base_subgroup .. tier,
         order = "a",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = "__pyalienlifegraphics__/graphics/icons/" .. name .. ".png",
@@ -119,7 +119,7 @@ for tier = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 2
+                pollution = 2,
             },
         },
         energy_usage = energy_tiers[tier],
@@ -132,7 +132,7 @@ for tier = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 volume = 100,
                 pipe_connections = {{flow_direction = "input", position = {0.0, -3.0}, direction = defines.direction.north}},
-                secondary_draw_orders = {north = -1}
+                secondary_draw_orders = {north = -1},
             },
             {
                 production_type = "input",
@@ -140,7 +140,7 @@ for tier = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 volume = 100,
                 pipe_connections = {{flow_direction = "input", position = {-2.0, -3.0}, direction = defines.direction.north}},
-                secondary_draw_orders = {north = -1}
+                secondary_draw_orders = {north = -1},
             },
             {
                 production_type = "input",
@@ -148,7 +148,7 @@ for tier = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 volume = 100,
                 pipe_connections = {{flow_direction = "input", position = {2.0, -3.0}, direction = defines.direction.north}},
-                secondary_draw_orders = {north = -1}
+                secondary_draw_orders = {north = -1},
             },
             {
                 production_type = "output",
@@ -156,7 +156,7 @@ for tier = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 volume = 100,
                 pipe_connections = {{flow_direction = "output", position = {0.0, 3.0}, direction = defines.direction.south}},
-                secondary_draw_orders = {north = -1}
+                secondary_draw_orders = {north = -1},
             },
             {
                 production_type = "output",
@@ -164,7 +164,7 @@ for tier = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 volume = 100,
                 pipe_connections = {{flow_direction = "output", position = {-2.0, 3.0}, direction = defines.direction.south}},
-                secondary_draw_orders = {north = -1}
+                secondary_draw_orders = {north = -1},
             },
             {
                 production_type = "output",
@@ -172,7 +172,7 @@ for tier = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 volume = 100,
                 pipe_connections = {{flow_direction = "output", position = {2.0, 3.0}, direction = defines.direction.south}},
-                secondary_draw_orders = {north = -1}
+                secondary_draw_orders = {north = -1},
             },
         },
         graphics_set = {
@@ -186,7 +186,7 @@ for tier = 1, 4 do
                         line_length = 8,
                         frame_count = 100,
                         animation_speed = 0.4,
-                        shift = util.by_pixel(16, 96)
+                        shift = util.by_pixel(16, 96),
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/biofactory/a1.png",
@@ -196,7 +196,7 @@ for tier = 1, 4 do
                         line_length = 15,
                         frame_count = 100,
                         animation_speed = 0.4,
-                        shift = util.by_pixel(-48, -31)
+                        shift = util.by_pixel(-48, -31),
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/biofactory/a1-mask.png",
@@ -207,7 +207,7 @@ for tier = 1, 4 do
                         frame_count = 100,
                         animation_speed = 0.4,
                         shift = util.by_pixel(-48, -31),
-                        tint = py.tints[tier]
+                        tint = py.tints[tier],
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/biofactory/a2.png",
@@ -217,7 +217,7 @@ for tier = 1, 4 do
                         line_length = 15,
                         frame_count = 100,
                         animation_speed = 0.4,
-                        shift = util.by_pixel(80, -31)
+                        shift = util.by_pixel(80, -31),
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/biofactory/a2-mask.png",
@@ -228,15 +228,15 @@ for tier = 1, 4 do
                         frame_count = 100,
                         animation_speed = 0.4,
                         shift = util.by_pixel(80, -31),
-                        tint = py.tints[tier]
+                        tint = py.tints[tier],
                     },
-                }
+                },
             },
         },
         impact_category = "metal-large",
         working_sound = {
             sound = {filename = "__pyalienlifegraphics__/sounds/biofactory.ogg", volume = 1.3},
             idle_sound = {filename = "__pyalienlifegraphics__/sounds/biofactory.ogg", volume = 0.3},
-        }
+        },
     }
 end
