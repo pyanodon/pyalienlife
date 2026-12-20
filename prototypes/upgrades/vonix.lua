@@ -38,7 +38,7 @@ if data then
         recipe:multiply_ingredient_amount("arqad-honey-barrel", 5)
         recipe.icon = "__pyalienlifegraphics__/graphics/icons/mutant-enzymes.png"
         recipe.icon_size = 64
-        data:extend {recipe}
+        recipe:extend()
     end
 
     local previous = {{type = "item", name = "soil", amount = 20}, {type = "item", name = "vonix-den-mk01", amount = 1}, {type = "item", name = "vonix-den-mk02", amount = 1}}--[[@as data.ItemIngredientPrototype[] ]]
@@ -49,7 +49,7 @@ if data then
     } do
         recipe.name = recipe.name .. "-free"
         recipe.ingredients = {previous[i]}
-        data:extend {recipe}
+        recipe:extend()
     end
 
     data:extend {{

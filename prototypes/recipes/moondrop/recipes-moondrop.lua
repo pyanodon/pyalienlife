@@ -50,7 +50,7 @@ RECIPE {
     enabled = false,
     energy_required = 5,
     ingredients = {
-        {type = "item", name = "moondrop", amount = 5},
+        {type = "item", name = "moondrop", amount = 5, ignored_by_stats = 5},
     },
     results = {
         {type = "item", name = "moondrop",       amount = 2,     ignored_by_productivity = 2, ignored_by_stats = 2},

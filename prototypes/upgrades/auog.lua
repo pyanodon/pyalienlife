@@ -11,7 +11,7 @@ if data then
         recipe:remove_ingredient("starch")
         recipe:remove_ingredient("casein")
         recipe:multiply_result_amount("auog-food-0" .. i, 2)
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for i = 1, 4 do
@@ -50,7 +50,7 @@ if data then
         for _, result in pairs(dirt) do
             recipe:add_result(result)
         end
-        data:extend {recipe}
+        recipe:extend()
     end
 
     local buffed_generator = table.deepcopy(data.raw["burner-generator"]["generator-1"])

@@ -30,7 +30,7 @@ if data then
         recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 0.7)
         recipe:multiply_ingredient_amount("yotoi-seeds", 2 / 3)
         recipe:add_result_amount("phagnot-cub", 1)
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for _, recipe in pairs {
@@ -46,7 +46,7 @@ if data then
         recipe.name = recipe.name .. "-kicalk"
         recipe:add_ingredient {name = "kicalk", amount = 1, type = "item"}
         recipe:remove_ingredient("raw-fiber")
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for _, recipe in pairs {
@@ -55,7 +55,7 @@ if data then
     } do
         recipe.name = recipe.name .. "-kicalk"
         recipe:remove_ingredient("raw-fiber")
-        data:extend {recipe}
+        recipe:extend()
     end
 end
 

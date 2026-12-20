@@ -22,7 +22,7 @@ local mod_data = py.mod_data --[[@as pyModData]]
 
 Biofluid = Biofluid or {} --[[@as Biofluid]]
 
----@class Biofluid.type
+---@enum Biofluid.type
 Biofluid.type = {
     ---@class Biofluid.type.pipe
     pipe = 1,
