@@ -7,7 +7,7 @@ if data then
     } do
         recipe.name = recipe.name .. "-with-ai"
         recipe:add_ingredient(ingredient)
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for _, recipe in pairs {
@@ -20,7 +20,7 @@ if data then
         recipe.name = recipe.name .. "-dry"
         recipe:remove_ingredient("water")
         recipe:remove_ingredient("water-saline")
-        data:extend {recipe}
+        recipe:extend()
     end
 
     data:extend {{

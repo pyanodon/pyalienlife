@@ -64,7 +64,7 @@ if data then
         recipe:add_ingredient {name = "limestone", type = "item", amount = 2}
         recipe.energy_required = recipe.energy_required--[[@cast -?]] * 1.5
         recipe.main_product = sponges[i]
-        data:extend {recipe}
+        recipe:extend()
     end
     py.allow_productivity(productivity)
 
@@ -76,7 +76,7 @@ if data then
         recipe:remove_ingredient("zogna-bacteria")
         recipe:multiply_ingredient_amount("muddy-sludge", 3)
         recipe:multiply_ingredient_amount("phytoplankton", 3)
-        data:extend {recipe}
+        recipe:extend()
     end
 end
 
