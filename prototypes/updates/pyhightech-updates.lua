@@ -1523,6 +1523,7 @@ RECIPE {
     categories = {"pulp"},
     enabled = false,
     energy_required = 3,
+    allow_productivity = true,
     ingredients = {
         {type = "item", name = "guar-seeds",     amount = 100},
         {type = "item", name = "sodium-sulfate", amount = 1},
@@ -1609,7 +1610,7 @@ RECIPE {
         {type = "item",  name = "fiberboard",     amount = 2},
     },
     results = {
-        {type = "item", name = "starch", amount = 80}
+        {type = "item", name = "starch", amount = 40}
     }
 }:add_unlock("starch-mk03")
 

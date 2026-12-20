@@ -9,6 +9,8 @@ Date: ???
     - Fixed that dig sites could be beaconed, causing them to instantly produce large amounts of nexelit. Resolves https://github.com/pyanodon/pybugreports/issues/1644
     - Fixed crash when upgrading T.U.R.D. machines that somehow have negative bonus_progress
     - Fixed number of used combs returned from higher tier arqad recipes to match number of arqad nests. Resolves https://github.com/pyanodon/pybugreports/issues/1401
+    - Allowed productivity on all starch recipes
+    - Buff starch stage 3 output by 2x
 ---------------------------------------------------------------------------------------------------
 Version: 3.1.9
 Date: 2026-11-16
@@ -230,7 +232,6 @@ Date: 2025-11-02
     - Fixed an issue with simik den localization. Fixes https://github.com/pyanodon/pybugreports/issues/1217
     - Added keyboard shortcuts for quickly opening the T.U.R.D. codex page and the Caravan manager.
     - Enhanced caravan number input to handle MathExp and large numbers better.
-    - Buff starch stage 3 by 4x and allow productivity
     - Hide some unused urea and lard recipes from factoriopedia
 ---------------------------------------------------------------------------------------------------
 Version: 3.0.59
