@@ -29,10 +29,8 @@ if data then
         categories = {"crafting"}
     }}
 
-    local machine_recipe = RECIPE("data-array"):copy()
-    machine_recipe.name = machine_recipe.name .. "-with-solar"
+    local machine_recipe = RECIPE("data-array"):copy("data-array-with-solar"):extend()
     machine_recipe:add_ingredient {name = "solar-panel-mk01", amount = 2, type = "item"}
-    data:extend {machine_recipe}
 end
 
 return {

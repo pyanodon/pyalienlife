@@ -16,7 +16,7 @@ if data then
         recipe:remove_ingredient("urea")
         recipe:remove_ingredient("pesticide-mk01")
         recipe:remove_ingredient("gasoline")
-        data:extend {recipe}
+        recipe:extend()
     end
 
     data:extend {{

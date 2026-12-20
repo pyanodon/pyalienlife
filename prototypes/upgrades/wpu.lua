@@ -155,9 +155,7 @@ if data then
         },
     }
 
-    local phenolic_board_with_laquer = RECIPE(data.raw.recipe["phenolicboard"]):copy("phenolicboard-with-laquer")
-    phenolic_board_with_laquer:add_ingredient {type = "item", name = "lacquer-resin", amount = 20}
-    phenolic_board_with_laquer:multiply_result_amount("phenolicboard", 2)
+    RECIPE("phenolicboard"):copy("phenolicboard-with-laquer"):extend():add_ingredient {type = "item", name = "lacquer-resin", amount = 20}:multiply_result_amount("phenolicboard", 2)
 
     RECIPE {
         type = "recipe",
@@ -186,18 +184,18 @@ if data then
         },
     }
 
-    for _, seedling_recipe in pairs {
-        table.deepcopy(data.raw.recipe["wood-seedling"]),
-        table.deepcopy(data.raw.recipe["wood-seedling-mk02"]),
-        table.deepcopy(data.raw.recipe["wood-seedling-mk03"]),
-        table.deepcopy(data.raw.recipe["wood-seedling-mk04"]),
+    for _, recipe in pairs {
+        RECIPE("wood-seedling"):copy(),
+        RECIPE("wood-seedling-mk02"):copy(),
+        RECIPE("wood-seedling-mk03"):copy(),
+        RECIPE("wood-seedling-mk04"):copy(),
     } do
-        seedling_recipe.name = seedling_recipe.name .. "-turd"
-        seedling_recipe = RECIPE(seedling_recipe)
-        seedling_recipe:remove_ingredient("moss")
-        seedling_recipe:remove_ingredient("chelator")
-        seedling_recipe:add_ingredient {type = "fluid", name = "anthracene-oil", amount = 35}
-        data:extend {seedling_recipe}
+        recipe.name = recipe.name .. "-turd"
+        recipe = RECIPE(recipe)
+        recipe:remove_ingredient("moss")
+        recipe:remove_ingredient("chelator")
+        recipe:add_ingredient {type = "fluid", name = "anthracene-oil", amount = 35}
+        recipe:extend()
     end
 
     RECIPE {

@@ -28,7 +28,7 @@ if data then
         recipe:add_ingredient {name = "chlorinated-water", amount = 1, type = "item"}
         recipe:multiply_result_amount("moss", 1.4)
         recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 0.75)
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for i, recipe in pairs {
@@ -41,7 +41,7 @@ if data then
         recipe.name = recipe.name .. "-without-sludge"
         recipe:add_result {type = "item", name = "coarse", amount_min = 5 * (i - 1), amount_max = 5 * i}
         recipe.main_product = "coarse"
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for _, recipe in pairs {
@@ -53,7 +53,7 @@ if data then
     } do
         recipe.name = recipe.name .. "-without-sludge-for-real"
         recipe:remove_ingredient("muddy-sludge")
-        data:extend {recipe}
+        recipe:extend()
     end
 
     data:extend {
@@ -97,7 +97,7 @@ if data then
     } do
         recipe.name = recipe.name .. "-with-bioreactor"
         recipe:add_ingredient {name = "bio-reactor-mk0" .. i, amount = 1, type = "item"}
-        data:extend {recipe}
+        recipe:extend()
     end
 end
 
