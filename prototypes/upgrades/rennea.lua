@@ -32,7 +32,7 @@ if data then
         recipe.name = recipe.name .. "-deadhead"
         recipe:add_result {type = "item", name = "deadhead", amount = amount}
         recipe.main_product = "deadhead"
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for _, recipe in pairs {
@@ -47,15 +47,13 @@ if data then
         recipe:add_result_amount("rennea", 1)
         recipe:remove_ingredient("coarse")
         recipe:remove_ingredient("soil")
-        data:extend {recipe}
+        recipe:extend()
     end
 
-    local anti_aphid = RECIPE("rennea-seeds"):copy()
+    local anti_aphid = RECIPE("rennea-seeds"):copy("rennea-seeds-venom"):extend()
     anti_aphid:add_ingredient {name = "bee-venom", amount = 1.5, type = "fluid"}
     anti_aphid:multiply_result_amount("rennea-seeds", 3)
     anti_aphid.energy_required = 3
-    anti_aphid.name = "rennea-seeds-venom"
-    data:extend {anti_aphid}
 end
 
 return {

@@ -308,6 +308,7 @@ py.on_event(defines.events.on_ai_command_completed, function(event)
 
     if status == defines.behavior_result.in_progress then return end
     if status == defines.behavior_result.fail or status == defines.behavior_result.deleted then
+        log(string.format("Caravan %s [%i] failed pathfinding", caravan_data.name, unit_number))
         -- if the target has been deleted, it will throw the error after 10 seconds when the schedule is re-ran
         caravan_data.retry_pathfinder = 10
         caravan_data.action_id = -1

@@ -7,7 +7,7 @@ if data then
     } do
         recipe.name = recipe.name .. "-coke-oven-gas"
         recipe:add_ingredient {minimum_temperature = 100, name = "coke-oven-gas", type = "fluid", amount = 1}
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for _, recipe in pairs {
@@ -31,18 +31,16 @@ if data then
             recipe:add_result {name = "barrel", amount = nitrogen_barrels, type = "item"}--[[@as data.ProductPrototype]]
         end
 
-        data:extend {recipe}
+        recipe:extend()
     end
 
-    local spore = RECIPE("yaedols-spores"):copy()
+    local spore = RECIPE("yaedols-spores"):copy("yaedols-spore-4"):extend()
     spore.energy_required = 2
     spore.results = {
         {type = "item",  independent_probability = 0.9,    name = "yaedols-spores", amount = 4},
         {type = "fluid", name = "waste-water", amount = 5}
     }
     spore.main_product = "yaedols-spores"
-    spore.name = "yaedols-spore-4"
-    data:extend {spore}
     table.insert(
         data.raw.technology["microfilters"].effects--[[@cast -?]],
         {
