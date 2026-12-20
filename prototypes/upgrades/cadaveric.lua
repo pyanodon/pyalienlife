@@ -1,4 +1,4 @@
-if data and not yafc_turd_integration then
+if data then
     for i, recipe in pairs {
         RECIPE("cadaveric-arum-1"):copy(),
         RECIPE("cadaveric-arum-2"):copy(),
@@ -8,8 +8,8 @@ if data and not yafc_turd_integration then
         recipe.name = recipe.name .. "-soil"
         recipe:add_ingredient {name = "soil", amount = 40 * i, type = "item"}
         recipe:multiply_result_amount("cadaveric-arum", 1.3)
-        recipe.energy_required = math.ceil(recipe.energy_required * 1.15)
-        data:extend {recipe}
+        recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 1.15)
+        recipe:extend()
     end
 
     for i, recipe in pairs {
@@ -20,7 +20,7 @@ if data and not yafc_turd_integration then
     } do
         recipe.name = recipe.name .. "-with-nanofibrils"
         recipe:add_ingredient {name = "nanofibrils", amount = 10 * (2 ^ (i - 1)), type = "item"}
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for i, recipe in pairs {
@@ -32,7 +32,7 @@ if data and not yafc_turd_integration then
         recipe.name = recipe.name .. "-msa"
         recipe.main_product = "cadaveric-arum"
         recipe:add_result {name = "msa", amount = 55 * i, type = "fluid"}
-        data:extend {recipe}
+        recipe:extend()
     end
 end
 

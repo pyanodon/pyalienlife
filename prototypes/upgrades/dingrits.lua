@@ -1,4 +1,4 @@
-if data and not yafc_turd_integration then
+if data then
     data:extend {
         {
             type = "module",
@@ -11,7 +11,7 @@ if data and not yafc_turd_integration then
             tier = 5,
             order = "d-e",
             effect = {pollution = 1, speed = 4, productivity = 0.01},
-            fuel_category = "dingrits",
+            fuel_categories = {"dingrits"},
             fuel_value = "1.5GW",
             burnt_result = "dingrits-mk04"
         },
@@ -21,28 +21,20 @@ if data and not yafc_turd_integration then
             enabled = false,
             energy_required = 36000,
             ingredients = {{type = "item", name = "dingrits-mk04", amount = 1}},
-            results = {{name = "dingrits-alpha", probability = 0.5, type = "item", amount = 1}},
+            results = {{name = "dingrits-alpha", independent_probability = 0.5, type = "item", amount = 1}},
             allow_productivity = true,
-            category = "dingrits"
+            categories = {"dingrits"}
         }
     }
 
-    local recipe = RECIPE("snarer-heart"):copy()
-    recipe.name = "snarer-heart-mutation"
-    recipe.results = {
-        {type = "item", probability = 0.99,  name = "snarer-heart", amount = 1},
-        {type = "item", probability = 0.099, name = "snarer-heart", amount = 1}
+    RECIPE("snarer-heart"):copy("snarer-heart-mutation"):extend().results = {
+        {type = "item", independent_probability = 0.99,  name = "snarer-heart", amount = 1},
+        {type = "item", independent_probability = 0.099, name = "snarer-heart", amount = 1}
     }
-    data:extend {recipe}
 
-    recipe = RECIPE("space-suit"):copy()
-    recipe:remove_ingredient("science-coating")
-    recipe.name = "space-suit-mutation"
-    data:extend {recipe}
+    RECIPE("space-suit"):copy("space-suit-mutation"):extend():remove_ingredient("science-coating")
 
-    recipe = RECIPE("space-dingrit"):copy("space-dingrit-mutation")
-    recipe:multiply_ingredient_amount("immunosupressants", 0.5)
-    data:extend {recipe}
+    RECIPE("space-dingrit"):copy("space-dingrit-mutation"):extend():multiply_ingredient_amount("immunosupressants", 0.5)
 
     for i, recipe in pairs {
         RECIPE("dingrits-1"):copy(),
@@ -51,9 +43,9 @@ if data and not yafc_turd_integration then
         RECIPE("dingrits-4"):copy(),
     } do
         recipe.name = recipe.name .. "-training"
-        recipe:add_result {type = "item", amount = 1, probability = 0.8, name = "dingrits-food-01", ignored_by_productivity = 1}
-        if i > 2 then recipe:add_result {type = "item", amount = 1, probability = 0.8, name = "dingrits-food-02", ignored_by_productivity = 1} end
-        data:extend {recipe}
+        recipe:add_result {type = "item", amount = 1, independent_probability = 0.8, name = "dingrits-food-01", ignored_by_productivity = 1}
+        if i > 2 then recipe:add_result {type = "item", amount = 1, independent_probability = 0.8, name = "dingrits-food-02", ignored_by_productivity = 1} end
+        recipe:extend()
     end
 end
 

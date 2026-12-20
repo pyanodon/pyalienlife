@@ -1,4 +1,4 @@
-if data and not yafc_turd_integration then
+if data then
     local sawblade_ingredients = {
         {
             {type = "item",  name = "steel-plate",    amount = 5},
@@ -80,10 +80,10 @@ if data and not yafc_turd_integration then
                 {type = "item", name = "py-sawblade-module-mk0" .. i, amount = 1},
                 {type = "item", name = "iron-oxide",                  amount = 5},
             },
-            category = "crafting-with-fluid",
+            categories = {"crafting-with-fluid"},
         }
 
-        for _, ingredient in pairs(sawblade_ingredients[i]) do
+        for _, ingredient in pairs(sawblade_ingredients[i]--[[@cast -?]]) do
             recipe:add_ingredient(ingredient)
         end
 
@@ -98,9 +98,10 @@ if data and not yafc_turd_integration then
         entity.order = data.raw.item[name].order
         entity.allowed_module_categories = {"sawblade"}
         if i ~= 4 then entity.next_upgrade = "wpu-mk0" .. (i + 1) .. "-turd" end
-        table.insert(entity.flags, "not-in-made-in")
+        table.insert(entity.flags--[[@cast -?]], "not-in-made-in")
         entity.module_slots = MODULE_SLOTS
         entity.allowed_effects = {"speed", "productivity", "pollution"}
+        entity.effect_receiver = {base_effect = {speed = -1}, speed_limits = {low = -0.9999}}
         entity.crafting_speed = i == 1 and py.farm_speed(MODULE_SLOTS, FULL_CRAFTING_SPEED) or py.farm_speed_derived(MODULE_SLOTS, "wpu-mk01-turd")
         data:extend {entity}
     end
@@ -127,7 +128,7 @@ if data and not yafc_turd_integration then
     RECIPE {
         type = "recipe",
         name = "lacquer-resin",
-        category = "wpu",
+        categories = {"wpu"},
         enabled = false,
         energy_required = 10,
         ingredients = {
@@ -142,7 +143,7 @@ if data and not yafc_turd_integration then
     RECIPE {
         type = "recipe",
         name = "lacquer-resin-to-formica",
-        category = "pulp",
+        categories = {"pulp"},
         enabled = false,
         energy_required = 10,
         ingredients = {
@@ -154,14 +155,12 @@ if data and not yafc_turd_integration then
         },
     }
 
-    local phenolic_board_with_laquer = RECIPE(data.raw.recipe["phenolicboard"]):copy("phenolicboard-with-laquer")
-    phenolic_board_with_laquer:add_ingredient {type = "item", name = "lacquer-resin", amount = 20}
-    phenolic_board_with_laquer:multiply_result_amount("phenolicboard", 2)
+    RECIPE("phenolicboard"):copy("phenolicboard-with-laquer"):extend():add_ingredient {type = "item", name = "lacquer-resin", amount = 20}:multiply_result_amount("phenolicboard", 2)
 
     RECIPE {
         type = "recipe",
         name = "high-distillate-to-anthracene-oil",
-        category = "tar",
+        categories = {"tar"},
         enabled = false,
         localised_name = {"recipe-name.high-distillate-to-anthracene-oil"},
         energy_required = 10,
@@ -185,23 +184,24 @@ if data and not yafc_turd_integration then
         },
     }
 
-    for _, seedling_recipe in pairs {
-        table.deepcopy(data.raw.recipe["wood-seedling"]),
-        table.deepcopy(data.raw.recipe["wood-seedling-mk02"]),
-        table.deepcopy(data.raw.recipe["wood-seedling-mk03"]),
-        table.deepcopy(data.raw.recipe["wood-seedling-mk04"]),
+    for _, recipe in pairs {
+        RECIPE("wood-seedling"):copy(),
+        RECIPE("wood-seedling-mk02"):copy(),
+        RECIPE("wood-seedling-mk03"):copy(),
+        RECIPE("wood-seedling-mk04"):copy(),
     } do
-        seedling_recipe.name = seedling_recipe.name .. "-turd"
-        seedling_recipe:remove_ingredient("moss")
-        seedling_recipe:remove_ingredient("chelator")
-        seedling_recipe:add_ingredient {type = "fluid", name = "anthracene-oil", amount = 35}
-        data:extend {seedling_recipe}
+        recipe.name = recipe.name .. "-turd"
+        recipe = RECIPE(recipe)
+        recipe:remove_ingredient("moss")
+        recipe:remove_ingredient("chelator")
+        recipe:add_ingredient {type = "fluid", name = "anthracene-oil", amount = 35}
+        recipe:extend()
     end
 
     RECIPE {
         name = "biosynthetic-nylon",
         type = "recipe",
-        category = "wpu",
+        categories = {"wpu"},
         enabled = false,
         energy_required = 30,
         ingredients = {
@@ -217,7 +217,7 @@ if data and not yafc_turd_integration then
     }
 
     for _, recipe in pairs(data.raw.recipe) do
-        if not recipe.allow_productivity and recipe.category == "wpu" then
+        if not recipe.allow_productivity and table.find(recipe.categories or {}, "wpu") then
             recipe.allow_productivity = true
             recipe.allowed_module_categories = {"speed", "efficiency", "quality", "sawblade"}
         end

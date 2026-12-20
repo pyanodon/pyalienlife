@@ -25,11 +25,11 @@ RECIPE("chemical-plant-mk04"):add_ingredient {type = "item", name = "nbti-alloy"
 
 ----RECIPES----
 RECIPE("phytoplankton"):remove_unlock("vanadium-processing"):add_unlock("microbiology-mk01"):subgroup_order("py-alienlife-plants", "b")
-RECIPE("log8"):add_ingredient {type = "item", name = "wood-seedling", amount = 3}:subgroup_order("py-alienlife-plants", "a").category = "fwf"
-RECIPE("log7"):add_ingredient {type = "item", name = "wood-seedling", amount = 3}:subgroup_order("py-alienlife-plants", "a").category = "fwf"
+RECIPE("log8"):add_ingredient {type = "item", name = "wood-seedling", amount = 3}:subgroup_order("py-alienlife-plants", "a"):replace_category("nursery", "fwf")
+RECIPE("log7"):add_ingredient {type = "item", name = "wood-seedling", amount = 3}:subgroup_order("py-alienlife-plants", "a"):replace_category("nursery", "fwf")
 RECIPE("zogna-bacteria"):add_ingredient {type = "fluid", name = "pressured-air", amount = 50}
 RECIPE("bacteria-1"):remove_unlock("ethanolamine"):add_unlock("kmauts"):subgroup_order("py-alienlife-genetics", "b"):add_ingredient {type = "item", name = "petri-dish", amount = 3}
-RECIPE("serine"):remove_unlock("helium-processing"):add_unlock("kmauts"):subgroup_order("py-alienlife-kmauts", "b"):add_ingredient {type = "item", name = "tendon", amount = 5}:add_ingredient {type = "fluid", name = "zogna-bacteria", amount = 40}:remove_ingredient("kmauts-ration").category = "bio-reactor"
+RECIPE("serine"):remove_unlock("helium-processing"):add_unlock("kmauts"):subgroup_order("py-alienlife-kmauts", "b"):add_ingredient {type = "item", name = "tendon", amount = 5}:add_ingredient {type = "fluid", name = "zogna-bacteria", amount = 40}:remove_ingredient("kmauts-ration"):replace_category("kmauts", "bio-reactor")
 RECIPE("serine").allow_productivity = true
 ITEM("serine"):subgroup_order("py-alienlife-kmauts", "b")
 ITEM("kmauts-ration"):subgroup_order("py-alienlife-food", "b")
@@ -41,7 +41,7 @@ RECIPE("sc-wire"):add_ingredient {type = "item", name = "agzn-alloy", amount = 1
 RECIPE("bio-reactor-mk01"):remove_unlock("ethanolamine")
 
 RECIPE("wastewater-filtration"):add_unlock("filtration")
-RECIPE("arthropod-blood"):remove_unlock("xyhiphoe")
+RECIPE("arthropod-blood"):remove_unlock("xyhiphoe"):hide()
 RECIPE("vanabins"):remove_ingredient("arthropod-blood"):add_ingredient {type = "fluid", name = "arthropod-blood", amount = 150}
 RECIPE("kmauts-enclosure-mk01"):remove_unlock("helium-processing") --substituir por versao pyal
 RECIPE("kmauts-enclosure-mk02"):remove_unlock("machines-mk02")
@@ -53,15 +53,12 @@ RECIPE("kmauts-ration"):subgroup_order("py-alienlife-food", "b"):remove_unlock("
 RECIPE("control-unit"):replace_ingredient("advanced-circuit", "processing-unit")
 RECIPE("production-science-pack"):add_ingredient {type = "item", name = "alien-enzymes", amount = 1}
 RECIPE("super-alloy"):add_ingredient {type = "item", name = "cobalt-oxide", amount = 2}
-RECIPE("control-unit").category = "research"
-RECIPE("sc-unit").category = "research"
-RECIPE("sc-wire").category = "research"
+RECIPE("control-unit"):replace_category("crafting", "research")
+RECIPE("sc-unit"):replace_category("advanced-crafting", "research")
+RECIPE("sc-wire"):replace_category("crafting", "research")
 
 
 RECIPE("nexelit-matrix"):remove_unlock("nenbit-matrix"):add_unlock("neuro-electronics-mk01")
-
-data.raw["recipe-category"]["xyhiphoe"].allowed_module_categories = {"xyhiphoe"}
-data.raw["recipe-category"]["xyhiphoe"].modules_required = true
 
 RECIPE("log7"):replace_result("log", "log", 9)
 RECIPE("log8"):replace_result("log", "log", 10)

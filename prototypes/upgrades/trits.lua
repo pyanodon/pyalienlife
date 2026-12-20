@@ -1,4 +1,4 @@
-if data and not yafc_turd_integration then
+if data then
     for _, recipe in pairs {
         RECIPE("trits-cub-1"):copy(),
         RECIPE("trits-cub-2"):copy(),
@@ -7,7 +7,7 @@ if data and not yafc_turd_integration then
     } do
         recipe.name = recipe.name .. "-mgo"
         recipe:remove_ingredient("trits")
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for _, recipe in pairs {
@@ -17,9 +17,9 @@ if data and not yafc_turd_integration then
         RECIPE("trits-4"):copy(),
     } do
         recipe.name = recipe.name .. "-dc"
-        recipe.energy_required = recipe.energy_required * 2
+        recipe.energy_required = recipe.energy_required--[[@cast -?]] * 2
         recipe:multiply_result_amount("trits", 1.5)
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for i, recipe in pairs {
@@ -30,7 +30,7 @@ if data and not yafc_turd_integration then
     } do
         recipe.name = recipe.name .. "-with-nexelit"
         recipe:add_ingredient {type = "item", name = "high-grade-nexelit", amount = i * 100}
-        data:extend {recipe}
+        recipe:extend()
     end
 end
 

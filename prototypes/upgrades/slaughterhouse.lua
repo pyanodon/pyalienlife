@@ -37,10 +37,10 @@ if pySE then
 end
 local effects = {laser = {}, music = {}, lard = {}}
 
-if data and not yafc_turd_integration then
+if data then
     local things_to_add = {
-        laser = {ingredients = {{type = "item", name = "laser-turret", amount = 1, ignored_by_stats = 1}}, results = {{type = "item", name = "laser-turret", amount = 1, probability = 0.999, ignored_by_stats = 1, ignored_by_productivity = 1}}},
-        music = {ingredients = {{type = "item", name = "programmable-speaker", amount = 1, ignored_by_stats = 1}}, results = {{type = "item", name = "programmable-speaker", amount = 1, probability = 0.99, ignored_by_stats = 1, ignored_by_productivity = 1}}},
+        laser = {ingredients = {{type = "item", name = "laser-turret", amount = 1, ignored_by_stats = 1}}, results = {{type = "item", name = "laser-turret", amount = 1, independent_probability = 0.999, ignored_by_stats = 1, ignored_by_productivity = 1}}},
+        music = {ingredients = {{type = "item", name = "programmable-speaker", amount = 1, ignored_by_stats = 1}}, results = {{type = "item", name = "programmable-speaker", amount = 1, independent_probability = 0.99, ignored_by_stats = 1, ignored_by_productivity = 1}}},
         lard = {ingredients = {{type = "fluid", name = "grease", amount = 3}}, results = {}}
     }
 
@@ -52,7 +52,7 @@ if data and not yafc_turd_integration then
 
     for _, path in pairs {"laser", "music", "lard"} do
         for _, recipe_name in pairs(rendering_recipes) do
-            local recipe = RECIPE(recipe_name):copy(function(r) return r.name .. "-" .. path end)
+            local recipe = RECIPE(recipe_name):copy(function(r) return r.name .. "-" .. path end):extend()
             recipe.localised_name = recipe.localised_name or {"recipe-name." .. recipe_name}
             for _, ingredient in pairs(things_to_add[path].ingredients) do
                 recipe:add_ingredient(ingredient)
@@ -62,9 +62,9 @@ if data and not yafc_turd_integration then
             end
             for _, product in pairs(products_to_buff[path]) do
                 if product == "brain" then
-                    for _, result in pairs(recipe.results) do
+                    for _, result in pairs(recipe.results--[[@cast -?]]) do
                         if (result[1] or result.name) == "brain" then
-                            recipe:add_result {name = "brain", amount = 1, type = "item", probability = 0.05}
+                            recipe:add_result {name = "brain", amount = 1, type = "item", independent_probability = 0.05}
                             break
                         end
                     end
@@ -72,7 +72,6 @@ if data and not yafc_turd_integration then
                     recipe:multiply_result_amount(product, 2)
                 end
             end
-            data:extend {recipe}
             table.insert(effects[path], {old = recipe_name, new = recipe.name, type = "recipe-replacement"})
         end
     end

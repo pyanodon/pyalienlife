@@ -1,11 +1,11 @@
-if data and not yafc_turd_integration then
+if data then
     data:extend {
         {
             type = "recipe",
             name = "gas-bladder-to-deuterium",
             enabled = false,
             energy_required = 10,
-            category = "gas-refinery",
+            categories = {"gas-refinery"},
             ingredients = {{type = "item", name = "gas-bladder", amount = 1}},
             results = {{type = "fluid", name = "deuterium", amount = 5}}
         },
@@ -14,7 +14,7 @@ if data and not yafc_turd_integration then
             name = "gas-bladder-to-dry-gas-stream",
             enabled = false,
             energy_required = 10,
-            category = "gas-refinery",
+            categories = {"gas-refinery"},
             ingredients = {{type = "item", name = "gas-bladder", amount = 1}},
             results = {{type = "fluid", name = "dry-gas-stream", amount = 5}}
         }
@@ -27,10 +27,10 @@ if data and not yafc_turd_integration then
         RECIPE("phagnot-cub-4"):copy(),
     } do
         recipe.name = recipe.name .. "-fast"
-        recipe.energy_required = math.ceil(recipe.energy_required * 0.7)
+        recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 0.7)
         recipe:multiply_ingredient_amount("yotoi-seeds", 2 / 3)
         recipe:add_result_amount("phagnot-cub", 1)
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for _, recipe in pairs {
@@ -46,7 +46,7 @@ if data and not yafc_turd_integration then
         recipe.name = recipe.name .. "-kicalk"
         recipe:add_ingredient {name = "kicalk", amount = 1, type = "item"}
         recipe:remove_ingredient("raw-fiber")
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for _, recipe in pairs {
@@ -55,7 +55,7 @@ if data and not yafc_turd_integration then
     } do
         recipe.name = recipe.name .. "-kicalk"
         recipe:remove_ingredient("raw-fiber")
-        data:extend {recipe}
+        recipe:extend()
     end
 end
 

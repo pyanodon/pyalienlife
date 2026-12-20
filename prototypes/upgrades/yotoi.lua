@@ -1,11 +1,9 @@
-if data and not yafc_turd_integration then
-    local recipe = RECIPE("yotoi-seeds"):copy()
-    recipe.name = "yotoi-seeds-cold"
+if data then
+    local recipe = RECIPE("yotoi-seeds"):copy("yotoi-seeds-cold"):extend()
     recipe:add_ingredient {type = "fluid", name = "cold-air", amount = 30}
     recipe:add_ingredient {type = "item", name = "yotoi-leaves", amount = 1}
     recipe:multiply_result_amount("yotoi-seeds", 3)
-    recipe.energy_required = recipe.energy_required * 4
-    data:extend {recipe}
+    recipe.energy_required = recipe.energy_required--[[@cast -?]] * 4
 
     for i, recipe in pairs {
         RECIPE("yotoi-1"):copy(),
@@ -17,7 +15,7 @@ if data and not yafc_turd_integration then
         recipe:add_ingredient {type = "item", name = "burner-inserter", amount = 1}
         recipe:add_result {name = "yotoi-leaves", amount = i * 4, type = "item"}
         recipe.main_product = "yotoi-leaves"
-        data:extend {recipe}
+        recipe:extend()
     end
 
     data:extend {
@@ -35,7 +33,7 @@ if data and not yafc_turd_integration then
             energy_required = 40,
             results = {{type = "item", name = "nutrient", amount = 1}},
             name = "nutrient",
-            category = "electronic",
+            categories = {"electronic"},
             ingredients = {
                 {type = "fluid", name = "manure-bacteria",       amount = 100},
                 {type = "fluid", name = "etching",               amount = 100},
@@ -59,12 +57,12 @@ if data and not yafc_turd_integration then
         RECIPE("yotoi-fruit-4"):copy(),
     } do
         recipe.name = recipe.name .. "-nutrient"
-        local _, amount = recipe:remove_ingredient("fertilizer")
+        local _, amount = recipe:remove_ingredient("fertilizer")--[[@cast amount int]]
         recipe:add_result {type = "item", name = "fertilizer", amount = amount}
         recipe:add_result_amount("yotoi", 1)
         recipe:add_result_amount("yotoi-fruit", 1)
         recipe.main_product = "fertilizer"
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for i, recipe in pairs {
@@ -75,7 +73,7 @@ if data and not yafc_turd_integration then
     } do
         recipe.name = recipe.name .. "-with-nutrient"
         recipe:add_ingredient {type = "item", name = "nutrient", amount = 2 ^ (i - 1)}
-        data:extend {recipe}
+        recipe:extend()
     end
 end
 

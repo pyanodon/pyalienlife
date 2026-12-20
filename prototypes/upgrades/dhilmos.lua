@@ -1,4 +1,4 @@
-if data and not yafc_turd_integration then
+if data then
     for _, recipe in pairs {
         RECIPE("dhilmos-1"):copy(),
         RECIPE("dhilmos-2"):copy(),
@@ -8,7 +8,7 @@ if data and not yafc_turd_integration then
         recipe.name = recipe.name .. "-cover"
         recipe:remove_ingredient("phytoplankton")
         recipe:add_ingredient {name = "bacteria-1", amount = 1, type = "fluid"}
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for _, recipe in pairs {
@@ -24,7 +24,7 @@ if data and not yafc_turd_integration then
         recipe.name = recipe.name .. "-skimmer"
         recipe:remove_result("waste-water")
         recipe:remove_ingredient("filtration-media")
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for _, recipe in pairs {
@@ -38,7 +38,7 @@ if data and not yafc_turd_integration then
         recipe:add_ingredient {type = "item", name = "salt", amount = 2}
         recipe:add_ingredient {type = "fluid", name = "water", amount = 400}
         recipe:multiply_result_amount("waste-water", 4)
-        data:extend {recipe}
+        recipe:extend()
     end
 end
 

@@ -1,4 +1,4 @@
-if data and not yafc_turd_integration then
+if data then
     data:extend {
         {
             type = "item",
@@ -12,7 +12,7 @@ if data and not yafc_turd_integration then
             type = "recipe",
             name = "saddle",
             energy_required = 4,
-            category = "crafting-with-fluid",
+            categories = {"crafting-with-fluid"},
             enabled = false,
             ingredients = {
                 {name = "skin",          amount = 4,   type = "item"},
@@ -25,7 +25,7 @@ if data and not yafc_turd_integration then
             type = "recipe",
             name = "saddle-b",
             energy_required = 4,
-            category = "crafting-with-fluid",
+            categories = {"crafting-with-fluid"},
             enabled = false,
             ingredients = {
                 {name = "skin",        amount = 4, type = "item"},
@@ -39,7 +39,7 @@ if data and not yafc_turd_integration then
             name = "noooo-dont-turn-that-horse-into-glue",
             energy_required = 8,
             enabled = false,
-            category = "impact-crusher",
+            categories = {"impact-crusher"},
             ingredients = {
                 {name = "caged-ulric", amount = 1, type = "item"},
                 {name = "collagen",    amount = 1, type = "item"},
@@ -61,7 +61,7 @@ if data and not yafc_turd_integration then
     } do
         recipe.name = recipe.name .. "-saddle"
         recipe:add_ingredient {name = "saddle", amount = 1, type = "item"}
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for i, recipe in pairs {
@@ -73,7 +73,7 @@ if data and not yafc_turd_integration then
         recipe.name = recipe.name .. "-manure"
         recipe:add_result {name = "manure", amount = 2, type = "item"}
         if i ~= 1 then recipe:add_result {name = "bedding", amount_max = 1, type = "item", amount_min = 0} end
-        data:extend {recipe}
+        recipe:extend()
     end
 end
 

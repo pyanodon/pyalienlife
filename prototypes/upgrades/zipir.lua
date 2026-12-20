@@ -1,4 +1,4 @@
-if data and not yafc_turd_integration then
+if data then
     for i, recipe in pairs {
         RECIPE("zipir-a-1"):copy(),
         RECIPE("zipir-a-2"):copy(),
@@ -12,17 +12,17 @@ if data and not yafc_turd_integration then
         recipe:add_result {name = "guts", amount = 1, type = "item"}
         recipe:multiply_ingredient_amount("zipir-food-01", 0.5)
         recipe:multiply_ingredient_amount("zipir-food-02", 0.5)
-        for _, result in pairs(recipe.results) do
+        for _, result in pairs(recipe.results--[[@cast -?]]) do
             if result.name == "zipir1" then
-                if result.probability then
-                    result.probability = result.probability - 0.15
+                if result.independent_probability then
+                    result.independent_probability = result.independent_probability - 0.15
                 else
-                    result.probability = 0.85
+                    result.independent_probability = 0.85
                 end
             end
         end
-        recipe.energy_required = math.ceil(recipe.energy_required * 0.8)
-        data:extend {recipe}
+        recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 0.8)
+        recipe:extend()
     end
 
     for i, recipe in pairs {
@@ -33,27 +33,27 @@ if data and not yafc_turd_integration then
         RECIPE("zipir-eggs-5"):copy(),
     } do
         recipe.name = recipe.name .. "-trits-gen"
-        recipe.energy_required = recipe.energy_required * 1.5
+        recipe.energy_required = recipe.energy_required--[[@cast -?]] * 1.5
         recipe:add_ingredient {name = "trits-codex", type = "item", amount = 1}
-        recipe:add_result {name = "trits-codex", type = "item", amount = 1, probability = 0.95}
-        for _, result in pairs(recipe.results) do
+        recipe:add_result {name = "trits-codex", type = "item", amount = 1, independent_probability = 0.95}
+        for _, result in pairs(recipe.results--[[@cast -?]]) do
             if result.name == "zipir-eggs" then
-                result.amount_max = result.amount_max * 2
+                result.amount_max = result.amount_max--[[@cast -?]] * 2
                 break
             end
         end
-        data:extend {recipe}
+        recipe:extend()
     end
 
-    for i, machine_recipe in pairs {
+    for i, recipe in pairs {
         RECIPE("zipir-reef-mk01"):copy(),
         RECIPE("zipir-reef-mk02"):copy(),
         RECIPE("zipir-reef-mk03"):copy(),
         RECIPE("zipir-reef-mk04"):copy(),
     } do
-        machine_recipe.name = machine_recipe.name .. "-with-rc"
-        machine_recipe:add_ingredient {name = "rc-mk0" .. i, amount = 1, type = "item"}
-        data:extend {machine_recipe}
+        recipe.name = recipe.name .. "-with-rc"
+        recipe:add_ingredient {name = "rc-mk0" .. i, amount = 1, type = "item"}
+        recipe:extend()
     end
 end
 

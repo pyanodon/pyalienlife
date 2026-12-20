@@ -1,4 +1,4 @@
-if data and not yafc_turd_integration then
+if data then
     for i, recipe in pairs {
         RECIPE("fawogae-1"):copy(),
         RECIPE("fawogae-2"):copy(),
@@ -13,14 +13,14 @@ if data and not yafc_turd_integration then
         recipe:remove_ingredient("urea")
         recipe:add_ingredient {type = "fluid", name = "purest-nitrogen-gas", amount = 50 * i}
         recipe:multiply_result_amount("fawogae", 1.5)
-        data:extend {recipe}
+        recipe:extend()
     end
 
     data:extend {{
         type = "recipe",
         name = "acid-gas-fawogae",
         enabled = false,
-        category = "desulfurization",
+        categories = {"desulfurization"},
         energy_required = 6,
         ingredients = {
             {type = "item",  name = "fawogae", amount = 2},
@@ -40,19 +40,17 @@ if data and not yafc_turd_integration then
     } do
         recipe.name = recipe.name .. "-with-xeno-codex"
         recipe:add_ingredient {type = "item", name = "xeno-codex", amount = 1}
-        data:extend {recipe}
+        recipe:extend()
     end
 
-    local coal_fawogae = RECIPE("coal-fawogae"):copy()
-    coal_fawogae.name = "coal-fawogae-buffed"
-    coal_fawogae.energy_required = coal_fawogae.energy_required * 4
-    coal_fawogae.ingredients[1].amount = 10
+    local coal_fawogae = RECIPE("coal-fawogae"):copy("coal-fawogae-buffed"):extend()
+    coal_fawogae.energy_required = coal_fawogae.energy_required--[[@cast -?]] * 4
+    coal_fawogae.ingredients--[[@cast -?]][1]--[[@cast -?]].amount = 10
     coal_fawogae:remove_result("raw-coal")
     coal_fawogae:add_result {type = "item", name = "active-carbon", amount = 3}
     coal_fawogae.icons = nil
     coal_fawogae.icon = nil
     coal_fawogae.main_product = "active-carbon"
-    data:extend {coal_fawogae}
 
     for i, recipe in pairs {
         RECIPE("fawogae-plantation-mk01"):copy(),
@@ -62,7 +60,7 @@ if data and not yafc_turd_integration then
     } do
         recipe.name = recipe.name .. "-with-pressure-pump"
         recipe:add_ingredient {name = "vacuum-pump-mk0" .. i, amount = 1, type = "item"}
-        data:extend {recipe}
+        recipe:extend()
     end
 end
 

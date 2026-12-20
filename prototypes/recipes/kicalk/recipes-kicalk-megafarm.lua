@@ -3,7 +3,8 @@ local tile_count = 529
 RECIPE {
     type = "recipe",
     name = "kicalk-super-1",
-    category = "kicalk-farm",
+    categories = {"kicalk-farm"},
+    subgroup = "py-alienlife-kicalk-smartfarm",
     enabled = false,
     energy_required = 100,
     ingredients = {
@@ -19,7 +20,8 @@ RECIPE {
 RECIPE {
     type = "recipe",
     name = "kicalk-super-2",
-    category = "kicalk-farm",
+    categories = {"kicalk-farm"},
+    subgroup = "py-alienlife-kicalk-smartfarm",
     enabled = false,
     energy_required = 100,
     ingredients = {
@@ -36,7 +38,8 @@ RECIPE {
 RECIPE {
     type = "recipe",
     name = "kicalk-super-3",
-    category = "kicalk-farm",
+    categories = {"kicalk-farm"},
+    subgroup = "py-alienlife-kicalk-smartfarm",
     enabled = false,
     energy_required = 100,
     ingredients = {
@@ -54,7 +57,8 @@ RECIPE {
 RECIPE {
     type = "recipe",
     name = "kicalk-super-4",
-    category = "kicalk-farm",
+    categories = {"kicalk-farm"},
+    subgroup = "py-alienlife-kicalk-smartfarm",
     enabled = false,
     energy_required = 100,
     ingredients = {
@@ -74,7 +78,8 @@ RECIPE {
 RECIPE {
     type = "recipe",
     name = "kicalk-super-5",
-    category = "kicalk-farm",
+    categories = {"kicalk-farm"},
+    subgroup = "py-alienlife-kicalk-smartfarm",
     enabled = false,
     energy_required = 100,
     ingredients = {
@@ -95,7 +100,8 @@ RECIPE {
 RECIPE {
     type = "recipe",
     name = "kicalk-super-6",
-    category = "kicalk-farm",
+    categories = {"kicalk-farm"},
+    subgroup = "py-alienlife-kicalk-smartfarm",
     enabled = false,
     energy_required = 100,
     ingredients = {
@@ -116,7 +122,8 @@ RECIPE {
 RECIPE {
     type = "recipe",
     name = "kicalk-super-7",
-    category = "kicalk-farm",
+    categories = {"kicalk-farm"},
+    subgroup = "py-alienlife-kicalk-smartfarm",
     enabled = false,
     energy_required = 100,
     ingredients = {
@@ -137,7 +144,8 @@ RECIPE {
 RECIPE {
     type = "recipe",
     name = "kicalk-super-8",
-    category = "kicalk-farm",
+    categories = {"kicalk-farm"},
+    subgroup = "py-alienlife-kicalk-smartfarm",
     enabled = false,
     energy_required = 100,
     ingredients = {
@@ -158,7 +166,8 @@ RECIPE {
 RECIPE {
     type = "recipe",
     name = "kicalk-super-9",
-    category = "kicalk-farm",
+    categories = {"kicalk-farm"},
+    subgroup = "py-alienlife-kicalk-smartfarm",
     enabled = false,
     energy_required = 100,
     ingredients = {
@@ -180,7 +189,8 @@ RECIPE {
 RECIPE {
     type = "recipe",
     name = "kicalk-super-10",
-    category = "kicalk-farm",
+    categories = {"kicalk-farm"},
+    subgroup = "py-alienlife-kicalk-smartfarm",
     enabled = false,
     energy_required = 60,
     ingredients = {
@@ -198,3 +208,19 @@ RECIPE {
     },
     order = "k-a-j"
 }:add_unlock("mega-farm-kicalk"):replace_ingredient("manure", "urea")
+
+py.mod_data.smart_farm.crops["replicator-kicalk"] = {
+    resource = "kicalk-tree",
+    recipes = {
+        ["kicalk-super-1"] = 1,
+        ["kicalk-super-2"] = 2,
+        ["kicalk-super-3"] = 3,
+        ["kicalk-super-4"] = 4,
+        ["kicalk-super-5"] = 5,
+        ["kicalk-super-6"] = 6,
+        ["kicalk-super-7"] = 7,
+        ["kicalk-super-8"] = 8,
+        ["kicalk-super-9"] = 9,
+        ["kicalk-super-10"] = 10,
+    }
+}

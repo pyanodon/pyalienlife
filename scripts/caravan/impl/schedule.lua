@@ -1,3 +1,7 @@
+---@namespace PyAlienLife
+---@type PyAlienLifeStorage
+storage = storage --[[@as PyAlienLifeStorage]]
+
 require "actions"
 
 local ImplControl = require "control"
@@ -59,7 +63,9 @@ function P.find_interrupt_to_trigger(caravan_data)
         -- TODO: shouldn't we assert `interrupt`? Is it a check for multiplayer shenanigans?
         -- This schedule/condition check allows us to emulate vanilla train behavior where a blank interrupt with a met condition can stop a schedule
         if interrupt and (#interrupt.schedule > 0 or #interrupt.conditions > 0) then
-            if not current_schedule or temporary_schedule == nil or interrupt.inside_interrupt then
+            if not current_schedule or temporary_schedule == nil or 
+                -- Interrupts shouldn't be able to interrupt themselves, even if they can interrupt others
+                (interrupt.inside_interrupt and not current_schedule.temporary or current_schedule.temporary.name ~= current_schedule.name) then
                 if P.evaluate_conditions(caravan_data, interrupt) then
                     return interrupt
                 end
@@ -148,7 +154,7 @@ end
 
 ---Starts a caravan pathfinding to its next scheduled entity. Sets the action ID to -1 becuase it cannot do actions while in transit.
 ---This is called whenever it finishes all its actions on the previous schedule or it is started manually via the GUI.
----@param caravan_data Caravan
+---@param caravan_data table Caravan
 ---@param schedule_id int
 ---@param skip_eating boolean?
 function P.begin_schedule(caravan_data, schedule_id, skip_eating)
@@ -186,6 +192,7 @@ function P.begin_schedule(caravan_data, schedule_id, skip_eating)
         if schedule_entity.valid and schedule_entity.surface == entity.surface then
             ImplControl.goto_entity(caravan_data, schedule.entity)
         else
+            ---@diagnostic disable-next-line: undefined-field
             ImplGui.add_alert(entity, Caravan.alerts.destination_destroyed)
             py.draw_error_sprite(entity, "virtual-signal.py-destination-destroyed", 60, 30)
             ImplControl.wander(caravan_data)
@@ -200,7 +207,7 @@ function P.begin_schedule(caravan_data, schedule_id, skip_eating)
 end
 
 ---Begins the action with the specified ID inside the caravan's current schedule.
----@param caravan_data Caravan
+---@param caravan_data table Caravan
 ---@param action_id int
 function P.begin_action(caravan_data, action_id)
     local entity = caravan_data.entity

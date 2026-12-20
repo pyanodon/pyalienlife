@@ -1,15 +1,15 @@
-if data and not yafc_turd_integration then
+if data then
     data:extend {{
         type = "recipe",
         name = "earth-generic-sample-duplication",
         ingredients = {
             {type = "item", name = "iron-chest",           amount = 1},
-            {type = "item", name = "earth-generic-sample", amount = 1}
+            {type = "item", name = "earth-generic-sample", amount = 1, ignored_by_stats = 1}
         },
         results = {{name = "earth-generic-sample", amount = 2, type = "item", ignored_by_productivity = 1, ignored_by_stats = 1}},
         enabled = false,
         energy_required = 40,
-        category = "data-array"
+        categories = {"data-array"}
     }}
 
     data:extend {{
@@ -26,13 +26,11 @@ if data and not yafc_turd_integration then
         results = {{name = "solar-panel-mk01", amount = 1, type = "item"}},
         enabled = false,
         energy_required = 40,
-        category = "crafting"
+        categories = {"crafting"}
     }}
 
-    local machine_recipe = RECIPE("data-array"):copy()
-    machine_recipe.name = machine_recipe.name .. "-with-solar"
+    local machine_recipe = RECIPE("data-array"):copy("data-array-with-solar"):extend()
     machine_recipe:add_ingredient {name = "solar-panel-mk01", amount = 2, type = "item"}
-    data:extend {machine_recipe}
 end
 
 return {

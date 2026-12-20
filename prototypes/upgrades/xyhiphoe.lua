@@ -1,4 +1,4 @@
-if data and not yafc_turd_integration then
+if data then
     for i, recipe in pairs {
         RECIPE("xyhiphoe-1"):copy(),
         RECIPE("xyhiphoe-2"):copy(),
@@ -27,8 +27,8 @@ if data and not yafc_turd_integration then
         recipe:add_ingredient {name = "redhot-coke", amount = 1, type = "item"}
         recipe:add_result {type = "item", name = "coke", amount = 1}
 
-        recipe.energy_required = math.ceil(recipe.energy_required * 8 / 14)
-        data:extend {recipe}
+        recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 8 / 14)
+        recipe:extend()
     end
 
     data:extend {{
@@ -46,7 +46,7 @@ if data and not yafc_turd_integration then
         },
         main_product = "xyhiphoe",
         enabled = false,
-        category = "xyhiphoe",
+        categories = {"xyhiphoe"},
         energy_required = 140
     }}
 
@@ -62,7 +62,7 @@ if data and not yafc_turd_integration then
         recipe:add_result_amount("xyhiphoe-cub", 2)
         recipe:remove_ingredient("pressured-water")
         recipe:add_result {type = "fluid", name = "acetone", amount = i * 150}
-        data:extend {recipe}
+        recipe:extend()
     end
 end
 

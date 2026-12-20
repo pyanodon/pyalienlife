@@ -1,18 +1,18 @@
-if data and not yafc_turd_integration then
+if data then
     for i, recipe in pairs {
         RECIPE("caged-xeno-1"):copy(),
         RECIPE("caged-xeno-2"):copy(),
         RECIPE("caged-xeno-3"):copy(),
         RECIPE("caged-xeno-4"):copy(),
     } do
-        recipe.energy_required = math.ceil(recipe.energy_required / 2)
+        recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] / 2)
         recipe.name = recipe.name .. "-dna-polymerase"
         if i == 1 or i == 3 then
             recipe:add_result {name = "dna-polymerase", amount = i * 20, type = "item"}
         else
             recipe:add_result {name = "chimeric-proteins", amount = i * 20, type = "item"}
         end
-        data:extend {recipe}
+        recipe:extend()
     end
 
     data:extend {{
@@ -20,7 +20,7 @@ if data and not yafc_turd_integration then
         name = "xeno-rc-breeding",
         enabled = false,
         energy_required = 150,
-        category = "rc",
+        categories = {"rc"},
         main_product = "caged-xeno",
         ingredients = {
             {type = "item", name = "water-barrel",   amount = 6},
@@ -50,7 +50,7 @@ if data and not yafc_turd_integration then
         recipe:add_ingredient {type = "item", name = "hydrofluoric-acid-barrel", amount = 5}
         recipe:add_result_amount("barrel", 5)
         recipe:multiply_result_amount("xeno-egg", 10)
-        data:extend {recipe}
+        recipe:extend()
     end
 end
 

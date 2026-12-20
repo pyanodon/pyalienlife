@@ -407,8 +407,6 @@ require "prototypes/creatures/phadaisus"
 require "prototypes/creatures/ocula"
 require "prototypes/creatures/ulric-man"
 
-Biofluid = {}
-require "scripts.biofluid.biofluid-prototypes"
 require "prototypes/biofluid/gobachov"
 require "prototypes/biofluid/huzu"
 require "prototypes/biofluid/chorkok"
@@ -716,5 +714,13 @@ data.raw["utility-constants"].default.main_menu_background_image_location = "__p
 --sprities
 require "prototypes/sprites/sprites"
 --require 'prototypes/ores/fake-plants'
+
+--mod-data
+-- require "prototypes/mod-data/caravans"
+require "prototypes/mod-data/digosaurus"
+require "prototypes/mod-data/farming"
+require "prototypes/mod-data/recipe-gui"
+require "prototypes/mod-data/smart-farm"
+require "prototypes/mod-data/biofluid"
 
 data.raw.fluid["bio-oil"].fuel_value = "0.8MJ"

@@ -1,4 +1,4 @@
-if data and not yafc_turd_integration then
+if data then
     for _, recipe in pairs {
         RECIPE("vrauks-1"):copy(),
         RECIPE("vrauks-2"):copy(),
@@ -15,7 +15,7 @@ if data and not yafc_turd_integration then
         recipe:remove_ingredient("syrup-01-barrel")
         recipe:remove_ingredient("water-barrel")
         recipe:remove_result("barrel")
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for i, recipe in pairs {
@@ -27,13 +27,13 @@ if data and not yafc_turd_integration then
         recipe.main_product = recipe.name
         recipe.name = recipe.name .. "-with-lamp"
         recipe:add_result {type = "item", name = "small-lamp", amount = i * 32}
-        data:extend {recipe}
+        recipe:extend()
     end
 
     data:extend {{
         type = "recipe",
         name = "ammonia-from-cyanic",
-        category = "distilator",
+        categories = {"distilator"},
         enabled = false,
         energy_required = 24,
         ingredients = {

@@ -1,3 +1,7 @@
+---@namespace PyAlienLife
+---@type PyAlienLifeStorage
+storage = storage --[[@as PyAlienLifeStorage]]
+
 local caravan_prototypes = require "__pyalienlife__/scripts/caravan/caravan-prototypes"
 
 local ImplControl = require "control"
@@ -17,7 +21,7 @@ local function get_outpost_inventory(outpost)
     elseif type == "spider-vehicle" then
         return outpost.get_inventory(defines.inventory.spider_trunk)
     elseif caravan_prototypes[outpost.name] then
-        local caravan_data = storage.caravans[outpost.unit_number]
+        local caravan_data = storage.caravans[outpost.unit_number--[[@as int]]]
         return caravan_data.inventory
     end
 end
@@ -27,6 +31,7 @@ local function transfer_all_items(input_inventory, output_inventory)
     local inserted_total = 0
     for i = 1, #input_inventory do
         local stack = input_inventory[i]
+        -- local target_stack = output_inventory.
         local inserted_count = output_inventory.insert(stack)
         if inserted_count ~= 0 then
             stack.count = stack.count - inserted_count
@@ -117,11 +122,11 @@ local function transfer_fluid_to_caravan(caravan_data, outpost, fluid, action, m
     local output = caravan_data.fluid or {amount = 0, temperature = 15, name = ""}
 
     local total_output_volume = caravan_prototypes[caravan_data.entity.name].max_volume
-    local remaining_space = total_output_volume - output.amount
+    local remaining_space = total_output_volume--[[@cast -?]] - output.amount
     local goal = math.min(max_transfer, remaining_space)
     if goal <= 0 then return true end
 
-    local amount_to_transfer = outpost.remove_fluid({name = input.name, amount = goal})
+    local amount_to_transfer = outpost.extract_fluid({name = input.name, amount = goal})
 
     output.temperature = math.floor((output.amount * output.temperature + amount_to_transfer * input.temperature) / (output.amount + amount_to_transfer))
     output.amount = output.amount + amount_to_transfer
@@ -619,7 +624,7 @@ function P.is_inventory_full(caravan_data, schedule, action)
 end
 
 function P.is_inventory_empty(caravan_data, schedule, action)
-    return (caravan_data.inventory == nil or caravan_data.inventory.is_empty()) or (caravan_data.entity.name:find("^fluidavan") and P.is_tank_empty(caravan_data, schedule, action))
+    return (caravan_data.inventory == nil or caravan_data.inventory.is_empty()) or (caravan_data.entity.name:find("^fluid") and P.is_tank_empty(caravan_data, schedule, action))
 end
 
 function P.at_outpost(caravan_data, schedule, action)

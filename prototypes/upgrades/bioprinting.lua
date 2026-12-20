@@ -1,4 +1,4 @@
-if data and not yafc_turd_integration then
+if data then
     for _, recipe in pairs {
         RECIPE("bio-scafold"):copy(),
         RECIPE("bio-scafold-2"):copy(),
@@ -8,7 +8,7 @@ if data and not yafc_turd_integration then
         recipe.name = recipe.name .. "-with-lamp"
         recipe:add_ingredient {type = "item", name = "small-lamp", amount = 1}
         recipe:multiply_result_amount("bio-scafold", 2)
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for i, recipe in pairs {
@@ -19,7 +19,7 @@ if data and not yafc_turd_integration then
     } do
         recipe.name = recipe.name .. "-yag"
         recipe:add_ingredient {type = "item", name = "yag-laser-module", amount = 2 * i}
-        data:extend {recipe}
+        recipe:extend()
     end
 
     data:extend {
@@ -27,7 +27,7 @@ if data and not yafc_turd_integration then
             type = "recipe",
             name = "stem-cell-recycle-1",
             enabled = false,
-            category = "atomizer",
+            categories = {"atomizer"},
             results = {{type = "fluid", name = "psc", amount = 30}},
             ingredients = {
                 {type = "item",   name = "bones",       amount = 3},
@@ -41,7 +41,7 @@ if data and not yafc_turd_integration then
             type = "recipe",
             name = "stem-cell-recycle-2",
             enabled = false,
-            category = "atomizer",
+            categories = {"atomizer"},
             results = {{type = "fluid", name = "psc", amount = 30}},
             ingredients = {
                 {type = "item",   name = "bonemeal", amount = 3},
@@ -55,7 +55,7 @@ if data and not yafc_turd_integration then
             type = "recipe",
             name = "stem-cell-recycle-3",
             enabled = false,
-            category = "atomizer",
+            categories = {"atomizer"},
             results = {{type = "fluid", name = "psc", amount = 30}},
             ingredients = {
                 {type = "item",   name = "guts",  amount = 6},

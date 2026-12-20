@@ -1,11 +1,9 @@
 if mods.pyalternativeenergy then -- used in turd upgrade zipir path 3
-    local recipe = RECIPE("zipir1-pyvoid"):copy()
-    recipe.name = "zipir1-pyvoid-hatchery"
+    local recipe = RECIPE("zipir1-pyvoid"):copy("zipir1-pyvoid-hatchery"):extend()
     recipe.icons = nil
     recipe.icon = "__pyhightechgraphics__/graphics/icons/rendering.png"
     recipe.icon_size = 32
-    recipe.results = {{type = "item", name = "processed-ash", probability = 0.8, amount = 1}}
-    data:extend {recipe}
+    recipe.results = {{type = "item", name = "processed-ash", independent_probability = 0.8, amount = 1}}
 end
 
 --ADAPTATIONS
@@ -98,19 +96,26 @@ local recipes_list = {
     "dried-grods",
     "dynemicin",
     "earth-antelope-sample",
+    "earth-bat-sample",
     "earth-bear-sample",
+    "earth-bee-sample",
     "earth-cow-sample",
     "earth-crustacean-sample",
     "earth-flower-sample",
     "earth-generic-sample",
+    "earth-generic-sample-duplication",
     "earth-giraffe-sample",
+    "earth-goat-sample",
     "earth-horse-sample",
     "earth-jute-sample",
     "earth-lizard-sample",
+    "earth-mouse-sample",
     "earth-palmtree-sample",
     "earth-potato-sample",
     "earth-roadrunner-sample",
+    "earth-shroom-sample",
     "earth-sea-sponge-sample",
+    "earth-spider-sample",
     "earth-sunflower-sample",
     "earth-tiger-sample",
     "earth-tropical-tree-sample",
@@ -285,6 +290,7 @@ local recipes_list = {
     "soil-separation-2",
     "spikes-to-mo",
     "stopper",
+    "strorix-unknown-sample",
     "sugar",
     "sweet-syrup",
     "syrup-01",

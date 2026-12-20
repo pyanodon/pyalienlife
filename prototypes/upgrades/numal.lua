@@ -1,9 +1,9 @@
-if data and not yafc_turd_integration then
+if data then
     data:extend {{
         type = "recipe",
         name = "aeroorgan-ink",
         enabled = false,
-        category = "jig",
+        categories = {"jig"},
         energy_required = 50,
         ingredients = {
             {type = "item",  name = "aeroorgan",   amount = 1},
@@ -17,10 +17,7 @@ if data and not yafc_turd_integration then
         main_product = "sb-final-conc"
     }}
 
-    local aeroorgan = RECIPE("aeroorgan"):copy()
-    aeroorgan.name = "aeroorgan-buffed"
-    aeroorgan:multiply_result_amount("aeroorgan", 3)
-    data:extend {aeroorgan}
+    RECIPE("aeroorgan"):copy("aeroorgan-buffed"):extend():multiply_result_amount("aeroorgan", 3)
 
     for i, recipe in pairs {
         RECIPE("numal-raising-1"):copy(),
@@ -32,7 +29,7 @@ if data and not yafc_turd_integration then
     } do
         recipe.name = recipe.name .. "-deuterium"
         recipe:add_ingredient {name = "deuterium", amount = i * 2, type = "fluid"}
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for i, recipe in pairs {
@@ -43,7 +40,7 @@ if data and not yafc_turd_integration then
     } do
         recipe.name = recipe.name .. "-neutron"
         recipe:add_ingredient {name = "neutron", amount = 500 * i, type = "fluid"}
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for _, recipe in pairs {
@@ -55,23 +52,21 @@ if data and not yafc_turd_integration then
         RECIPE("numal-egg-6"):copy(),
     } do
         recipe.name = recipe.name .. "-neutron"
-        for _, result in pairs(recipe.results) do
+        for _, result in pairs(recipe.results--[[@cast -?]]) do
             if result.name == "numal-egg" then
-                local amount = result.amount
+                local amount = result.amount--[[@as number]]
                 result.amount = nil
                 result.amount_min = math.ceil(amount / 2)
                 result.amount_max = math.ceil(amount * 2)
             end
         end
-        data:extend {recipe}
+        recipe:extend()
     end
 
-    local recipe = RECIPE("ex-gut-num"):copy()
-    recipe.name = "ex-gut-num-neodymium"
+    local recipe = RECIPE("ex-gut-num"):copy("ex-gut-num-neodymium"):extend()
     recipe.localised_name = {"recipe-name.ex-gut-num"}
     recipe:add_ingredient {type = "item", name = "neodymium-nitrate", amount = 4}
     recipe:multiply_result_amount("numal-ink", 2)
-    data:extend {recipe}
 end
 
 return {

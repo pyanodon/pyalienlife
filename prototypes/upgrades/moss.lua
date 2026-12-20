@@ -1,8 +1,8 @@
-if data and not yafc_turd_integration then
+if data then
     data:extend {{
         type = "recipe",
         name = "chlorinated-water",
-        category = "chemistry",
+        categories = {"chemistry"},
         enabled = false,
         energy_required = 3,
         ingredients = {
@@ -27,8 +27,8 @@ if data and not yafc_turd_integration then
         recipe.name = recipe.name .. "-chlorinated"
         recipe:add_ingredient {name = "chlorinated-water", amount = 1, type = "item"}
         recipe:multiply_result_amount("moss", 1.4)
-        recipe.energy_required = math.ceil(recipe.energy_required * 0.75)
-        data:extend {recipe}
+        recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 0.75)
+        recipe:extend()
     end
 
     for i, recipe in pairs {
@@ -41,7 +41,7 @@ if data and not yafc_turd_integration then
         recipe.name = recipe.name .. "-without-sludge"
         recipe:add_result {type = "item", name = "coarse", amount_min = 5 * (i - 1), amount_max = 5 * i}
         recipe.main_product = "coarse"
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for _, recipe in pairs {
@@ -53,14 +53,14 @@ if data and not yafc_turd_integration then
     } do
         recipe.name = recipe.name .. "-without-sludge-for-real"
         recipe:remove_ingredient("muddy-sludge")
-        data:extend {recipe}
+        recipe:extend()
     end
 
     data:extend {
         {
             type = "recipe",
             name = "unrefine-refsyngas",
-            category = "moss",
+            categories = {"moss"},
             energy_required = 8,
             ingredients = {
                 {type = "fluid", name = "refsyngas",         amount = 50},
@@ -75,7 +75,7 @@ if data and not yafc_turd_integration then
         {
             type = "recipe",
             name = "unrefine-refined-natural-gas",
-            category = "moss",
+            categories = {"moss"},
             energy_required = 8,
             ingredients = {
                 {type = "fluid", name = "refined-natural-gas", amount = 100},
@@ -97,7 +97,7 @@ if data and not yafc_turd_integration then
     } do
         recipe.name = recipe.name .. "-with-bioreactor"
         recipe:add_ingredient {name = "bio-reactor-mk0" .. i, amount = 1, type = "item"}
-        data:extend {recipe}
+        recipe:extend()
     end
 end
 

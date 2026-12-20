@@ -1,4 +1,4 @@
-if data and not yafc_turd_integration then
+if data then
     for _, recipe in pairs {
         RECIPE("kmauts-cub-1"):copy(),
         RECIPE("kmauts-cub-2"):copy(),
@@ -7,7 +7,7 @@ if data and not yafc_turd_integration then
     } do
         recipe.name = recipe.name .. "-ratio"
         recipe:multiply_result_amount("kmauts-cub", 1.35)
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for _, recipe in pairs {
@@ -17,15 +17,15 @@ if data and not yafc_turd_integration then
         RECIPE("kmauts-4"):copy(),
     } do
         recipe.name = recipe.name .. "-ratio"
-        for _, result in pairs(recipe.results) do
+        for _, result in pairs(recipe.results--[[@cast -?]]) do
             if result.name == "kmauts" then
-                result.probability = 0.65
+                result.independent_probability = 0.65
                 break
             end
         end
-        local _, amount = recipe:remove_result("barrel")
+        local _, amount = recipe:remove_result("barrel")--[[@cast amount int]]
         recipe:add_result {type = "item", name = "soaked-gel-barrel", amount = amount}
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for _, recipe in pairs {
@@ -35,20 +35,18 @@ if data and not yafc_turd_integration then
         RECIPE("kmauts-cub-4"):copy(),
     } do
         recipe.name = recipe.name .. "-eye-out"
-        for _, result in pairs(recipe.results) do
+        for _, result in pairs(recipe.results--[[@cast -?]]) do
             if result.name == "kmauts-cub" then
-                recipe:add_result {type = "item", name = "animal-eye", amount = result.amount}
+                recipe:add_result {type = "item", name = "animal-eye", amount = result.amount}--[[@as data.ProductPrototype]]
                 break
             end
         end
-        data:extend {recipe}
+        recipe:extend()
     end
 
-    local food = RECIPE("kmauts-ration"):copy()
+    local food = RECIPE("kmauts-ration"):copy("kmauts-ration-chitin"):extend()
     food:add_ingredient {type = "item", name = "chitin", amount = 3}
     food:add_result_amount("kmauts-ration", 4)
-    food.name = "kmauts-ration-chitin"
-    data:extend {food}
 end
 
 return {

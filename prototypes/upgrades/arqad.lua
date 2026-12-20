@@ -25,7 +25,7 @@ else
     }
 end
 
-if data and not yafc_turd_integration then
+if data then
     for i, recipe in pairs {
         RECIPE("arqad-egg-1"):copy(),
         RECIPE("arqad-egg-2"):copy(),
@@ -35,23 +35,23 @@ if data and not yafc_turd_integration then
     } do
         recipe.name = recipe.name .. "-cold"
         recipe:add_ingredient {type = "fluid", name = "purest-nitrogen-gas", amount = 100}
-        for _, result in pairs(recipe.results) do
+        for _, result in pairs(recipe.results--[[@cast -?]]) do
             if result.name == "arqad-queen" then
-                result.probability = 0.995
+                result.independent_probability = 0.995
                 break
             end
         end
-        data:extend {recipe}
+        recipe:extend()
     end
 
-    for recipe, result_name in pairs {
-        [RECIPE("wax"):copy()] = "wax",
-        [RECIPE("wax-to-lube"):copy()] = "lubricant",
-        [RECIPE("honey-comb"):copy()] = "arqad-honey",
+    for result_name, recipe in pairs {
+        ["wax"] = RECIPE("wax"):copy(),
+        ["lubricant"] = RECIPE("wax-to-lube"):copy(),
+        ["arqad-honey"] = RECIPE("honey-comb"):copy(),
     } do
         recipe.name = recipe.name .. "-buffed"
         recipe:multiply_result_amount(result_name, 3)
-        data:extend {recipe}
+        recipe:extend()
     end
 
     data:extend {
@@ -78,7 +78,7 @@ if data and not yafc_turd_integration then
                 {type = "item",  name = "silver-plate",  amount = 10},
                 {type = "fluid", name = "creamy-latex",  amount = 10},
             },
-            category = "crafting-with-fluid",
+            categories = {"crafting-with-fluid"},
             energy_required = 10,
             enabled = false
         }
@@ -94,7 +94,7 @@ if data and not yafc_turd_integration then
             machine_recipe.name = machine_recipe.name .. "-with-cags"
             machine_recipe:add_ingredient {name = "cags", amount = 10 * i, type = "item"}
             machine_recipe:add_ingredient {name = "hydrangeaceae", amount = 1, type = "item"}
-            data:extend {machine_recipe}
+            machine_recipe:extend()
         end
     else
         for i, machine_recipe in pairs {
@@ -105,17 +105,16 @@ if data and not yafc_turd_integration then
         } do
             machine_recipe.name = machine_recipe.name .. "-with-cags"
             machine_recipe:add_ingredient {name = "cags", amount = 10 * i, type = "item"}
-            data:extend {machine_recipe}
+            machine_recipe:extend()
         end
     end
 
-    local ez_queen = RECIPE("arqad"):copy()
-    ez_queen.name = "ez-queen"
+    local ez_queen = RECIPE("arqad"):copy("ez-queen")
     ez_queen:remove_result("arqad")
     ez_queen:add_result {type = "item", name = "arqad-queen", amount = 1}
-    ez_queen.energy_required = ez_queen.energy_required * 2
+    ez_queen.energy_required = ez_queen.energy_required--[[@cast -?]] * 2
     ez_queen.main_product = "arqad-queen"
-    data:extend {ez_queen}
+    ez_queen:extend()
 end
 
 return {

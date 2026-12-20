@@ -1,4 +1,4 @@
-if data and not yafc_turd_integration then
+if data then
     for recipe, ingredient in pairs {
         [RECIPE("seaweed-crop-mk01"):copy()] = {type = "item", name = "decider-combinator", amount = 10},
         [RECIPE("seaweed-crop-mk02"):copy()] = {type = "item", name = "arithmetic-combinator", amount = 20},
@@ -7,7 +7,7 @@ if data and not yafc_turd_integration then
     } do
         recipe.name = recipe.name .. "-with-ai"
         recipe:add_ingredient(ingredient)
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for _, recipe in pairs {
@@ -20,13 +20,13 @@ if data and not yafc_turd_integration then
         recipe.name = recipe.name .. "-dry"
         recipe:remove_ingredient("water")
         recipe:remove_ingredient("water-saline")
-        data:extend {recipe}
+        recipe:extend()
     end
 
     data:extend {{
         name = "slacked-lime-seaweed-recycle",
         energy_required = 16,
-        category = "seaweed",
+        categories = {"seaweed"},
         ingredients = {
             {type = "fluid", name = "slacked-lime", amount = 200},
             {type = "item",  name = "carbon-dust",  amount = 2},
@@ -43,7 +43,7 @@ if data and not yafc_turd_integration then
     data:extend {{
         name = "slacked-lime-from-seaweed",
         energy_required = 4,
-        category = "bof",
+        categories = {"bof"},
         ingredients = {
             {type = "fluid", name = "water",   amount = 100},
             {type = "fluid", name = "oxygen",  amount = 50},

@@ -1,12 +1,12 @@
 RECIPE {
     type = "recipe",
     name = "formamide",
-    category = "chemistry",
+    categories = {"chemistry"},
     enabled = false,
     energy_required = 5,
     ingredients = {
         {type = "fluid", name = "carbon-dioxide", amount = 100},
-        {type = "fluid", name = "methanol",       amount = 100},
+        {type = "fluid", name = "methanol",       amount = 100, ignored_by_stats = 100},
         {type = "fluid", name = "nitrogen",       amount = 100},
     },
     results = {

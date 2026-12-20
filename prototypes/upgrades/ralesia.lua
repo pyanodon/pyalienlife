@@ -1,4 +1,4 @@
-if data and not yafc_turd_integration then
+if data then
     data:extend {
         {
             name = "paper-towel",
@@ -12,7 +12,7 @@ if data and not yafc_turd_integration then
             name = "paper-towel",
             type = "recipe",
             enabled = false,
-            category = "pulp",
+            categories = {"pulp"},
             energy_required = 4,
             ingredients = {
                 {name = "cellulose", type = "item",  amount = 2},
@@ -23,12 +23,7 @@ if data and not yafc_turd_integration then
         }
     }
 
-    local recipe = RECIPE("ralesia-seeds"):copy()
-    recipe:add_ingredient {type = "item", name = "paper-towel", amount = 1}
-    recipe.energy_required = 3
-    recipe:multiply_result_amount("ralesia-seeds", 2)
-    recipe.name = "ralesia-seeds-paper-towel"
-    data:extend {recipe}
+    RECIPE("ralesia-seeds"):copy("ralesia-seeds-paper-towel"):extend():add_ingredient {type = "item", name = "paper-towel", amount = 1}:multiply_result_amount("ralesia-seeds", 2).energy_required = 3
 
     for i, recipe in pairs {
         RECIPE("ralesia-plantation-mk01"):copy(),
@@ -38,10 +33,10 @@ if data and not yafc_turd_integration then
     } do
         recipe.name = recipe.name .. "-with-ceramic"
         recipe:add_ingredient {name = "mirror-mk0" .. i, amount = 50 * i, type = "item"}
-        data:extend {recipe}
+        recipe:extend()
     end
 
-    local fluidbox_indexs = {2, 2, 1, 1}
+    local fluidbox_indexs = {2, 2, 1, 1}--[[@as int[] ]]
     for i, recipe in pairs {
         RECIPE("ralesia-1"):copy(),
         RECIPE("ralesia-2"):copy(),
@@ -54,7 +49,7 @@ if data and not yafc_turd_integration then
         recipe:add_ingredient {name = "hydrogen", amount = old_hydrogen + 50, type = "fluid", fluidbox_index = fluidbox_indexs[i]}
         recipe:add_result {name = "helium", type = "fluid", amount = i * 2}
         recipe.main_product = "helium"
-        data:extend {recipe}
+        recipe:extend()
     end
 end
 

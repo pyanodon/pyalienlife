@@ -5,7 +5,7 @@ RECIPE {
     type = "recipe",
     name = "fluidflyavan",
     energy_required = 50,
-    category = "creature-chamber",
+    categories = {"creature-chamber"},
     enabled = false,
     ingredients = {
         {type = "item",  name = "alien-sample-02",   amount = 5},
@@ -44,6 +44,7 @@ data:extend
     {
         ai_settings = {do_separation = false, path_resolution_modifier = -1},
         type = "unit",
+        tall = true,
         additional_pastable_entities = {"fluidflyavan", "fluidflyavan-turd", "flyavan", "flyavan-turd", "caravan", "caravan-turd", "fluidavan", "fluidavan-turd"},
         name = "fluidflyavan",
         map_color = {1, 1, 1},

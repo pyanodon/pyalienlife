@@ -1,4 +1,4 @@
-if data and not yafc_turd_integration then
+if data then
     local py_science_1 = RECIPE("py-science-pack-1"):copy()
     local py_science_2 = RECIPE("py-science-pack-2"):copy()
     local py_science_3 = RECIPE("py-science-pack-3"):copy()
@@ -19,7 +19,10 @@ if data and not yafc_turd_integration then
     py_science_3:add_result_amount("py-science-pack-3", 1)
     py_science_4:add_result_amount("py-science-pack-4", 1)
 
-    data:extend {py_science_1, py_science_2, py_science_3, py_science_4}
+    py_science_1:extend()
+    py_science_2:extend()
+    py_science_3:extend()
+    py_science_4:extend()
 end
 
 return {
