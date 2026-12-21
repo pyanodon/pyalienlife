@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "advanced-rendering",
     icon = "__pyalienlifegraphics__/graphics/technology/adv-rendering.png",
@@ -12,6 +12,6 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

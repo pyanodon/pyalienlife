@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "spore-collector-mk04",
     energy_required = 1,
@@ -11,11 +11,11 @@ RECIPE {
         {type = "item", name = "control-unit",         amount = 15},
     },
     results = {
-        {type = "item", name = "spore-collector-mk04", amount = 1}
-    }
+        {type = "item", name = "spore-collector-mk04", amount = 1},
+    },
 }:add_unlock("mycology-mk05")
 
-ITEM {
+ITEM{
     type = "item",
     name = "spore-collector-mk04",
     icon = "__pyalienlifegraphics__/graphics/icons/spore-collector-mk04.png",
@@ -24,10 +24,10 @@ ITEM {
     subgroup = "py-alienlife-buildings-mk04",
     order = "a",
     place_result = "spore-collector-mk04",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "spore-collector-mk04",
     icon = "__pyalienlifegraphics__/graphics/icons/spore-collector-mk04.png",
@@ -49,7 +49,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 1
+            pollution = 1,
         },
     },
     energy_usage = "750kW",
@@ -64,7 +64,7 @@ ENTITY {
                     line_length = 6,
                     frame_count = 40,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(10, 96)
+                    shift = util.by_pixel(10, 96),
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/spore-collector/up.png",
@@ -73,7 +73,7 @@ ENTITY {
                     line_length = 8,
                     frame_count = 40,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(10, -80)
+                    shift = util.by_pixel(10, -80),
                 },
 
                 {
@@ -84,9 +84,9 @@ ENTITY {
                     frame_count = 40,
                     animation_speed = 0.4,
                     shift = util.by_pixel(10, -80),
-                    tint = {r = 1.0, g = 0.0, b = 1.0, a = 1.0}
+                    tint = {r = 1.0, g = 0.0, b = 1.0, a = 1.0},
                 },
-            }
+            },
         },
     },
 
@@ -98,19 +98,19 @@ ENTITY {
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {0.0, -3.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {0.0, -3.0}, direction = defines.direction.north}},
         },
         {
             production_type = "output",
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {0.0, 3.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "output", position = {0.0, 3.0}, direction = defines.direction.south}},
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/spore-collector.ogg", volume = 1.5},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/spore-collector.ogg", volume = 0.3},
-    }
+    },
 }

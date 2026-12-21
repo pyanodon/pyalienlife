@@ -1,6 +1,6 @@
 local tile_count = 529
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bioreserve-super-1",
     categories = {"bioreserve-farm"},
@@ -13,10 +13,10 @@ RECIPE {
     results = {
         {type = "item", name = "native-flora", amount = tile_count * 1},
     },
-    order = "flora-a"
+    order = "flora-a",
 }:add_unlock("mega-farm-bioreserve")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bioreserve-super-2",
     categories = {"bioreserve-farm"},
@@ -31,10 +31,10 @@ RECIPE {
     results = {
         {type = "item", name = "native-flora", amount = tile_count * 2},
     },
-    order = "flora-b"
+    order = "flora-b",
 }:add_unlock("mega-farm-bioreserve")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bioreserve-super-3",
     categories = {"bioreserve-farm"},
@@ -50,10 +50,10 @@ RECIPE {
     results = {
         {type = "item", name = "native-flora", amount = tile_count * 3},
     },
-    order = "flora-c"
+    order = "flora-c",
 }:add_unlock("mega-farm-bioreserve")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bioreserve-super-4",
     categories = {"bioreserve-farm"},
@@ -70,10 +70,10 @@ RECIPE {
     results = {
         {type = "item", name = "native-flora", amount = tile_count * 4},
     },
-    order = "flora-d"
+    order = "flora-d",
 }:add_unlock("mega-farm-bioreserve")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bioreserve-super-5",
     categories = {"bioreserve-farm"},
@@ -91,10 +91,10 @@ RECIPE {
     results = {
         {type = "item", name = "native-flora", amount = tile_count * 5},
     },
-    order = "flora-e"
+    order = "flora-e",
 }:add_unlock("mega-farm-bioreserve")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bioreserve-super-6",
     categories = {"bioreserve-farm"},
@@ -112,5 +112,5 @@ RECIPE {
     results = {
         {type = "item", name = "native-flora", amount = tile_count * 6},
     },
-    order = "flora-f"
+    order = "flora-f",
 }:add_unlock("mega-farm-bioreserve")

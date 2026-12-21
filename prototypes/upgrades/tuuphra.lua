@@ -1,9 +1,9 @@
 if data then
     local recipe = RECIPE("tuuphra-seeds"):copy("tuuphra-seeds-with-water"):extend()
-    recipe:add_ingredient {type = "fluid", name = "water", amount = 1000}
+    recipe:add_ingredient{type = "fluid", name = "water", amount = 1000}
     recipe:add_result_amount("tuuphra-seeds", 3)
 
-    data:extend {
+    data:extend{
         {
             type = "item",
             name = "alcl3",
@@ -11,7 +11,7 @@ if data then
             icon_size = 64,
             subgroup = "py-alienlife-genetics",
             order = "xx",
-            stack_size = 50
+            stack_size = 50,
         },
         {
             type = "recipe",
@@ -50,37 +50,37 @@ if data then
                 {type = "fluid", name = "methanol",        amount = 30},
             },
             results = {{type = "item", name = "fungicide", amount = 50}},
-            energy_required = 250
-        }
+            energy_required = 250,
+        },
     }
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("tuuphra-1"):copy(),
         RECIPE("tuuphra-2"):copy(),
         RECIPE("tuuphra-3"):copy(),
         RECIPE("tuuphra-4"):copy(),
     } do
         recipe.name = recipe.name .. "-fungicide"
-        recipe:add_ingredient {type = "item", name = "fungicide", amount = 1}
+        recipe:add_ingredient{type = "item", name = "fungicide", amount = 1}
         recipe:add_result_amount("tuuphra", 1)
         recipe:remove_ingredient("pesticide-mk01")
         recipe:remove_ingredient("pesticide-mk02")
-        recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 0.85)
+        recipe.energy_required = math.ceil(recipe.energy_required --[[@cast -?]] * 0.85)
         recipe:extend()
     end
 
-    data:extend {{
+    data:extend{{
         type = "recipe",
         name = "tuuphra-grease",
         energy_required = 2,
         ingredients = {{type = "item", name = "tuuphra", amount = 1}},
         results = {
             {type = "item",  name = "starch", amount = 1, independent_probability = 0.4},
-            {type = "fluid", name = "grease", amount = 16}
+            {type = "fluid", name = "grease", amount = 16},
         },
         enabled = false,
         categories = {"biofactory"},
-        main_product = "grease"
+        main_product = "grease",
     }}
 end
 
@@ -104,8 +104,8 @@ return {
                 {"logistic-science-pack",   1},
                 {"py-science-pack-2",       1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -115,7 +115,7 @@ return {
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
                 {consumption = 0.5,     type = "module-effects"},
-                {old = "tuuphra-seeds", new = "tuuphra-seeds-with-water", type = "recipe-replacement"}
+                {old = "tuuphra-seeds", new = "tuuphra-seeds-with-water", type = "recipe-replacement"},
             },
         },
         {
@@ -131,7 +131,7 @@ return {
                 {old = "tuuphra-2",    new = "tuuphra-2-fungicide", type = "recipe-replacement"},
                 {old = "tuuphra-3",    new = "tuuphra-3-fungicide", type = "recipe-replacement"},
                 {old = "tuuphra-4",    new = "tuuphra-4-fungicide", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "tr",
@@ -139,9 +139,9 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {recipe = "tuuphra-grease", type = "unlock-recipe"}
-            }
-        }
+                {recipe = "tuuphra-grease", type = "unlock-recipe"},
+            },
+        },
     },
-    module_category = "tuuphra"
+    module_category = "tuuphra",
 }

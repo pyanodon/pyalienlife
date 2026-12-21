@@ -1,11 +1,11 @@
 local util = require "util"
 
-data:extend {{
+data:extend{{
     type = "collision-layer",
-    name = "dingrido_collision_mask"
+    name = "dingrido_collision_mask",
 }}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dingrido",
     energy_required = 60,
@@ -24,12 +24,12 @@ RECIPE {
         {type = "item",  name = "dingrits-codex",    amount = 5},
         {type = "item",  name = "earth-wolf-sample", amount = 10},
         {type = "fluid", name = "artificial-blood",  amount = 200},
-        {type = "fluid", name = "fetal-serum",       amount = 100}
+        {type = "fluid", name = "fetal-serum",       amount = 100},
     },
-    results = {{type = "item", name = "dingrido", amount = 1}}
+    results = {{type = "item", name = "dingrido", amount = 1}},
 }:add_unlock("mounts-mk02")
 
-ITEM {
+ITEM{
     type = "item-with-entity-data",
     name = "dingrido",
     icon = "__pyalienlifegraphics__/graphics/icons/dingrido.png",
@@ -42,7 +42,7 @@ ITEM {
     icon_tintable_mask = "__pyalienlifegraphics__/graphics/icons/mount-mask.png",
 }
 
-data:extend {{
+data:extend{{
     type = "car",
     name = "dingrido",
     collision_mask = {layers = {dingrido_collision_mask = true}},
@@ -65,28 +65,28 @@ data:extend {{
         {
             type = "fire",
             decrease = 15,
-            percent = 60
+            percent = 60,
         },
         {
             type = "physical",
             decrease = 15,
-            percent = 60
+            percent = 60,
         },
         {
             type = "impact",
             decrease = 20,
-            percent = 100
+            percent = 100,
         },
         {
             type = "explosion",
             decrease = 20,
-            percent = 100
+            percent = 100,
         },
         {
             type = "acid",
             decrease = 0,
-            percent = 70
-        }
+            percent = 70,
+        },
     },
     collision_box = {{-0.9, -1.3}, {0.9, 1.3}},
     selection_box = {{-0.9, -1.3}, {0.9, 1.3}},
@@ -98,7 +98,7 @@ data:extend {{
         type = "burner",
         fuel_categories = {"dingrit-food"},
         effectivity = 1,
-        fuel_inventory_size = 3
+        fuel_inventory_size = 3,
     },
     consumption = "800kW",
     terrain_friction_modifier = 1,
@@ -113,12 +113,12 @@ data:extend {{
                 flags = {"light"},
                 scale = 2,
                 width = 200,
-                height = 200
+                height = 200,
             },
             shift = {-0.1, -7},
             size = 1,
             intensity = 0.7,
-            color = {r = 0.9, g = 1.0, b = 1.0}
+            color = {r = 0.9, g = 1.0, b = 1.0},
         },
         {
             type = "oriented",
@@ -129,13 +129,13 @@ data:extend {{
                 flags = {"light"},
                 scale = 2,
                 width = 200,
-                height = 200
+                height = 200,
             },
             shift = {0.1, -7},
             size = 1,
             intensity = 0.7,
-            color = {r = 0.9, g = 1.0, b = 1.0}
-        }
+            color = {r = 0.9, g = 1.0, b = 1.0},
+        },
     },
     animation = {
         layers = {
@@ -152,25 +152,25 @@ data:extend {{
                     {
                         filename = "__pyalienlifegraphics3__/graphics/entity/dingrit/dingrit-01.png",
                         width_in_frames = 16,
-                        height_in_frames = 16
+                        height_in_frames = 16,
                     },
                     {
                         filename = "__pyalienlifegraphics3__/graphics/entity/dingrit/dingrit-02.png",
                         width_in_frames = 16,
-                        height_in_frames = 16
+                        height_in_frames = 16,
                     },
                     {
                         filename = "__pyalienlifegraphics3__/graphics/entity/dingrit/dingrit-03.png",
                         width_in_frames = 16,
-                        height_in_frames = 16
+                        height_in_frames = 16,
                     },
                     {
                         filename = "__pyalienlifegraphics3__/graphics/entity/dingrit/dingrit-04.png",
                         width_in_frames = 16,
-                        height_in_frames = 16
-                    }
+                        height_in_frames = 16,
+                    },
                 },
-                scale = 0.85
+                scale = 0.85,
             },
             {
                 priority = "low",
@@ -186,37 +186,37 @@ data:extend {{
                     {
                         filename = "__pyalienlifegraphics3__/graphics/entity/dingrit/dingrit-sh-01.png",
                         width_in_frames = 16,
-                        height_in_frames = 16
+                        height_in_frames = 16,
                     },
                     {
                         filename = "__pyalienlifegraphics3__/graphics/entity/dingrit/dingrit-sh-02.png",
                         width_in_frames = 16,
-                        height_in_frames = 16
+                        height_in_frames = 16,
                     },
                     {
                         filename = "__pyalienlifegraphics3__/graphics/entity/dingrit/dingrit-sh-03.png",
                         width_in_frames = 16,
-                        height_in_frames = 16
+                        height_in_frames = 16,
                     },
                     {
                         filename = "__pyalienlifegraphics3__/graphics/entity/dingrit/dingrit-sh-04.png",
                         width_in_frames = 16,
-                        height_in_frames = 16
-                    }
+                        height_in_frames = 16,
+                    },
                 },
-                scale = 0.85
-            }
-        }
+                scale = 0.85,
+            },
+        },
     },
     sound_no_fuel = {filename = "__pyalienlifegraphics3__/sounds/dingrito-out.ogg", volume = 0.9},
     impact_category = "metal-large",
     working_sound = {
         sound = {
             filename = "__pyalienlifegraphics__/sounds/dingrit-breath.ogg",
-            volume = 0.7
+            volume = 0.7,
         },
         match_speed_to_activity = false,
-        activity_to_speed_modifiers = {minimum = 0.15}
+        activity_to_speed_modifiers = {minimum = 0.15},
     },
     open_sound = {filename = "__pyalienlifegraphics3__/sounds/dingrito-in.ogg", volume = 0.9},
     close_sound = {filename = "__pyalienlifegraphics3__/sounds/dingrito-out.ogg", volume = 0.9},
@@ -228,6 +228,6 @@ data:extend {{
     minimap_representation = {
         filename = "__pyalienlifegraphics2__/graphics/icons/caravan-map-tag-mk02.png",
         flags = {"icon"},
-        size = {64, 64}
+        size = {64, 64},
     },
 }}

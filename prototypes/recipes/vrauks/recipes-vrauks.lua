@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vrauks",
     categories = {"creature-chamber"},
@@ -14,10 +14,10 @@ RECIPE {
     results = {
         {type = "item", name = "vrauks", amount = 1},
     },
-    icons = py.composite_icon("vrauks", "vrauks-codex")
+    icons = py.composite_icon("vrauks", "vrauks-codex"),
 }:add_unlock("vrauks")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vrauks-codex",
     categories = {"crafting"},
@@ -34,7 +34,7 @@ RECIPE {
 }:add_unlock("vrauks")
 
 ----food----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vrauks-food-01",
     categories = {"crafting-with-fluid"},
@@ -47,14 +47,14 @@ RECIPE {
         {type = "item",  name = "wood-seeds", amount = 6},
         {type = "item",  name = "agar",       amount = 4},
         {type = "item",  name = "cellulose",  amount = 3},
-        {type = "fluid", name = "steam",      amount = 100}
+        {type = "fluid", name = "steam",      amount = 100},
     },
     results = {
         {type = "item", name = "vrauks-food-01", amount = 4},
     },
 }:add_unlock("vrauks-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vrauks-food-02",
     categories = {"crafting-with-fluid"},
@@ -77,10 +77,10 @@ RECIPE {
     results = {
         {type = "item", name = "vrauks-food-02", amount = 6},
     },
-}:add_unlock("vrauks-mk03"):add_ingredient {type = "item", name = "fiberboard", amount = 2}
+}:add_unlock("vrauks-mk03"):add_ingredient{type = "item", name = "fiberboard", amount = 2}
 
 ---caged---
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "caged-vrauks",
     categories = {"crafting"},
@@ -95,7 +95,7 @@ RECIPE {
     },
 }:add_unlock("vrauks")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "uncaged-vrauks",
     categories = {"crafting"},
@@ -152,4 +152,5 @@ RECIPE {
     subgroup = 'py-alienlife-vrauks',
     order = 'a',
 }:add_unlock("growth-hormone")
-]] --
+]]
+--

@@ -5,7 +5,7 @@
 --mk02--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "zungror-mk02",
     categories = {"rc"},
@@ -33,13 +33,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-zungror",
-    order = "za"
+    order = "za",
 }:add_unlock("zungror-mk02")
 
 --mk03--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "zungror-mk03",
     categories = {"rc"},
@@ -68,13 +68,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-zungror",
-    order = "zb"
+    order = "zb",
 }:add_unlock("zungror-mk03")
 
 --mk04--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "zungror-mk04",
     categories = {"rc"},
@@ -103,13 +103,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-zungror",
-    order = "zc"
+    order = "zc",
 }:add_unlock("zungror-mk04")
 
 
 --MK02 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "zungror-mk02r",
     categories = {"bio-printer"},
@@ -139,10 +139,10 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-zungror",
-    order = "za"
+    order = "za",
 }:add_unlock("zungror-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-zungror-codex",
     categories = {"data-array"},
@@ -160,7 +160,7 @@ RECIPE {
 
 --MK03 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "zungror-mk03r",
     categories = {"bio-printer"},
@@ -189,11 +189,11 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-zungror",
-    order = "za"
-}:add_unlock("zungror-mk03"):add_ingredient {type = "fluid", name = "fatty-acids", amount = 100}
+    order = "za",
+}:add_unlock("zungror-mk03"):add_ingredient{type = "fluid", name = "fatty-acids", amount = 100}
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-zungror-im",
     categories = {"data-array"},
@@ -211,7 +211,7 @@ RECIPE {
 
 --MK04 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "zungror-mk04r",
     categories = {"bio-printer"},
@@ -240,10 +240,10 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-zungror",
-    order = "za"
-}:add_unlock("zungror-mk04"):add_ingredient {type = "fluid", name = "crude-enzyme", amount = 50}:add_ingredient {type = "item", name = "nanocarrier", amount = 1}
+    order = "za",
+}:add_unlock("zungror-mk04"):add_ingredient{type = "fluid", name = "crude-enzyme", amount = 50}:add_ingredient{type = "item", name = "nanocarrier", amount = 1}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-zungror-ai",
     categories = {"data-array"},

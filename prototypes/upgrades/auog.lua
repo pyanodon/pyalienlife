@@ -1,10 +1,10 @@
 if data then
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("auog-food-01"):copy(),
         RECIPE("auog-food-02"):copy(),
     } do
         recipe.name = recipe.name .. "-sawdust"
-        recipe:add_ingredient {type = "item", name = "wood", amount = 6 * i}
+        recipe:add_ingredient{type = "item", name = "wood", amount = 6 * i}
         recipe:remove_ingredient("ash")
         recipe:remove_ingredient("moss")
         recipe:remove_ingredient("ralesia")
@@ -19,27 +19,27 @@ if data then
             {name = i == 1 and "auog" or "auog-mk0" .. i, amount = 1, type = "item", independent_probability = 0.95},
             {name = "yaedols",                            amount = 1, type = "item", independent_probability = 0.85},
         }
-        for _, result in pairs(data.raw.recipe["ex-used-auog"].results--[[@cast -?]]) do
+        for _, result in pairs(data.raw.recipe["ex-used-auog"].results --[[@cast -?]]) do
             result = table.deepcopy(result)
             result.independent_probability = 0.05
             table.insert(results, result)
         end
-        data:extend {{
+        data:extend{{
             name = "auog-recharge-glowing-mushroom-mk0" .. i,
             enabled = false,
             type = "recipe",
             energy_required = 5,
             ingredients = {
                 {type = "item", name = "yaedols",                                      amount = 1},
-                {type = "item", name = i == 1 and "used-auog" or "used-auog-mk0" .. i, amount = 1}
+                {type = "item", name = i == 1 and "used-auog" or "used-auog-mk0" .. i, amount = 1},
             },
             results = results,
             main_product = i == 1 and "auog" or "auog-mk0" .. i,
-            categories = {"bay"}
+            categories = {"bay"},
         }}
     end
 
-    for recipe, dirt in pairs {
+    for recipe, dirt in pairs{
         [RECIPE("auog-paddock-mk01"):copy()] = {{type = "item", name = "soil", amount = 13}, {type = "item", name = "sand", amount = 7}, {type = "item", name = "stone", amount = 5}},
         [RECIPE("auog-paddock-mk02"):copy()] = {{type = "item", name = "coarse", amount = 8}, {type = "item", name = "limestone", amount = 12}, {type = "item", name = "rich-clay", amount = 5}},
         [RECIPE("auog-paddock-mk03"):copy()] = {{type = "item", name = "iron-oxide", amount = 6}, {type = "item", name = "coal-dust", amount = 3}, {type = "item", name = "gravel", amount = 11}},
@@ -62,7 +62,7 @@ if data then
     buffed_generator.subgroup = data.raw.item[buffed_generator.name].subgroup
     buffed_generator.order = data.raw.item[buffed_generator.name].order
     buffed_generator.name = buffed_generator.name .. "-turd"
-    data:extend {buffed_generator}
+    data:extend{buffed_generator}
 end
 
 return {
@@ -86,8 +86,8 @@ return {
                 {"logistic-science-pack",   1},
                 {"py-science-pack-2",       1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -111,7 +111,7 @@ return {
                 {recipe = "auog-recharge-glowing-mushroom-mk03", type = "unlock-recipe"},
                 {recipe = "auog-recharge-glowing-mushroom-mk04", type = "unlock-recipe"},
                 {type = "machine-replacement",                   old = "generator-1",   new = "generator-1-turd"},
-            }
+            },
         },
         {
             name = "underground-chambers",
@@ -124,8 +124,8 @@ return {
                 {old = "auog-paddock-mk02", new = "auog-paddock-mk02-with-dirt", type = "recipe-replacement"},
                 {old = "auog-paddock-mk03", new = "auog-paddock-mk03-with-dirt", type = "recipe-replacement"},
                 {old = "auog-paddock-mk04", new = "auog-paddock-mk04-with-dirt", type = "recipe-replacement"},
-            }
-        }
+            },
+        },
     },
-    module_category = "auog"
+    module_category = "auog",
 }

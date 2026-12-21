@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "bioprocessing",
     icon = "__pyalienlifegraphics3__/graphics/technology/bioprocessing.png",
@@ -12,6 +12,6 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "scrondrix",
     icon = "__pyalienlifegraphics__/graphics/technology/scrondrix.png",
@@ -15,11 +15,11 @@ TECHNOLOGY {
             {"py-science-pack-2",       1},
             {"chemical-science-pack",   1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "scrondrix-mk02",
     icon = "__pyalienlifegraphics__/graphics/technology/scrondrix-mk02.png",
@@ -37,11 +37,11 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"py-science-pack-3",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "scrondrix-mk03",
     icon = "__pyalienlifegraphics__/graphics/technology/scrondrix-mk03.png",
@@ -61,11 +61,11 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"py-science-pack-4",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "scrondrix-mk04",
     icon = "__pyalienlifegraphics__/graphics/technology/scrondrix-mk04.png",
@@ -87,6 +87,6 @@ TECHNOLOGY {
             {"py-science-pack-4",       1},
             {"utility-science-pack",    1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

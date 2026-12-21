@@ -1,4 +1,4 @@
-ITEM {
+ITEM{
     type = "item",
     name = "powdered-biomass",
     icon = "__pyalienlifegraphics__/graphics/icons/powdered-biomass.png",
@@ -8,10 +8,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-items",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "fine-powdered-biomass",
     icon = "__pyalienlifegraphics__/graphics/icons/fine-powdered-biomass.png",
@@ -21,10 +21,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-items",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "dried-biomass",
     icon = "__pyalienlifegraphics__/graphics/icons/dried-biomass.png",
@@ -34,10 +34,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-items",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "green-sic",
     icon = "__pyalienlifegraphics__/graphics/icons/green-sic.png",
@@ -45,10 +45,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-anorganics",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "sic",
     icon = "__pyalienlifegraphics__/graphics/icons/sic.png",
@@ -56,10 +56,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-anorganics",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "quartz-tube",
     icon = "__pyalienlifegraphics__/graphics/icons/quartz-tube.png",
@@ -67,10 +67,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-anorganics",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "mosfet",
     icon = "__pyalienlifegraphics__/graphics/icons/mosfet.png",
@@ -78,10 +78,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-anorganics",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "nisi",
     icon = "__pyalienlifegraphics__/graphics/icons/nisi.png",
@@ -89,10 +89,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-anorganics",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "chlorinated-water",
     icon = "__pyalienlifegraphics2__/graphics/icons/bleach.png",
@@ -100,10 +100,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-items",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "honeycomb",
     icon = "__pyalienlifegraphics2__/graphics/icons/honeycomb.png",
@@ -111,10 +111,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-arqad",
     order = "ua",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "empty-honeycomb",
     icon = "__pyalienlifegraphics2__/graphics/icons/empty-honeycomb.png",
@@ -122,16 +122,16 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-arqad",
     order = "ub",
-    stack_size = 100
+    stack_size = 100,
 }
 
 ----MODULES----
 
-ITEM {
+ITEM{
     type = "module",
     name = "simik",
     icons = {
-        {icon = "__pyalienlifegraphics2__/graphics/icons/simik.png"}
+        {icon = "__pyalienlifegraphics2__/graphics/icons/simik.png"},
     },
     icon_size = 64,
     category = "simik",
@@ -143,12 +143,12 @@ ITEM {
     effect = {pollution = 1, speed = 1},
 }
 
-ITEM {
+ITEM{
     type = "module",
     name = "simik-mk02",
     icons = {
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk02.png"},
-        {icon = "__pyalienlifegraphics2__/graphics/icons/simik.png"}
+        {icon = "__pyalienlifegraphics2__/graphics/icons/simik.png"},
     },
     icon_size = 64,
     category = "simik",
@@ -160,12 +160,12 @@ ITEM {
     effect = {pollution = 1, speed = 2},
 }
 
-ITEM {
+ITEM{
     type = "module",
     name = "simik-mk03",
     icons = {
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk03.png"},
-        {icon = "__pyalienlifegraphics2__/graphics/icons/simik.png"}
+        {icon = "__pyalienlifegraphics2__/graphics/icons/simik.png"},
     },
     icon_size = 64,
     category = "simik",
@@ -177,12 +177,12 @@ ITEM {
     effect = {pollution = 1, speed = 3},
 }
 
-ITEM {
+ITEM{
     type = "module",
     name = "simik-mk04",
     icons = {
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk04.png"},
-        {icon = "__pyalienlifegraphics2__/graphics/icons/simik.png"}
+        {icon = "__pyalienlifegraphics2__/graphics/icons/simik.png"},
     },
     icon_size = 64,
     category = "simik",
@@ -194,7 +194,7 @@ ITEM {
     effect = {pollution = 1, speed = 4},
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "caged-simik",
     icon = "__pyalienlifegraphics2__/graphics/icons/caged-simik.png",
@@ -202,108 +202,108 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-simik",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "brain-caged-simik",
     icons = {
         {icon = "__pyalienlifegraphics2__/graphics/icons/caged-simik.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/mip/brain-05.png", scale = 0.25, shift = {-8, -8}}
+        {icon = "__pyalienlifegraphics__/graphics/icons/mip/brain-05.png", scale = 0.25, shift = {-8, -8}},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-simik",
     order = "b",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "bone-caged-simik",
     icons = {
         {icon = "__pyalienlifegraphics2__/graphics/icons/caged-simik.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/mip/bones-03.png", scale = 0.25, shift = {-8, -8}}
+        {icon = "__pyalienlifegraphics__/graphics/icons/mip/bones-03.png", scale = 0.25, shift = {-8, -8}},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-simik",
     order = "b",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "meat-caged-simik",
     icons = {
         {icon = "__pyalienlifegraphics2__/graphics/icons/caged-simik.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/mip/meat-01.png", scale = 0.25, shift = {-8, -8}}
+        {icon = "__pyalienlifegraphics__/graphics/icons/mip/meat-01.png", scale = 0.25, shift = {-8, -8}},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-simik",
     order = "b",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "skin-caged-simik",
     icons = {
         {icon = "__pyalienlifegraphics2__/graphics/icons/caged-simik.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/skin.png",        scale = 0.25, shift = {-8, -8}}
+        {icon = "__pyalienlifegraphics__/graphics/icons/skin.png",        scale = 0.25, shift = {-8, -8}},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-simik",
     order = "b",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "blood-caged-simik",
     icons = {
         {icon = "__pyalienlifegraphics2__/graphics/icons/caged-simik.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/blood.png",       scale = 0.25, shift = {-8, -8}}
+        {icon = "__pyalienlifegraphics__/graphics/icons/blood.png",       scale = 0.25, shift = {-8, -8}},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-simik",
     order = "b",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "guts-caged-simik",
     icons = {
         {icon = "__pyalienlifegraphics2__/graphics/icons/caged-simik.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/mip/guts-07.png", scale = 0.25, shift = {-8, -8}}
+        {icon = "__pyalienlifegraphics__/graphics/icons/mip/guts-07.png", scale = 0.25, shift = {-8, -8}},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-simik",
     order = "b",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "fat-caged-simik",
     icons = {
         {icon = "__pyalienlifegraphics2__/graphics/icons/caged-simik.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/mukmoux-fat.png", scale = 0.25, shift = {-8, -8}}
+        {icon = "__pyalienlifegraphics__/graphics/icons/mukmoux-fat.png", scale = 0.25, shift = {-8, -8}},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-simik",
     order = "b",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "simik-pup",
     icon = "__pyalienlifegraphics2__/graphics/icons/simik-pup.png",
@@ -311,10 +311,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-simik",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "keratin",
     icon = "__pyalienlifegraphics2__/graphics/icons/keratin.png",
@@ -322,10 +322,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-simik",
     order = "c",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "simik-codex",
     icon = "__pyalienlifegraphics2__/graphics/icons/simik-codex.png",
@@ -333,10 +333,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-codex",
     order = "x",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "strorix-unknown-sample",
     icon = "__pyalienlifegraphics2__/graphics/icons/strorix-unknown-sample.png",
@@ -344,10 +344,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-samples",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "simik-food-01",
     icon = "__pyalienlifegraphics2__/graphics/icons/simik-food-01.png",
@@ -355,10 +355,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-food",
     order = "x",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "simik-food-02",
     icon = "__pyalienlifegraphics2__/graphics/icons/simik-food-02.png",
@@ -366,10 +366,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-food",
     order = "x",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "hormonal",
     icon = "__pyalienlifegraphics2__/graphics/icons/hormonal.png",
@@ -377,10 +377,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-simik",
     order = "x",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "lcc",
     icon = "__pyalienlifegraphics2__/graphics/icons/lcc.png",
@@ -388,10 +388,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-cottongut",
     order = "x",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "fishmeal",
     icon = "__pyalienlifegraphics__/graphics/icons/fishmeal.png",
@@ -399,10 +399,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-food",
     order = "x",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "native-flora",
     icon = "__pyalienlifegraphics__/graphics/icons/mip/bio/19.png",
@@ -423,15 +423,15 @@ ITEM {
         {size = 64, filename = "__pyalienlifegraphics__/graphics/icons/mip/bio/13.png", scale = 1},
         {size = 64, filename = "__pyalienlifegraphics__/graphics/icons/mip/bio/14.png", scale = 1},
         {size = 64, filename = "__pyalienlifegraphics__/graphics/icons/mip/bio/24.png", scale = 1},
-        {size = 64, filename = "__pyalienlifegraphics__/graphics/icons/mip/bio/29.png", scale = 1}
+        {size = 64, filename = "__pyalienlifegraphics__/graphics/icons/mip/bio/29.png", scale = 1},
     },
     flags = {},
     subgroup = "py-alienlife-native-flora-smartfarm",
     order = "a",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "charcoal-briquette",
     fuel_value = "180MJ",
@@ -440,20 +440,20 @@ ITEM {
     icon_size = 64,
     flags = {},
     subgroup = "py-items",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "animal-sample-01",
     icon = "__pyalienlifegraphics2__/graphics/icons/animal-sample-01.png",
     icon_size = 64,
     flags = {},
     subgroup = "py-items",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "simik-scales",
     icon = "__pyalienlifegraphics2__/graphics/icons/simik-scales.png",
@@ -461,10 +461,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-simik",
     order = "z",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "simik-poop",
     icon = "__pyalienlifegraphics2__/graphics/icons/simik-poop.png",
@@ -472,10 +472,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-simik",
     order = "z",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "brain-cartridge-01",
     icon = "__pyalienlifegraphics2__/graphics/icons/brain-cartridge-01.png",
@@ -483,10 +483,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-vatbrain",
     order = "aa",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "brain-cartridge-02",
     icon = "__pyalienlifegraphics2__/graphics/icons/brain-cartridge-02.png",
@@ -494,10 +494,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-vatbrain",
     order = "ab",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "brain-cartridge-03",
     icon = "__pyalienlifegraphics2__/graphics/icons/brain-cartridge-03.png",
@@ -505,10 +505,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-vatbrain",
     order = "ac",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "brain-cartridge-04",
     icon = "__pyalienlifegraphics2__/graphics/icons/brain-cartridge-04.png",
@@ -516,10 +516,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-vatbrain",
     order = "ad",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "gastrocapacitor",
     icon = "__pyalienlifegraphics2__/graphics/icons/gastrocapacitor.png",
@@ -531,10 +531,10 @@ ITEM {
     fuel_categories = {"gastrocapacitor"},
     fuel_value = "2GJ",
     fuel_acceleration_multiplier = 1,
-    fuel_top_speed_multiplier = 3
+    fuel_top_speed_multiplier = 3,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "workers-food",
     icon = "__pyalienlifegraphics3__/graphics/icons/workers-food.png",
@@ -542,10 +542,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-special-creatures",
     order = "z-a",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "workers-food-02",
     icon = "__pyalienlifegraphics3__/graphics/icons/quality-workers-food.png",
@@ -553,10 +553,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-special-creatures",
     order = "z-a",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "workers-food-03",
     icon = "__pyalienlifegraphics2__/graphics/icons/workers-food-03.png",
@@ -564,602 +564,602 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-special-creatures",
     order = "z-a",
-    stack_size = 10
+    stack_size = 10,
 }
 
 ---codexes mk02--
 
-ITEM {
+ITEM{
     type = "item",
     name = "korlex-codex-mk02",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk02.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/korlex.png",     scale = 0.22}
+        {icon = "__pyalienlifegraphics__/graphics/icons/korlex.png",     scale = 0.22},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk02",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "mukmoux-codex-mk02",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk02.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/mukmoux.png",    scale = 0.22}
+        {icon = "__pyalienlifegraphics__/graphics/icons/mukmoux.png",    scale = 0.22},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk02",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "dhilmos-codex-mk02",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk02.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/dhilmo.png",     scale = 0.22}
+        {icon = "__pyalienlifegraphics__/graphics/icons/dhilmo.png",     scale = 0.22},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk02",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "scrondrix-codex-mk02",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk02.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/scrondrix.png",  scale = 0.22}
+        {icon = "__pyalienlifegraphics__/graphics/icons/scrondrix.png",  scale = 0.22},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk02",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "phadai-codex-mk02",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk02.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/phadai.png",     scale = 0.22}
+        {icon = "__pyalienlifegraphics__/graphics/icons/phadai.png",     scale = 0.22},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk02",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "dingrits-codex-mk02",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk02.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/dingrits.png",   scale = 0.22}
+        {icon = "__pyalienlifegraphics__/graphics/icons/dingrits.png",   scale = 0.22},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk02",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "kmauts-codex-mk02",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk02.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/kmauts.png",     scale = 0.22}
+        {icon = "__pyalienlifegraphics__/graphics/icons/kmauts.png",     scale = 0.22},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk02",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "vonix-codex-mk02",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk02.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/vonix.png",      scale = 0.22}
+        {icon = "__pyalienlifegraphics__/graphics/icons/vonix.png",      scale = 0.22},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk02",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "xeno-codex-mk02",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk02.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/xeno.png",       scale = 0.22}
+        {icon = "__pyalienlifegraphics__/graphics/icons/xeno.png",       scale = 0.22},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk02",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "zipir-codex-mk02",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk02.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/zipir.png",      scale = 0.22}
+        {icon = "__pyalienlifegraphics__/graphics/icons/zipir.png",      scale = 0.22},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk02",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "trits-codex-mk02",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk02.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/trits.png",      scale = 0.22}
+        {icon = "__pyalienlifegraphics__/graphics/icons/trits.png",      scale = 0.22},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk02",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "zungror-codex-mk02",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk02.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/zungror.png",    scale = 0.22}
+        {icon = "__pyalienlifegraphics__/graphics/icons/zungror.png",    scale = 0.22},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk02",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "simik-codex-mk02",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk02.png"},
-        {icon = "__pyalienlifegraphics2__/graphics/icons/simik.png",     scale = 0.2}
+        {icon = "__pyalienlifegraphics2__/graphics/icons/simik.png",     scale = 0.2},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk02",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
 ---codexes mk03--
 
-ITEM {
+ITEM{
     type = "item",
     name = "korlex-codex-mk03",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk03.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/korlex.png",     scale = 0.2}
+        {icon = "__pyalienlifegraphics__/graphics/icons/korlex.png",     scale = 0.2},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk03",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "mukmoux-codex-mk03",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk03.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/mukmoux.png",    scale = 0.2}
+        {icon = "__pyalienlifegraphics__/graphics/icons/mukmoux.png",    scale = 0.2},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk03",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "dhilmos-codex-mk03",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk03.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/dhilmo.png",     scale = 0.2}
+        {icon = "__pyalienlifegraphics__/graphics/icons/dhilmo.png",     scale = 0.2},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk03",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "scrondrix-codex-mk03",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk03.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/scrondrix.png",  scale = 0.2}
+        {icon = "__pyalienlifegraphics__/graphics/icons/scrondrix.png",  scale = 0.2},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk03",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "phadai-codex-mk03",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk03.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/phadai.png",     scale = 0.2}
+        {icon = "__pyalienlifegraphics__/graphics/icons/phadai.png",     scale = 0.2},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk03",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "dingrits-codex-mk03",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk03.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/dingrits.png",   scale = 0.2}
+        {icon = "__pyalienlifegraphics__/graphics/icons/dingrits.png",   scale = 0.2},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk03",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "kmauts-codex-mk03",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk03.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/kmauts.png",     scale = 0.2}
+        {icon = "__pyalienlifegraphics__/graphics/icons/kmauts.png",     scale = 0.2},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk03",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "vonix-codex-mk03",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk03.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/vonix.png",      scale = 0.2}
+        {icon = "__pyalienlifegraphics__/graphics/icons/vonix.png",      scale = 0.2},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk03",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "xeno-codex-mk03",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk03.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/xeno.png",       scale = 0.2}
+        {icon = "__pyalienlifegraphics__/graphics/icons/xeno.png",       scale = 0.2},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk03",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "zipir-codex-mk03",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk03.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/zipir.png",      scale = 0.2}
+        {icon = "__pyalienlifegraphics__/graphics/icons/zipir.png",      scale = 0.2},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk03",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "trits-codex-mk03",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk03.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/trits.png",      scale = 0.2}
+        {icon = "__pyalienlifegraphics__/graphics/icons/trits.png",      scale = 0.2},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk03",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "zungror-codex-mk03",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk03.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/zungror.png",    scale = 0.2}
+        {icon = "__pyalienlifegraphics__/graphics/icons/zungror.png",    scale = 0.2},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk03",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "simik-codex-mk03",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk03.png"},
-        {icon = "__pyalienlifegraphics2__/graphics/icons/simik.png",     scale = 0.2}
+        {icon = "__pyalienlifegraphics2__/graphics/icons/simik.png",     scale = 0.2},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk03",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
 ---codexes mk04--
 
-ITEM {
+ITEM{
     type = "item",
     name = "korlex-codex-mk04",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk04.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/korlex.png",     scale = 0.2}
+        {icon = "__pyalienlifegraphics__/graphics/icons/korlex.png",     scale = 0.2},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk04",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "mukmoux-codex-mk04",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk04.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/mukmoux.png",    scale = 0.2}
+        {icon = "__pyalienlifegraphics__/graphics/icons/mukmoux.png",    scale = 0.2},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk04",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "dhilmos-codex-mk04",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk04.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/dhilmo.png",     scale = 0.2}
+        {icon = "__pyalienlifegraphics__/graphics/icons/dhilmo.png",     scale = 0.2},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk04",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "scrondrix-codex-mk04",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk04.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/scrondrix.png",  scale = 0.2}
+        {icon = "__pyalienlifegraphics__/graphics/icons/scrondrix.png",  scale = 0.2},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk04",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "phadai-codex-mk04",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk04.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/phadai.png",     scale = 0.2}
+        {icon = "__pyalienlifegraphics__/graphics/icons/phadai.png",     scale = 0.2},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk04",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "dingrits-codex-mk04",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk04.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/dingrits.png",   scale = 0.2}
+        {icon = "__pyalienlifegraphics__/graphics/icons/dingrits.png",   scale = 0.2},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk04",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "kmauts-codex-mk04",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk04.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/kmauts.png",     scale = 0.2}
+        {icon = "__pyalienlifegraphics__/graphics/icons/kmauts.png",     scale = 0.2},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk04",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "xeno-codex-mk04",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk04.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/xeno.png",       scale = 0.2}
+        {icon = "__pyalienlifegraphics__/graphics/icons/xeno.png",       scale = 0.2},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk04",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "zipir-codex-mk04",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk04.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/zipir.png",      scale = 0.2}
+        {icon = "__pyalienlifegraphics__/graphics/icons/zipir.png",      scale = 0.2},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk04",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "trits-codex-mk04",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk04.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/trits.png",      scale = 0.2}
+        {icon = "__pyalienlifegraphics__/graphics/icons/trits.png",      scale = 0.2},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk04",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "zungror-codex-mk04",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk04.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/zungror.png",    scale = 0.2}
+        {icon = "__pyalienlifegraphics__/graphics/icons/zungror.png",    scale = 0.2},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk04",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "simik-codex-mk04",
     icons = {
         {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk04.png"},
-        {icon = "__pyalienlifegraphics2__/graphics/icons/simik.png",     scale = 0.2}
+        {icon = "__pyalienlifegraphics2__/graphics/icons/simik.png",     scale = 0.2},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk04",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "used-simik",
     icons = {
         {icon = "__pyalienlifegraphics2__/graphics/icons/simik.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/tired.png"}
+        {icon = "__pyalienlifegraphics__/graphics/icons/tired.png"},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-used",
     order = "x",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "used-simik-mk02",
     icons = {
         {icon = "__pyalienlifegraphics2__/graphics/icons/simik.png"},
         {icon = "__pyalienlifegraphics__/graphics/icons/tired.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/over-mk02.png"}
+        {icon = "__pyalienlifegraphics__/graphics/icons/over-mk02.png"},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-used",
     order = "x",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "used-simik-mk03",
     icons = {
         {icon = "__pyalienlifegraphics2__/graphics/icons/simik.png"},
         {icon = "__pyalienlifegraphics__/graphics/icons/tired.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/over-mk03.png"}
+        {icon = "__pyalienlifegraphics__/graphics/icons/over-mk03.png"},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-used",
     order = "x",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "used-simik-mk04",
     icons = {
         {icon = "__pyalienlifegraphics2__/graphics/icons/simik.png"},
         {icon = "__pyalienlifegraphics__/graphics/icons/tired.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/over-mk04.png"}
+        {icon = "__pyalienlifegraphics__/graphics/icons/over-mk04.png"},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-used",
     order = "x",
-    stack_size = 50
+    stack_size = 50,
 }

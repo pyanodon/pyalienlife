@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "scrondrix",
     categories = {"creature-chamber"},
@@ -22,10 +22,10 @@ RECIPE {
     results = {
         {type = "item", name = "scrondrix", amount = 1},
     },
-    icons = py.composite_icon("scrondrix", "scrondrix-codex")
+    icons = py.composite_icon("scrondrix", "scrondrix-codex"),
 }:add_unlock("scrondrix")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "scrondrix-codex",
     categories = {"crafting"},
@@ -41,7 +41,7 @@ RECIPE {
     },
 }:add_unlock("scrondrix")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "earth-roadrunner-sample",
     categories = {"data-array"},
@@ -109,14 +109,15 @@ RECIPE {
     subgroup = 'py-alienlife-scrondrix',
     order = 'a',
 }:add_unlock("growth-hormone")
-]] --
+]]
+--
 
 ----adverse products----
 
 ----PROCESSING----
 
 ---caged---
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "caged-scrondrix",
     categories = {"crafting"},
@@ -131,7 +132,7 @@ RECIPE {
     },
 }:add_unlock("scrondrix")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "uncaged-scrondrix",
     categories = {"crafting"},

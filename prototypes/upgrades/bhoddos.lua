@@ -1,13 +1,13 @@
 if data then
     local biomass = {"nacl-biomass", "s-biomass", "ni-biomass", "ti-biomass"}
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("bhoddos-1"):copy(),
         RECIPE("bhoddos-2"):copy(),
         RECIPE("bhoddos-3"):copy(),
         RECIPE("bhoddos-4"):copy(),
     } do
         recipe.name = recipe.name .. "-meltdown"
-        recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 0.3333)
+        recipe.energy_required = math.ceil(recipe.energy_required --[[@cast -?]] * 0.3333)
         recipe:remove_ingredient("fungal-substrate")
         recipe:remove_ingredient("fungal-substrate-02")
         recipe:remove_ingredient("fungal-substrate-03")
@@ -19,26 +19,26 @@ if data then
         recipe:extend()
     end
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("bhoddos-1"):copy(),
         RECIPE("bhoddos-2"):copy(),
         RECIPE("bhoddos-3"):copy(),
         RECIPE("bhoddos-4"):copy(),
     } do
         recipe.name = recipe.name .. "-exoenzymes"
-        recipe:add_ingredient {type = "item", name = "soil", amount = i}
-        recipe:add_result {type = "item", name = "plutonium-oxide", amount = i}
+        recipe:add_ingredient{type = "item", name = "soil", amount = i}
+        recipe:add_result{type = "item", name = "plutonium-oxide", amount = i}
         recipe.main_product = "plutonium-oxide"
         recipe:extend()
     end
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("bhoddos-spore"):copy(),
     } do
         recipe.name = recipe.name .. "-upgraded"
         recipe.main_product = "bhoddos-spore"
         recipe.ingredients = {
-            {type = "item", name = "rich-dust", amount = 1}
+            {type = "item", name = "rich-dust", amount = 1},
         }
         recipe:multiply_result_amount("bhoddos-spore", 10)
         recipe:extend()
@@ -51,13 +51,13 @@ if data then
     local biomass_sporopollenin = RECIPE("biomass-sporopollenin"):copy("biomass-sporopollenin-nerfed"):extend()
     biomass_sporopollenin:multiply_ingredient_amount("sporopollenin", 3)
     biomass_sporopollenin.results = {
-        {type = "item", name = "fungal-substrate", amount = 2}
+        {type = "item", name = "fungal-substrate", amount = 2},
     }
     biomass_sporopollenin.icons = nil
     biomass_sporopollenin.icon = nil
     biomass_sporopollenin.icon_size = nil
     table.insert(
-        data.raw.technology["microfilters-mk02"].effects--[[@cast -?]],
+        data.raw.technology["microfilters-mk02"].effects --[[@cast -?]],
         {
             type = "change-recipe-productivity",
             recipe = "bhoddos-spore-upgraded",
@@ -89,8 +89,8 @@ return {
                 {"chemical-science-pack",   1},
                 {"py-science-pack-3",       1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -116,7 +116,7 @@ return {
                 {old = "bhoddos-2",       new = "bhoddos-2-exoenzymes", type = "recipe-replacement"},
                 {old = "bhoddos-3",       new = "bhoddos-3-exoenzymes", type = "recipe-replacement"},
                 {old = "bhoddos-4",       new = "bhoddos-4-exoenzymes", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "gills",
@@ -126,9 +126,9 @@ return {
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
                 {old = "bhoddos-spore",       new = "bhoddos-spore-upgraded", type = "recipe-replacement"},
                 {type = "recipe-replacement", old = "sporopollenin",          new = "sporopollenin-gills"},
-                {type = "recipe-replacement", old = "biomass-sporopollenin",  new = "biomass-sporopollenin-nerfed"}
-            }
-        }
+                {type = "recipe-replacement", old = "biomass-sporopollenin",  new = "biomass-sporopollenin-nerfed"},
+            },
+        },
     },
-    module_category = "bhoddos"
+    module_category = "bhoddos",
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bio-printer-mk01",
     energy_required = 0.5,
@@ -14,11 +14,11 @@ RECIPE {
         {type = "item", name = "iron-gear-wheel",    amount = 200},
     },
     results = {
-        {type = "item", name = "bio-printer-mk01", amount = 1}
-    }
+        {type = "item", name = "bio-printer-mk01", amount = 1},
+    },
 }:add_unlock("organ-printing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bio-printer-mk02",
     energy_required = 0.5,
@@ -34,11 +34,11 @@ RECIPE {
         {type = "item", name = "neuroprocessor",   amount = 20},
     },
     results = {
-        {type = "item", name = "bio-printer-mk02", amount = 1}
-    }
+        {type = "item", name = "bio-printer-mk02", amount = 1},
+    },
 }:add_unlock("organ-printing-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bio-printer-mk03",
     energy_required = 0.5,
@@ -53,11 +53,11 @@ RECIPE {
         {type = "item", name = "molybdenum-plate",     amount = 20},
     },
     results = {
-        {type = "item", name = "bio-printer-mk03", amount = 1}
-    }
+        {type = "item", name = "bio-printer-mk03", amount = 1},
+    },
 }:add_unlock("organ-printing-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bio-printer-mk04",
     energy_required = 0.5,
@@ -71,11 +71,11 @@ RECIPE {
         {type = "item", name = "divertor",         amount = 10},
     },
     results = {
-        {type = "item", name = "bio-printer-mk04", amount = 1}
-    }
+        {type = "item", name = "bio-printer-mk04", amount = 1},
+    },
 }:add_unlock("mass-production")
 
-data:extend {{
+data:extend{{
     name = "bioprinting",
     type = "module-category",
 }}
@@ -85,7 +85,7 @@ for i = 1, 4 do
     local icon = "__pyalienlifegraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -94,10 +94,10 @@ for i = 1, 4 do
         subgroup = "py-alienlife-buildings-mk0" .. i,
         order = "a",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -120,7 +120,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 3 * i
+                pollution = 3 * i,
             },
         },
         energy_usage = (9000 * 2 ^ (i - 1)) .. "kW",
@@ -133,7 +133,7 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 volume = 100,
                 pipe_connections = {{flow_direction = "input", position = {0.0, -4.0}, direction = defines.direction.north}},
-                secondary_draw_orders = {north = -1}
+                secondary_draw_orders = {north = -1},
             },
             {
                 production_type = "input",
@@ -141,7 +141,7 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 volume = 100,
                 pipe_connections = {{flow_direction = "input", position = {-2.0, -4.0}, direction = defines.direction.north}},
-                secondary_draw_orders = {north = -1}
+                secondary_draw_orders = {north = -1},
             },
             {
                 production_type = "input",
@@ -149,7 +149,7 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 volume = 100,
                 pipe_connections = {{flow_direction = "input", position = {2.0, -4.0}, direction = defines.direction.north}},
-                secondary_draw_orders = {north = -1}
+                secondary_draw_orders = {north = -1},
             },
             {
                 production_type = "output",
@@ -157,7 +157,7 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 volume = 100,
                 pipe_connections = {{flow_direction = "output", position = {0.0, 4.0}, direction = defines.direction.south}},
-                secondary_draw_orders = {north = -1}
+                secondary_draw_orders = {north = -1},
             },
             {
                 production_type = "output",
@@ -165,7 +165,7 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 volume = 100,
                 pipe_connections = {{flow_direction = "output", position = {-2.0, 4.0}, direction = defines.direction.south}},
-                secondary_draw_orders = {north = -1}
+                secondary_draw_orders = {north = -1},
             },
             {
                 production_type = "output",
@@ -173,7 +173,7 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 volume = 100,
                 pipe_connections = {{flow_direction = "output", position = {2.0, 4.0}, direction = defines.direction.south}},
-                secondary_draw_orders = {north = -1}
+                secondary_draw_orders = {north = -1},
             },
         },
         tall = true,
@@ -188,7 +188,7 @@ for i = 1, 4 do
                         line_length = 6,
                         frame_count = 150,
                         animation_speed = 0.4,
-                        shift = util.by_pixel(16, 128)
+                        shift = util.by_pixel(16, 128),
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/bio-printer/base-mask.png",
@@ -199,7 +199,7 @@ for i = 1, 4 do
                         frame_count = 150,
                         animation_speed = 0.4,
                         shift = util.by_pixel(16, 128),
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/bio-printer/a1.png",
@@ -209,7 +209,7 @@ for i = 1, 4 do
                         line_length = 32,
                         frame_count = 150,
                         animation_speed = 0.4,
-                        shift = util.by_pixel(-112, -64)
+                        shift = util.by_pixel(-112, -64),
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/bio-printer/a1-mask.png",
@@ -220,7 +220,7 @@ for i = 1, 4 do
                         frame_count = 150,
                         animation_speed = 0.4,
                         shift = util.by_pixel(-112, -64),
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/bio-printer/a2.png",
@@ -230,7 +230,7 @@ for i = 1, 4 do
                         line_length = 32,
                         frame_count = 150,
                         animation_speed = 0.4,
-                        shift = util.by_pixel(-48, -64)
+                        shift = util.by_pixel(-48, -64),
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/bio-printer/a2-mask.png",
@@ -241,7 +241,7 @@ for i = 1, 4 do
                         frame_count = 150,
                         animation_speed = 0.4,
                         shift = util.by_pixel(-48, -64),
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/bio-printer/a3.png",
@@ -251,7 +251,7 @@ for i = 1, 4 do
                         line_length = 32,
                         frame_count = 150,
                         animation_speed = 0.4,
-                        shift = util.by_pixel(16, -64)
+                        shift = util.by_pixel(16, -64),
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/bio-printer/a3-mask.png",
@@ -262,7 +262,7 @@ for i = 1, 4 do
                         frame_count = 150,
                         animation_speed = 0.4,
                         shift = util.by_pixel(16, -64),
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/bio-printer/a4.png",
@@ -272,7 +272,7 @@ for i = 1, 4 do
                         line_length = 32,
                         frame_count = 150,
                         animation_speed = 0.4,
-                        shift = util.by_pixel(80, -64)
+                        shift = util.by_pixel(80, -64),
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/bio-printer/a4-mask.png",
@@ -283,7 +283,7 @@ for i = 1, 4 do
                         frame_count = 150,
                         animation_speed = 0.4,
                         shift = util.by_pixel(80, -64),
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/bio-printer/a5.png",
@@ -293,7 +293,7 @@ for i = 1, 4 do
                         line_length = 32,
                         frame_count = 150,
                         animation_speed = 0.4,
-                        shift = util.by_pixel(144, -64)
+                        shift = util.by_pixel(144, -64),
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/bio-printer/a5-mask.png",
@@ -304,15 +304,15 @@ for i = 1, 4 do
                         frame_count = 150,
                         animation_speed = 0.4,
                         shift = util.by_pixel(144, -64),
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
-                }
+                },
             },
         },
         impact_category = "metal",
         working_sound = {
             sound = {filename = "__pyalienlifegraphics__/sounds/bio-printer.ogg", volume = 0.9},
             idle_sound = {filename = "__pyalienlifegraphics__/sounds/bio-printer.ogg", volume = 0.3},
-        }
+        },
     }
 end

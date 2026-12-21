@@ -86,7 +86,7 @@ function P.get_action_from_button(element)
 
     local action
     if action_list_type == Caravan.action_list_types.standard_schedule then
-        action = storage.caravans[tags.unit_number--[[@as int]]].schedule--[[@cast -?]][tags.schedule_id].actions[tags.action_id]
+        action = storage.caravans[ tags.unit_number --[[@as int]] ].schedule --[[@cast -?]][tags.schedule_id].actions[tags.action_id]
     elseif action_list_type == Caravan.action_list_types.interrupt_schedule then
         error()
     elseif action_list_type == Caravan.action_list_types.interrupt_condition then
@@ -112,12 +112,12 @@ function P.get_schedule(element)
     local action_list_type = tags.action_list_type
 
     if action_list_type == Caravan.action_list_types.standard_schedule then
-        local caravan_data = storage.caravans[tags.unit_number--[[@as int]]]
+        local caravan_data = storage.caravans[ tags.unit_number --[[@as int]] ]
         local schedule = caravan_data.schedule
-        if tags.action_id then schedule = schedule--[[@cast -?]][tags.schedule_id].actions end
+        if tags.action_id then schedule = schedule --[[@cast -?]][tags.schedule_id].actions end
         return schedule
     elseif action_list_type == Caravan.action_list_types.interrupt_schedule then
-        local caravan_data = storage.caravans[tags.unit_number--[[@as int]]]
+        local caravan_data = storage.caravans[ tags.unit_number --[[@as int]] ]
         return caravan_data.interrupts
     elseif action_list_type == Caravan.action_list_types.interrupt_condition then
         return storage.interrupts[tags.interrupt_name].conditions
@@ -135,7 +135,7 @@ function P.get_actions_from_tags(tags, player_index)
 
     local action
     if action_list_type == Caravan.action_list_types.standard_schedule then
-        return storage.caravans[tags.unit_number].schedule--[[@cast -?]][tags.schedule_id].actions
+        return storage.caravans[tags.unit_number].schedule --[[@cast -?]][tags.schedule_id].actions
     elseif action_list_type == Caravan.action_list_types.interrupt_schedule then
         error()
     elseif action_list_type == Caravan.action_list_types.interrupt_condition then
@@ -215,7 +215,7 @@ function P.get_summary_tooltip(caravan_data)
                 "caravan-gui.entity-position",
                 destination_entity.prototype.localised_name,
                 math.floor(destination.x),
-                math.floor(destination.y)
+                math.floor(destination.y),
             }
         elseif schedule.position then
             destination = schedule.position
@@ -264,10 +264,10 @@ function P.filter(t, pred)
 end
 
 function P.contains(t, e)
-  for i = 1,#t do
-    if t[i] == e then return true end
-  end
-  return false
+    for i = 1, #t do
+        if t[i] == e then return true end
+    end
+    return false
 end
 
 -- takes an action and ensures item_count is set, if relevant. An action can be a condition as well.
@@ -311,7 +311,7 @@ function P.store_gui_location(element)
         locations[element.name] = element.location
     else
         storage.gui_locations[player_index] = {
-            [element.name] = element.location
+            [element.name] = element.location,
         }
     end
 end

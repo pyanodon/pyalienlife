@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mukmoux",
     categories = {"creature-chamber"},
@@ -20,10 +20,10 @@ RECIPE {
     results = {
         {type = "item", name = "mukmoux", amount = 1},
     },
-    icons = py.composite_icon("mukmoux", "mukmoux-codex")
+    icons = py.composite_icon("mukmoux", "mukmoux-codex"),
 }:add_unlock("mukmoux")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mukmoux-codex",
     categories = {"crafting"},
@@ -40,7 +40,7 @@ RECIPE {
     },
 }:add_unlock("mukmoux")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "earth-cow-sample",
     categories = {"data-array"},
@@ -57,7 +57,7 @@ RECIPE {
 }:add_unlock("korlex")
 
 ----food----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mukmoux-food-01",
     categories = {"crafting-with-fluid"},
@@ -71,14 +71,14 @@ RECIPE {
         {type = "item",  name = "seaweed",      amount = 5},
         {type = "item",  name = "salt",         amount = 10},
         {type = "item",  name = "saps",         amount = 5},
-        {type = "fluid", name = "steam",        amount = 100}
+        {type = "fluid", name = "steam",        amount = 100},
     },
     results = {
         {type = "item", name = "mukmoux-food-01", amount = 3},
     },
 }:add_unlock("mukmoux")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mukmoux-food-02",
     categories = {"crafting-with-fluid"},
@@ -94,7 +94,7 @@ RECIPE {
         {type = "item",  name = "saps",         amount = 5},
         {type = "item",  name = "tuuphra",      amount = 10},
         {type = "item",  name = "starch",       amount = 4},
-        {type = "fluid", name = "steam",        amount = 100}
+        {type = "fluid", name = "steam",        amount = 100},
     },
     results = {
         {type = "item", name = "mukmoux-food-02", amount = 5},
@@ -149,7 +149,8 @@ RECIPE {
     subgroup = 'py-alienlife-mukmoux',
     order = 'a',
 }:add_unlock("growth-hormone")
-]] --
+]]
+--
 ----adverse products----
 
 
@@ -158,7 +159,7 @@ RECIPE {
 
 
 ---caged---
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "caged-mukmoux",
     categories = {"crafting"},
@@ -173,7 +174,7 @@ RECIPE {
     },
 }:add_unlock("mukmoux")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "uncaged-mukmoux",
     categories = {"crafting"},

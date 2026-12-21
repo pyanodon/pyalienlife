@@ -107,7 +107,7 @@ gui_events[defines.events.on_gui_click]["py_caravan_action_play_stop_button"] = 
     local element = event.element
     local tags = element.tags
     local caravan_data = storage.caravans[tags.unit_number]
-    local schedule = caravan_data.schedule--[[@cast -?]][tags.schedule_id]
+    local schedule = caravan_data.schedule --[[@cast -?]][tags.schedule_id]
 
     if caravan_data.schedule_id == tags.schedule_id then
         if caravan_data.action_id == tags.action_id then
@@ -132,7 +132,7 @@ end
 local prefix = "py_caravan_action_number_selection"
 
 ---@type table<string, number>
-local expression_variables = {k=1000, K=1000, m=1000000, M=1000000, g=1000000000, G=1000000000}
+local expression_variables = {k = 1000, K = 1000, m = 1000000, M = 1000000, g = 1000000000, G = 1000000000}
 
 
 --- Parses a mathematical expression using MathExp library with predefined variables.
@@ -157,7 +157,7 @@ local function parse_math_expr(expr, vars)
 end
 
 local function on_confirmed(event)
-    local player = game.get_player(event.player_index)--[[@as LuaPlayer]]
+    local player = game.get_player(event.player_index) --[[@as LuaPlayer]]
 
     local tags = event.element.tags
     local textfield = event.element.parent[prefix .. "_text_field"]
@@ -184,7 +184,7 @@ local function on_confirmed(event)
         action.item_count = value
     end
 
-    -- keep slider in sync after setting the action value 
+    -- keep slider in sync after setting the action value
     local frame = player.gui.screen[prefix .. "_frame"]
     if frame then
         local slider = frame[prefix .. "_slider"]

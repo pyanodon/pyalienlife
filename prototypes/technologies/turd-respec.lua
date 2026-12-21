@@ -37,7 +37,7 @@ local ingredients = {}
 for i = offset, #science_packs - 1 do
     local pack = science_packs[i]
     ingredients[i] = {pack, 1}
-    TECHNOLOGY {
+    TECHNOLOGY{
         type = "technology",
         name = "turd-partial-respec-" .. (i - offset + 1),
         icon = "__pyalienlifegraphics3__/graphics/technology/updates/restart.png",
@@ -50,13 +50,13 @@ for i = offset, #science_packs - 1 do
             time = 30,
         },
         upgrade = true,
-        localised_description = {"", {"turd.font", {"turd.tech"}}, "\n", {"technology-description.turd-partial-respec"}}
+        localised_description = {"", {"turd.font", {"turd.tech"}}, "\n", {"technology-description.turd-partial-respec"}},
     }
 end
 
 ingredients[#science_packs] = {science_packs[#science_packs], 1}
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "turd-partial-respec-" .. (#science_packs - offset),
     icon = "__pyalienlifegraphics3__/graphics/technology/updates/restart.png",
@@ -70,5 +70,5 @@ TECHNOLOGY {
     },
     max_level = "infinite",
     upgrade = true,
-    localised_description = {"", {"turd.font", {"turd.tech"}}, "\n", {"technology-description.turd-partial-respec"}}
+    localised_description = {"", {"turd.font", {"turd.tech"}}, "\n", {"technology-description.turd-partial-respec"}},
 }

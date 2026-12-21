@@ -1,4 +1,4 @@
-py.autorecipes {
+py.autorecipes{
     name = "navens",
     categories = {"navens"},
     subgroup = "py-alienlife-navens",
@@ -15,13 +15,13 @@ py.autorecipes {
                 {name = "water",               amount = 100, fluidbox_index = 2},
                 {name = "fungal-substrate-02", amount = 2},
                 {name = "fertilizer",          amount = 5},
-			}--[[@as data.IngredientPrototype[] ]],
+            } --[[@as data.IngredientPrototype[] ]],
             results =
             {
-                {name = "navens", amount = 7}
-			}--[[@as data.ProductPrototype[] ]],
+                {name = "navens", amount = 7},
+            } --[[@as data.ProductPrototype[] ]],
             crafting_speed = 100,
-            tech = "navens"
+            tech = "navens",
         },
         --py
         {
@@ -34,10 +34,10 @@ py.autorecipes {
             },
             results =
             {
-                {name = "navens", add_amount = 7}
+                {name = "navens", add_amount = 7},
             },
             crafting_speed = 90,
-            tech = "navens-mk02"
+            tech = "navens-mk02",
         },
         --chem
         {
@@ -49,10 +49,10 @@ py.autorecipes {
             },
             results =
             {
-                {name = "navens", add_amount = 7}
+                {name = "navens", add_amount = 7},
             },
             crafting_speed = 90,
-            tech = "navens-mk03"
+            tech = "navens-mk03",
         },
         --production
         {
@@ -66,10 +66,10 @@ py.autorecipes {
             },
             results =
             {
-                {name = "navens", add_amount = 7}
+                {name = "navens", add_amount = 7},
             },
             crafting_speed = 70,
-            tech = "navens-mk04"
+            tech = "navens-mk04",
         },
-    }
+    },
 }

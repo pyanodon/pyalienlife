@@ -1,5 +1,5 @@
 if not mods["pyalternativeenergy"] then
-    TECHNOLOGY {
+    TECHNOLOGY{
         type = "technology",
         name = "biobattery",
         icon = "__pyalienlifegraphics2__/graphics/technology/biobattery.png",
@@ -14,7 +14,7 @@ if not mods["pyalternativeenergy"] then
                 {"chemical-science-pack",   1},
                 {"production-science-pack", 1},
             },
-            time = 60
-        }
+            time = 60,
+        },
     }
 end

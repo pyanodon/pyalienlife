@@ -14,7 +14,7 @@
 -- all zinc -> zinc grade 3
 
 if data then
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "venom-gland-to-dynemicin",
         categories = {"atomizer"},
@@ -26,10 +26,10 @@ if data then
         results = {
             {type = "item", name = "dynemicin", amount = 100},
         },
-        icons = py.composite_icon("dynemicin", "venom-gland")
+        icons = py.composite_icon("dynemicin", "venom-gland"),
     }
 
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "cognition-osteochain-to-kondo-substrate",
         categories = {"atomizer"},
@@ -41,10 +41,10 @@ if data then
         results = {
             {type = "item", name = "kondo-substrate", amount = 100},
         },
-        icons = py.composite_icon("kondo-substrate", "cognition-osteochain")
+        icons = py.composite_icon("kondo-substrate", "cognition-osteochain"),
     }
 
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "dimensional-gastricorg-to-inverse-opal",
         categories = {"atomizer"},
@@ -56,7 +56,7 @@ if data then
         results = {
             {type = "item", name = "inverse-opal", amount = 100},
         },
-        icons = py.composite_icon("inverse-opal", "dimensional-gastricorg")
+        icons = py.composite_icon("inverse-opal", "dimensional-gastricorg"),
     }
 end
 
@@ -83,8 +83,8 @@ return {
                 {"py-science-pack-2",       1},
                 {"chemical-science-pack",   1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -93,7 +93,7 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {recipe = "venom-gland-to-dynemicin", type = "unlock-recipe"}
+                {recipe = "venom-gland-to-dynemicin", type = "unlock-recipe"},
             },
         },
         {
@@ -102,8 +102,8 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {recipe = "cognition-osteochain-to-kondo-substrate", type = "unlock-recipe"}
-            }
+                {recipe = "cognition-osteochain-to-kondo-substrate", type = "unlock-recipe"},
+            },
         },
         {
             name = "d-core",
@@ -111,8 +111,8 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {recipe = "dimensional-gastricorg-to-inverse-opal", type = "unlock-recipe"}
-            }
-        }
-    }
+                {recipe = "dimensional-gastricorg-to-inverse-opal", type = "unlock-recipe"},
+            },
+        },
+    },
 }

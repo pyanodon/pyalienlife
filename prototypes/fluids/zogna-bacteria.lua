@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "zogna-bacteria",
     categories = {"incubator"},
@@ -15,7 +15,7 @@ RECIPE {
     --main_product = "cocoon",
 }:add_unlock("microbiology-mk01")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "zogna-bacteria",
     icon = "__pyalienlifegraphics__/graphics/icons/zogna-bacteria.png",
@@ -26,5 +26,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alienlife-genetics",
-    order = "a"
+    order = "a",
 }

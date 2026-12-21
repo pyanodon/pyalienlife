@@ -1,34 +1,34 @@
 if data then
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("yaedols-spores"):copy(),
         RECIPE("yaedols-spore-mk02"):copy(),
         RECIPE("yaedols-spore-mk03"):copy(),
         RECIPE("yaedols-spore-mk04"):copy(),
     } do
         recipe.name = recipe.name .. "-coke-oven-gas"
-        recipe:add_ingredient {minimum_temperature = 100, name = "coke-oven-gas", type = "fluid", amount = 1}
+        recipe:add_ingredient{minimum_temperature = 100, name = "coke-oven-gas", type = "fluid", amount = 1}
         recipe:extend()
     end
 
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("yaedols-1"):copy(),
         RECIPE("yaedols-2"):copy(),
         RECIPE("yaedols-3"):copy(),
         RECIPE("yaedols-4"):copy(),
     } do
         recipe.name = recipe.name .. "-hot-air"
-        recipe:add_ingredient {name = "hot-air", amount = 60, type = "fluid", fluidbox_index = 2}
-        recipe:add_result {name = "cold-air", amount = 60, type = "fluid"}
+        recipe:add_ingredient{name = "hot-air", amount = 60, type = "fluid", fluidbox_index = 2}
+        recipe:add_result{name = "cold-air", amount = 60, type = "fluid"}
         recipe.main_product = "cold-air"
-        recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 0.9)
+        recipe.energy_required = math.ceil(recipe.energy_required --[[@cast -?]] * 0.9)
 
         local _, amount_removed = recipe:remove_ingredient("nitrogen")
-        local nitrogen_barrels = math.ceil(amount_removed / 50)--[[@as number]]
+        local nitrogen_barrels = math.ceil(amount_removed / 50) --[[@as number]]
         if nitrogen_barrels > 0 then
-            recipe:add_ingredient {name = "nitrogen-barrel", amount = nitrogen_barrels, type = "item"}--[[@as data.IngredientPrototype]]
+            recipe:add_ingredient{name = "nitrogen-barrel", amount = nitrogen_barrels, type = "item"} --[[@as data.IngredientPrototype]]
             local _, amount_removed = recipe:remove_result("barrel")
             nitrogen_barrels = nitrogen_barrels + amount_removed
-            recipe:add_result {name = "barrel", amount = nitrogen_barrels, type = "item"}--[[@as data.ProductPrototype]]
+            recipe:add_result{name = "barrel", amount = nitrogen_barrels, type = "item"} --[[@as data.ProductPrototype]]
         end
 
         recipe:extend()
@@ -37,12 +37,12 @@ if data then
     local spore = RECIPE("yaedols-spores"):copy("yaedols-spore-4"):extend()
     spore.energy_required = 2
     spore.results = {
-        {type = "item",  independent_probability = 0.9,    name = "yaedols-spores", amount = 4},
-        {type = "fluid", name = "waste-water", amount = 5}
+        {type = "item",  independent_probability = 0.9, name = "yaedols-spores", amount = 4},
+        {type = "fluid", name = "waste-water",          amount = 5},
     }
     spore.main_product = "yaedols-spores"
     table.insert(
-        data.raw.technology["microfilters"].effects--[[@cast -?]],
+        data.raw.technology["microfilters"].effects --[[@cast -?]],
         {
             type = "change-recipe-productivity",
             recipe = "yaedols-spores-coke-oven-gas",
@@ -51,7 +51,7 @@ if data then
         }
     )
     table.insert(
-        data.raw.technology["microfilters-mk02"].effects--[[@cast -?]],
+        data.raw.technology["microfilters-mk02"].effects --[[@cast -?]],
         {
             type = "change-recipe-productivity",
             recipe = "yaedols-spores-coke-oven-gas",
@@ -81,8 +81,8 @@ return {
                 {"logistic-science-pack",   1},
                 {"py-science-pack-2",       1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -108,7 +108,7 @@ return {
                 {old = "yaedols-2", new = "yaedols-2-hot-air", type = "recipe-replacement"},
                 {old = "yaedols-3", new = "yaedols-3-hot-air", type = "recipe-replacement"},
                 {old = "yaedols-4", new = "yaedols-4-hot-air", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "humidity-control",
@@ -116,9 +116,9 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {recipe = "yaedols-spore-4", type = "unlock-recipe"}
-            }
-        }
+                {recipe = "yaedols-spore-4", type = "unlock-recipe"},
+            },
+        },
     },
-    module_category = "yaedols"
+    module_category = "yaedols",
 }

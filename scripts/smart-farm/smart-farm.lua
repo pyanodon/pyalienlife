@@ -9,12 +9,12 @@ local function get_fence_positions(entity)
     position.y = position.y - 15
     local fence_positions = {}
     for x = -12, 12 do
-        fence_positions[#fence_positions+1] = {position.x + x, position.y + 13}
-        fence_positions[#fence_positions+1] = {position.x + x, position.y - 13}
+        fence_positions[#fence_positions + 1] = {position.x + x, position.y + 13}
+        fence_positions[#fence_positions + 1] = {position.x + x, position.y - 13}
     end
     for y = -13, 13 do
-        fence_positions[#fence_positions+1] = {position.x + 13, position.y + y}
-        fence_positions[#fence_positions+1] = {position.x - 13, position.y + y}
+        fence_positions[#fence_positions + 1] = {position.x + 13, position.y + y}
+        fence_positions[#fence_positions + 1] = {position.x - 13, position.y + y}
     end
     return fence_positions
 end
@@ -25,16 +25,16 @@ py.on_event(py.events.on_built(), function(event)
     if entity.name ~= "mega-farm" then return end
 
     -- finally, added in 2.0.73
-	  entity.send_to_orbit_automatically = true
+    entity.send_to_orbit_automatically = true
 
     local surface = entity.surface
 
     for _, position in pairs(get_fence_positions(entity)) do
         if not surface.entity_prototype_collides("wood-fence", position, false) then
-            surface.create_entity {
+            surface.create_entity{
                 name = "wood-fence",
                 position = position,
-                force = entity.force
+                force = entity.force,
             }
         end
     end
@@ -60,7 +60,7 @@ py.on_event(defines.events.on_rocket_launched, function(event)
     local silo = event.rocket_silo
     if not silo or not silo.valid then return end -- silo died after launch started
     if silo.name ~= "mega-farm" then return end
-    local satellite = event.rocket.cargo_pod--[[@cast -?]].get_inventory(defines.inventory.cargo_unit)--[[@cast -?]].get_contents()[1]
+    local satellite = event.rocket.cargo_pod --[[@cast -?]].get_inventory(defines.inventory.cargo_unit) --[[@cast -?]].get_contents()[1]
     if not satellite then return end
     local crop_data = SmartFarm.crops[satellite.name]
     if not crop_data then return end
@@ -86,20 +86,20 @@ py.on_event(defines.events.on_rocket_launched, function(event)
                 if ore and addition > 0 then
                     ore.amount = ore.amount + addition --[[@as uint]]
                 elseif addition > 0 then
-                    surface.create_entity {
+                    surface.create_entity{
                         name = crop_data.resource,
                         position = ore_location,
                         amount = yield + addition,
-                        force = "neutral"
+                        force = "neutral",
                     }
                 end
             end
         end
     end
 
-    for _, harvester in pairs(surface.find_entities_filtered {
+    for _, harvester in pairs(surface.find_entities_filtered{
         area = {{position.x - 12, position.y - 12}, {position.x + 12, position.y + 12}},
-        name = {"harvester", "flora-collector-mk01", "flora-collector-mk02", "flora-collector-mk03", "flora-collector-mk04"}
+        name = {"harvester", "flora-collector-mk01", "flora-collector-mk02", "flora-collector-mk03", "flora-collector-mk04"},
     }) do
         harvester.update_connections()
     end

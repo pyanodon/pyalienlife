@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "data-array",
     energy_required = 1,
@@ -12,11 +12,11 @@ RECIPE {
         {type = "item", name = "iron-gear-wheel",    amount = 50},
     },
     results = {
-        {type = "item", name = "data-array", amount = 1}
-    }
+        {type = "item", name = "data-array", amount = 1},
+    },
 }:add_unlock("xenobiology")
 
-ITEM {
+ITEM{
     type = "item",
     name = "data-array",
     icon = "__pyalienlifegraphics__/graphics/icons/data-array.png",
@@ -25,15 +25,15 @@ ITEM {
     subgroup = "py-alienlife-buildings-others",
     order = "c",
     place_result = "data-array",
-    stack_size = 10
+    stack_size = 10,
 }
 
-data:extend {{
+data:extend{{
     name = "data-array",
     type = "module-category",
 }}
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "data-array",
     icon = "__pyalienlifegraphics__/graphics/icons/data-array.png",
@@ -55,7 +55,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 2
+            pollution = 2,
         },
     },
     energy_usage = "1200kW",
@@ -69,7 +69,7 @@ ENTITY {
                     line_length = 32,
                     frame_count = 110,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(-128, -37)
+                    shift = util.by_pixel(-128, -37),
                 },
                 {
                     filename = "__pyalienlifegraphics__/graphics/entity/data-array/a2.png",
@@ -78,7 +78,7 @@ ENTITY {
                     line_length = 32,
                     frame_count = 110,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(-64, -37)
+                    shift = util.by_pixel(-64, -37),
                 },
                 {
                     filename = "__pyalienlifegraphics__/graphics/entity/data-array/a3.png",
@@ -87,7 +87,7 @@ ENTITY {
                     line_length = 32,
                     frame_count = 110,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(-0, -37)
+                    shift = util.by_pixel(-0, -37),
                 },
                 {
                     filename = "__pyalienlifegraphics__/graphics/entity/data-array/a4.png",
@@ -96,7 +96,7 @@ ENTITY {
                     line_length = 32,
                     frame_count = 110,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(64, -37)
+                    shift = util.by_pixel(64, -37),
                 },
                 {
                     filename = "__pyalienlifegraphics__/graphics/entity/data-array/a5.png",
@@ -105,7 +105,7 @@ ENTITY {
                     line_length = 32,
                     frame_count = 110,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(128, -37)
+                    shift = util.by_pixel(128, -37),
                 },
                 {
                     filename = "__pyalienlifegraphics__/graphics/entity/data-array/a6.png",
@@ -114,14 +114,14 @@ ENTITY {
                     line_length = 32,
                     frame_count = 110,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(176, -37)
+                    shift = util.by_pixel(176, -37),
                 },
-            }
+            },
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/data-array.ogg", volume = 0.9},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/data-array.ogg", volume = 0.3},
-    }
+    },
 }

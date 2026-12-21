@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ulric-corral-mk01",
     energy_required = 1,
@@ -8,14 +8,14 @@ RECIPE {
         {type = "item", name = "titanium-plate",     amount = 20},
         {type = "item", name = "iron-gear-wheel",    amount = 20},
         {type = "item", name = "iron-plate",         amount = 10},
-        {type = "item", name = "electronic-circuit", amount = 10}
+        {type = "item", name = "electronic-circuit", amount = 10},
     },
     results = {
-        {type = "item", name = "ulric-corral-mk01", amount = 1}
-    }
+        {type = "item", name = "ulric-corral-mk01", amount = 1},
+    },
 }:add_unlock("ulric")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ulric-corral-mk02",
     energy_required = 1,
@@ -29,11 +29,11 @@ RECIPE {
         {type = "item", name = "neuroprocessor",    amount = 15},
     },
     results = {
-        {type = "item", name = "ulric-corral-mk02", amount = 1}
-    }
-}:add_unlock("land-animals-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 25}
+        {type = "item", name = "ulric-corral-mk02", amount = 1},
+    },
+}:add_unlock("land-animals-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 25}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ulric-corral-mk03",
     energy_required = 1,
@@ -47,11 +47,11 @@ RECIPE {
         {type = "item", name = "boron-carbide",     amount = 15},
     },
     results = {
-        {type = "item", name = "ulric-corral-mk03", amount = 1}
-    }
-}:add_unlock("land-animals-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 25}
+        {type = "item", name = "ulric-corral-mk03", amount = 1},
+    },
+}:add_unlock("land-animals-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 25}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ulric-corral-mk04",
     energy_required = 1,
@@ -65,8 +65,8 @@ RECIPE {
         {type = "item", name = "low-density-structure", amount = 15},
     },
     results = {
-        {type = "item", name = "ulric-corral-mk04", amount = 1}
-    }
+        {type = "item", name = "ulric-corral-mk04", amount = 1},
+    },
 }:add_unlock("land-animals-mk04")
 
 local FULL_CRAFTING_SPEED = 2 -- crafting speed when full of mk01 modules
@@ -77,7 +77,7 @@ for i = 1, 4 do
     local icon_size = 64
     local MODULE_SLOTS = 8 * i
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -86,10 +86,10 @@ for i = 1, 4 do
         subgroup = "py-alienlife-farm-buildings-mk0" .. i,
         order = "d",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -111,7 +111,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 2 * i
+                pollution = 2 * i,
             },
         },
         energy_usage = (400 * i) .. "kW",
@@ -125,7 +125,7 @@ for i = 1, 4 do
                         width = 128,
                         height = 128,
                         animation_speed = 0.3,
-                        shift = util.by_pixel(114, -37)
+                        shift = util.by_pixel(114, -37),
                     },
                     fadeout = true,
                     constant_speed = true,
@@ -198,14 +198,14 @@ for i = 1, 4 do
                         height = 448,
                         frame_count = 1,
                         shift = util.by_pixel(0, -32),
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
-                }
+                },
             },
         },
         impact_category = "metal-large",
         working_sound = {
             sound = {filename = "__pycoalprocessinggraphics__/sounds/ulric-corral.ogg", volume = 0.5},
-        }
+        },
     }
 end

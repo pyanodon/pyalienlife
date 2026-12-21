@@ -80,7 +80,7 @@ local function migrate_network_data(fluids)
     local MAX_MESSAGE_SIZE = 30
 
     if not fluids then return end
-    for _, biofluid_entity_type in pairs {"biofluid_robots", "biofluid_requesters"} do
+    for _, biofluid_entity_type in pairs{"biofluid_robots", "biofluid_requesters"} do
         for k, entry in pairs(storage[biofluid_entity_type]) do
             if fluids[entry.name] == "" then
                 -- This fluid has been deleted from factorio.
@@ -90,12 +90,12 @@ local function migrate_network_data(fluids)
                 else
                     -- Delete the in-flight robot and drop the robot item on the ground.
                     local entity = entry.entity
-                    entity.surface.spill_item_stack {
+                    entity.surface.spill_item_stack{
                         position = entity.position,
                         force = entity.force_index,
                         stack = {name = entity.name, count = 1},
-                        marked_for_deconstruction = true
-                   }
+                        marked_for_deconstruction = true,
+                    }
                     storage.biofluid_robots[k] = nil
                     num_migrated = num_migrated + 1
 
@@ -118,12 +118,12 @@ local function migrate_network_data(fluids)
         local fluids_deleted_full_message = serpent.block(fluids_deleted_full):gsub("\"] = \"", " used to be => \""):gsub("%[\"",
             "biofluid robot at ")
 
-        game.print {"messages.warning-biofluid-migration", num_migrated, fluids_deleted_message}
+        game.print{"messages.warning-biofluid-migration", num_migrated, fluids_deleted_message}
         if num_migrated > MAX_MESSAGE_SIZE then
             game.print("\t... " ..
                 (num_migrated - MAX_MESSAGE_SIZE) .. " more not shown. Check factorio-current.log for full list.")
             log "FULL LIST: "
-            log {"messages.warning-biofluid-migration", num_migrated, fluids_deleted_full_message}
+            log{"messages.warning-biofluid-migration", num_migrated, fluids_deleted_full_message}
         end
     end
 end
@@ -157,7 +157,7 @@ py.on_event(py.events.on_built(), function(event)
     entity.custom_status = {
         diode = defines.entity_status_diode.green,
         label = {"entity-status.working"},
-   }
+    }
     local unit_number = entity.unit_number --[[@cast unit_number -?]]
     if connection_type == Biofluid.type.requester then
         local tags = event.tags or {}
@@ -169,8 +169,8 @@ py.on_event(py.events.on_built(), function(event)
             care_about_temperature = tags.care_about_temperature or false,
             target_temperature = tags.target_temperature or 15,
             temperature_operator = tags.temperature_operator or 1,
-            priority = tags.priority or 0
-       }
+            priority = tags.priority or 0,
+        }
     elseif connection_type == Biofluid.type.roboport then
         storage.biofluid_bioports[unit_number] = {
             entity = entity,
@@ -179,17 +179,17 @@ py.on_event(py.events.on_built(), function(event)
             guano = 0,
             animation = {
                 gobachov = {stage = 0, id = nil},
-                chorkok = {stage = 0, id = nil}
-            }
+                chorkok = {stage = 0, id = nil},
+            },
         }
     elseif entity.type == "pipe-to-ground" then
         entity.operable = false
     elseif connection_type == Biofluid.type.provider then
         local tags = event.tags or {}
         storage.biofluid_providers[unit_number] = {
-            entity = entity, 
-            priority = tags.priority or 0 
-       }
+            entity = entity,
+            priority = tags.priority or 0,
+        }
     end
 
     ::continue::
@@ -230,7 +230,7 @@ function Biofluid.built_pipe()
     local networks = {}
     storage.biofluid_networks = networks
 
-    for _, biofluid_connectable_name in pairs {"biofluid_bioports", "biofluid_requesters", "biofluid_providers"} do
+    for _, biofluid_connectable_name in pairs{"biofluid_bioports", "biofluid_requesters", "biofluid_providers"} do
         local biofluid_connectables = storage[biofluid_connectable_name]
 
         local new_biofluid_connectables = {}
@@ -245,7 +245,7 @@ function Biofluid.built_pipe()
                 biofluid_requesters = {},
                 biofluid_providers = {},
                 allocated_fluids_from_providers = {},
-           }
+            }
             networks[network_id] = network
             network[biofluid_connectable_name][unit_number] = true
             if allocated_fluids_from_providers[unit_number] then
@@ -274,15 +274,15 @@ function Biofluid.update_bioport_animation(bioport_data)
             else
                 local new_animation_name = "bioport-animation-" .. creature_name .. "-" .. math.min(new_stage, 10)
                 if animation_data.id then
-                    rendering.get_object_by_id(animation_data.id)--[[@cast -?]].animation = new_animation_name
+                    rendering.get_object_by_id(animation_data.id) --[[@cast -?]].animation = new_animation_name
                 else
-                    animation_data.id = rendering.draw_animation {
+                    animation_data.id = rendering.draw_animation{
                         animation = new_animation_name,
                         render_layer = "higher-object-above",
                         target = entity,
                         surface = entity.surface,
-                        animation_speed = creature_name == "chorkok" and 0.25 or 0.5
-                   }.id
+                        animation_speed = creature_name == "chorkok" and 0.25 or 0.5,
+                    }.id
                 end
             end
         end
@@ -322,7 +322,7 @@ local function provider_sort_function(entity_a, entity_b)
     elseif (priority_a < priority_b) then
         return false
     end
-  
+
     local a_fluid = entity_a.get_fluid(1) or {} --[[@as Fluid]]
     a_fluid.amount = a_fluid.amount or 0
     a_fluid.amount = a_fluid.amount - (allocated_fluids_from_providers[entity_a.unit_number] or 0)
@@ -339,7 +339,7 @@ end
 ---@param unit_numbers table<uint64, any>
 ---@return fun(tbl: any): (int, int)
 function order_by_distance(base_entity, unit_numbers)
-    local order = {}--[[@as integer[] ]]
+    local order = {} --[[@as integer[] ]]
     for unit_number in pairs(unit_numbers) do
         table.insert(order, unit_number)
     end
@@ -451,7 +451,7 @@ local function process_unfulfilled_requests(unfulfilled_request, relavant_fluids
                 error("Invalid operator: " .. operator)
             end
         end
-        local can_give = contents.amount - (allocated_fluids_from_providers[p.unit_number --[[@as uint64]]] or 0)
+        local can_give = contents.amount - (allocated_fluids_from_providers[ p.unit_number --[[@as uint64]] ] or 0)
 
         if (contents.amount >= Biofluid.tank_size) then
             -- again, if the provider tank is full assume it is also well-supplied and can provide much more than we can currently see
@@ -507,7 +507,7 @@ end)
 ---@param biorobot_data BiofluidBiorobot
 ---@param target MapPosition
 local function set_target(biorobot_data, target)
-    biorobot_data.entity.commandable.set_command {
+    biorobot_data.entity.commandable.set_command{
         type = defines.command.go_to_location,
         destination = target,
         radius = 0.5,
@@ -516,9 +516,9 @@ local function set_target(biorobot_data, target)
             low_priority = true,
             allow_paths_through_own_entities = true,
             allow_destroy_friendly_entities = true,
-       },
-        distraction = defines.distraction.none
-   }
+        },
+        distraction = defines.distraction.none,
+    }
 end
 
 function Biofluid.start_journey(unfulfilled_request, provider, bioport_data)
@@ -529,7 +529,7 @@ function Biofluid.start_journey(unfulfilled_request, provider, bioport_data)
     local bioport_input_inventory = bioport.get_inventory(INPUT_INVENTORY)
     local robot_name
     for name, biorobot in pairs(Biofluid.biorobots) do
-        local removed = bioport_input_inventory.remove {name = name, count = 1}
+        local removed = bioport_input_inventory.remove{name = name, count = 1}
         if removed ~= 0 then
             robot_name = name
             delivery_amount = math.min(delivery_amount, biorobot.delivery_volume)
@@ -542,12 +542,12 @@ function Biofluid.start_journey(unfulfilled_request, provider, bioport_data)
     local bioport_position = bioport.position
     local position = {bioport_position.x, bioport_position.y - 2.5} --[[@as MapPosition]]
     local provider_position = provider.position
-    local robot = bioport.surface.create_entity {
+    local robot = bioport.surface.create_entity{
         name = robot_name,
         force = bioport.force_index,
         position = position,
         create_build_effect_smoke = false,
-        direction = math.floor((math.atan2(position[2] - provider_position.y, position[1] - provider_position.x) / math.pi - 0.5) / 2 % 1 * 8) --[[@as defines.direction]]
+        direction = math.floor((math.atan2(position[2] - provider_position.y, position[1] - provider_position.x) / math.pi - 0.5) / 2 % 1 * 8), --[[@as defines.direction]]
     }
     ---@type BiofluidBiorobot
     local biorobot_data = {
@@ -559,7 +559,7 @@ function Biofluid.start_journey(unfulfilled_request, provider, bioport_data)
         bioport = bioport.unit_number --[[@as uint64]],
         delivery_amount = delivery_amount,
         fluid = unfulfilled_request.name,
-        network_id = bioport_data.network_id
+        network_id = bioport_data.network_id,
     }
     set_target(biorobot_data, provider.position)
     storage.biofluid_robots[robot.unit_number] = biorobot_data
@@ -572,7 +572,7 @@ function Biofluid.eat(bioport_data)
     if bioport_data.fuel_remaning <= 0 then
         local bioport_input_inventory = bioport.get_inventory(INPUT_INVENTORY)
         for food, calories in pairs(Biofluid.food) do
-            local removed = bioport_input_inventory.remove {name = food, count = 1}
+            local removed = bioport_input_inventory.remove{name = food, count = 1}
             if removed ~= 0 then
                 bioport_data.fuel_remaning = calories
                 bioport_data.last_eaten_fuel_value = calories
@@ -626,13 +626,13 @@ end
 
 function Biofluid.make_homeless(biorobot)
     storage.biofluid_robots[biorobot.entity.unit_number] = nil
-    rendering.draw_sprite {
+    rendering.draw_sprite{
         target = biorobot.entity,
         sprite = "utility.no_storage_space_icon",
         surface = biorobot.entity.surface,
         x_scale = 0.4,
-        y_scale = 0.4
-   }
+        y_scale = 0.4,
+    }
 end
 
 function Biofluid.find_new_home(biorobot_data, network_data)
@@ -651,7 +651,7 @@ function Biofluid.find_new_home(biorobot_data, network_data)
         if not bioport_data then goto continue end
         local bioport = bioport_data.entity
         if not bioport.valid then goto continue end
-        local robot_count = bioport.get_inventory(INPUT_INVENTORY)--[[@cast -?]].get_item_count(biorobot_data.entity.name)
+        local robot_count = bioport.get_inventory(INPUT_INVENTORY) --[[@cast -?]].get_item_count(biorobot_data.entity.name)
         if robot_count < 6 then
             home = bioport
             biorobot_data.bioport = unit_number
@@ -732,22 +732,22 @@ function Biofluid.pickup(biorobot)
     biorobot.status = Biofluid.biorobot_status.dropping_off
     if contents then biorobot.temperature = contents.temperature end
     local entity = biorobot.entity
-    biorobot.alt_mode_shadow_id = rendering.draw_sprite {
+    biorobot.alt_mode_shadow_id = rendering.draw_sprite{
         sprite = "utility/entity_info_dark_background",
         target = entity,
         surface = entity.surface,
         only_in_alt_mode = true,
         x_scale = 0.5,
         y_scale = 0.5,
-   }.id
-    biorobot.alt_mode_sprite_id = rendering.draw_sprite {
+    }.id
+    biorobot.alt_mode_sprite_id = rendering.draw_sprite{
         sprite = "fluid/" .. fluid,
         target = entity,
         surface = entity.surface,
         only_in_alt_mode = true,
         x_scale = 0.8,
         y_scale = 0.8,
-   }.id
+    }.id
 end
 
 function Biofluid.dropoff(biorobot)
@@ -765,8 +765,8 @@ function Biofluid.dropoff(biorobot)
         requester.set_fluid(2, {
             name = fluid,
             amount = contents.amount + amount,
-            temperature = combine_with_temperatures(contents.amount, contents.temperature, amount, temperature)
-       })
+            temperature = combine_with_temperatures(contents.amount, contents.temperature, amount, temperature),
+        })
     elseif amount > 0 then
         requester.set_fluid(2, {name = fluid, amount = amount, temperature = temperature})
     end
@@ -792,7 +792,7 @@ function Biofluid.returning(biorobot)
     end
     local entity = biorobot.entity
     local inventory = bioport.get_inventory(INPUT_INVENTORY) --[[@as LuaInventory]]
-    if inventory.insert {name = entity.name, count = 1} == 1 then
+    if inventory.insert{name = entity.name, count = 1} == 1 then
         storage.biofluid_robots[entity.unit_number] = nil
         entity.destroy()
         Biofluid.update_bioport_animation(bioport_data)
@@ -864,8 +864,8 @@ function Biofluid.get_unfulfilled_requests()
             amount = request_size,
             entity = requester,
             priority = requester_data.priority,
-            network_id = network_id
-       }
+            network_id = network_id,
+        }
         if requester_data.care_about_temperature then
             result[#result].target_temperature = requester_data.target_temperature
             result[#result].temperature_operator = requester_data.temperature_operator
@@ -940,7 +940,7 @@ end)
 py.on_event(defines.events.on_player_setup_blueprint, function(event)
     local player = game.get_player(event.player_index) --[[@as LuaPlayer]]
     local blueprint = player.blueprint_to_setup
-    if not blueprint.valid_for_read then blueprint = player.cursor_stack--[[@as LuaItemStack]] end
+    if not blueprint.valid_for_read then blueprint = player.cursor_stack --[[@as LuaItemStack]] end
     if not blueprint or not blueprint.valid_for_read then return end
 
     local requesters = storage.biofluid_requesters
@@ -955,8 +955,8 @@ py.on_event(defines.events.on_player_setup_blueprint, function(event)
                 care_about_temperature = requester_data.care_about_temperature,
                 target_temperature = requester_data.target_temperature,
                 temperature_operator = requester_data.temperature_operator,
-                priority = requester_data.priority
-           })
+                priority = requester_data.priority,
+            })
         end
     end
 end)
@@ -1004,7 +1004,7 @@ end)
 
 ---@param event EventData.on_player_fast_transferred
 py.on_event(defines.events.on_player_fast_transferred, function(event)
-    local bioport_data = storage.biofluid_bioports[event.entity.unit_number --[[@as uint]]]
+    local bioport_data = storage.biofluid_bioports[ event.entity.unit_number --[[@as uint]] ]
     if not bioport_data then return end
     Biofluid.update_bioport_animation(bioport_data)
 end)
@@ -1018,7 +1018,7 @@ py.on_event(defines.events.on_selected_entity_changed, function(event)
     local status
 
     if entity_name == "bioport" then
-        local bioport_data = storage.biofluid_bioports[entity.unit_number--[[@cast -?]]]
+        local bioport_data = storage.biofluid_bioports[ entity.unit_number --[[@cast -?]] ]
         if not bioport_data then return end
         status = Biofluid.why_isnt_my_bioport_working(bioport_data)
     elseif entity_name == "requester-tank" then
@@ -1033,7 +1033,7 @@ py.on_event(defines.events.on_selected_entity_changed, function(event)
         entity.custom_status = {
             diode = Biofluid.diode_colors[status],
             label = Biofluid.bioport_status_locale[status],
-       }
+        }
     end
 end)
 
@@ -1053,12 +1053,12 @@ local animations = {
     ["NES"] = 10,
     ["ESW"] = 11,
     ["NSW"] = 12,
-    ["NESW"] = 13
+    ["NESW"] = 13,
 }
 
 local directions = {
     [0] = "N",
     [2] = "E",
     [4] = "S",
-    [6] = "W"
+    [6] = "W",
 }

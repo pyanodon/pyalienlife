@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "pheromones",
     icon = "__pyalienlifegraphics__/graphics/technology/pheromones.png",
@@ -14,6 +14,6 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"production-science-pack", 1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

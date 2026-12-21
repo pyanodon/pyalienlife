@@ -1,29 +1,29 @@
 if data then
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("cadaveric-arum-1"):copy(),
         RECIPE("cadaveric-arum-2"):copy(),
         RECIPE("cadaveric-arum-3"):copy(),
         RECIPE("cadaveric-arum-4"):copy(),
     } do
         recipe.name = recipe.name .. "-soil"
-        recipe:add_ingredient {name = "soil", amount = 40 * i, type = "item"}
+        recipe:add_ingredient{name = "soil", amount = 40 * i, type = "item"}
         recipe:multiply_result_amount("cadaveric-arum", 1.3)
-        recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 1.15)
+        recipe.energy_required = math.ceil(recipe.energy_required --[[@cast -?]] * 1.15)
         recipe:extend()
     end
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("cadaveric-arum-mk01"):copy(),
         RECIPE("cadaveric-arum-mk02"):copy(),
         RECIPE("cadaveric-arum-mk03"):copy(),
         RECIPE("cadaveric-arum-mk04"):copy(),
     } do
         recipe.name = recipe.name .. "-with-nanofibrils"
-        recipe:add_ingredient {name = "nanofibrils", amount = 10 * (2 ^ (i - 1)), type = "item"}
+        recipe:add_ingredient{name = "nanofibrils", amount = 10 * (2 ^ (i - 1)), type = "item"}
         recipe:extend()
     end
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("cadaveric-arum-1"):copy(),
         RECIPE("cadaveric-arum-2"):copy(),
         RECIPE("cadaveric-arum-3"):copy(),
@@ -31,7 +31,7 @@ if data then
     } do
         recipe.name = recipe.name .. "-msa"
         recipe.main_product = "cadaveric-arum"
-        recipe:add_result {name = "msa", amount = 55 * i, type = "fluid"}
+        recipe:add_result{name = "msa", amount = 55 * i, type = "fluid"}
         recipe:extend()
     end
 end
@@ -57,8 +57,8 @@ return {
                 -- {'py-science-pack-3', 1},
                 {"chemical-science-pack",   1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -84,7 +84,7 @@ return {
                 {old = "cadaveric-arum-mk02", new = "cadaveric-arum-mk02-with-nanofibrils", type = "recipe-replacement"},
                 {old = "cadaveric-arum-mk03", new = "cadaveric-arum-mk03-with-nanofibrils", type = "recipe-replacement"},
                 {old = "cadaveric-arum-mk04", new = "cadaveric-arum-mk04-with-nanofibrils", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "e-photo",
@@ -97,8 +97,8 @@ return {
                 {old = "cadaveric-arum-2", new = "cadaveric-arum-2-msa", type = "recipe-replacement"},
                 {old = "cadaveric-arum-3", new = "cadaveric-arum-3-msa", type = "recipe-replacement"},
                 {old = "cadaveric-arum-4", new = "cadaveric-arum-4-msa", type = "recipe-replacement"},
-            }
-        }
+            },
+        },
     },
-    module_category = "arum"
+    module_category = "arum",
 }

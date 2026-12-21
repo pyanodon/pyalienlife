@@ -4,10 +4,10 @@ local pipe = {
         priority = "extra-high",
         width = 229,
         height = 235,
-    }
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kicalk-plantation-mk01",
     energy_required = 0.5,
@@ -19,11 +19,11 @@ RECIPE {
         {type = "item", name = "steel-plate",       amount = 25},
     },
     results = {
-        {type = "item", name = "kicalk-plantation-mk01", amount = 1}
-    }
+        {type = "item", name = "kicalk-plantation-mk01", amount = 1},
+    },
 }:add_unlock("kicalk")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kicalk-plantation-mk02",
     energy_required = 0.5,
@@ -36,11 +36,11 @@ RECIPE {
         {type = "item", name = "titanium-plate",         amount = 35},
     },
     results = {
-        {type = "item", name = "kicalk-plantation-mk02", amount = 1}
-    }
+        {type = "item", name = "kicalk-plantation-mk02", amount = 1},
+    },
 }:add_unlock("botany-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kicalk-plantation-mk03",
     energy_required = 0.5,
@@ -53,11 +53,11 @@ RECIPE {
         {type = "item", name = "nichrome",               amount = 35},
     },
     results = {
-        {type = "item", name = "kicalk-plantation-mk03", amount = 1}
-    }
+        {type = "item", name = "kicalk-plantation-mk03", amount = 1},
+    },
 }:add_unlock("botany-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kicalk-plantation-mk04",
     energy_required = 0.5,
@@ -71,8 +71,8 @@ RECIPE {
         {type = "item", name = "agzn-alloy",             amount = 35},
     },
     results = {
-        {type = "item", name = "kicalk-plantation-mk04", amount = 1}
-    }
+        {type = "item", name = "kicalk-plantation-mk04", amount = 1},
+    },
 }:add_unlock("botany-mk04")
 
 local FULL_CRAFTING_SPEED = 0.5 -- crafting speed when full of mk01 modules
@@ -83,7 +83,7 @@ for i = 1, 4 do
     local icon_size = 64
     local MODULE_SLOTS = 20 * i
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -92,10 +92,10 @@ for i = 1, 4 do
         subgroup = "py-alienlife-farm-buildings-mk0" .. i,
         order = "e",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -118,7 +118,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = -15 * i
+                pollution = -15 * i,
             },
         },
         energy_usage = (900 * i) .. "kW",
@@ -154,7 +154,7 @@ for i = 1, 4 do
                         frame_count = 50,
                         animation_speed = 0.4,
                         shift = util.by_pixel(-16, -5),
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/kicalk-plantation/right.png",
@@ -175,7 +175,7 @@ for i = 1, 4 do
                         frame_count = 50,
                         animation_speed = 0.4,
                         shift = util.by_pixel(112, -5),
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/kicalk-plantation/far-right.png",
@@ -225,8 +225,8 @@ for i = 1, 4 do
                         animation_speed = 0.4,
                         shift = util.by_pixel(16, 11),
                         draw_as_shadow = true,
-                    }
-                }
+                    },
+                },
             },
         },
         fluid_boxes_off_when_no_fluid_recipe = true,
@@ -237,47 +237,47 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.1, -4.1}, nil, nil, pipe),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {0.0, 6.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "input", position = {0.0, 6.0}, direction = defines.direction.south}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.1, -4.1}, nil, nil, pipe),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {0.0, -6.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {0.0, -6.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.1, -4.1}, nil, nil, pipe),
                 pipe_covers = py.pipe_covers(false, false, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-6.0, 0.0}, direction = defines.direction.west}}
+                pipe_connections = {{flow_direction = "output", position = {-6.0, 0.0}, direction = defines.direction.west}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.1, -4.1}, nil, nil, pipe),
                 pipe_covers = py.pipe_covers(false, false, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {6.0, 0.0}, direction = defines.direction.east}}
+                pipe_connections = {{flow_direction = "output", position = {6.0, 0.0}, direction = defines.direction.east}},
             },
         },
         impact_category = "metal-large",
         working_sound = {
             sound = {filename = "__pyalienlifegraphics__/sounds/kicalk-plantation.ogg", volume = 1.5},
             idle_sound = {filename = "__pyalienlifegraphics__/sounds/kicalk-plantation.ogg", volume = 0.3},
-        }
+        },
     }
 
     -- Swap to niobium pipes
-    for _, fluid_box in pairs(data.raw["assembling-machine"][name].fluid_boxes--[[@cast -?]]) do
+    for _, fluid_box in pairs(data.raw["assembling-machine"][name].fluid_boxes --[[@cast -?]]) do
         -- Yeah let's just throw a boolean value in the list of fluid boxes - someone at Wube, probably
         if type(fluid_box) == "boolean" then
             break
         end
         if fluid_box.pipe_covers == nil or fluid_box.pipe_covers.south == nil then error() end
         if fluid_box.pipe_covers.south.layers then
-            fluid_box.pipe_covers.south.layers[1]--[[@cast -?]].filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-cover-south.png"
-            fluid_box.pipe_covers.south.layers[2]--[[@cast -?]].filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-cover-south-shadow.png"
+            fluid_box.pipe_covers.south.layers[1] --[[@cast -?]].filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-cover-south.png"
+            fluid_box.pipe_covers.south.layers[2] --[[@cast -?]].filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-cover-south-shadow.png"
         end
         if fluid_box.pipe_picture == nil or fluid_box.pipe_picture.south == nil then error() end
         -- Move cover up to compensate

@@ -1,5 +1,5 @@
 if data then
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("vrauks-1"):copy(),
         RECIPE("vrauks-2"):copy(),
         RECIPE("vrauks-3"):copy(),
@@ -18,7 +18,7 @@ if data then
         recipe:extend()
     end
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("vrauks-paddock-mk01"):copy(),
         RECIPE("vrauks-paddock-mk02"):copy(),
         RECIPE("vrauks-paddock-mk03"):copy(),
@@ -26,11 +26,11 @@ if data then
     } do
         recipe.main_product = recipe.name
         recipe.name = recipe.name .. "-with-lamp"
-        recipe:add_result {type = "item", name = "small-lamp", amount = i * 32}
+        recipe:add_result{type = "item", name = "small-lamp", amount = i * 32}
         recipe:extend()
     end
 
-    data:extend {{
+    data:extend{{
         type = "recipe",
         name = "ammonia-from-cyanic",
         categories = {"distilator"},
@@ -46,7 +46,7 @@ if data then
             {type = "fluid", name = "carbon-dioxide", amount = 30},
         },
         main_product = "ammonia",
-        localised_name = {"technology-name.cyanic-recycling"}
+        localised_name = {"technology-name.cyanic-recycling"},
     }}
 end
 
@@ -69,8 +69,8 @@ return {
                 {"automation-science-pack", 1},
                 {"py-science-pack-1",       1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -102,7 +102,7 @@ return {
                 {old = "vrauks-paddock-mk02", new = "vrauks-paddock-mk02-with-lamp", type = "recipe-replacement"},
                 {old = "vrauks-paddock-mk03", new = "vrauks-paddock-mk03-with-lamp", type = "recipe-replacement"},
                 {old = "vrauks-paddock-mk04", new = "vrauks-paddock-mk04-with-lamp", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "cyanic-recycling",
@@ -110,9 +110,9 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {recipe = "ammonia-from-cyanic", type = "unlock-recipe"}
-            }
-        }
+                {recipe = "ammonia-from-cyanic", type = "unlock-recipe"},
+            },
+        },
     },
-    module_category = "vrauks"
+    module_category = "vrauks",
 }

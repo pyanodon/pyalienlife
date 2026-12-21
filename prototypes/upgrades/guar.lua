@@ -1,18 +1,18 @@
 if data then
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("guar-1"):copy(),
         RECIPE("guar-2"):copy(),
         RECIPE("guar-3"):copy(),
         RECIPE("guar-4"):copy(),
     } do
         recipe.name = recipe.name .. "-guarpulse"
-        recipe:add_ingredient {type = "item", name = "fungicide", amount = 1}
-        recipe:add_result {type = "item", name = "zinc-nanocomplex", amount = 2 ^ (i - 1)}
+        recipe:add_ingredient{type = "item", name = "fungicide", amount = 1}
+        recipe:add_result{type = "item", name = "zinc-nanocomplex", amount = 2 ^ (i - 1)}
         recipe.main_product = "zinc-nanocomplex"
         recipe:extend()
     end
 
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("guar-1"):copy(),
         RECIPE("guar-2"):copy(),
         RECIPE("guar-3"):copy(),
@@ -25,23 +25,23 @@ if data then
         else
             _, water = recipe:remove_ingredient("water")
         end
-        recipe:add_ingredient {type = "fluid", name = "water-saline", amount = math.ceil(water / 5), fluidbox_index = 1}
-        recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 0.9)
+        recipe:add_ingredient{type = "fluid", name = "water-saline", amount = math.ceil(water / 5), fluidbox_index = 1}
+        recipe.energy_required = math.ceil(recipe.energy_required --[[@cast -?]] * 0.9)
         recipe:multiply_ingredient_amount("guar-seeds", 0.65)
         recipe:remove_ingredient("pesticide-mk01")
         recipe:remove_ingredient("pesticide-mk02")
         recipe:extend()
     end
 
-    local bots = {"py-logistic-robot-mk01", "py-logistic-robot-mk02", "py-logistic-robot-mk03", "py-logistic-robot-mk04"}--[[@as table<int, string> ]]
-    for i, recipe in pairs {
+    local bots = {"py-logistic-robot-mk01", "py-logistic-robot-mk02", "py-logistic-robot-mk03", "py-logistic-robot-mk04"} --[[@as table<int, string> ]]
+    for i, recipe in pairs{
         RECIPE("guar-gum-plantation"):copy(),
         RECIPE("guar-gum-plantation-mk02"):copy(),
         RECIPE("guar-gum-plantation-mk03"):copy(),
         RECIPE("guar-gum-plantation-mk04"):copy(),
     } do
         recipe.name = recipe.name .. "-with-bots"
-        recipe:add_ingredient {type = "item", name = bots[i], amount = 4 * i}--[[@as data.IngredientPrototype]]
+        recipe:add_ingredient{type = "item", name = bots[i], amount = 4 * i} --[[@as data.IngredientPrototype]]
         recipe:extend()
     end
 end
@@ -69,8 +69,8 @@ return {
                 {"chemical-science-pack",   1},
                 {"py-science-pack-3",       1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -97,7 +97,7 @@ return {
                 {old = "guar-2", new = "guar-2-aquaguar", type = "recipe-replacement"},
                 {old = "guar-3", new = "guar-3-aquaguar", type = "recipe-replacement"},
                 {old = "guar-4", new = "guar-4-aquaguar", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "hh",
@@ -110,8 +110,8 @@ return {
                 {old = "guar-gum-plantation-mk02", new = "guar-gum-plantation-mk02-with-bots", type = "recipe-replacement"},
                 {old = "guar-gum-plantation-mk03", new = "guar-gum-plantation-mk03-with-bots", type = "recipe-replacement"},
                 {old = "guar-gum-plantation-mk04", new = "guar-gum-plantation-mk04-with-bots", type = "recipe-replacement"},
-            }
-        }
+            },
+        },
     },
-    module_category = "guar"
+    module_category = "guar",
 }

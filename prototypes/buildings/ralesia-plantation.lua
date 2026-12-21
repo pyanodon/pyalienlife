@@ -6,7 +6,7 @@ ITEM("ralesia-plantation-mk02"):subgroup_order("py-alienlife-farm-buildings-mk02
 ITEM("ralesia-plantation-mk03"):subgroup_order("py-alienlife-farm-buildings-mk03", "e")
 ITEM("ralesia-plantation-mk04"):subgroup_order("py-alienlife-farm-buildings-mk04", "e")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ralesia-plantation-mk01",
     energy_required = 1,
@@ -20,14 +20,14 @@ RECIPE {
         {type = "item", name = "duralumin",          amount = 10},
         {type = "item", name = "steam-engine",       amount = 1},
         {type = "item", name = "treated-wood",       amount = 50},
-        {type = "item", name = "small-lamp",         amount = 20}
+        {type = "item", name = "small-lamp",         amount = 20},
     },
     results = {
-        {type = "item", name = "ralesia-plantation-mk01", amount = 1}
-    }
+        {type = "item", name = "ralesia-plantation-mk01", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ralesia-plantation-mk02",
     energy_required = 1,
@@ -42,11 +42,11 @@ RECIPE {
         {type = "item", name = "neuroprocessor",          amount = 15},
     },
     results = {
-        {type = "item", name = "ralesia-plantation-mk02", amount = 1}
-    }
+        {type = "item", name = "ralesia-plantation-mk02", amount = 1},
+    },
 }:add_unlock("botany-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ralesia-plantation-mk03",
     energy_required = 1,
@@ -59,11 +59,11 @@ RECIPE {
         {type = "item", name = "neuromorphic-chip",       amount = 10},
     },
     results = {
-        {type = "item", name = "ralesia-plantation-mk03", amount = 1}
-    }
+        {type = "item", name = "ralesia-plantation-mk03", amount = 1},
+    },
 }:add_unlock("botany-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ralesia-plantation-mk04",
     energy_required = 1,
@@ -77,8 +77,8 @@ RECIPE {
         {type = "item", name = "low-density-structure",   amount = 20},
     },
     results = {
-        {type = "item", name = "ralesia-plantation-mk04", amount = 1}
-    }
+        {type = "item", name = "ralesia-plantation-mk04", amount = 1},
+    },
 }:add_unlock("botany-mk04")
 
 data.raw["assembling-machine"]["ralesia-plantation-mk01"].effect_receiver = {base_effect = {speed = -1}, speed_limits = {low = -0.9999}}

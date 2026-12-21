@@ -25,8 +25,8 @@ return {
                 {"py-science-pack-4",       1},
                 {"utility-science-pack",    1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -35,7 +35,7 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {recipe = "simik-titanium", type = "unlock-recipe"}
+                {recipe = "simik-titanium", type = "unlock-recipe"},
             },
         },
         {
@@ -44,8 +44,8 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {recipe = "simik-niobium", type = "unlock-recipe"}
-            }
+                {recipe = "simik-niobium", type = "unlock-recipe"},
+            },
         },
         {
             name = "simik-nexelit",
@@ -53,8 +53,8 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {recipe = "simik-nexelit", type = "unlock-recipe"}
-            }
-        }
-    }
+                {recipe = "simik-nexelit", type = "unlock-recipe"},
+            },
+        },
+    },
 }

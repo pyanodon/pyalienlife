@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "zipir1",
     categories = {"creature-chamber"},
@@ -21,10 +21,10 @@ RECIPE {
     results = {
         {type = "item", name = "zipir1", amount = 1},
     },
-    icons = py.composite_icon("zipir1", "zipir-codex")
+    icons = py.composite_icon("zipir1", "zipir-codex"),
 }:add_unlock("zipir")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "zipir-codex",
     categories = {"crafting"},
@@ -41,7 +41,7 @@ RECIPE {
     },
 }:add_unlock("water-invertebrates-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "earth-crustacean-sample",
     categories = {"data-array"},
@@ -59,7 +59,7 @@ RECIPE {
 
 ----food----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "zipir-food-01",
     categories = {"crafting-with-fluid"},
@@ -81,7 +81,7 @@ RECIPE {
     },
 }:add_unlock("zipir-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "zipir-food-02",
     categories = {"crafting-with-fluid"},
@@ -108,7 +108,7 @@ RECIPE {
 
 ---assisted embryology---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "zipir-grow-01",
     categories = {"incubator"},
@@ -125,7 +125,7 @@ RECIPE {
     main_product = "zipir-pup",
 }:add_unlock("assisted-embryology")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "zipir-pup-maturation",
     categories = {"zipir"},

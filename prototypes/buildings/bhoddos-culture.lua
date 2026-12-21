@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bhoddos-culture-mk01",
     energy_required = 1,
@@ -13,11 +13,11 @@ RECIPE {
         {type = "item", name = "tin-plate",                                                  amount = 50},
     },
     results = {
-        {type = "item", name = "bhoddos-culture-mk01", amount = 1}
-    }
+        {type = "item", name = "bhoddos-culture-mk01", amount = 1},
+    },
 }:add_unlock("bhoddos")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bhoddos-culture-mk02",
     energy_required = 1,
@@ -33,11 +33,11 @@ RECIPE {
         {type = "item", name = "tin-plate",            amount = 50},
     },
     results = {
-        {type = "item", name = "bhoddos-culture-mk02", amount = 1}
-    }
+        {type = "item", name = "bhoddos-culture-mk02", amount = 1},
+    },
 }:add_unlock("mycology-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bhoddos-culture-mk03",
     energy_required = 1,
@@ -53,11 +53,11 @@ RECIPE {
         {type = "item", name = "stainless-steel",      amount = 50},
     },
     results = {
-        {type = "item", name = "bhoddos-culture-mk03", amount = 1}
-    }
+        {type = "item", name = "bhoddos-culture-mk03", amount = 1},
+    },
 }:add_unlock("mycology-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bhoddos-culture-mk04",
     energy_required = 1,
@@ -71,21 +71,21 @@ RECIPE {
         {type = "item", name = "divertor",             amount = 10},
     },
     results = {
-        {type = "item", name = "bhoddos-culture-mk04", amount = 1}
-    }
+        {type = "item", name = "bhoddos-culture-mk04", amount = 1},
+    },
 }:add_unlock("mycology-mk05")
 
 local base_craft_speed = 1
 local module_slots_per_tier = 1
 local base_name = "bhoddos-culture-mk0"
 local base_subgroup = "py-alienlife-farm-buildings-mk0"
-local energy_tiers = {"1MW","2MW", "3MW", "4MW"}
+local energy_tiers = {"1MW", "2MW", "3MW", "4MW"}
 
 for tier = 1, 4 do
     local name = base_name .. tier
     local module_slots = module_slots_per_tier * tier
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = "__pyalienlifegraphics__/graphics/icons/" .. name .. ".png",
@@ -94,10 +94,10 @@ for tier = 1, 4 do
         subgroup = base_subgroup .. tier,
         order = "c",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = "__pyalienlifegraphics__/graphics/icons/" .. name .. ".png",
@@ -123,7 +123,7 @@ for tier = 1, 4 do
             fuel_inventory_size = 1,
             burnt_inventory_size = 1,
             emissions_per_minute = {
-                pollution = 0
+                pollution = 0,
             },
         },
         energy_usage = energy_tiers[tier],
@@ -140,8 +140,8 @@ for tier = 1, 4 do
                         line_length = 20,
                         width = 96,
                         height = 384,
-                        animation_speed = 0.4
-                    }
+                        animation_speed = 0.4,
+                    },
                 },
                 {
                     north_position = util.by_pixel(-32, -48),
@@ -154,8 +154,8 @@ for tier = 1, 4 do
                         line_length = 20,
                         width = 96,
                         height = 384,
-                        animation_speed = 0.4
-                    }
+                        animation_speed = 0.4,
+                    },
                 },
                 {
                     north_position = util.by_pixel(64, -48),
@@ -168,8 +168,8 @@ for tier = 1, 4 do
                         line_length = 20,
                         width = 96,
                         height = 384,
-                        animation_speed = 0.4
-                    }
+                        animation_speed = 0.4,
+                    },
                 },
                 {
                     north_position = util.by_pixel(160, -48),
@@ -182,8 +182,8 @@ for tier = 1, 4 do
                         line_length = 20,
                         width = 96,
                         height = 384,
-                        animation_speed = 0.4
-                    }
+                        animation_speed = 0.4,
+                    },
                 },
             },
             animation = {
@@ -193,7 +193,7 @@ for tier = 1, 4 do
                         width = 384,
                         height = 416,
                         frame_count = 1,
-                        shift = util.by_pixel(16, -32)
+                        shift = util.by_pixel(16, -32),
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/bhoddos-culture/off-mask.png",
@@ -201,9 +201,9 @@ for tier = 1, 4 do
                         height = 416,
                         frame_count = 1,
                         shift = util.by_pixel(16, -32),
-                        tint = py.tints[tier]
+                        tint = py.tints[tier],
                     },
-                }
+                },
             },
         },
 
@@ -216,34 +216,34 @@ for tier = 1, 4 do
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {1.0, -5.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {1.0, -5.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "input",
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {-1.0, -5.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {-1.0, -5.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "output",
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {1.0, 5.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {1.0, 5.0}, direction = defines.direction.south}},
             },
             {
                 production_type = "output",
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-1.0, 5.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {-1.0, 5.0}, direction = defines.direction.south}},
             },
         },
         impact_category = "metal-large",
         working_sound = {
             sound = {filename = "__pyalienlifegraphics__/sounds/bhoddos-culture.ogg", volume = 2.0},
             idle_sound = {filename = "__pyalienlifegraphics__/sounds/bhoddos-culture.ogg", volume = 0.3},
-        }
+        },
     }
 end

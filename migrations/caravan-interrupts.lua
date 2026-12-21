@@ -34,15 +34,15 @@ for unit_number, caravan_data in pairs(storage.caravans or {}) do
             end
             if #replacements > 0 then
                 action.type = replacements[1]
-                action.localised_name = {"caravan-actions."..replacements[1]}
+                action.localised_name = {"caravan-actions." .. replacements[1]}
                 local new_action = table.deepcopy(action)
                 new_action.type = replacements[2]
-                new_action.localised_name = {"caravan-actions."..replacements[2]}
+                new_action.localised_name = {"caravan-actions." .. replacements[2]}
                 table.insert(schedule.actions, j + 1, new_action)
                 if caravan_data.action_id > j then caravan_data.action_id = caravan_data.action_id + 1 end
             end
             if action.type == "store-food" then
-                action.async = true   -- Old store food behaved as if async was true
+                action.async = true -- Old store food behaved as if async was true
             end
         end
     end

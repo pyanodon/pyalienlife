@@ -1,6 +1,6 @@
 ---WIP---
 ---REDO RECIPE---
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "space-seaweed-crop-mk01",
     energy_required = 1,
@@ -13,11 +13,11 @@ RECIPE {
         {type = "item", name = "tin-plate",          amount = 50},
     },
     results = {
-        {type = "item", name = "space-seaweed-crop-mk01", amount = 1}
-    }
+        {type = "item", name = "space-seaweed-crop-mk01", amount = 1},
+    },
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "space-seaweed-crop-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/seaweed-crop-mk01.png",
@@ -26,10 +26,10 @@ ITEM {
     subgroup = "py-alienlife-buildings-mk01",
     order = "e",
     place_result = "space-seaweed-crop-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "space-seaweed-crop-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/seaweed-crop-mk01.png",
@@ -50,7 +50,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = -35
+            pollution = -35,
         },
     },
     energy_usage = "450kW",
@@ -64,7 +64,7 @@ ENTITY {
                     line_length = 4,
                     frame_count = 100,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(0, 183)
+                    shift = util.by_pixel(0, 183),
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/seaweed-crop/base-mask.png",
@@ -74,7 +74,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.4,
                     shift = util.by_pixel(0, 183),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/seaweed-crop/a1.png",
@@ -83,7 +83,7 @@ ENTITY {
                     line_length = 25,
                     frame_count = 100,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(-176, -34)
+                    shift = util.by_pixel(-176, -34),
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/seaweed-crop/a1-mask.png",
@@ -93,7 +93,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.4,
                     shift = util.by_pixel(-176, -34),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/seaweed-crop/a2.png",
@@ -102,7 +102,7 @@ ENTITY {
                     line_length = 25,
                     frame_count = 100,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(-112, -34)
+                    shift = util.by_pixel(-112, -34),
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/seaweed-crop/a2-mask.png",
@@ -112,7 +112,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.4,
                     shift = util.by_pixel(-112, -34),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/seaweed-crop/a3.png",
@@ -121,7 +121,7 @@ ENTITY {
                     line_length = 25,
                     frame_count = 100,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(-48, -34)
+                    shift = util.by_pixel(-48, -34),
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/seaweed-crop/a3-mask.png",
@@ -131,7 +131,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.4,
                     shift = util.by_pixel(-48, -34),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/seaweed-crop/a4.png",
@@ -140,7 +140,7 @@ ENTITY {
                     line_length = 25,
                     frame_count = 100,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(16, -34)
+                    shift = util.by_pixel(16, -34),
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/seaweed-crop/a4-mask.png",
@@ -150,7 +150,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.4,
                     shift = util.by_pixel(16, -34),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/seaweed-crop/a5.png",
@@ -159,7 +159,7 @@ ENTITY {
                     line_length = 25,
                     frame_count = 100,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(80, -34)
+                    shift = util.by_pixel(80, -34),
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/seaweed-crop/a5-mask.png",
@@ -169,7 +169,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.4,
                     shift = util.by_pixel(80, -34),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/seaweed-crop/a6.png",
@@ -178,7 +178,7 @@ ENTITY {
                     line_length = 25,
                     frame_count = 100,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(144, -34)
+                    shift = util.by_pixel(144, -34),
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/seaweed-crop/a6-mask.png",
@@ -188,7 +188,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.4,
                     shift = util.by_pixel(144, -34),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/seaweed-crop/a7.png",
@@ -197,7 +197,7 @@ ENTITY {
                     line_length = 25,
                     frame_count = 100,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(192, -34)
+                    shift = util.by_pixel(192, -34),
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/seaweed-crop/a7-mask.png",
@@ -207,9 +207,9 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.4,
                     shift = util.by_pixel(192, -34),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
-            }
+            },
         },
     },
 
@@ -221,33 +221,33 @@ ENTITY {
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {2.0, -6.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {2.0, -6.0}, direction = defines.direction.north}},
         },
         {
             production_type = "input",
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {-2.0, -6.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {-2.0, -6.0}, direction = defines.direction.north}},
         },
         {
             production_type = "output",
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {2.0, 6.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "output", position = {2.0, 6.0}, direction = defines.direction.south}},
         },
         {
             production_type = "output",
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {-2.0, 6.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "output", position = {-2.0, 6.0}, direction = defines.direction.south}},
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/seaweed-crop.ogg", volume = 1.5},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/seaweed-crop.ogg", volume = 0.3},
-    }
+    },
 }

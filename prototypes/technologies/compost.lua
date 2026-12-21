@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "compost",
     icon = "__pyalienlifegraphics__/graphics/technology/compost.png",
@@ -10,8 +10,8 @@ TECHNOLOGY {
         count = 200,
         ingredients = {
             {"automation-science-pack", 1},
-            {"py-science-pack-1",       1}
+            {"py-science-pack-1",       1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

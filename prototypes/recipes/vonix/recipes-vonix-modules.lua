@@ -5,7 +5,7 @@
 --mk02--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vonix-mk02",
     categories = {"rc"},
@@ -32,13 +32,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-vonix",
-    order = "za"
+    order = "za",
 }:add_unlock("vonix-mk02")
 
 --mk03--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vonix-mk03",
     categories = {"rc"},
@@ -66,13 +66,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-vonix",
-    order = "zb"
+    order = "zb",
 }:add_unlock("vonix-mk03")
 
 --mk04--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vonix-mk04",
     categories = {"rc"},
@@ -100,12 +100,12 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-vonix",
-    order = "zc"
+    order = "zc",
 }:add_unlock("vonix-mk04")
 
 --MK02 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vonix-mk02r",
     categories = {"bio-printer"},
@@ -135,10 +135,10 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-vonix",
-    order = "za"
+    order = "za",
 }:add_unlock("vonix-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-vonix-codex",
     categories = {"data-array"},
@@ -156,7 +156,7 @@ RECIPE {
 
 --MK03 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vonix-mk03r",
     categories = {"bio-printer"},
@@ -185,11 +185,11 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-vonix",
-    order = "za"
+    order = "za",
 }:add_unlock("vonix-mk03")
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-vonix-im",
     categories = {"data-array"},

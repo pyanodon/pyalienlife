@@ -1,6 +1,6 @@
 ---WIP---
 ---REDO RECIPE---
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "space-fwf-mk01",
     energy_required = 1,
@@ -13,11 +13,11 @@ RECIPE {
         {type = "item", name = "iron-gear-wheel",    amount = 20},
     },
     results = {
-        {type = "item", name = "space-fwf-mk01", amount = 1}
-    }
+        {type = "item", name = "space-fwf-mk01", amount = 1},
+    },
 }:add_unlock("botany-mk01")
 
-ITEM {
+ITEM{
     type = "item",
     name = "space-fwf-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/fwf-mk01.png",
@@ -26,10 +26,10 @@ ITEM {
     subgroup = "py-alienlife-buildings-mk01",
     order = "e",
     place_result = "space-fwf-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "space-fwf-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/fwf-mk01.png",
@@ -50,7 +50,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = -35
+            pollution = -35,
         },
     },
     energy_usage = "200kW",
@@ -64,7 +64,7 @@ ENTITY {
                     line_length = 5,
                     frame_count = 136,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(0, 160)
+                    shift = util.by_pixel(0, 160),
                 },
                 {
                     filename = "__pyalienlifegraphics__/graphics/entity/fwf/f1.png",
@@ -73,7 +73,7 @@ ENTITY {
                     line_length = 32,
                     frame_count = 136,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(-144, -48)
+                    shift = util.by_pixel(-144, -48),
                 },
                 {
                     filename = "__pyalienlifegraphics__/graphics/entity/fwf/f2.png",
@@ -82,7 +82,7 @@ ENTITY {
                     line_length = 32,
                     frame_count = 136,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(-80, -48)
+                    shift = util.by_pixel(-80, -48),
                 },
                 {
                     filename = "__pyalienlifegraphics__/graphics/entity/fwf/f3.png",
@@ -91,7 +91,7 @@ ENTITY {
                     line_length = 32,
                     frame_count = 136,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(-16, -48)
+                    shift = util.by_pixel(-16, -48),
                 },
                 {
                     filename = "__pyalienlifegraphics__/graphics/entity/fwf/f4.png",
@@ -100,7 +100,7 @@ ENTITY {
                     line_length = 32,
                     frame_count = 136,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(48, -48)
+                    shift = util.by_pixel(48, -48),
                 },
                 {
                     filename = "__pyalienlifegraphics__/graphics/entity/fwf/f5.png",
@@ -109,7 +109,7 @@ ENTITY {
                     line_length = 32,
                     frame_count = 136,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(112, -48)
+                    shift = util.by_pixel(112, -48),
                 },
                 {
                     filename = "__pyalienlifegraphics__/graphics/entity/fwf/f6.png",
@@ -118,9 +118,9 @@ ENTITY {
                     line_length = 32,
                     frame_count = 136,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(160, -48)
+                    shift = util.by_pixel(160, -48),
                 },
-            }
+            },
         },
     },
 
@@ -132,26 +132,26 @@ ENTITY {
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {1.0, 5.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "input", position = {1.0, 5.0}, direction = defines.direction.south}},
         },
         {
             production_type = "input",
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {-1.0, 5.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "input", position = {-1.0, 5.0}, direction = defines.direction.south}},
         },
         {
             production_type = "output",
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {1.0, -5.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "output", position = {1.0, -5.0}, direction = defines.direction.north}},
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/fwf.ogg", volume = 0.80},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/fwf.ogg", volume = 0.3},
-    }
+    },
 }

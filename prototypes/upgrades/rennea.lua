@@ -1,5 +1,5 @@
 if data then
-    data:extend {
+    data:extend{
         {
             type = "item",
             name = "deadhead",
@@ -14,35 +14,35 @@ if data then
             ingredients = {
                 {type = "item",  name = "deadhead", amount = 8},
                 {type = "fluid", name = "water",    amount = 100},
-                {type = "item",  name = "coarse",   amount = 2}
+                {type = "item",  name = "coarse",   amount = 2},
             },
             results = {{type = "item", name = "native-flora", amount = 55}},
             enabled = false,
             categories = {"rennea"},
-            energy_required = 15
-        }
+            energy_required = 15,
+        },
     }
 
-    for amount, recipe in pairs {
+    for amount, recipe in pairs{
         [15] = RECIPE("rennea-1"):copy(),
         [34] = RECIPE("rennea-2"):copy(),
         [66] = RECIPE("rennea-3"):copy(),
         [108] = RECIPE("rennea-4"):copy(),
     } do
         recipe.name = recipe.name .. "-deadhead"
-        recipe:add_result {type = "item", name = "deadhead", amount = amount}
+        recipe:add_result{type = "item", name = "deadhead", amount = amount}
         recipe.main_product = "deadhead"
         recipe:extend()
     end
 
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("rennea-1"):copy(),
         RECIPE("rennea-2"):copy(),
         RECIPE("rennea-3"):copy(),
         RECIPE("rennea-4"):copy(),
     } do
         recipe.name = recipe.name .. "-hydrophile"
-        recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 0.9)
+        recipe.energy_required = math.ceil(recipe.energy_required --[[@cast -?]] * 0.9)
         recipe:multiply_ingredient_amount("water", 200)
         recipe:add_result_amount("rennea", 1)
         recipe:remove_ingredient("coarse")
@@ -51,7 +51,7 @@ if data then
     end
 
     local anti_aphid = RECIPE("rennea-seeds"):copy("rennea-seeds-venom"):extend()
-    anti_aphid:add_ingredient {name = "bee-venom", amount = 1.5, type = "fluid"}
+    anti_aphid:add_ingredient{name = "bee-venom", amount = 1.5, type = "fluid"}
     anti_aphid:multiply_result_amount("rennea-seeds", 3)
     anti_aphid.energy_required = 3
 end
@@ -77,8 +77,8 @@ return {
                 {"py-science-pack-2",       1},
                 {"chemical-science-pack",   1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -105,7 +105,7 @@ return {
                 {old = "rennea-2",  new = "rennea-2-hydrophile", type = "recipe-replacement"},
                 {old = "rennea-3",  new = "rennea-3-hydrophile", type = "recipe-replacement"},
                 {old = "rennea-4",  new = "rennea-4-hydrophile", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "aphid-cleaning",
@@ -113,9 +113,9 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {old = "rennea-seeds", new = "rennea-seeds-venom", type = "recipe-replacement"}
-            }
-        }
+                {old = "rennea-seeds", new = "rennea-seeds-venom", type = "recipe-replacement"},
+            },
+        },
     },
-    module_category = "rennea"
+    module_category = "rennea",
 }

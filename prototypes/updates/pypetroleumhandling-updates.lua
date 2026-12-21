@@ -1,12 +1,12 @@
 if mods["pyhightech"] then
     require "prototypes/recipes/moondrop/recipes-moondrop-products"
-    RECIPE("arqad-mk02"):remove_ingredient("crude-oil-barrel"):add_ingredient {type = "item", name = "moondrop-fueloil", amount = 25}
+    RECIPE("arqad-mk02"):remove_ingredient("crude-oil-barrel"):add_ingredient{type = "item", name = "moondrop-fueloil", amount = 25}
     --data.raw.recipe['arqad-mk02'].results[3] = nil
     RECIPE("arqad-mk02"):replace_result("barrel", "barrel", 2)
-    RECIPE("arqad-mk03"):remove_ingredient("crude-oil-barrel"):add_ingredient {type = "item", name = "moondrop-diesel", amount = 40}:add_ingredient {type = "item", name = "moondrop-kerosene", amount = 10}
+    RECIPE("arqad-mk03"):remove_ingredient("crude-oil-barrel"):add_ingredient{type = "item", name = "moondrop-diesel", amount = 40}:add_ingredient{type = "item", name = "moondrop-kerosene", amount = 10}
     --data.raw.recipe['arqad-mk03'].results[4] = nil
     RECIPE("arqad-mk03"):replace_result("barrel", "barrel", 4)
-    RECIPE("arqad-mk04"):remove_ingredient("crude-oil-barrel"):add_ingredient {type = "item", name = "moondrop-kerosene", amount = 40}:add_ingredient {type = "item", name = "moondrop-gas", amount = 10}
+    RECIPE("arqad-mk04"):remove_ingredient("crude-oil-barrel"):add_ingredient{type = "item", name = "moondrop-kerosene", amount = 40}:add_ingredient{type = "item", name = "moondrop-gas", amount = 10}
     --data.raw.recipe['arqad-mk04'].results[5] = nil
     RECIPE("arqad-mk04"):replace_result("barrel", "barrel", 8)
 end
@@ -42,7 +42,7 @@ TECHNOLOGY("small-parts-mk03"):add_pack("py-science-pack-3")
 TECHNOLOGY("bulk-inserter-2"):add_pack("py-science-pack-3")
 TECHNOLOGY("tholin-mk01"):add_pack("py-science-pack-3")
 
-TECHNOLOGY("plastics"):set_fields {prerequisites = {}}
+TECHNOLOGY("plastics"):set_fields{prerequisites = {}}
 
 --Guar--
 data.raw.item["guar-seeds"].subgroup = "py-alienlife-guar"
@@ -70,20 +70,20 @@ ITEM("guar-gum-plantation-mk02"):subgroup_order("py-alienlife-farm-buildings-mk0
 ITEM("guar-gum-plantation-mk03"):subgroup_order("py-alienlife-farm-buildings-mk03", "a")
 ITEM("guar-gum-plantation-mk04"):subgroup_order("py-alienlife-farm-buildings-mk04", "a")
 RECIPE("guar-gum-plantation"):add_unlock("guar")
-RECIPE("guar-gum-plantation-mk02"):remove_unlock("oil-machines-mk02"):add_unlock("botany-mk02"):add_ingredient {type = "item", name = "neuroprocessor", amount = 20}:add_ingredient {type = "item", name = "latex", amount = 20}
+RECIPE("guar-gum-plantation-mk02"):remove_unlock("oil-machines-mk02"):add_unlock("botany-mk02"):add_ingredient{type = "item", name = "neuroprocessor", amount = 20}:add_ingredient{type = "item", name = "latex", amount = 20}
 RECIPE("guar-gum-plantation-mk03"):remove_unlock("oil-machines-mk03"):add_unlock("botany-mk03")
 RECIPE("guar-gum-plantation-mk04"):remove_unlock("oil-machines-mk04"):add_unlock("botany-mk04")
 
-RECIPE("retrovirus"):add_ingredient {type = "fluid", name = "hot-air", amount = 50}
-RECIPE("cobalt-fluoride"):remove_ingredient("steam"):add_ingredient {type = "fluid", name = "hot-air", amount = 100}
-RECIPE("nitrogen-mustard"):remove_ingredient("anthraquinone"):add_ingredient {type = "fluid", name = "chloroethanol", amount = 100}
-RECIPE("rubber-01"):add_ingredient {type = "item", name = "latex", amount = 1}
-RECIPE("rubber-02"):add_ingredient {type = "item", name = "latex", amount = 2}
-RECIPE("rubber-03"):add_ingredient {type = "item", name = "latex", amount = 3}
-RECIPE("rubber-04"):add_ingredient {type = "item", name = "latex", amount = 4}
-RECIPE("production-science-pack"):add_ingredient {type = "item", name = "small-parts-03", amount = 10}
+RECIPE("retrovirus"):add_ingredient{type = "fluid", name = "hot-air", amount = 50}
+RECIPE("cobalt-fluoride"):remove_ingredient("steam"):add_ingredient{type = "fluid", name = "hot-air", amount = 100}
+RECIPE("nitrogen-mustard"):remove_ingredient("anthraquinone"):add_ingredient{type = "fluid", name = "chloroethanol", amount = 100}
+RECIPE("rubber-01"):add_ingredient{type = "item", name = "latex", amount = 1}
+RECIPE("rubber-02"):add_ingredient{type = "item", name = "latex", amount = 2}
+RECIPE("rubber-03"):add_ingredient{type = "item", name = "latex", amount = 3}
+RECIPE("rubber-04"):add_ingredient{type = "item", name = "latex", amount = 4}
+RECIPE("production-science-pack"):add_ingredient{type = "item", name = "small-parts-03", amount = 10}
 RECIPE("harvester"):replace_ingredient("small-parts-01", "small-parts-02")
-RECIPE("seeds-extract-01"):add_ingredient {type = "item", name = "guar-seeds", amount = 100}
+RECIPE("seeds-extract-01"):add_ingredient{type = "item", name = "guar-seeds", amount = 100}
 RECIPE("arqad-jelly-01"):replace_ingredient("active-carbon", "carbon-black"):replace_ingredient("oleochemicals-barrel", "btx-barrel")
 
 RECIPE("crude-from-manure"):replace_result("crude-oil", "scrude")
@@ -95,7 +95,7 @@ RECIPE("mining-limestone"):remove_unlock("excavation-2"):add_unlock("excavation-
 
 ----EXCLUSIVE RECIPES----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dried-grods-02",
     categories = {"evaporator"},
@@ -110,7 +110,7 @@ RECIPE {
     },
 }:add_unlock("grod")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gas-bladder-to-natura-gas",
     categories = {"gas-separator"},
@@ -120,11 +120,11 @@ RECIPE {
         {type = "item", name = "gas-bladder", amount = 1},
     },
     results = {
-        {type = "fluid", name = "raw-gas", amount = 50}
-    }
+        {type = "fluid", name = "raw-gas", amount = 50},
+    },
 }:add_unlock("phagnot-mk02"):replace_category("gas-separator", "gas-refinery")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "subcritical-water-03",
     categories = {"heat-exchanger"},
@@ -140,64 +140,64 @@ RECIPE {
 }:add_unlock("biotech-mk02")
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "guar-nb",
     categories = {"guar"},
     enabled = false,
     energy_required = 50,
     ingredients = {
-        {type = "fluid", name = "tailings", amount = 200, fluidbox_index = 1},
-        {type = "item",  name = "guar-seeds",        amount = 40},
+        {type = "fluid", name = "tailings",   amount = 200, fluidbox_index = 1},
+        {type = "item",  name = "guar-seeds", amount = 40},
     },
     results = {
         {type = "item",  name = "nb-biomass",  amount = 10},
         {type = "fluid", name = "waste-water", amount = 50},
     },
     main_product = "nb-biomass",
-    icons = py.composite_icon("nb-biomass", "guar")
+    icons = py.composite_icon("nb-biomass", "guar"),
 }:add_unlock("phytomining-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "guar-nb-2",
     categories = {"guar"},
     enabled = false,
     energy_required = 40,
     ingredients = {
-        {type = "fluid", name = "tailings", amount = 200, fluidbox_index = 1},
-        {type = "item",  name = "guar-seeds",        amount = 40},
-        {type = "fluid", name = "chelator",          amount = 50,  fluidbox_index = 2},
+        {type = "fluid", name = "tailings",   amount = 200, fluidbox_index = 1},
+        {type = "item",  name = "guar-seeds", amount = 40},
+        {type = "fluid", name = "chelator",   amount = 50,  fluidbox_index = 2},
     },
     results = {
         {type = "item",  name = "nb-biomass",  amount = 20},
         {type = "fluid", name = "waste-water", amount = 80},
     },
     main_product = "nb-biomass",
-    icons = py.composite_icon("nb-biomass", "guar", nil, "chelator", nil)
+    icons = py.composite_icon("nb-biomass", "guar", nil, "chelator", nil),
 }:add_unlock("phytomining-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "guar-nb-3",
     categories = {"guar"},
     enabled = false,
     energy_required = 30,
     ingredients = {
-        {type = "fluid", name = "tailings", amount = 200, fluidbox_index = 1},
-        {type = "item",  name = "guar-seeds",        amount = 40},
-        {type = "fluid", name = "chelator",          amount = 50,  fluidbox_index = 2},
-        {type = "item",  name = "hmas",              amount = 1},
+        {type = "fluid", name = "tailings",   amount = 200, fluidbox_index = 1},
+        {type = "item",  name = "guar-seeds", amount = 40},
+        {type = "fluid", name = "chelator",   amount = 50,  fluidbox_index = 2},
+        {type = "item",  name = "hmas",       amount = 1},
     },
     results = {
         {type = "item",  name = "nb-biomass",  amount = 60},
         {type = "fluid", name = "waste-water", amount = 100},
     },
     main_product = "nb-biomass",
-    icons = py.composite_icon("nb-biomass", "guar", nil, "hmas", nil)
+    icons = py.composite_icon("nb-biomass", "guar", nil, "hmas", nil),
 }:add_unlock("phytomining-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "lab-instrument-2",
     categories = {"crafting"},
@@ -212,18 +212,18 @@ RECIPE {
         {type = "item", name = "rubber",               amount = 10},
     },
     results = {
-        {type = "item", name = "lab-instrument", amount = 4}
+        {type = "item", name = "lab-instrument", amount = 4},
     },
     main_product = "lab-instrument",
     icon = "__pycoalprocessinggraphics__/graphics/icons/mip/lab-05.png",
     icon_size = 64,
     subgroup = "py-items",
-    order = "o"
+    order = "o",
 }:add_unlock("electric-engine")
 
 RECIPE("fawogae-mk04-breeder"):replace_ingredient("iron-plate", "nb-biomass")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "flue-gas-3",
     categories = {"gas-refinery"},
@@ -239,7 +239,7 @@ RECIPE {
     --main_product = "casein-pulp-01",
 }:add_unlock("compost")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "stopper-2",
     categories = {"crafting"},
@@ -249,6 +249,6 @@ RECIPE {
         {type = "item", name = "rubber", amount = 1},
     },
     results = {
-        {type = "item", name = "stopper", amount = 2}
-    }
+        {type = "item", name = "stopper", amount = 2},
+    },
 }:add_unlock("rubber")

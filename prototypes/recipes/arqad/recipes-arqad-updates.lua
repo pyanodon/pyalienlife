@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arqad-propolis-02",
     categories = {"arqad"},
@@ -18,7 +18,7 @@ RECIPE {
     main_product = "arqad-propolis",
 }:add_unlock("cardial-hypopharynx")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "propolis-diesel-02",
     categories = {"olefin"},
@@ -36,7 +36,7 @@ RECIPE {
 
 --------royal jelly
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "jelly-to-kerosene-02",
     categories = {"olefin"},
@@ -52,7 +52,7 @@ RECIPE {
     --main_product = "tar",
 }:add_unlock("chromosome-infocrystalization")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arqad-jelly-02",
     categories = {"arqad"},
@@ -66,6 +66,6 @@ RECIPE {
     results = {
         {type = "item", name = "arqad-jelly-barrel", amount = 6}, --FUTURE USE IN PESTICIDE PRODUCTION--
     },
-    subgroup = "py-alienlife-arqad"
+    subgroup = "py-alienlife-arqad",
     --main_product = "arqad-jelly-barrel",
 }:add_unlock("chromosome-infocrystalization")

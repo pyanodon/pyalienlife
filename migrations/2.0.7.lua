@@ -13,7 +13,7 @@ if storage.farms then
     storage.next_farm_index = storage.next_farm_index or 1
 
     for _, surface in pairs(game.surfaces) do
-        for _, entity in pairs(surface.find_entities_filtered {type = "assembling-machine"}) do
+        for _, entity in pairs(surface.find_entities_filtered{type = "assembling-machine"}) do
             Farming.disable_machine(entity)
         end
     end

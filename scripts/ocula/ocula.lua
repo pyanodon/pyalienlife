@@ -21,10 +21,10 @@ local CHEST = defines.inventory.chest
 ---@field ipods table
 
 py.on_event(py.events.on_init(), function()
-    storage.incoming_oculua_items = storage.incoming_oculua_items or {} -- items on the way to a specific player
+    storage.incoming_oculua_items = storage.incoming_oculua_items or {}      -- items on the way to a specific player
     storage.should_run_oculua_code = storage.should_run_oculua_code or false -- whether this code should run, period
-    storage.oculuas = storage.oculuas or {} -- individual oculua data (transit)
-    storage.ipods = storage.ipods or {} -- individual ipod data (stations)
+    storage.oculuas = storage.oculuas or {}                                  -- individual oculua data (transit)
+    storage.ipods = storage.ipods or {}                                      -- individual ipod data (stations)
 end)
 
 function Oculua.set_target(oculua_data, target)
@@ -33,31 +33,31 @@ function Oculua.set_target(oculua_data, target)
         Oculua.go_home(oculua_data)
         return
     end
-    entity.commandable.set_command {
+    entity.commandable.set_command{
         type = defines.command.go_to_location,
         destination_entity = target,
         radius = Oculua.range,
-        distraction = defines.distraction.none
+        distraction = defines.distraction.none,
     }
     oculua_data.target = target
     entity.minable_flag = false
 end
 
 function Oculua.spawn_oculua(ipod_data, player)
-    ipod_data.inventory.remove {name = "ocula", count = 1}
+    ipod_data.inventory.remove{name = "ocula", count = 1}
     local ipod = ipod_data.entity
-    local oculua = ipod.surface.create_entity {
+    local oculua = ipod.surface.create_entity{
         name = "ocula",
         position = ipod.position,
         force = ipod.force,
-        create_build_effect_smoke = false
+        create_build_effect_smoke = false,
     }
     storage.oculuas[oculua.unit_number] = {
         entity = oculua,
         status = PICKING_UP,
         ipod = ipod,
         player = player,
-        inventory = game.create_inventory(Oculua.inventory_size)
+        inventory = game.create_inventory(Oculua.inventory_size),
     }
     ipod_data.active_oculua = ipod_data.active_oculua + 1
     return storage.oculuas[oculua.unit_number]
@@ -122,7 +122,7 @@ function Oculua.process_player(player)  -- #TODO fuck quality
 
             local ipod_data, network = Oculua.find_ipod(player, item)
             if not ipod_data then goto continue end
-            local pickup_point = network.select_pickup_point {name = item, position = ipod_data.entity.position, include_buffers = true}
+            local pickup_point = network.select_pickup_point{name = item, position = ipod_data.entity.position, include_buffers = true}
             if not pickup_point then goto continue end
             pickup_point = pickup_point.owner
             local inventory = pickup_point.get_inventory(CHEST)
@@ -144,23 +144,23 @@ end
 
 local target_offset = {0, -0.3}
 function Oculua.render_altmode_icon(oculua_data)
-    oculua_data.alt_mode_light = rendering.draw_sprite {
+    oculua_data.alt_mode_light = rendering.draw_sprite{
         sprite = "utility/entity_info_dark_background",
         target = oculua_data.entity,
         target_offset = target_offset,
         surface = oculua_data.entity.surface,
         only_in_alt_mode = true,
         x_scale = 0.9,
-        y_scale = 0.9
+        y_scale = 0.9,
     }.id
-    oculua_data.alt_mode = rendering.draw_sprite {
+    oculua_data.alt_mode = rendering.draw_sprite{
         sprite = "item/" .. oculua_data.item,
         target = oculua_data.entity,
         target_offset = target_offset,
         surface = oculua_data.entity.surface,
         only_in_alt_mode = true,
         x_scale = 1.2,
-        y_scale = 1.2
+        y_scale = 1.2,
     }.id
 end
 
@@ -180,7 +180,7 @@ end
 py.register_on_nth_tick(221, "Oculua221", "pyal", function()
     if not storage.should_run_oculua_code then return end -- Save on UPS if no ipods are built
     for _, player in pairs(game.connected_players) do
-        if player.character and player.get_requester_point()--[[@cast -?]].enabled and not player.force--[[@as LuaForce]].find_logistic_network_by_position(player.physical_position, player.surface) then
+        if player.character and player.get_requester_point() --[[@cast -?]].enabled and not player.force --[[@as LuaForce]].find_logistic_network_by_position(player.physical_position, player.surface) then
             Oculua.process_player(player)
         end
     end
@@ -188,24 +188,24 @@ py.register_on_nth_tick(221, "Oculua221", "pyal", function()
     for _, ipod_data in pairs(storage.ipods) do
         local ipod = ipod_data.entity
         if ipod_data.active_oculua == 0 and (not ipod_data.inventory.valid or ipod_data.inventory.is_empty()) then
-            rendering.draw_sprite {
+            rendering.draw_sprite{
                 sprite = "no_module_animal",
                 x_scale = 0.5,
                 y_scale = 0.5,
                 target = ipod,
                 surface = ipod.surface,
                 position = ipod.position,
-                time_to_live = 110
+                time_to_live = 110,
             }
         elseif not ipod.force.find_logistic_network_by_position(ipod.position, ipod.surface) then
-            rendering.draw_sprite {
+            rendering.draw_sprite{
                 sprite = "utility.too_far_from_roboport_icon",
                 x_scale = 0.5,
                 y_scale = 0.5,
                 target = ipod,
                 surface = ipod.surface,
                 position = ipod.position,
-                time_to_live = 110
+                time_to_live = 110,
             }
         end
     end
@@ -223,8 +223,8 @@ py.register_on_nth_tick(43, "Oculua43", "pyal", function()
             position = oculua.position,
             icon = {
                 type = "virtual",
-                name = "ocula-map-tag"
-            }
+                name = "ocula-map-tag",
+            },
         })
     end
 end)
@@ -241,7 +241,7 @@ function Oculua.clear_incoming_oculua_items(oculua_data)
         if network then
             network.insert(items)
         else
-            oculua.surface.spill_item_stack {position = oculua.position, stack = items, enable_looted = false, force = oculua.force, allow_belts = false}
+            oculua.surface.spill_item_stack{position = oculua.position, stack = items, enable_looted = false, force = oculua.force, allow_belts = false}
         end
     end
 
@@ -255,10 +255,10 @@ end
 
 function Oculua.wander(oculua_data)
     local oculua = oculua_data.entity
-    game.print {"oculua.wandering", math.floor(oculua.position.x * 10) / 10, math.floor(oculua.position.y * 10) / 10}
-    oculua.commandable.set_command {
+    game.print{"oculua.wandering", math.floor(oculua.position.x * 10) / 10, math.floor(oculua.position.y * 10) / 10}
+    oculua.commandable.set_command{
         type = defines.command.wander,
-        distraction = defines.distraction.none
+        distraction = defines.distraction.none,
     }
     oculua_data.target = nil
     oculua_data.status = WANDERING
@@ -276,11 +276,11 @@ function Oculua.go_home(oculua_data)
         Oculua.wander(oculua_data)
         return
     end
-    entity.commandable.set_command {
+    entity.commandable.set_command{
         type = defines.command.go_to_location,
         destination_entity = ipod,
         radius = 0.5,
-        distraction = defines.distraction.none
+        distraction = defines.distraction.none,
     }
     oculua_data.target = ipod
     oculua_data.status = RETURNING
@@ -319,8 +319,8 @@ py.on_event(defines.events.on_ai_command_completed, function(event)
             end
 
             -- collect items
-            local actual_inserted = oculua_data.inventory.insert({name = item_name, count = transfer_amount})
-            src_inv.remove({name = item_name, count = actual_inserted})
+            local actual_inserted = oculua_data.inventory.insert{name = item_name, count = transfer_amount}
+            src_inv.remove{name = item_name, count = actual_inserted}
             Oculua.fire_laser_beam(oculua_data)
             Oculua.render_altmode_icon(oculua_data)
             Oculua.set_target(oculua_data, character)
@@ -347,7 +347,7 @@ py.on_event(defines.events.on_ai_command_completed, function(event)
             end
 
             local inventory = ipod_data.inventory
-            local inserted_count = inventory.insert {name = "ocula", count = 1}
+            local inserted_count = inventory.insert{name = "ocula", count = 1}
             if inserted_count == 0 then
                 Oculua.wander(oculua_data); return
             end
@@ -363,7 +363,7 @@ py.on_event(defines.events.on_ai_command_completed, function(event)
 end)
 
 function Oculua.find_available_ipod(entity)
-    local ipods = entity.surface.find_entities_filtered {name = "ipod", force = entity.force_index, type = "container"}
+    local ipods = entity.surface.find_entities_filtered{name = "ipod", force = entity.force_index, type = "container"}
     for _, ipod in pairs(ipods) do
         local ipod_data = storage.ipods[ipod.unit_number]
         local inventory = ipod.get_inventory(CHEST)
@@ -381,14 +381,14 @@ end
 
 function Oculua.fire_laser_beam(oculua_data)
     local oculua = oculua_data.entity
-    oculua.surface.create_entity {
+    oculua.surface.create_entity{
         position = oculua.position,
         name = "ocula-beam",
         force = oculua.force,
         target = oculua_data.target,
         source = oculua,
         duration = 5,
-        source_offset = {0, -1}
+        source_offset = {0, -1},
     }
 end
 
@@ -406,7 +406,7 @@ py.on_event(py.events.on_built(), function(event)
         storage.oculuas[entity.unit_number] = {
             entity = entity,
             ipod = ipod,
-            inventory = game.create_inventory(Oculua.inventory_size)
+            inventory = game.create_inventory(Oculua.inventory_size),
         }
         Oculua.go_home(storage.oculuas[entity.unit_number])
     end

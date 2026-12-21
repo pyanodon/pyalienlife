@@ -1,12 +1,12 @@
 local recipe_gui = py.mod_data.recipe_gui --[[@as RecipeGUIData]]
 
-py.assert_type (
+py.assert_type(
     recipe_gui,
     "table",
     "ERROR: pY mod data [recipe_gui] is invalid"
 )
 
-py.assert_type (
+py.assert_type(
     recipe_gui.machines,
     "table",
     "ERROR: pY mod data [recipe_gui] has invalid machines"
@@ -17,7 +17,7 @@ RecipeGUI.permitted_recipes = {}
 RecipeGUI.machines = {}
 
 for machine in pairs(recipe_gui.machines) do
-    py.assert_type (
+    py.assert_type(
         machine,
         "string",
         "ERROR: pY mod data [recipe_gui] has invalid machine"
@@ -40,7 +40,7 @@ end
 
 RecipeGUI.permitted_recipes.parameters = nil
 
-py.assert_type (
+py.assert_type(
     recipe_gui.subgroups,
     "table",
     "ERROR: pY mod data [recipe_gui] has invalid subgroups"
@@ -49,7 +49,7 @@ py.assert_type (
 RecipeGUI.subgroups = {}
 
 for subgroup in pairs(recipe_gui.subgroups) do
-    py.assert_type (
+    py.assert_type(
         subgroup,
         "string",
         "ERROR: pY mod data [recipe_gui] has invalid subgroup"
@@ -68,14 +68,14 @@ for subgroup in pairs(recipe_gui.subgroups) do
             end
         end
     end
-    py.assert (
+    py.assert(
         RecipeGUI.subgroups[subgroup],
         "ERROR: pY mod data [recipe_gui] could not find item-subgroup or recipe to match provided [%s]",
         subgroup
     )
 end
 
-py.assert_type (
+py.assert_type(
     recipe_gui.alt_icons,
     "table",
     "ERROR: pY mod data [recipe_gui] has invalid alt_icons"
@@ -84,26 +84,26 @@ py.assert_type (
 RecipeGUI.alt_icons = {}
 
 for subgroup, alt in pairs(recipe_gui.alt_icons) do
-    py.assert_type (
+    py.assert_type(
         subgroup,
         "string",
         "ERROR: pY mod data [recipe_gui] has invalid alt icon subgroup"
     )
 
-    py.assert (
+    py.assert(
         RecipeGUI.subgroups[subgroup],
         "ERROR: pY mod data [recipe_gui] has invalid alt icon subgroup. [%s] is not a supported subgroup",
         subgroup
     )
 
-    py.assert_type (
+    py.assert_type(
         alt,
         "string",
         "ERROR: pY mod data [recipe_gui] has invalid alt icon for [%s]",
         subgroup
     )
 
-    py.assert (
+    py.assert(
         prototypes.item[alt] or prototypes.fluid[alt] or prototypes.recipe[alt],
         "ERROR: pY mod data [recipe_gui] has invalid alt icon for [%s]. No item, fluid, or recipe found for [%s]",
         subgroup, alt
@@ -131,7 +131,7 @@ for category in pairs(RecipeGUI.permitted_recipes) do
                 end
             end
         end
-        py.assert (
+        py.assert(
             RecipeGUI.permitted_recipes[category][r],
             "ERROR: pY mod data [recipe_gui] parse category [%s]: Could not find associated recipe selector group for recipe [%s] with subgroup [%s]",
             category, r, recipe.subgroup.name

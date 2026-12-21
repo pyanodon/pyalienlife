@@ -621,7 +621,7 @@ local P = {
     "Viridiana",
     "Vitalia",
     "Vittoria",
-    "Zita"
+    "Zita",
 }
 
 return P

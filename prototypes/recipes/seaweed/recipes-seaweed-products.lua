@@ -1,6 +1,6 @@
 --------------------------SEA WEED-----------------------
 
-py.autorecipes {
+py.autorecipes{
     name = "seaweed",
     categories = {"seaweed"},
     number_icons = true,
@@ -23,7 +23,7 @@ py.autorecipes {
                 {type = "fluid", name = "water-saline",   amount = 100,      fluidbox_index = 1},
                 {type = "fluid", name = "carbon-dioxide", amount = 100,      fluidbox_index = 3},
                 {type = "item",  name = "limestone",      amount = 2},
-                {type = "fluid", name = "water",          remove_item = true}
+                {type = "fluid", name = "water",          remove_item = true},
             },
             results = {
                 {type = "item", name = "seaweed", add_amount = 10},
@@ -60,13 +60,13 @@ py.autorecipes {
                 {type = "fluid", name = "carbon-dioxide", add_amount = 100},
                 {type = "item",  name = "fertilizer",     add_amount = 2},
                 {type = "item",  name = "iron-ore-dust",  add_amount = 2},
-                mods.pyhightech and {type = "item", name = "powdered-phosphate-rock", amount = 10} or nil
+                mods.pyhightech and {type = "item", name = "powdered-phosphate-rock", amount = 10} or nil,
             },
             results = {
                 {type = "item", name = "seaweed", add_amount = 60},
             },
             crafting_speed = 10,
             tech = "seaweed-mk05",
-        }
-    }
+        },
+    },
 }

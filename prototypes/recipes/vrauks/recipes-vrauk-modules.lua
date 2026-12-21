@@ -5,7 +5,7 @@
 --MK02--
 --DONE--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vrauks-mk02",
     categories = {"rc"},
@@ -22,7 +22,7 @@ RECIPE {
     },
     results = {
         {type = "item", name = "vrauks-mk02", amount = 1,     independent_probability = 0.005},
-        {type = "item", name = "vrauks",      amount_min = 1, amount_max = 50,    independent_probability = 0.05},
+        {type = "item", name = "vrauks",      amount_min = 1, amount_max = 50,                independent_probability = 0.05},
         {type = "item", name = "barrel",      amount = 5},
     },
     --main_product = "vrauks-mk02",
@@ -33,10 +33,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-vrauks",
-    order = "za"
+    order = "za",
 }:add_unlock("vrauks-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vrauks-mk02-breeder",
     categories = {"vrauks"},
@@ -53,7 +53,7 @@ RECIPE {
         {type = "item", name = "water-barrel",   amount = 5},
     },
     results = {
-        {type = "item", name = "vrauks-mk02", amount = 1, ignored_by_productivity = 1, ignored_by_stats = 1},
+        {type = "item", name = "vrauks-mk02", amount = 1, ignored_by_productivity = 1,   ignored_by_stats = 1},
         {type = "item", name = "vrauks-mk02", amount = 1, independent_probability = 0.95},
         {type = "item", name = "barrel",      amount = 5},
     },
@@ -65,10 +65,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-vrauks",
-    order = "za"
+    order = "za",
 }:add_unlock("vrauks-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vrauks-mk02-cocoon",
     categories = {"vrauks"},
@@ -96,13 +96,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-vrauks",
-    order = "za"
+    order = "za",
 }:add_unlock("vrauks-mk02")
 
 --MK03--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vrauks-mk03",
     categories = {"rc"},
@@ -120,7 +120,7 @@ RECIPE {
     },
     results = {
         {type = "item", name = "vrauks-mk03", amount = 1,     independent_probability = 0.004},
-        {type = "item", name = "vrauks-mk02", amount_min = 1, amount_max = 50,    independent_probability = 0.1},
+        {type = "item", name = "vrauks-mk02", amount_min = 1, amount_max = 50,                independent_probability = 0.1},
         {type = "item", name = "barrel",      amount = 5},
     },
     main_product = "vrauks-mk03",
@@ -131,10 +131,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-vrauks",
-    order = "zb"
+    order = "zb",
 }:add_unlock("vrauks-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vrauks-mk03-breeder",
     categories = {"vrauks"},
@@ -152,7 +152,7 @@ RECIPE {
         {type = "item", name = "water-barrel",    amount = 5},
     },
     results = {
-        {type = "item", name = "vrauks-mk03", amount = 1, ignored_by_productivity = 1, ignored_by_stats = 1},
+        {type = "item", name = "vrauks-mk03", amount = 1, ignored_by_productivity = 1,   ignored_by_stats = 1},
         {type = "item", name = "vrauks-mk03", amount = 1, independent_probability = 0.95},
         {type = "item", name = "barrel",      amount = 5},
     },
@@ -164,10 +164,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-vrauks",
-    order = "zb"
+    order = "zb",
 }:add_unlock("vrauks-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vrauks-mk03-cocoon",
     categories = {"vrauks"},
@@ -195,13 +195,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-vrauks",
-    order = "za"
+    order = "za",
 }:add_unlock("vrauks-mk03")
 
 --MK04--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vrauks-mk04",
     categories = {"rc"},
@@ -219,7 +219,7 @@ RECIPE {
     },
     results = {
         {type = "item", name = "vrauks-mk04", amount = 1,     independent_probability = 0.003},
-        {type = "item", name = "vrauks-mk03", amount_min = 1, amount_max = 50,    independent_probability = 0.2},
+        {type = "item", name = "vrauks-mk03", amount_min = 1, amount_max = 50,                independent_probability = 0.2},
         {type = "item", name = "barrel",      amount = 5},
     },
     --main_product = "vrauks-mk04",
@@ -230,10 +230,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-vrauks",
-    order = "zc"
+    order = "zc",
 }:add_unlock("vrauks-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vrauks-mk04-breeder",
     categories = {"vrauks"},
@@ -251,7 +251,7 @@ RECIPE {
         {type = "item", name = "water-barrel",    amount = 5},
     },
     results = {
-        {type = "item", name = "vrauks-mk04", amount = 1, ignored_by_productivity = 1, ignored_by_stats = 1},
+        {type = "item", name = "vrauks-mk04", amount = 1, ignored_by_productivity = 1,   ignored_by_stats = 1},
         {type = "item", name = "vrauks-mk04", amount = 1, independent_probability = 0.95},
         {type = "item", name = "barrel",      amount = 5},
     },
@@ -263,10 +263,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-vrauks",
-    order = "zc"
+    order = "zc",
 }:add_unlock("vrauks-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vrauks-mk04-cocoon",
     categories = {"vrauks"},
@@ -294,5 +294,5 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-vrauks",
-    order = "za"
+    order = "za",
 }:add_unlock("vrauks-mk04")

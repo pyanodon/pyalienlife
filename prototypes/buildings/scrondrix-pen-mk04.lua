@@ -1,6 +1,6 @@
 local MODULE_SLOTS = 24
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "scrondrix-pen-mk04",
     energy_required = 0.5,
@@ -14,11 +14,11 @@ RECIPE {
         {type = "item", name = "agzn-alloy",         amount = 40},
     },
     results = {
-        {type = "item", name = "scrondrix-pen-mk04", amount = 1}
-    }
+        {type = "item", name = "scrondrix-pen-mk04", amount = 1},
+    },
 }:add_unlock("land-animals-mk04")
 
-ITEM {
+ITEM{
     type = "item",
     name = "scrondrix-pen-mk04",
     icon = "__pyalienlifegraphics__/graphics/icons/scrondrix-pen-mk04.png",
@@ -27,10 +27,10 @@ ITEM {
     subgroup = "py-alienlife-farm-buildings-mk04",
     order = "d",
     place_result = "scrondrix-pen-mk04",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "scrondrix-pen-mk04",
     icon = "__pyalienlifegraphics__/graphics/icons/scrondrix-pen-mk04.png",
@@ -52,7 +52,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 3
+            pollution = 3,
         },
     },
     energy_usage = "900kW",
@@ -69,8 +69,8 @@ ENTITY {
                     line_length = 15,
                     width = 128,
                     height = 128,
-                    animation_speed = 0.32
-                }
+                    animation_speed = 0.32,
+                },
             },
             {
                 north_position = {-3.1, -1.0},
@@ -83,8 +83,8 @@ ENTITY {
                     line_length = 15,
                     width = 128,
                     height = 128,
-                    animation_speed = 0.32
-                }
+                    animation_speed = 0.32,
+                },
             },
             {
                 north_position = {3.4, -2.2},
@@ -97,8 +97,8 @@ ENTITY {
                     line_length = 10,
                     width = 160,
                     height = 128,
-                    animation_speed = 0.32
-                }
+                    animation_speed = 0.32,
+                },
             },
             {
                 north_position = {1.8, -1.0},
@@ -111,8 +111,8 @@ ENTITY {
                     line_length = 10,
                     width = 64,
                     height = 96,
-                    animation_speed = 0.32
-                }
+                    animation_speed = 0.32,
+                },
             },
             {
                 north_position = {0.0, -0.1},
@@ -125,8 +125,8 @@ ENTITY {
                     line_length = 15,
                     width = 96,
                     height = 64,
-                    animation_speed = 0.32
-                }
+                    animation_speed = 0.32,
+                },
             },
             {
                 north_position = {-2.2, 1.1},
@@ -139,8 +139,8 @@ ENTITY {
                     line_length = 15,
                     width = 96,
                     height = 96,
-                    animation_speed = 0.32
-                }
+                    animation_speed = 0.32,
+                },
             },
             {
                 north_position = {1.1, 1.8},
@@ -153,8 +153,8 @@ ENTITY {
                     line_length = 10,
                     width = 96,
                     height = 64,
-                    animation_speed = 0.32
-                }
+                    animation_speed = 0.32,
+                },
             },
             {
                 north_position = {-3.9, 2.3},
@@ -168,8 +168,8 @@ ENTITY {
                     line_length = 10,
                     width = 64,
                     height = 128,
-                    animation_speed = 0.32
-                }
+                    animation_speed = 0.32,
+                },
             },
             {
                 north_position = util.by_pixel(16, -34),
@@ -183,7 +183,7 @@ ENTITY {
                     width = 384,
                     height = 427,
                     --animation_speed = 0.5
-                }
+                },
             },
         },
         animation = {
@@ -194,7 +194,7 @@ ENTITY {
                     height = 427,
                     frame_count = 1,
                     line_length = 1,
-                    shift = util.by_pixel(16, -34)
+                    shift = util.by_pixel(16, -34),
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/scrondrix-pen/raw-mask.png",
@@ -203,9 +203,9 @@ ENTITY {
                     frame_count = 1,
                     line_length = 1,
                     shift = util.by_pixel(16, -34),
-                    tint = {r = 1.0, g = 0.0, b = 1.0, a = 1.0}
+                    tint = {r = 1.0, g = 0.0, b = 1.0, a = 1.0},
                 },
-            }
+            },
         },
     },
 
@@ -213,5 +213,5 @@ ENTITY {
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/scrondrix-pen.ogg", volume = 0.75},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/scrondrix-pen.ogg", volume = 0.3},
-    }
+    },
 }

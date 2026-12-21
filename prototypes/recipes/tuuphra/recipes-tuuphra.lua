@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tuuphra-sample",
     categories = {"nursery"},
@@ -20,10 +20,10 @@ RECIPE {
     results = {
         {type = "item", name = "tuuphra", amount = 2},
     },
-    icons = py.composite_icon("tuuphra", "tuuphra-codex")
+    icons = py.composite_icon("tuuphra", "tuuphra-codex"),
 }:add_unlock("tuuphra")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tuuphra-codex",
     categories = {"crafting"},
@@ -40,7 +40,7 @@ RECIPE {
     },
 }:add_unlock("tuuphra")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "earth-potato-sample",
     categories = {"data-array"},
@@ -60,7 +60,7 @@ RECIPE {
 
 -----SEEDS----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tuuphra-seeds",
     categories = {"nursery"},
@@ -70,11 +70,11 @@ RECIPE {
         {type = "item", name = "tuuphra", amount = 2},
     },
     results = {
-        {type = "item", name = "tuuphra-seeds", amount = 8}
+        {type = "item", name = "tuuphra-seeds", amount = 8},
     },
 }:add_unlock("tuuphra")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "replicator-tuuphra",
     categories = {"advanced-crafting"},
@@ -93,4 +93,4 @@ RECIPE {
     results = {
         {type = "item", name = "replicator-tuuphra", amount = 1},
     },
-}:add_unlock("mega-farm-tuuphra"):add_ingredient {type = "item", name = "nems", amount = 10}:add_ingredient {type = "item", name = "carbon-nanotube", amount = 10}
+}:add_unlock("mega-farm-tuuphra"):add_ingredient{type = "item", name = "nems", amount = 10}:add_ingredient{type = "item", name = "carbon-nanotube", amount = 10}

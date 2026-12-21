@@ -1,21 +1,21 @@
 if data then
-    data:extend {
+    data:extend{
         {
             type = "fuel-category",
-            name = "bio-reactor-1"
+            name = "bio-reactor-1",
         },
         {
             type = "fuel-category",
-            name = "bio-reactor-2"
+            name = "bio-reactor-2",
         },
         {
             type = "fuel-category",
-            name = "bio-reactor-3"
+            name = "bio-reactor-3",
         },
         {
             type = "recipe-category",
-            name = "advanced-bio-reactor"
-        }
+            name = "advanced-bio-reactor",
+        },
     }
     data.raw.item["xeno-egg"].fuel_value = "1.2MJ"
     data.raw.item["xeno-egg"].fuel_categories = {"bio-reactor-1"}
@@ -33,8 +33,8 @@ if data then
                 entity.next_upgrade = "advanced-bio-reactor-mk0" .. i + 1 .. "-turd" .. j
             end
             entity.crafting_speed = entity.crafting_speed * 2
-            local old_module_slots = entity.module_slots--[[@as integer]]
-            entity.module_slots = math.floor(entity.module_slots--[[@cast -?]] * 1.7)
+            local old_module_slots = entity.module_slots --[[@as integer]]
+            entity.module_slots = math.floor(entity.module_slots --[[@cast -?]] * 1.7)
             if entity.module_slots == old_module_slots then
                 entity.module_slots = entity.module_slots + 1
             end
@@ -43,7 +43,7 @@ if data then
             entity.localised_name = {"entity-name." .. name}
             entity.placeable_by = {item = name, count = 1}
             entity.localised_description = entity.localised_description or {"entity-description." .. name}
-            table.insert(entity.flags--[[@cast -?]], "not-in-made-in")
+            table.insert(entity.flags --[[@cast -?]], "not-in-made-in")
             entity.energy_source = {
                 type = "burner",
                 fuel_categories = {"bio-reactor-" .. j},
@@ -51,15 +51,15 @@ if data then
                 fuel_inventory_size = 1,
                 burnt_inventory_size = 1,
                 emissions_per_minute = {
-                    pollution = 0.06
+                    pollution = 0.06,
                 },
             }
             entity.energy_usage = "1kW"
-            data:extend {entity}
+            data:extend{entity}
         end
     end
 
-    data:extend {
+    data:extend{
         {
             type = "recipe",
             name = "path-1-advanced-recipe",
@@ -97,7 +97,7 @@ if data then
     }
 
     local path3 = RECIPE("chitosan"):copy("path-3-advanced-recipe"):extend()
-    path3.ingredients--[[@cast -?]][3] = {type = "fluid", name = "blood", amount = 50}
+    path3.ingredients --[[@cast -?]][3] = {type = "fluid", name = "blood", amount = 50}
     path3:replace_category("bio-reactor", "advanced-bio-reactor")
 end
 
@@ -128,8 +128,8 @@ return {
                 {"py-science-pack-4",       1},
                 {"utility-science-pack",    1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -156,7 +156,7 @@ return {
                 {type = "machine-replacement", old = "bio-reactor-mk03",         new = "advanced-bio-reactor-mk03-turd2"},
                 {type = "machine-replacement", old = "bio-reactor-mk04",         new = "advanced-bio-reactor-mk04-turd2"},
                 {type = "unlock-recipe",       recipe = "path-2-advanced-recipe"},
-            }
+            },
         },
         {
             name = "jacket",
@@ -169,8 +169,8 @@ return {
                 {type = "machine-replacement", old = "bio-reactor-mk03",         new = "advanced-bio-reactor-mk03-turd3"},
                 {type = "machine-replacement", old = "bio-reactor-mk04",         new = "advanced-bio-reactor-mk04-turd3"},
                 {type = "unlock-recipe",       recipe = "path-3-advanced-recipe"},
-            }
-        }
+            },
+        },
     },
     module_category = "bio-reactor",
 }

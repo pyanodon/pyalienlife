@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fwf-mk01",
     energy_required = 1,
@@ -11,11 +11,11 @@ RECIPE {
         {type = "item", name = "iron-gear-wheel",    amount = 20},
     },
     results = {
-        {type = "item", name = "fwf-mk01", amount = 1}
-    }
+        {type = "item", name = "fwf-mk01", amount = 1},
+    },
 }:add_unlock("wood-processing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fwf-mk02",
     energy_required = 1,
@@ -30,11 +30,11 @@ RECIPE {
         {type = "item", name = "advanced-circuit", amount = 20},
     },
     results = {
-        {type = "item", name = "fwf-mk02", amount = 1}
-    }
-}:add_unlock("botany-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 30}
+        {type = "item", name = "fwf-mk02", amount = 1},
+    },
+}:add_unlock("botany-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 30}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fwf-mk03",
     energy_required = 1,
@@ -49,11 +49,11 @@ RECIPE {
         {type = "item", name = "processing-unit",       amount = 40},
     },
     results = {
-        {type = "item", name = "fwf-mk03", amount = 1}
-    }
-}:add_unlock("botany-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 50}
+        {type = "item", name = "fwf-mk03", amount = 1},
+    },
+}:add_unlock("botany-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 50}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fwf-mk04",
     energy_required = 1,
@@ -67,8 +67,8 @@ RECIPE {
         {type = "item", name = "control-unit",    amount = 40},
     },
     results = {
-        {type = "item", name = "fwf-mk04", amount = 1}
-    }
+        {type = "item", name = "fwf-mk04", amount = 1},
+    },
 }:add_unlock("botany-mk04")
 
 local function working_visualizations()
@@ -79,7 +79,7 @@ local function working_visualizations()
             height = 64,
             line_length = 4,
             frame_count = 135,
-            shift = util.by_pixel(0, 240)
+            shift = util.by_pixel(0, 240),
         },
         {
             filename = "__pyalienlifegraphics__/graphics/entity/fwf/left-fill.png",
@@ -87,7 +87,7 @@ local function working_visualizations()
             height = 544 - 32,
             frame_count = 1,
             repeat_count = 135,
-            shift = util.by_pixel(-256, -64 + 16)
+            shift = util.by_pixel(-256, -64 + 16),
         },
         {
             filename = "__pyalienlifegraphics__/graphics/entity/fwf/right-fill.png",
@@ -95,7 +95,7 @@ local function working_visualizations()
             height = 544 - 32,
             frame_count = 1,
             repeat_count = 135,
-            shift = util.by_pixel(256, -64 + 16)
+            shift = util.by_pixel(256, -64 + 16),
         },
         {
             filename = "__pyalienlifegraphics__/graphics/entity/fwf/1.png",
@@ -103,7 +103,7 @@ local function working_visualizations()
             height = 544 - 32,
             line_length = 45,
             frame_count = 135,
-            shift = util.by_pixel(-224, -64 + 16)
+            shift = util.by_pixel(-224, -64 + 16),
         },
         {
             filename = "__pyalienlifegraphics__/graphics/entity/fwf/2.png",
@@ -111,7 +111,7 @@ local function working_visualizations()
             height = 544 - 32,
             line_length = 45,
             frame_count = 135,
-            shift = util.by_pixel(-192, -64 + 16)
+            shift = util.by_pixel(-192, -64 + 16),
         },
         {
             filename = "__pyalienlifegraphics__/graphics/entity/fwf/3.png",
@@ -119,7 +119,7 @@ local function working_visualizations()
             height = 544 - 32,
             line_length = 45,
             frame_count = 135,
-            shift = util.by_pixel(-160, -64 + 16)
+            shift = util.by_pixel(-160, -64 + 16),
         },
         {
             filename = "__pyalienlifegraphics__/graphics/entity/fwf/4.png",
@@ -127,7 +127,7 @@ local function working_visualizations()
             height = 544 - 32,
             line_length = 45,
             frame_count = 135,
-            shift = util.by_pixel(-128, -64 + 16)
+            shift = util.by_pixel(-128, -64 + 16),
         },
         {
             filename = "__pyalienlifegraphics__/graphics/entity/fwf/5.png",
@@ -135,7 +135,7 @@ local function working_visualizations()
             height = 544 - 32,
             line_length = 45,
             frame_count = 135,
-            shift = util.by_pixel(-96, -64 + 16)
+            shift = util.by_pixel(-96, -64 + 16),
         },
         {
             filename = "__pyalienlifegraphics__/graphics/entity/fwf/6.png",
@@ -143,7 +143,7 @@ local function working_visualizations()
             height = 544 - 32,
             line_length = 45,
             frame_count = 135,
-            shift = util.by_pixel(-64, -64 + 16)
+            shift = util.by_pixel(-64, -64 + 16),
         },
         {
             filename = "__pyalienlifegraphics__/graphics/entity/fwf/7.png",
@@ -151,7 +151,7 @@ local function working_visualizations()
             height = 544 - 32,
             line_length = 45,
             frame_count = 135,
-            shift = util.by_pixel(-32, -64 + 16)
+            shift = util.by_pixel(-32, -64 + 16),
         },
         {
             filename = "__pyalienlifegraphics__/graphics/entity/fwf/8.png",
@@ -159,7 +159,7 @@ local function working_visualizations()
             height = 544 - 32,
             line_length = 45,
             frame_count = 135,
-            shift = util.by_pixel(0, -64 + 16)
+            shift = util.by_pixel(0, -64 + 16),
         },
         {
             filename = "__pyalienlifegraphics__/graphics/entity/fwf/9.png",
@@ -167,7 +167,7 @@ local function working_visualizations()
             height = 544 - 32,
             line_length = 45,
             frame_count = 135,
-            shift = util.by_pixel(32, -64 + 16)
+            shift = util.by_pixel(32, -64 + 16),
         },
         {
             filename = "__pyalienlifegraphics__/graphics/entity/fwf/10.png",
@@ -175,7 +175,7 @@ local function working_visualizations()
             height = 544 - 32,
             line_length = 45,
             frame_count = 135,
-            shift = util.by_pixel(64, -64 + 16)
+            shift = util.by_pixel(64, -64 + 16),
         },
         {
             filename = "__pyalienlifegraphics__/graphics/entity/fwf/11.png",
@@ -183,7 +183,7 @@ local function working_visualizations()
             height = 544 - 32,
             line_length = 45,
             frame_count = 135,
-            shift = util.by_pixel(96, -64 + 16)
+            shift = util.by_pixel(96, -64 + 16),
         },
         {
             filename = "__pyalienlifegraphics__/graphics/entity/fwf/12.png",
@@ -191,7 +191,7 @@ local function working_visualizations()
             height = 544 - 32,
             line_length = 45,
             frame_count = 135,
-            shift = util.by_pixel(128, -64 + 16)
+            shift = util.by_pixel(128, -64 + 16),
         },
         {
             filename = "__pyalienlifegraphics__/graphics/entity/fwf/13.png",
@@ -200,7 +200,7 @@ local function working_visualizations()
             line_length = 45,
             frame_count = 135,
             run_mode = "backward",
-            shift = util.by_pixel(160, -64 + 16)
+            shift = util.by_pixel(160, -64 + 16),
         },
         {
             filename = "__pyalienlifegraphics__/graphics/entity/fwf/14.png",
@@ -208,7 +208,7 @@ local function working_visualizations()
             height = 544 - 32,
             line_length = 45,
             frame_count = 135,
-            shift = util.by_pixel(192, -64 + 16)
+            shift = util.by_pixel(192, -64 + 16),
         },
         {
             filename = "__pyalienlifegraphics__/graphics/entity/fwf/15.png",
@@ -216,8 +216,8 @@ local function working_visualizations()
             height = 544 - 32,
             line_length = 45,
             frame_count = 135,
-            shift = util.by_pixel(224, -64 + 16)
-        }
+            shift = util.by_pixel(224, -64 + 16),
+        },
     }
     return {{animation = {layers = working_visualizations}}}
 end
@@ -230,7 +230,7 @@ for i = 1, 4 do
     local icon_size = 64
     local MODULE_SLOTS = 10 * i
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -239,10 +239,10 @@ for i = 1, 4 do
         subgroup = "py-alienlife-farm-buildings-mk0" .. i,
         order = "e",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -265,11 +265,11 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = -35 * i
+                pollution = -35 * i,
             },
         },
         energy_usage = (i == 1) and "450kW" or (i .. "MW"),
-        graphics_set = py.finite_state_machine_working_visualisations {
+        graphics_set = py.finite_state_machine_working_visualisations{
             states = {
                 {
                     name = "idle",
@@ -282,21 +282,21 @@ for i = 1, 4 do
                     next_active = "active-2",
                     next_inactive = "active-2",
                     frame_sequence = py.range(121, 135),
-                    speed = 0.8
+                    speed = 0.8,
                 },
                 {
                     name = "active-2",
                     next_active = "active-3",
                     next_inactive = "active-3",
                     frame_sequence = py.range(1, 49),
-                    speed = 0.8
+                    speed = 0.8,
                 },
                 {
                     name = "active-3",
                     next_active = "idle",
                     next_inactive = "idle",
                     frame_sequence = py.range(50, 119),
-                    speed = 0.8
+                    speed = 0.8,
                 },
             },
             working_visualisations = working_visualizations(),
@@ -309,21 +309,21 @@ for i = 1, 4 do
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {1.0, 7.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "input", position = {1.0, 7.0}, direction = defines.direction.south}},
             },
             {
                 production_type = "input",
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {-1.0, 7.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "input", position = {-1.0, 7.0}, direction = defines.direction.south}},
             },
             {
                 production_type = "output",
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {1.0, -7.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "output", position = {1.0, -7.0}, direction = defines.direction.north}},
             },
         },
         impact_category = "metal-large",
@@ -332,6 +332,6 @@ for i = 1, 4 do
             fade_out_ticks = 60,
             sound = {filename = "__pyalienlifegraphics__/sounds/fwf.ogg", volume = 1.5},
             idle_sound = {filename = "__pyalienlifegraphics__/sounds/fwf-idle.ogg", volume = 0.5},
-        }
+        },
     }
 end

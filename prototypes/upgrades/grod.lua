@@ -1,5 +1,5 @@
 if data then
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("grod-1"):copy(),
         RECIPE("grod-2"):copy(),
         RECIPE("grod-3"):copy(),
@@ -7,7 +7,7 @@ if data then
     } do
         recipe.name = recipe.name .. "-pressured"
         recipe:remove_ingredient("water")
-        recipe:add_ingredient {name = "pressured-water", amount = 2000, type = "fluid", fluidbox_index = 1}
+        recipe:add_ingredient{name = "pressured-water", amount = 2000, type = "fluid", fluidbox_index = 1}
         recipe:remove_ingredient("soil")
         recipe:remove_ingredient("urea")
         recipe:remove_ingredient("pesticide-mk01")
@@ -19,7 +19,7 @@ if data then
         recipe:extend()
     end
 
-    for recipe, result in pairs {
+    for recipe, result in pairs{
         [RECIPE("grod-al"):copy()] = "al-biomass",
         [RECIPE("grod-al-2"):copy()] = "al-biomass",
         [RECIPE("grod-al-3"):copy()] = "al-biomass",
@@ -36,7 +36,7 @@ if data then
         recipe:extend()
     end
 
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("grod-1"):copy(),
         RECIPE("grod-2"):copy(),
         RECIPE("grod-3"):copy(),
@@ -49,7 +49,7 @@ if data then
 
     local seeds = RECIPE("grod-seeds"):copy("grod-seeds-heavy-water"):extend()
     seeds.main_product = "grod-seeds"
-    seeds:add_result {type = "fluid", name = "flavonoids", amount = 160}
+    seeds:add_result{type = "fluid", name = "flavonoids", amount = 160}
 end
 
 return {
@@ -74,8 +74,8 @@ return {
                 {"py-science-pack-2",       1},
                 {"chemical-science-pack",   1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -105,7 +105,7 @@ return {
                 {old = "grod-al-3", new = "grod-al-3-tailings", type = "recipe-replacement"},
                 {old = "grod-pb-3", new = "grod-pb-3-tailings", type = "recipe-replacement"},
                 {old = "grod-sn-3", new = "grod-sn-3-tailings", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "carbide-c",
@@ -119,8 +119,8 @@ return {
                 {old = "grod-2",     new = "grod-2-dry",             type = "recipe-replacement"},
                 {old = "grod-3",     new = "grod-3-dry",             type = "recipe-replacement"},
                 {old = "grod-4",     new = "grod-4-dry",             type = "recipe-replacement"},
-            }
-        }
+            },
+        },
     },
-    module_category = "grod"
+    module_category = "grod",
 }

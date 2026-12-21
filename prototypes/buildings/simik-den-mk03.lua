@@ -1,6 +1,6 @@
 local MODULE_SLOTS = 15
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-den-mk03",
     energy_required = 0.5,
@@ -11,14 +11,14 @@ RECIPE {
         {type = "item", name = "low-density-structure", amount = 20},
         {type = "item", name = "ticocr-alloy",          amount = 30},
         {type = "item", name = "electric-engine-unit",  amount = 4},
-        {type = "item", name = "processing-unit",       amount = 30}
+        {type = "item", name = "processing-unit",       amount = 30},
     },
     results = {
-        {type = "item", name = "simik-den-mk03", amount = 1}
-    }
+        {type = "item", name = "simik-den-mk03", amount = 1},
+    },
 }:add_unlock("land-animals-mk04")
 
-ITEM {
+ITEM{
     type = "item",
     name = "simik-den-mk03",
     icon = "__pyalienlifegraphics2__/graphics/icons/simik-den-mk03.png",
@@ -27,10 +27,10 @@ ITEM {
     subgroup = "py-alienlife-farm-buildings-mk03",
     order = "d",
     place_result = "simik-den-mk03",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "simik-den-mk03",
     icon = "__pyalienlifegraphics2__/graphics/icons/simik-den-mk03.png",
@@ -53,7 +53,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 2
+            pollution = 2,
         },
     },
     energy_usage = "800kW",
@@ -72,8 +72,8 @@ ENTITY {
                     height = 288,
                     line_length = 9,
                     animation_speed = 0.4,
-                    priority = "medium"
-                }
+                    priority = "medium",
+                },
             },
             --LAVA POP
             {
@@ -88,8 +88,8 @@ ENTITY {
                     height = 128,
                     line_length = 10,
                     animation_speed = 0.4,
-                    priority = "medium"
-                }
+                    priority = "medium",
+                },
             },
             --LAVA TOP
             {
@@ -104,8 +104,8 @@ ENTITY {
                     height = 128,
                     line_length = 13,
                     animation_speed = 0.4,
-                    priority = "high"
-                }
+                    priority = "high",
+                },
             },
             --ROAR
             {
@@ -120,8 +120,8 @@ ENTITY {
                     height = 128,
                     line_length = 12,
                     animation_speed = 0.4,
-                    priority = "medium"
-                }
+                    priority = "medium",
+                },
             },
             --LEFT
             {
@@ -136,8 +136,8 @@ ENTITY {
                     height = 128,
                     line_length = 5,
                     animation_speed = 0.4,
-                    priority = "medium"
-                }
+                    priority = "medium",
+                },
             },
             --ENCLOSURE-OVER
             {
@@ -151,8 +151,8 @@ ENTITY {
                     height = 576,
                     frame_count = 1,
                     shift = util.by_pixel(0, 0),
-                    priority = "high"
-                }
+                    priority = "high",
+                },
             },
             --POOF-1
             {
@@ -167,8 +167,8 @@ ENTITY {
                     height = 192,
                     line_length = 10,
                     animation_speed = 0.35,
-                    priority = "medium"
-                }
+                    priority = "medium",
+                },
             },
             --POOF-2
             {
@@ -183,8 +183,8 @@ ENTITY {
                     height = 160,
                     line_length = 20,
                     animation_speed = 0.35,
-                    priority = "medium"
-                }
+                    priority = "medium",
+                },
             },
         },
         animation = {
@@ -196,7 +196,7 @@ ENTITY {
                     height = 576,
                     frame_count = 1,
                     shift = util.by_pixel(0, 0),
-                    priority = "low"
+                    priority = "low",
                 },
                 --ENCLOSURE
                 {
@@ -205,7 +205,7 @@ ENTITY {
                     height = 576,
                     frame_count = 1,
                     shift = util.by_pixel(0, 0),
-                    priority = "low"
+                    priority = "low",
                 },
                 --MASK
                 {
@@ -215,14 +215,14 @@ ENTITY {
                     frame_count = 1,
                     shift = util.by_pixel(0, 0),
                     priority = "low",
-                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0}
+                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0},
                 },
-            }
+            },
         },
     },
     impact_category = "metal-large",
     working_sound = {
-        sound = {filename = "__pyalienlifegraphics2__/sounds/simik-den.ogg", volume = 0.90, audible_distance_modifier = 0.35,},
+        sound = {filename = "__pyalienlifegraphics2__/sounds/simik-den.ogg", volume = 0.90, audible_distance_modifier = 0.35},
     },
     fluid_boxes_off_when_no_fluid_recipe = true,
     fluid_boxes = {
@@ -234,9 +234,9 @@ ENTITY {
             volume = 100,
             pipe_connections = {
                 {flow_direction = "input", position = {0.5, -7.5},  direction = defines.direction.north},
-                {flow_direction = "input", position = {-0.5, -7.5}, direction = defines.direction.north}
+                {flow_direction = "input", position = {-0.5, -7.5}, direction = defines.direction.north},
             },
-            secondary_draw_orders = {north = -1}
+            secondary_draw_orders = {north = -1},
         },
     },
 }

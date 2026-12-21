@@ -1,5 +1,5 @@
 if data then
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("Scrondrix-1"):copy(),
         RECIPE("Scrondrix-2"):copy(),
         RECIPE("Scrondrix-3"):copy(),
@@ -15,16 +15,16 @@ if data then
         if i > 4 and i < 8 then recipe.localised_name = {"recipe-name." .. recipe.name} end
         recipe.name = recipe.name .. "-boron"
         local _, removed = recipe:remove_ingredient("water-barrel")
-        recipe:add_ingredient {type = "item", name = "boric-acid-barrel", amount = removed--[[@as int]]}
+        recipe:add_ingredient{type = "item", name = "boric-acid-barrel", amount = removed --[[@as int]]}
         if i > 4 and i < 8 then
             ---@diagnostic disable-next-line: need-check-nil
             recipe.results[1].independent_probability = recipe.results[1].independent_probability * 1.5
-            recipe.energy_required = recipe.energy_required--[[@cast -?]] * 0.75
+            recipe.energy_required = recipe.energy_required --[[@cast -?]] * 0.75
         end
         recipe:extend()
     end
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("Scrondrix-1"):copy(),
         RECIPE("Scrondrix-2"):copy(),
         RECIPE("Scrondrix-3"):copy(),
@@ -48,7 +48,7 @@ if data then
         if i > 4 and i < 8 then
             ---@diagnostic disable-next-line: need-check-nil
             recipe.results[1].independent_probability = recipe.results[1].independent_probability * 0.75
-            recipe.energy_required = recipe.energy_required--[[@cast -?]] * 1.5
+            recipe.energy_required = recipe.energy_required --[[@cast -?]] * 1.5
         end
         recipe:extend()
     end
@@ -59,7 +59,7 @@ if data then
     brains:multiply_result_amount("pineal-gland", 0.25)
 
     local experimental = RECIPE("Caged-scrondrix-9"):copy("scrondrix-experimental-treatment"):extend()
-    experimental:add_ingredient {name = "arthurian-codex", amount = 1, type = "item"}
+    experimental:add_ingredient{name = "arthurian-codex", amount = 1, type = "item"}
     experimental.results = {
         {name = "bones",                 amount = 1,     type = "item",  independent_probability = 0.6},
         {name = "cage",                  amount = 1,     type = "item",  independent_probability = 0.6},
@@ -89,8 +89,8 @@ return {
                 {"logistic-science-pack",   1},
                 {"chemical-science-pack",   1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -130,7 +130,7 @@ return {
                 {old = "scrondrix-mk02",  new = "scrondrix-mk02-vegan",  type = "recipe-replacement"},
                 {old = "scrondrix-mk03",  new = "scrondrix-mk03-vegan",  type = "recipe-replacement"},
                 {old = "scrondrix-mk04",  new = "scrondrix-mk04-vegan",  type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "neuron",
@@ -140,8 +140,8 @@ return {
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
                 {old = "ex-bra-scro",       new = "scrondrix-brain-slaughterhouse-ex", type = "recipe-replacement"},
                 {old = "Caged-scrondrix-9", new = "scrondrix-experimental-treatment",  type = "recipe-replacement"},
-            }
-        }
+            },
+        },
     },
-    module_category = "scrondrix"
+    module_category = "scrondrix",
 }

@@ -1,7 +1,7 @@
 local item_icon = "__pyalienlifegraphics3__/graphics/icons/thikat.png"
 local time_taken_for_thikats_to_mine = 4
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "thikat",
     energy_required = 180,
@@ -17,10 +17,10 @@ RECIPE {
         {type = "item",  name = "cdna",                 amount = 3},
         {type = "fluid", name = "fetal-serum",          amount = 300},
     },
-    results = {{type = "item", name = "thikat", amount = 1}}
-}:add_unlock {"nexelit-mk02"}
+    results = {{type = "item", name = "thikat", amount = 1}},
+}:add_unlock{"nexelit-mk02"}
 
-ITEM {
+ITEM{
     type = "module",
     name = "thikat",
     icon = item_icon,
@@ -47,7 +47,7 @@ local running_animation = {
                 "__pyalienlifegraphics3__/graphics/entity/thikat/w5.png",
                 "__pyalienlifegraphics3__/graphics/entity/thikat/w6.png",
                 "__pyalienlifegraphics3__/graphics/entity/thikat/w7.png",
-                "__pyalienlifegraphics3__/graphics/entity/thikat/w8.png"
+                "__pyalienlifegraphics3__/graphics/entity/thikat/w8.png",
             },
             slice = 6,
             lines_per_file = 5,
@@ -57,7 +57,7 @@ local running_animation = {
             frame_count = 30,
             direction_count = 8,
             scale = 1.15,
-            shift = util.mul_shift(util.by_pixel(-0, -0), 0.5)
+            shift = util.mul_shift(util.by_pixel(-0, -0), 0.5),
         },
         {
             filenames = {
@@ -68,7 +68,7 @@ local running_animation = {
                 "__pyalienlifegraphics3__/graphics/entity/thikat/wao5.png",
                 "__pyalienlifegraphics3__/graphics/entity/thikat/wao6.png",
                 "__pyalienlifegraphics3__/graphics/entity/thikat/wao7.png",
-                "__pyalienlifegraphics3__/graphics/entity/thikat/wao8.png"
+                "__pyalienlifegraphics3__/graphics/entity/thikat/wao8.png",
             },
             slice = 6,
             lines_per_file = 5,
@@ -78,7 +78,7 @@ local running_animation = {
             frame_count = 30,
             direction_count = 8,
             scale = 1.15,
-            shift = util.mul_shift(util.by_pixel(-0, -0), 0.5)
+            shift = util.mul_shift(util.by_pixel(-0, -0), 0.5),
         },
         {
             filenames = {
@@ -89,7 +89,7 @@ local running_animation = {
                 "__pyalienlifegraphics3__/graphics/entity/thikat/ws5.png",
                 "__pyalienlifegraphics3__/graphics/entity/thikat/ws6.png",
                 "__pyalienlifegraphics3__/graphics/entity/thikat/ws7.png",
-                "__pyalienlifegraphics3__/graphics/entity/thikat/ws8.png"
+                "__pyalienlifegraphics3__/graphics/entity/thikat/ws8.png",
             },
             slice = 6,
             lines_per_file = 5,
@@ -100,9 +100,9 @@ local running_animation = {
             direction_count = 8,
             draw_as_shadow = true,
             scale = 1.15,
-            shift = util.mul_shift(util.by_pixel(-0, -0), 0.5)
+            shift = util.mul_shift(util.by_pixel(-0, -0), 0.5),
         },
-    }
+    },
 }
 
 local mining_animation = {
@@ -116,7 +116,7 @@ local mining_animation = {
                 "__pyalienlifegraphics3__/graphics/entity/thikat/a5.png",
                 "__pyalienlifegraphics3__/graphics/entity/thikat/a6.png",
                 "__pyalienlifegraphics3__/graphics/entity/thikat/a7.png",
-                "__pyalienlifegraphics3__/graphics/entity/thikat/a8.png"
+                "__pyalienlifegraphics3__/graphics/entity/thikat/a8.png",
             },
             slice = 7,
             lines_per_file = 7,
@@ -127,7 +127,7 @@ local mining_animation = {
             direction_count = 8,
             animation_speed = 1 / 2,
             scale = 1.15,
-            shift = util.mul_shift(util.by_pixel(-0, -0), 0.5)
+            shift = util.mul_shift(util.by_pixel(-0, -0), 0.5),
         },
         {
             filenames = {
@@ -138,7 +138,7 @@ local mining_animation = {
                 "__pyalienlifegraphics3__/graphics/entity/thikat/aao5.png",
                 "__pyalienlifegraphics3__/graphics/entity/thikat/aao6.png",
                 "__pyalienlifegraphics3__/graphics/entity/thikat/aao7.png",
-                "__pyalienlifegraphics3__/graphics/entity/thikat/aao8.png"
+                "__pyalienlifegraphics3__/graphics/entity/thikat/aao8.png",
             },
             slice = 7,
             lines_per_file = 7,
@@ -149,7 +149,7 @@ local mining_animation = {
             direction_count = 8,
             animation_speed = 1 / 2,
             scale = 1.15,
-            shift = util.mul_shift(util.by_pixel(-0, -0), 0.5)
+            shift = util.mul_shift(util.by_pixel(-0, -0), 0.5),
         },
         {
             filenames = {
@@ -160,7 +160,7 @@ local mining_animation = {
                 "__pyalienlifegraphics3__/graphics/entity/thikat/as5.png",
                 "__pyalienlifegraphics3__/graphics/entity/thikat/as6.png",
                 "__pyalienlifegraphics3__/graphics/entity/thikat/as7.png",
-                "__pyalienlifegraphics3__/graphics/entity/thikat/as8.png"
+                "__pyalienlifegraphics3__/graphics/entity/thikat/as8.png",
             },
             slice = 7,
             lines_per_file = 7,
@@ -172,12 +172,12 @@ local mining_animation = {
             animation_speed = 1 / 2,
             draw_as_shadow = true,
             scale = 1.15,
-            shift = util.mul_shift(util.by_pixel(-0, -0), 0.5)
+            shift = util.mul_shift(util.by_pixel(-0, -0), 0.5),
         },
-    }
+    },
 }
 
-ENTITY {
+ENTITY{
     type = "unit",
     tall = true,
     name = "thikat",
@@ -196,7 +196,7 @@ ENTITY {
         cooldown = 49 * 2,
         ammo_category = "melee",
         ammo_type = _G.make_unit_melee_ammo_type(1),
-        animation = mining_animation
+        animation = mining_animation,
     },
     --selectable_in_game = false,
     selection_box = {{-1, -1}, {1, 1}},
@@ -210,7 +210,7 @@ ENTITY {
     dying_explosion = "blood-explosion-small",
     has_belt_immunity = true,
     affected_by_tiles = true,
-    run_animation = running_animation
+    run_animation = running_animation,
 }
 
 local sound =
@@ -221,32 +221,32 @@ local sound =
         aggregation =
         {
             max_count = 3,
-            remove = true
+            remove = true,
         },
         variations =
         {
             {
                 filename = "__core__/sound/axe-mining-ore-1.ogg",
-                volume = 0.8
+                volume = 0.8,
             },
             {
                 filename = "__core__/sound/axe-mining-ore-2.ogg",
-                volume = 0.8
+                volume = 0.8,
             },
             {
                 filename = "__core__/sound/axe-mining-ore-3.ogg",
-                volume = 0.8
+                volume = 0.8,
             },
             {
                 filename = "__core__/sound/axe-mining-ore-4.ogg",
-                volume = 0.8
+                volume = 0.8,
             },
             {
                 filename = "__core__/sound/axe-mining-ore-5.ogg",
-                volume = 0.8
-            }
-        }
-    }
+                volume = 0.8,
+            },
+        },
+    },
 }
 
 local particle = {
@@ -259,10 +259,10 @@ local particle = {
     speed_from_center_deviation = 0.035,
     initial_vertical_speed = 0.045,
     initial_vertical_speed_deviation = 0.035,
-    offset_deviation = {{-0.4, -0.4}, {0.4, 0.4}}
+    offset_deviation = {{-0.4, -0.4}, {0.4, 0.4}},
 }
 
-ENTITY {
+ENTITY{
     type = "simple-entity",
     name = "thikats-mineable-proxy",
     localised_name = "",
@@ -279,16 +279,16 @@ ENTITY {
     picture = {
         filename = "__core__/graphics/empty.png",
         width = 1,
-        height = 1
+        height = 1,
     },
     attack_reaction = {{
         range = 150,
         action = {
             action_delivery = {
                 source_effects = {sound, particle},
-                type = "instant"
+                type = "instant",
             },
-            type = "direct"
-        }
-    }}
+            type = "direct",
+        },
+    }},
 }

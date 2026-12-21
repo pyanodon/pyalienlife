@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fluid-drill-mk01",
     energy_required = 0.5,
@@ -12,11 +12,11 @@ RECIPE {
         {type = "item", name = "steam-engine",        amount = 1},
     },
     results = {
-        {type = "item", name = "fluid-drill-mk01", amount = 1}
-    }
+        {type = "item", name = "fluid-drill-mk01", amount = 1},
+    },
 }:add_unlock("mining-with-fluid")
 
-ITEM {
+ITEM{
     type = "item",
     name = "fluid-drill-mk01",
     icon = "__pyalienlifegraphics2__/graphics/icons/fluid-drill-mk01.png",
@@ -25,10 +25,10 @@ ITEM {
     subgroup = "py-cp-buildings-mk01",
     order = "a",
     place_result = "fluid-drill-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "mining-drill",
     name = "fluid-drill-mk01",
     icon = "__pyalienlifegraphics2__/graphics/icons/fluid-drill-mk01.png",
@@ -52,8 +52,8 @@ ENTITY {
         pipe_connections = {
             {flow_direction = "input-output", position = {-2.0, 0}, direction = defines.direction.west},
             {flow_direction = "input-output", position = {2.0, 0},  direction = defines.direction.east},
-            {flow_direction = "input-output", position = {0, 2.0},  direction = defines.direction.south}
-        }
+            {flow_direction = "input-output", position = {0, 2.0},  direction = defines.direction.south},
+        },
     },
     energy_source =
     {
@@ -63,7 +63,7 @@ ENTITY {
         fuel_inventory_size = 1,
         burnt_inventory_size = 1,
         emissions_per_minute = {
-            pollution = 20
+            pollution = 20,
         },
         light_flicker =
         {
@@ -82,7 +82,7 @@ ENTITY {
                 south_position = util.by_pixel(-0, -132),
                 east_position = util.by_pixel(-0, -132),
                 west_position = util.by_pixel(-0, -132),
-            }
+            },
         },
     },
     energy_usage = "400kW",
@@ -91,7 +91,7 @@ ENTITY {
     radius_visualisation_picture = {
         filename = "__base__/graphics/entity/electric-mining-drill/electric-mining-drill-radius-visualization.png",
         width = 12,
-        height = 12
+        height = 12,
     },
     circuit_connector = circuit_connector_definitions["fluid-drill-mkxx"],
     circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
@@ -139,7 +139,7 @@ ENTITY {
                     animation_speed = 0.15,
                     shift = util.by_pixel(16, 0),
                 },
-            }
+            },
         },
     },
     impact_category = "metal-large",
@@ -152,6 +152,6 @@ ENTITY {
             audible_distance_modifier = 0.6,
         },
         fade_in_ticks = 4,
-        fade_out_ticks = 20
+        fade_out_ticks = 20,
     },
 }

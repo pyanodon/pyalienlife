@@ -1,7 +1,7 @@
 local MODULE_SLOTS = 9
 local FULL_CRAFTING_SPEED = .8 -- crafting speed when full of mk01 modules
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "xenopen-mk01",
     energy_required = 1,
@@ -15,11 +15,11 @@ RECIPE {
         {type = "item", name = "plastic-bar",        amount = 50},
     },
     results = {
-        {type = "item", name = "xenopen-mk01", amount = 1}
-    }
+        {type = "item", name = "xenopen-mk01", amount = 1},
+    },
 }:add_unlock("xeno")
 
-ITEM {
+ITEM{
     type = "item",
     name = "xenopen-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/xenopen-mk01.png",
@@ -28,10 +28,10 @@ ITEM {
     subgroup = "py-alienlife-farm-buildings-mk01",
     order = "d",
     place_result = "xenopen-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "xenopen-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/xenopen-mk01.png",
@@ -53,7 +53,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 1.0
+            pollution = 1.0,
         },
     },
     energy_usage = "500kW",
@@ -71,8 +71,8 @@ ENTITY {
                     line_length = 8,
                     width = 192,
                     height = 128,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = util.by_pixel(60, -102),
@@ -85,8 +85,8 @@ ENTITY {
                     line_length = 10,
                     width = 160,
                     height = 128,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = util.by_pixel(-24, -20),
@@ -99,8 +99,8 @@ ENTITY {
                     line_length = 12,
                     width = 160,
                     height = 352,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = util.by_pixel(120, -20),
@@ -113,8 +113,8 @@ ENTITY {
                     line_length = 12,
                     width = 128,
                     height = 352,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = util.by_pixel(-75, 66),
@@ -128,8 +128,8 @@ ENTITY {
                     run_mode = "forward-then-backward",
                     width = 160,
                     height = 96,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
         },
         animation = {
@@ -140,7 +140,7 @@ ENTITY {
                     height = 480,
                     frame_count = 1,
                     line_length = 1,
-                    shift = util.by_pixel(16, -32)
+                    shift = util.by_pixel(16, -32),
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/xenopen/off-mask.png",
@@ -149,7 +149,7 @@ ENTITY {
                     frame_count = 1,
                     line_length = 1,
                     shift = util.by_pixel(16, -32),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
             },
         },
@@ -160,5 +160,5 @@ ENTITY {
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/xenopen.ogg", volume = 0.65},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/xenopen.ogg", volume = 0.3},
-    }
+    },
 }

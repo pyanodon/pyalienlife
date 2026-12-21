@@ -2,7 +2,7 @@
 
 --SPORES---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fawogae-spore",
     categories = {"spore"},
@@ -43,7 +43,7 @@ RECIPE {
 
 ---IMPROVED SPORES---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fawogae-spore-mk02",
     categories = {"spore"},
@@ -57,7 +57,7 @@ RECIPE {
     },
 }:add_unlock("fawogae-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fawogae-spore-mk03",
     categories = {"spore"},
@@ -71,7 +71,7 @@ RECIPE {
     },
 }:add_unlock("fawogae-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fawogae-spore-mk04",
     categories = {"spore"},
@@ -87,7 +87,7 @@ RECIPE {
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fawogae-sample",
     categories = {"nursery"},
@@ -104,10 +104,10 @@ RECIPE {
     results = {
         {type = "item", name = "fawogae", amount = 2},
     },
-    icons = py.composite_icon("fawogae", "fawogae-codex")
+    icons = py.composite_icon("fawogae", "fawogae-codex"),
 }:add_unlock("fawogae-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fawogae-codex",
     categories = {"crafting"},
@@ -124,7 +124,7 @@ RECIPE {
     },
 }:add_unlock("fawogae-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "earth-shroom-sample",
     categories = {"data-array"},
@@ -160,4 +160,5 @@ RECIPE {
         {type = 'item', name = 'replicator-ralesia', amount = 1},
     },
 }:add_unlock("mega-farm-ralesia"):add_ingredient({type = "item", name = "nems", amount = 10}):add_ingredient({type = "item", name = "carbon-nanotube", amount = 10})
-]] --
+]]
+--

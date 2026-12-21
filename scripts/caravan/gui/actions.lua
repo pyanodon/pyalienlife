@@ -21,15 +21,15 @@ local function play_stop_button_info(caravan_data, schedule_id, action_id)
 end
 
 function P.build_action_flow(parent, caravan_data, action, tags)
-    local flow = parent.add {type = "flow", direction = "horizontal"}
+    local flow = parent.add{type = "flow", direction = "horizontal"}
     flow.style.vertical_align = "center"
 
     if tags.action_list_type == Caravan.action_list_types.standard_schedule then
         local sprite, style = play_stop_button_info(caravan_data, tags.schedule_id, tags.action_id)
-        flow.add {type = "sprite-button", name = "py_caravan_action_play_stop_button", style = style, sprite = sprite, tags = tags}
+        flow.add{type = "sprite-button", name = "py_caravan_action_play_stop_button", style = style, sprite = sprite, tags = tags}
     end
 
-    local label = flow.add {type = "label", style = "squashable_label_with_left_padding", caption = action.localised_name}
+    local label = flow.add{type = "label", style = "squashable_label_with_left_padding", caption = action.localised_name}
     if action.type == "time-passed" then
         number_selection.build_time_selection_button(flow, action, tags)
     elseif action.type == "circuit-condition" then
@@ -51,7 +51,7 @@ function P.build_action_flow(parent, caravan_data, action, tags)
         end
         comparator.build_static_comparator_widgets(flow, action, tags, "item", filters)
     elseif action.type == "outpost-item-count" then
-        flow.add {type = "sprite-button", name = "py_caravan_action_add_outpost", tags = tags, index = 1, style = "train_schedule_action_button", sprite = "utility/rename_icon"}
+        flow.add{type = "sprite-button", name = "py_caravan_action_add_outpost", tags = tags, index = 1, style = "train_schedule_action_button", sprite = "utility/rename_icon"}
 
         local locale_key = "caravan-actions." .. action.type .. "2"
         local entity = action.entity
@@ -67,7 +67,7 @@ function P.build_action_flow(parent, caravan_data, action, tags)
 
         comparator.build_static_comparator_widgets(flow, action, tags, "item", filters, "≥")
     elseif Utils.contains({"at-outpost", "not-at-outpost"}, action.type) then
-        flow.add {type = "sprite-button", name = "py_caravan_action_add_outpost", tags = tags, index = 1, style = "train_schedule_action_button", sprite = "utility/rename_icon"}
+        flow.add{type = "sprite-button", name = "py_caravan_action_add_outpost", tags = tags, index = 1, style = "train_schedule_action_button", sprite = "utility/rename_icon"}
 
         local locale_key = "caravan-actions." .. action.type .. "2"
         local entity = action.entity
@@ -77,19 +77,19 @@ function P.build_action_flow(parent, caravan_data, action, tags)
             label.caption = {locale_key, {"caravan-gui.not-specified"}}
         end
     else
-        flow.add {type = "empty-widget"}.style.horizontally_stretchable = true
+        flow.add{type = "empty-widget"}.style.horizontally_stretchable = true
     end
 
     if Utils.contains(possibly_blocking_actions, action.type) then
-        flow.add {type = "checkbox", name = "py_caravan_action_blocking_checkbox", state = not action.async, tooltip = {"caravan-gui.wait"}, tags = tags}
+        flow.add{type = "checkbox", name = "py_caravan_action_blocking_checkbox", state = not action.async, tooltip = {"caravan-gui.wait"}, tags = tags}
     end
-    flow.add {type = "sprite-button", name = "py_caravan_action_move_up_button", style = "train_schedule_delete_button", sprite = "up-white", tags = tags}
-    flow.add {type = "sprite-button", name = "py_caravan_action_move_down_button", style = "train_schedule_delete_button", sprite = "down-white", tags = tags}
-    flow.add {type = "sprite-button", name = "py_caravan_action_delete_button", style = "train_schedule_delete_button", sprite = "utility/close", tags = tags}
+    flow.add{type = "sprite-button", name = "py_caravan_action_move_up_button", style = "train_schedule_delete_button", sprite = "up-white", tags = tags}
+    flow.add{type = "sprite-button", name = "py_caravan_action_move_down_button", style = "train_schedule_delete_button", sprite = "down-white", tags = tags}
+    flow.add{type = "sprite-button", name = "py_caravan_action_delete_button", style = "train_schedule_delete_button", sprite = "utility/close", tags = tags}
 end
 
 function P.build_action(parent, caravan_data, action, tags)
-    local frame = parent.add {type = "frame", style = "train_schedule_station_frame"}
+    local frame = parent.add{type = "frame", style = "train_schedule_station_frame"}
 
     frame.style.horizontally_stretchable = true
     frame.style.left_margin = 32

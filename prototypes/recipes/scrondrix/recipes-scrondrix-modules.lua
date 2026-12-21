@@ -5,7 +5,7 @@
 --mk02--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "scrondrix-mk02",
     categories = {"rc"},
@@ -33,13 +33,13 @@ RECIPE {
     },
     --icon_size = 64,
     subgroup = "py-alienlife-scrondrix",
-    order = "za"
+    order = "za",
 }:add_unlock("scrondrix-mk02")
 
 --mk03--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "scrondrix-mk03",
     categories = {"rc"},
@@ -67,13 +67,13 @@ RECIPE {
         {icon = "__pyalienlifegraphics__/graphics/icons/scrondrix.png", icon_size = 64, scale = 0.35},
     },
     subgroup = "py-alienlife-scrondrix",
-    order = "zb"
+    order = "zb",
 }:add_unlock("scrondrix-mk03")
 
 --mk04--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "scrondrix-mk04",
     categories = {"rc"},
@@ -101,12 +101,12 @@ RECIPE {
         {icon = "__pyalienlifegraphics__/graphics/icons/scrondrix.png", icon_size = 64, scale = 0.35},
     },
     subgroup = "py-alienlife-scrondrix",
-    order = "zc"
+    order = "zc",
 }:add_unlock("scrondrix-mk04")
 
 --MK02 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "scrondrix-mk02r",
     categories = {"bio-printer"},
@@ -134,10 +134,10 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-scrondrix",
-    order = "za"
+    order = "za",
 }:add_unlock("scrondrix-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-scrondrix-codex",
     categories = {"data-array"},
@@ -155,7 +155,7 @@ RECIPE {
 
 --MK03 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "scrondrix-mk03r",
     categories = {"bio-printer"},
@@ -185,11 +185,11 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-scrondrix",
-    order = "za"
+    order = "za",
 }:add_unlock("scrondrix-mk03")
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-scrondrix-im",
     categories = {"data-array"},
@@ -207,7 +207,7 @@ RECIPE {
 
 --MK04 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "scrondrix-mk04r",
     categories = {"bio-printer"},
@@ -235,10 +235,10 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-scrondrix",
-    order = "za"
-}:add_unlock("scrondrix-mk04"):add_ingredient {type = "item", name = "mpa", amount = 1}:add_ingredient {type = "item", name = "nanocarrier", amount = 1}
+    order = "za",
+}:add_unlock("scrondrix-mk04"):add_ingredient{type = "item", name = "mpa", amount = 1}:add_ingredient{type = "item", name = "nanocarrier", amount = 1}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-scrondrix-ai",
     categories = {"data-array"},

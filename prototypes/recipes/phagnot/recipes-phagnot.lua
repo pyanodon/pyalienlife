@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phagnot",
     categories = {"creature-chamber"},
@@ -19,10 +19,10 @@ RECIPE {
     results = {
         {type = "item", name = "phagnot", amount = 1},
     },
-    icons = py.composite_icon("phagnot", "phagnot-codex")
+    icons = py.composite_icon("phagnot", "phagnot-codex"),
 }:add_unlock("phagnot")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phagnot-codex",
     categories = {"crafting"},
@@ -39,7 +39,7 @@ RECIPE {
     },
 }:add_unlock("phagnot")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "earth-giraffe-sample",
     categories = {"data-array"},
@@ -56,7 +56,7 @@ RECIPE {
 }:add_unlock("phagnot")
 
 ----food----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phagnot-food-01",
     categories = {"crafting-with-fluid"},
@@ -73,14 +73,14 @@ RECIPE {
         {type = "item",  name = "tuuphra-seeds", amount = 15},
         {type = "item",  name = "ash",           amount = 10},
         {type = "item",  name = "starch",        amount = 4},
-        {type = "fluid", name = "steam",         amount = 100}
+        {type = "fluid", name = "steam",         amount = 100},
     },
     results = {
         {type = "item", name = "phagnot-food-01", amount = 6},
     },
-}:add_unlock("phagnot"):add_ingredient {type = "item", name = "raw-fiber", amount = 10}
+}:add_unlock("phagnot"):add_ingredient{type = "item", name = "raw-fiber", amount = 10}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phagnot-food-02",
     categories = {"crafting-with-fluid"},
@@ -104,7 +104,7 @@ RECIPE {
     results = {
         {type = "item", name = "phagnot-food-02", amount = 6},
     },
-}:add_unlock("phagnot-mk03"):add_ingredient {type = "item", name = "raw-fiber", amount = 10}
+}:add_unlock("phagnot-mk03"):add_ingredient{type = "item", name = "raw-fiber", amount = 10}
 
 ---maturing---
 --[[
@@ -147,11 +147,12 @@ RECIPE {
     subgroup = 'py-alienlife-phagnot',
     order = 'a',
 }:add_unlock("growth-hormone")
---]] --
+--]]
+--
 
 ---BASIC-MATURING---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phagnot-mature-basic-01",
     categories = {"phagnot"},
@@ -165,7 +166,7 @@ RECIPE {
     },
     results = {
         {type = "item", name = "phagnot",           amount = 1, independent_probability = 0.25},
-        {type = "item", name = "empty-barrel-milk", amount = 1}
+        {type = "item", name = "empty-barrel-milk", amount = 1},
     },
     main_product = "phagnot",
     subgroup = "py-alienlife-phagnot",
@@ -177,7 +178,7 @@ RECIPE {
 ----PROCESSING----
 
 ---caged---
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "caged-phagnot",
     categories = {"crafting"},
@@ -192,7 +193,7 @@ RECIPE {
     },
 }:add_unlock("phagnot")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "uncaged-phagnot",
     categories = {"crafting"},

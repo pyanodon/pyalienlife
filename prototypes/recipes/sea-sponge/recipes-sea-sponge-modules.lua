@@ -4,7 +4,7 @@
 
 --mk02--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sea-sponge-mk02",
     categories = {"sponge"},
@@ -28,10 +28,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-sponge",
-    order = "za"
+    order = "za",
 }:add_unlock("water-invertebrates-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sea-sponge-mk02-breeder",
     categories = {"sponge"},
@@ -54,10 +54,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-sponge",
-    order = "za"
+    order = "za",
 }:add_unlock("water-invertebrates-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sea-sponge-sprouts-mk02-breeder",
     categories = {"bio-reactor"},
@@ -77,12 +77,12 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-sponge",
-    order = "za"
+    order = "za",
 }:add_unlock("water-invertebrates-mk02")
 
 --mk03--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sea-sponge-mk03",
     categories = {"sponge"},
@@ -107,10 +107,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-sponge",
-    order = "zb"
+    order = "zb",
 }:add_unlock("water-invertebrates-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sea-sponge-mk03-breeder",
     categories = {"sponge"},
@@ -133,10 +133,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-sponge",
-    order = "zb"
+    order = "zb",
 }:add_unlock("water-invertebrates-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sea-sponge-sprouts-mk03-breeder",
     categories = {"bio-reactor"},
@@ -156,13 +156,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-sponge",
-    order = "zb"
+    order = "zb",
 }:add_unlock("water-invertebrates-mk03")
 
 --mk04--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sea-sponge-mk04",
     categories = {"sponge"},
@@ -187,10 +187,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-sponge",
-    order = "zc"
+    order = "zc",
 }:add_unlock("water-invertebrates-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sea-sponge-mk04-breeder",
     categories = {"sponge"},
@@ -213,10 +213,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-sponge",
-    order = "zc"
+    order = "zc",
 }:add_unlock("water-invertebrates-mk04"):replace_ingredient("bacteria-1", "bacteria-2")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sea-sponge-sprouts-mk04-breeder",
     categories = {"bio-reactor"},
@@ -236,5 +236,5 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-sponge",
-    order = "zc"
+    order = "zc",
 }:add_unlock("water-invertebrates-mk04")

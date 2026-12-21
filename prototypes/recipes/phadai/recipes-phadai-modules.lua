@@ -5,7 +5,7 @@
 --mk02--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phadai-mk02",
     categories = {"rc"},
@@ -34,13 +34,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-phadai",
-    order = "za"
+    order = "za",
 }:add_unlock("phadai-mk02")
 
 --mk03--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phadai-mk03",
     categories = {"rc"},
@@ -70,13 +70,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-phadai",
-    order = "zb"
+    order = "zb",
 }:add_unlock("phadai-mk03")
 
 --mk04--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phadai-mk04",
     categories = {"rc"},
@@ -106,12 +106,12 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-phadai",
-    order = "zc"
+    order = "zc",
 }:add_unlock("phadai-mk04")
 
 --MK02 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phadai-mk02r",
     categories = {"bio-printer"},
@@ -138,10 +138,10 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-phadai",
-    order = "za"
-}:add_unlock("phadai-mk02"):add_ingredient {type = "fluid", name = "fatty-acids", amount = 20}
+    order = "za",
+}:add_unlock("phadai-mk02"):add_ingredient{type = "fluid", name = "fatty-acids", amount = 20}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-phadai-codex",
     categories = {"data-array"},
@@ -159,7 +159,7 @@ RECIPE {
 
 --MK03 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phadai-mk03r",
     categories = {"bio-printer"},
@@ -188,11 +188,11 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-phadai",
-    order = "za"
-}:add_unlock("phadai-mk03"):add_ingredient {type = "fluid", name = "fatty-acids", amount = 50}
+    order = "za",
+}:add_unlock("phadai-mk03"):add_ingredient{type = "fluid", name = "fatty-acids", amount = 50}
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-phadai-im",
     categories = {"data-array"},
@@ -210,7 +210,7 @@ RECIPE {
 
 --MK04 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phadai-mk04r",
     categories = {"bio-printer"},
@@ -236,10 +236,10 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-phadai",
-    order = "za"
-}:add_unlock("phadai-mk04"):add_ingredient {type = "fluid", name = "crude-enzyme", amount = 50}:add_ingredient {type = "item", name = "mpa", amount = 1}:add_ingredient {type = "fluid", name = "clean-organic-pulp", amount = 50}:add_ingredient {type = "item", name = "resilin", amount = 1}
+    order = "za",
+}:add_unlock("phadai-mk04"):add_ingredient{type = "fluid", name = "crude-enzyme", amount = 50}:add_ingredient{type = "item", name = "mpa", amount = 1}:add_ingredient{type = "fluid", name = "clean-organic-pulp", amount = 50}:add_ingredient{type = "item", name = "resilin", amount = 1}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-phadai-ai",
     categories = {"data-array"},

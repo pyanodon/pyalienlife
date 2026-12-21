@@ -1,6 +1,6 @@
 ---WIP---
 ---REDO RECIPE---
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "space-ez-ranch-mk01",
     energy_required = 0.5,
@@ -14,11 +14,11 @@ RECIPE {
         {type = "item", name = "titanium-plate", amount = 40},
     },
     results = {
-        {type = "item", name = "space-ez-ranch-mk01", amount = 1}
-    }
-}:add_unlock("korlex"):add_ingredient {type = "item", name = "small-parts-01", amount = 100}
+        {type = "item", name = "space-ez-ranch-mk01", amount = 1},
+    },
+}:add_unlock("korlex"):add_ingredient{type = "item", name = "small-parts-01", amount = 100}
 
-ITEM {
+ITEM{
     type = "item",
     name = "space-ez-ranch-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/ez-ranch-mk01.png",
@@ -27,10 +27,10 @@ ITEM {
     subgroup = "py-alienlife-buildings-mk01",
     order = "d",
     place_result = "space-ez-ranch-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "space-ez-ranch-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/ez-ranch-mk01.png",
@@ -51,7 +51,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 0.5
+            pollution = 0.5,
         },
     },
     energy_usage = "850kW",
@@ -68,8 +68,8 @@ ENTITY {
                     line_length = 9,
                     width = 224,
                     height = 160,
-                    animation_speed = 0.55
-                }
+                    animation_speed = 0.55,
+                },
             },
             {
                 north_position = util.by_pixel(0, -64.5),
@@ -82,8 +82,8 @@ ENTITY {
                     line_length = 5,
                     width = 64,
                     height = 64,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = util.by_pixel(112, -32),
@@ -96,8 +96,8 @@ ENTITY {
                     line_length = 10,
                     width = 96,
                     height = 64,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = util.by_pixel(-96, 48),
@@ -110,8 +110,8 @@ ENTITY {
                     line_length = 25,
                     width = 64,
                     height = 96,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = util.by_pixel(-128, -32),
@@ -124,8 +124,8 @@ ENTITY {
                     line_length = 32,
                     width = 64,
                     height = 320,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = util.by_pixel(-64, -32),
@@ -138,8 +138,8 @@ ENTITY {
                     line_length = 32,
                     width = 64,
                     height = 320,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = util.by_pixel(-0, -32),
@@ -152,8 +152,8 @@ ENTITY {
                     line_length = 32,
                     width = 64,
                     height = 320,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = util.by_pixel(64, -32),
@@ -166,8 +166,8 @@ ENTITY {
                     line_length = 32,
                     width = 64,
                     height = 320,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = util.by_pixel(128, -32),
@@ -180,8 +180,8 @@ ENTITY {
                     line_length = 32,
                     width = 64,
                     height = 320,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
 
         },
@@ -192,7 +192,7 @@ ENTITY {
                     width = 352,
                     height = 352,
                     frame_count = 1,
-                    shift = util.by_pixel(16, -16)
+                    shift = util.by_pixel(16, -16),
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/ez-ranch/off-mask.png",
@@ -200,9 +200,9 @@ ENTITY {
                     height = 352,
                     frame_count = 1,
                     shift = util.by_pixel(16, -16),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
-            }
+            },
         },
     },
 
@@ -210,7 +210,7 @@ ENTITY {
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/ez-ranch.ogg", volume = 0.9},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/ez-ranch.ogg", volume = 0.3},
-    }
+    },
 }
 
 --47.87%

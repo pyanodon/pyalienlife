@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "bee-venom",
     icon = "__pyalienlifegraphics3__/graphics/icons/bee-venom.png",
@@ -9,5 +9,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alienlife-fluids",
-    order = "f"
+    order = "f",
 }

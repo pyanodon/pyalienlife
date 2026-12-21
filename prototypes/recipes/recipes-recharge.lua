@@ -1,6 +1,6 @@
 ---------------------ABLAZED-------------
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "charged-auog",
     categories = {"crafting"},
@@ -15,7 +15,7 @@ RECIPE {
     },
 }:add_unlock("energy-drink")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "charged-dingrit",
     categories = {"crafting"},
@@ -32,7 +32,7 @@ RECIPE {
 
 ---------------------MK LEVELS--------------
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "auog-recharge-0",
     categories = {"bay"},
@@ -45,9 +45,9 @@ RECIPE {
     results = {
         {type = "item", name = "auog", amount = 1},
     },
-}:add_unlock("domestication"):add_ingredient {type = "item", name = "moss", amount = 5}
+}:add_unlock("domestication"):add_ingredient{type = "item", name = "moss", amount = 5}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "auog-recharge-00",
     categories = {"bay"},
@@ -60,11 +60,11 @@ RECIPE {
     results = {
         {type = "item", name = "auog", amount = 1},
     },
-}:add_unlock("domestication"):add_ingredient {type = "item", name = "moss", amount = 5}
+}:add_unlock("domestication"):add_ingredient{type = "item", name = "moss", amount = 5}
 
 --mk01
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "auog-recharge",
     categories = {"bay"},
@@ -82,7 +82,7 @@ RECIPE {
 
 --mk02
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "auog-mk02-recharge",
     categories = {"bay"},
@@ -101,7 +101,7 @@ RECIPE {
 
 --mk03
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "auog-mk03-recharge",
     categories = {"bay"},
@@ -120,7 +120,7 @@ RECIPE {
 
 --mk04
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "auog-mk04-recharge",
     categories = {"bay"},
@@ -139,7 +139,7 @@ RECIPE {
 
 -------DINGRTIS----------------
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dingrit-recharge",
     categories = {"bay"},
@@ -155,7 +155,7 @@ RECIPE {
     },
 }:add_unlock("domestication-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dingrit-recharge-2",
     categories = {"bay"},
@@ -173,7 +173,7 @@ RECIPE {
 
 --mk02
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dingrit-mk02-recharge",
     categories = {"bay"},
@@ -190,7 +190,7 @@ RECIPE {
     },
 }:add_unlock("dingrits-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dingrit-mk02-recharge-2",
     categories = {"bay"},
@@ -209,7 +209,7 @@ RECIPE {
 
 --mk03
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dingrit-mk03-recharge",
     categories = {"bay"},
@@ -226,7 +226,7 @@ RECIPE {
     },
 }:add_unlock("dingrits-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dingrit-mk03-recharge-2",
     categories = {"bay"},
@@ -245,7 +245,7 @@ RECIPE {
 
 --mk04
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dingrit-mk04-recharge",
     categories = {"bay"},
@@ -262,7 +262,7 @@ RECIPE {
     },
 }:add_unlock("dingrits-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dingrit-mk04-recharge-2",
     categories = {"bay"},
@@ -283,7 +283,7 @@ RECIPE {
 --mk01
 
 if mods["pyalternativeenergy"] then
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "simik-recharge",
         categories = {"bay"},
@@ -299,7 +299,7 @@ if mods["pyalternativeenergy"] then
         },
     }:add_unlock("domestication-mk04")
 
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "simik-recharge-2",
         categories = {"bay"},
@@ -317,7 +317,7 @@ if mods["pyalternativeenergy"] then
 
     --mk02
 
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "simik-mk02-recharge",
         categories = {"bay"},
@@ -334,7 +334,7 @@ if mods["pyalternativeenergy"] then
         },
     }:add_unlock("simik-mk02")
 
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "simik-mk02-recharge-2",
         categories = {"bay"},
@@ -353,7 +353,7 @@ if mods["pyalternativeenergy"] then
 
     --mk03
 
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "simik-mk03-recharge",
         categories = {"bay"},
@@ -370,7 +370,7 @@ if mods["pyalternativeenergy"] then
         },
     }:add_unlock("simik-mk03")
 
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "simik-mk03-recharge-2",
         categories = {"bay"},
@@ -389,7 +389,7 @@ if mods["pyalternativeenergy"] then
 
     --mk04
 
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "simik-mk04-recharge",
         categories = {"bay"},
@@ -406,7 +406,7 @@ if mods["pyalternativeenergy"] then
         },
     }:add_unlock("simik-mk04")
 
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "simik-mk04-recharge-2",
         categories = {"bay"},

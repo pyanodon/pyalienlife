@@ -1,5 +1,5 @@
 if data then
-    data:extend {{
+    data:extend{{
         type = "recipe",
         name = "chlorinated-water",
         categories = {"chemistry"},
@@ -8,16 +8,16 @@ if data then
         ingredients = {
             {type = "fluid", name = "pressured-water", amount = 50},
             {type = "fluid", name = "chlorine",        amount = 10},
-            {type = "item",  name = "plastic-bar",     amount = 1}
+            {type = "item",  name = "plastic-bar",     amount = 1},
         },
         results = {
             {type = "item", name = "chlorinated-water", amount = 1},
         },
     }}
 
-    py.allow_productivity {"chlorinated-water"}
+    py.allow_productivity{"chlorinated-water"}
 
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("Moss-1"):copy(),
         RECIPE("Moss-2"):copy(),
         RECIPE("Moss-3"):copy(),
@@ -25,13 +25,13 @@ if data then
         RECIPE("Moss-5"):copy(),
     } do
         recipe.name = recipe.name .. "-chlorinated"
-        recipe:add_ingredient {name = "chlorinated-water", amount = 1, type = "item"}
+        recipe:add_ingredient{name = "chlorinated-water", amount = 1, type = "item"}
         recipe:multiply_result_amount("moss", 1.4)
-        recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 0.75)
+        recipe.energy_required = math.ceil(recipe.energy_required --[[@cast -?]] * 0.75)
         recipe:extend()
     end
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("Moss-1"):copy(),
         RECIPE("Moss-2"):copy(),
         RECIPE("Moss-3"):copy(),
@@ -39,12 +39,12 @@ if data then
         RECIPE("Moss-5"):copy(),
     } do
         recipe.name = recipe.name .. "-without-sludge"
-        recipe:add_result {type = "item", name = "coarse", amount_min = 5 * (i - 1), amount_max = 5 * i}
+        recipe:add_result{type = "item", name = "coarse", amount_min = 5 * (i - 1), amount_max = 5 * i}
         recipe.main_product = "coarse"
         recipe:extend()
     end
 
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("Moss-1"):copy(),
         RECIPE("Moss-2"):copy(),
         RECIPE("Moss-3"):copy(),
@@ -56,21 +56,21 @@ if data then
         recipe:extend()
     end
 
-    data:extend {
+    data:extend{
         {
             type = "recipe",
             name = "unrefine-refsyngas",
             categories = {"moss"},
             energy_required = 8,
             ingredients = {
-                {type = "fluid", name = "refsyngas",         amount = 50},
-                {type = "item",  name = "moss",              amount = 1},
+                {type = "fluid", name = "refsyngas",    amount = 50},
+                {type = "item",  name = "moss",         amount = 1},
                 {type = "fluid", name = "muddy-sludge", amount = 50},
             },
             results = {
-                {type = "fluid", name = "syngas", amount = 100}
+                {type = "fluid", name = "syngas", amount = 100},
             },
-            enabled = false
+            enabled = false,
         },
         {
             type = "recipe",
@@ -83,20 +83,20 @@ if data then
                 {type = "fluid", name = "carbon-dioxide",      amount = 50},
             },
             results = {
-                {type = "fluid", name = "natural-gas", amount = 90}
+                {type = "fluid", name = "natural-gas", amount = 90},
             },
-            enabled = false
+            enabled = false,
         },
     }
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("moss-farm-mk01"):copy(),
         RECIPE("moss-farm-mk02"):copy(),
         RECIPE("moss-farm-mk03"):copy(),
         RECIPE("moss-farm-mk04"):copy(),
     } do
         recipe.name = recipe.name .. "-with-bioreactor"
-        recipe:add_ingredient {name = "bio-reactor-mk0" .. i, amount = 1, type = "item"}
+        recipe:add_ingredient{name = "bio-reactor-mk0" .. i, amount = 1, type = "item"}
         recipe:extend()
     end
 end
@@ -120,8 +120,8 @@ return {
                 {"automation-science-pack", 1},
                 {"py-science-pack-1",       1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -150,7 +150,7 @@ return {
                 {old = "Moss-3",    new = "Moss-3-without-sludge", type = "recipe-replacement"},
                 {old = "Moss-4",    new = "Moss-4-without-sludge", type = "recipe-replacement"},
                 {old = "Moss-5",    new = "Moss-5-without-sludge", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "inbuilt-moss",
@@ -165,7 +165,7 @@ return {
                 {old = "moss-farm-mk02",                  new = "moss-farm-mk02-with-bioreactor", type = "recipe-replacement"},
                 {old = "moss-farm-mk03",                  new = "moss-farm-mk03-with-bioreactor", type = "recipe-replacement"},
                 {old = "moss-farm-mk04",                  new = "moss-farm-mk04-with-bioreactor", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "remove-muddy-sludge",
@@ -178,8 +178,8 @@ return {
                 {old = "Moss-3", new = "Moss-3-without-sludge-for-real", type = "recipe-replacement"},
                 {old = "Moss-4", new = "Moss-4-without-sludge-for-real", type = "recipe-replacement"},
                 {old = "Moss-5", new = "Moss-5-without-sludge-for-real", type = "recipe-replacement"},
-            }
-        }
+            },
+        },
     },
-    module_category = "moss"
+    module_category = "moss",
 }

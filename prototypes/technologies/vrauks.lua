@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "vrauks",
     icon = "__pyalienlifegraphics__/graphics/technology/vrauks-mk01.png",
@@ -11,11 +11,11 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "vrauks-mk02",
     icon = "__pyalienlifegraphics__/graphics/technology/vrauks-mk02.png",
@@ -29,11 +29,11 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"py-science-pack-1",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "vrauks-mk03",
     icon = "__pyalienlifegraphics__/graphics/technology/vrauks-mk03.png",
@@ -49,11 +49,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"py-science-pack-2",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "vrauks-mk04",
     icon = "__pyalienlifegraphics__/graphics/technology/vrauks-mk04.png",
@@ -71,11 +71,11 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"py-science-pack-3",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "vrauks-mk05",
     icon = "__pyalienlifegraphics__/graphics/technology/vrauks-mk05.png",
@@ -95,6 +95,6 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"py-science-pack-4",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

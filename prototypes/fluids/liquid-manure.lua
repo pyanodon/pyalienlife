@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "liquid-manure",
     categories = {"bio-reactor"},
@@ -14,7 +14,7 @@ RECIPE {
     --main_product = "cocoon",
 }:add_unlock("cottongut-science-mk01")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "liquid-manure",
     icon = "__pyalienlifegraphics__/graphics/icons/liquid-manure.png",
@@ -25,5 +25,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alienlife-genetics",
-    order = "a"
+    order = "a",
 }

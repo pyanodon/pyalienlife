@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mycology-mk01",
     icon = "__pyalienlifegraphics__/graphics/technology/mycology-mk01.png",
@@ -12,11 +12,11 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"py-science-pack-1",       1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mycology-mk02",
     icon = "__pyalienlifegraphics__/graphics/technology/mycology-mk02.png",
@@ -29,13 +29,13 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
             {"py-science-pack-1",       1},
-            {"logistic-science-pack",   2}
+            {"logistic-science-pack",   2},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mycology-mk03",
     icon = "__pyalienlifegraphics__/graphics/technology/mycology-mk03.png",
@@ -51,11 +51,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   2},
             {"py-science-pack-2",       1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mycology-mk04",
     icon = "__pyalienlifegraphics__/graphics/technology/mycology-mk04.png",
@@ -73,11 +73,11 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"production-science-pack", 1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mycology-mk05",
     icon = "__pyalienlifegraphics__/graphics/technology/mycology-mk05.png",
@@ -97,6 +97,6 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"utility-science-pack",    1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

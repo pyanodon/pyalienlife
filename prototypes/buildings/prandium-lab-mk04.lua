@@ -1,6 +1,6 @@
 local MODULE_SLOTS = 80
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "prandium-lab-mk04",
     energy_required = 0.5,
@@ -12,11 +12,11 @@ RECIPE {
         {type = "item", name = "super-alloy",       amount = 30},
     },
     results = {
-        {type = "item", name = "prandium-lab-mk04", amount = 1}
-    }
+        {type = "item", name = "prandium-lab-mk04", amount = 1},
+    },
 }:add_unlock("land-animals-mk04"):replace_ingredient("processing-unit", "intelligent-unit")
 
-ITEM {
+ITEM{
     type = "item",
     name = "prandium-lab-mk04",
     icon = "__pyalienlifegraphics__/graphics/icons/prandium-lab-mk04.png",
@@ -25,10 +25,10 @@ ITEM {
     subgroup = "py-alienlife-farm-buildings-mk04",
     order = "d",
     place_result = "prandium-lab-mk04",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "prandium-lab-mk04",
     icon = "__pyalienlifegraphics__/graphics/icons/prandium-lab-mk04.png",
@@ -50,7 +50,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 1
+            pollution = 1,
         },
     },
     energy_usage = "350kW",
@@ -69,8 +69,8 @@ ENTITY {
                     height = 320,
                     line_length = 30,
                     animation_speed = 0.4,
-                    priority = "low"
-                }
+                    priority = "low",
+                },
             },
             {
                 north_position = util.by_pixel(-64, -0),
@@ -84,8 +84,8 @@ ENTITY {
                     height = 320,
                     line_length = 30,
                     animation_speed = 0.4,
-                    priority = "low"
-                }
+                    priority = "low",
+                },
             },
             {
                 north_position = util.by_pixel(-0, -0),
@@ -99,8 +99,8 @@ ENTITY {
                     height = 320,
                     line_length = 30,
                     animation_speed = 0.4,
-                    priority = "low"
-                }
+                    priority = "low",
+                },
             },
             {
                 north_position = util.by_pixel(64, -0),
@@ -114,8 +114,8 @@ ENTITY {
                     height = 320,
                     line_length = 30,
                     animation_speed = 0.4,
-                    priority = "low"
-                }
+                    priority = "low",
+                },
             },
             {
                 north_position = util.by_pixel(128, -0),
@@ -129,8 +129,8 @@ ENTITY {
                     height = 320,
                     line_length = 30,
                     animation_speed = 0.4,
-                    priority = "low"
-                }
+                    priority = "low",
+                },
             },
             --CENTER
             {
@@ -144,8 +144,8 @@ ENTITY {
                     height = 448,
                     frame_count = 1,
                     shift = util.by_pixel(-0, -0),
-                    priority = "medium"
-                }
+                    priority = "medium",
+                },
             },
             {
                 north_position = util.by_pixel(-0, -32),
@@ -159,8 +159,8 @@ ENTITY {
                     frame_count = 1,
                     shift = util.by_pixel(-0, -0),
                     priority = "medium",
-                    tint = {r = 1.0, g = 0.0, b = 1.0, a = 1.0}
-                }
+                    tint = {r = 1.0, g = 0.0, b = 1.0, a = 1.0},
+                },
             },
             --POSTE
             {
@@ -174,8 +174,8 @@ ENTITY {
                     height = 448,
                     frame_count = 1,
                     shift = util.by_pixel(-0, -0),
-                    priority = "medium"
-                }
+                    priority = "medium",
+                },
             },
             --FRONT
             {
@@ -189,8 +189,8 @@ ENTITY {
                     height = 448,
                     frame_count = 1,
                     shift = util.by_pixel(-0, -0),
-                    priority = "extra-high"
-                }
+                    priority = "extra-high",
+                },
             },
             {
                 north_position = util.by_pixel(-0, -32),
@@ -204,8 +204,8 @@ ENTITY {
                     frame_count = 1,
                     shift = util.by_pixel(-0, -0),
                     priority = "extra-high",
-                    tint = {r = 1.0, g = 0.0, b = 1.0, a = 1.0}
-                }
+                    tint = {r = 1.0, g = 0.0, b = 1.0, a = 1.0},
+                },
             },
         },
         animation = {
@@ -226,14 +226,14 @@ ENTITY {
                     frame_count = 1,
                     shift = util.by_pixel(-0, -32),
                     priority = "very-low",
-                    tint = {r = 1.0, g = 0.0, b = 1.0, a = 1.0}
+                    tint = {r = 1.0, g = 0.0, b = 1.0, a = 1.0},
                 },
-            }
+            },
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/prandium-lab.ogg", volume = 1.4},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/prandium-lab.ogg", volume = 0.3},
-    }
+    },
 }

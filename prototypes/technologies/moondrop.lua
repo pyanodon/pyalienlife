@@ -16,9 +16,9 @@ TECHNOLOGY {
     }
 }
 ]]
-TECHNOLOGY("moondrop"):set_fields {icon = "__pyalienlifegraphics__/graphics/technology/moondrop-mk01.png"}
+TECHNOLOGY("moondrop"):set_fields{icon = "__pyalienlifegraphics__/graphics/technology/moondrop-mk01.png"}
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "moondrop-mk02",
     icon = "__pyalienlifegraphics__/graphics/technology/moondrop-mk02.png",
@@ -33,11 +33,11 @@ TECHNOLOGY {
             {"py-science-pack-1",       1},
             {"logistic-science-pack",   1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "moondrop-mk03",
     icon = "__pyalienlifegraphics__/graphics/technology/moondrop-mk03.png",
@@ -53,11 +53,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"py-science-pack-2",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "moondrop-mk04",
     icon = "__pyalienlifegraphics__/graphics/technology/moondrop-mk04.png",
@@ -75,11 +75,11 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"py-science-pack-3",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "moondrop-mk05",
     icon = "__pyalienlifegraphics__/graphics/technology/moondrop-mk05.png",
@@ -99,6 +99,6 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"py-science-pack-4",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

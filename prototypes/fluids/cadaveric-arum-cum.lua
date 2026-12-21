@@ -12,9 +12,10 @@
     subgroup = "py-alienlife-fluids",
     order = "f"
 }
-]] --
+]]
+--
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "cadaveric-arum-mk02-seed-juice",
     icon = "__pyalienlifegraphics__/graphics/icons/cadaveric-arum-mk02-seed-juice.png",
@@ -25,10 +26,10 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alienlife-fluids",
-    order = "f"
+    order = "f",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "cadaveric-arum-mk03-seed-juice",
     icon = "__pyalienlifegraphics__/graphics/icons/cadaveric-arum-mk03-seed-juice.png",
@@ -39,10 +40,10 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alienlife-fluids",
-    order = "f"
+    order = "f",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "cadaveric-arum-mk04-seed-juice",
     icon = "__pyalienlifegraphics__/graphics/icons/cadaveric-arum-mk04-seed-juice.png",
@@ -53,5 +54,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alienlife-fluids",
-    order = "f"
+    order = "f",
 }

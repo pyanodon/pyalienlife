@@ -1,6 +1,6 @@
 local MODULE_SLOTS = 15
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dhilmos-pool-mk03",
     energy_required = 1,
@@ -14,11 +14,11 @@ RECIPE {
         {type = "item", name = "electric-engine-unit", amount = 10},
     },
     results = {
-        {type = "item", name = "dhilmos-pool-mk03", amount = 1}
-    }
-}:add_unlock("water-animals-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 30}
+        {type = "item", name = "dhilmos-pool-mk03", amount = 1},
+    },
+}:add_unlock("water-animals-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 30}
 
-ITEM {
+ITEM{
     type = "item",
     name = "dhilmos-pool-mk03",
     icon = "__pyalienlifegraphics__/graphics/icons/dhilmos-pool-mk03.png",
@@ -27,10 +27,10 @@ ITEM {
     subgroup = "py-alienlife-farm-buildings-mk03",
     order = "d",
     place_result = "dhilmos-pool-mk03",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "dhilmos-pool-mk03",
     icon = "__pyalienlifegraphics__/graphics/icons/dhilmos-pool-mk03.png",
@@ -53,7 +53,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = -1
+            pollution = -1,
         },
     },
     energy_usage = "800kW",
@@ -70,8 +70,8 @@ ENTITY {
                     line_length = 30,
                     width = 64,
                     height = 352,
-                    animation_speed = 0.3
-                }
+                    animation_speed = 0.3,
+                },
             },
             {
                 north_position = {-2.5, 0.0},
@@ -84,8 +84,8 @@ ENTITY {
                     line_length = 30,
                     width = 64,
                     height = 352,
-                    animation_speed = 0.3
-                }
+                    animation_speed = 0.3,
+                },
             },
             {
                 north_position = {-0.5, 0.0},
@@ -98,8 +98,8 @@ ENTITY {
                     line_length = 30,
                     width = 64,
                     height = 352,
-                    animation_speed = 0.3
-                }
+                    animation_speed = 0.3,
+                },
             },
             {
                 north_position = {1.5, 0.0},
@@ -112,8 +112,8 @@ ENTITY {
                     line_length = 30,
                     width = 64,
                     height = 352,
-                    animation_speed = 0.3
-                }
+                    animation_speed = 0.3,
+                },
             },
             {
                 north_position = {3.5, 0.0},
@@ -126,8 +126,8 @@ ENTITY {
                     line_length = 30,
                     width = 64,
                     height = 352,
-                    animation_speed = 0.3
-                }
+                    animation_speed = 0.3,
+                },
             },
         },
         animation = {
@@ -137,7 +137,7 @@ ENTITY {
                     width = 352,
                     height = 384,
                     frame_count = 1,
-                    shift = util.by_pixel(0, -16)
+                    shift = util.by_pixel(0, -16),
                 },
                 {
                     filename = "__pyalienlifegraphics__/graphics/entity/dhilmos-pool/off-mask.png",
@@ -145,9 +145,9 @@ ENTITY {
                     height = 384,
                     frame_count = 1,
                     shift = util.by_pixel(0, -16),
-                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0}
+                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0},
                 },
-            }
+            },
         },
     },
 
@@ -159,33 +159,33 @@ ENTITY {
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, {0.70, 0.0}, {-0.78, 0.0}),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {2.0, -5.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {2.0, -5.0}, direction = defines.direction.north}},
         },
         {
             production_type = "input",
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, {0.70, 0.0}, {-0.78, 0.0}),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {-2.0, -5.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {-2.0, -5.0}, direction = defines.direction.north}},
         },
         {
             production_type = "output",
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, {0.70, 0.0}, {-0.78, 0.0}),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {2.0, 5.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "output", position = {2.0, 5.0}, direction = defines.direction.south}},
         },
         {
             production_type = "output",
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, {0.70, 0.0}, {-0.78, 0.0}),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {-2.0, 5.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "output", position = {-2.0, 5.0}, direction = defines.direction.south}},
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/dhilmos-pool.ogg", volume = 1.2},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/dhilmos-pool.ogg", volume = 0.3},
-    }
+    },
 }

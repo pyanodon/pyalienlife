@@ -1,6 +1,6 @@
 ---WIP---
 ---REDO RECIPE---
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "space-ulric-corral-mk01",
     energy_required = 1,
@@ -10,14 +10,14 @@ RECIPE {
         {type = "item", name = "titanium-plate",     amount = 20},
         {type = "item", name = "iron-gear-wheel",    amount = 20}, --bob steel-bearing
         {type = "item", name = "iron-plate",         amount = 10},
-        {type = "item", name = "electronic-circuit", amount = 10}
+        {type = "item", name = "electronic-circuit", amount = 10},
     },
     results = {
-        {type = "item", name = "space-ulric-corral-mk01", amount = 1}
-    }
+        {type = "item", name = "space-ulric-corral-mk01", amount = 1},
+    },
 }:add_unlock("ulric")
 
-ITEM {
+ITEM{
     type = "item",
     name = "space-ulric-corral-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/ulric-corral-mk01.png",
@@ -26,10 +26,10 @@ ITEM {
     subgroup = "py-alienlife-buildings-mk01",
     order = "d",
     place_result = "space-ulric-corral-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "space-ulric-corral-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/ulric-corral-mk01.png",
@@ -50,7 +50,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 2
+            pollution = 2,
         },
     },
     energy_usage = "150kW",
@@ -67,8 +67,8 @@ ENTITY {
                     line_length = 10,
                     width = 128,
                     height = 128,
-                    animation_speed = 0.3
-                }
+                    animation_speed = 0.3,
+                },
             },
             {
                 north_position = util.by_pixel(-128, 136),
@@ -81,8 +81,8 @@ ENTITY {
                     line_length = 10,
                     width = 96,
                     height = 96,
-                    animation_speed = 0.3
-                }
+                    animation_speed = 0.3,
+                },
             },
             {
                 north_position = util.by_pixel(-82, -9),
@@ -95,8 +95,8 @@ ENTITY {
                     line_length = 10,
                     width = 96,
                     height = 96,
-                    animation_speed = 0.3
-                }
+                    animation_speed = 0.3,
+                },
             },
             {
                 north_position = util.by_pixel(5, -11),
@@ -109,8 +109,8 @@ ENTITY {
                     line_length = 20,
                     width = 64,
                     height = 96,
-                    animation_speed = 0.3
-                }
+                    animation_speed = 0.3,
+                },
             },
             {
                 north_position = util.by_pixel(63, 112),
@@ -123,8 +123,8 @@ ENTITY {
                     line_length = 10,
                     width = 96,
                     height = 128,
-                    animation_speed = 0.3
-                }
+                    animation_speed = 0.3,
+                },
             },
 
         },
@@ -143,14 +143,14 @@ ENTITY {
                     height = 448,
                     frame_count = 1,
                     shift = util.by_pixel(0, -32),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
-            }
+            },
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pycoalprocessinggraphics__/sounds/ulric-corral.ogg", volume = 0.55},
         idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/ulric-corral.ogg", volume = 0.3},
-    }
+    },
 }

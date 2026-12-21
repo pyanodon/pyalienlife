@@ -1,7 +1,7 @@
 local MODULE_SLOTS = 1
 local FULL_CRAFTING_SPEED = .5 -- crafting speed when full of mk01 modules
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "zungror-lair-mk01",
     energy_required = 0.5,
@@ -20,11 +20,11 @@ RECIPE {
         {type = "item", name = "advanced-circuit",       amount = 200},
     },
     results = {
-        {type = "item", name = "zungror-lair-mk01", amount = 1}
-    }
+        {type = "item", name = "zungror-lair-mk01", amount = 1},
+    },
 }:add_unlock("zungror")
 
-ITEM {
+ITEM{
     type = "item",
     name = "zungror-lair-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/zungror-lair-mk01.png",
@@ -33,10 +33,10 @@ ITEM {
     subgroup = "py-alienlife-farm-buildings-mk01",
     order = "d",
     place_result = "zungror-lair-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "zungror-lair-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/zungror-lair-mk01.png",
@@ -58,7 +58,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 2
+            pollution = 2,
         },
     },
     energy_usage = "2000kW",
@@ -76,8 +76,8 @@ ENTITY {
                     line_length = 21,
                     width = 96,
                     height = 192,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(-48, -144),
@@ -90,8 +90,8 @@ ENTITY {
                     line_length = 21,
                     width = 96,
                     height = 224,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(32, -144),
@@ -104,8 +104,8 @@ ENTITY {
                     line_length = 21,
                     width = 64,
                     height = 224,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
 
         },
@@ -118,7 +118,7 @@ ENTITY {
                     frame_count = 1,
                     repeat_count = 80,
                     animation_speed = 0.25,
-                    shift = util.by_pixel(16, -48)
+                    shift = util.by_pixel(16, -48),
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/zungror-lair/ao.png",
@@ -127,7 +127,7 @@ ENTITY {
                     frame_count = 1,
                     repeat_count = 80,
                     animation_speed = 0.25,
-                    shift = util.by_pixel(16, -48)
+                    shift = util.by_pixel(16, -48),
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/zungror-lair/l.png",
@@ -137,7 +137,7 @@ ENTITY {
                     repeat_count = 80,
                     draw_as_light = true,
                     animation_speed = 0.25,
-                    shift = util.by_pixel(16, -48)
+                    shift = util.by_pixel(16, -48),
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/zungror-lair/l.png",
@@ -147,7 +147,7 @@ ENTITY {
                     repeat_count = 80,
                     draw_as_light = true,
                     animation_speed = 0.25,
-                    shift = util.by_pixel(16, -48)
+                    shift = util.by_pixel(16, -48),
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/zungror-lair/sh.png",
@@ -157,7 +157,7 @@ ENTITY {
                     repeat_count = 80,
                     draw_as_shadow = true,
                     animation_speed = 0.25,
-                    shift = util.by_pixel(16, -48)
+                    shift = util.by_pixel(16, -48),
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/zungror-lair/turret.png",
@@ -166,7 +166,7 @@ ENTITY {
                     width = 192,
                     height = 288,
                     animation_speed = 0.25,
-                    shift = util.by_pixel(-192, 144)
+                    shift = util.by_pixel(-192, 144),
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/zungror-lair/cam-left.png",
@@ -175,7 +175,7 @@ ENTITY {
                     width = 54,
                     height = 32,
                     animation_speed = 0.25,
-                    shift = util.by_pixel(-251, -16)
+                    shift = util.by_pixel(-251, -16),
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/zungror-lair/cam-cave.png",
@@ -184,7 +184,7 @@ ENTITY {
                     width = 32,
                     height = 64,
                     animation_speed = 0.25,
-                    shift = util.by_pixel(-16, -256)
+                    shift = util.by_pixel(-16, -256),
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/zungror-lair/cam-right-mid.png",
@@ -193,7 +193,7 @@ ENTITY {
                     width = 48,
                     height = 64,
                     animation_speed = 0.25,
-                    shift = util.by_pixel(248, -0)
+                    shift = util.by_pixel(248, -0),
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/zungror-lair/cam-top-mid.png",
@@ -202,7 +202,7 @@ ENTITY {
                     width = 64,
                     height = 58,
                     animation_speed = 0.25,
-                    shift = util.by_pixel(96, -349)
+                    shift = util.by_pixel(96, -349),
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/zungror-lair/cam-top-right.png",
@@ -211,7 +211,7 @@ ENTITY {
                     width = 64,
                     height = 64,
                     animation_speed = 0.25,
-                    shift = util.by_pixel(224, -256)
+                    shift = util.by_pixel(224, -256),
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/zungror-lair/cam-door.png",
@@ -220,7 +220,7 @@ ENTITY {
                     width = 64,
                     height = 64,
                     animation_speed = 0.25,
-                    shift = util.by_pixel(96, 160)
+                    shift = util.by_pixel(96, 160),
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/zungror-lair/beam.png",
@@ -229,7 +229,7 @@ ENTITY {
                     width = 64,
                     height = 64,
                     animation_speed = 0.25,
-                    shift = util.by_pixel(224, 128)
+                    shift = util.by_pixel(224, 128),
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/zungror-lair/cut-raw-mask.png",
@@ -240,14 +240,14 @@ ENTITY {
                     repeat_count = 80,
                     animation_speed = 0.25,
                     tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
-                    shift = util.by_pixel(16, -48)
+                    shift = util.by_pixel(16, -48),
                 },
-            }
+            },
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyalienlifegraphics3__/sounds/zungror-lair.ogg", volume = 0.6},
         idle_sound = {filename = "__pyalienlifegraphics3__/sounds/zungror-lair.ogg", volume = 0.25},
-    }
+    },
 }

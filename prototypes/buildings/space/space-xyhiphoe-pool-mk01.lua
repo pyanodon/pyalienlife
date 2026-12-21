@@ -1,6 +1,6 @@
 ---WIP---
 ---REDO RECIPE---
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "space-xyhiphoe-pool-mk01",
     energy_required = 0.5,
@@ -11,14 +11,14 @@ RECIPE {
         {type = "item", name = "electronic-circuit",      amount = 20},
         {type = "item", name = "steel-plate",             amount = 40},
         {type = "item", name = "pipe",                    amount = 10},
-        {type = "item", name = "glass",                   amount = 100}
+        {type = "item", name = "glass",                   amount = 100},
     },
     results = {
-        {type = "item", name = "space-xyhiphoe-pool-mk01", amount = 1}
-    }
+        {type = "item", name = "space-xyhiphoe-pool-mk01", amount = 1},
+    },
 }:add_unlock("water-invertebrates-mk01")
 
-ITEM {
+ITEM{
     type = "item",
     name = "space-xyhiphoe-pool-mk01",
     icon = "__pyfusionenergygraphics__/graphics/icons/xyhiphoe-pool-mk01.png",
@@ -27,10 +27,10 @@ ITEM {
     subgroup = "py-alienlife-buildings-mk01",
     order = "d",
     place_result = "space-xyhiphoe-pool-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "space-xyhiphoe-pool-mk01",
     icon = "__pyfusionenergygraphics__/graphics/icons/xyhiphoe-pool-mk01.png",
@@ -51,7 +51,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = -5
+            pollution = -5,
         },
     },
     energy_usage = "400kW",
@@ -65,7 +65,7 @@ ENTITY {
                     line_length = 21,
                     frame_count = 100,
                     animation_speed = 0.5,
-                    shift = {-2.532, -0.966}
+                    shift = {-2.532, -0.966},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/xyhiphoe-pool/left-mask.png",
@@ -75,7 +75,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.5,
                     shift = {-2.532, -0.966},
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/xyhiphoe-pool/mid.png",
@@ -84,7 +84,7 @@ ENTITY {
                     line_length = 21,
                     frame_count = 100,
                     animation_speed = 0.5,
-                    shift = {0.468, -0.966}
+                    shift = {0.468, -0.966},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/xyhiphoe-pool/mid-mask.png",
@@ -94,7 +94,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.5,
                     shift = {0.468, -0.966},
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/xyhiphoe-pool/right.png",
@@ -103,7 +103,7 @@ ENTITY {
                     line_length = 21,
                     frame_count = 100,
                     animation_speed = 0.5,
-                    shift = {3.250, -0.966}
+                    shift = {3.250, -0.966},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/xyhiphoe-pool/right-mask.png",
@@ -113,9 +113,9 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.5,
                     shift = {3.250, -0.966},
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
-                }
-            }
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
+                },
+            },
         },
     },
     fluid_boxes_off_when_no_fluid_recipe = true,
@@ -126,8 +126,8 @@ ENTITY {
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
             pipe_connections = {
-                {flow_direction = "output", position = {-1.5, 3.5}, direction = defines.direction.south}
-            }
+                {flow_direction = "output", position = {-1.5, 3.5}, direction = defines.direction.south},
+            },
         },
         {
             production_type = "output",
@@ -135,8 +135,8 @@ ENTITY {
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
             pipe_connections = {
-                {flow_direction = "output", position = {1.5, 3.5}, direction = defines.direction.south}
-            }
+                {flow_direction = "output", position = {1.5, 3.5}, direction = defines.direction.south},
+            },
         },
         {
             production_type = "input",
@@ -144,8 +144,8 @@ ENTITY {
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
             pipe_connections = {
-                {flow_direction = "input", position = {-1.5, -3.5}, direction = defines.direction.north}
-            }
+                {flow_direction = "input", position = {-1.5, -3.5}, direction = defines.direction.north},
+            },
         },
         {
             production_type = "input",
@@ -153,13 +153,13 @@ ENTITY {
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
             pipe_connections = {
-                {flow_direction = "input", position = {1.5, -3.5}, direction = defines.direction.north}
-            }
+                {flow_direction = "input", position = {1.5, -3.5}, direction = defines.direction.north},
+            },
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyfusionenergygraphics__/sounds/xyhiphoe-pool.ogg", volume = 1.3},
         idle_sound = {filename = "__pyfusionenergygraphics__/sounds/xyhiphoe-pool.ogg", volume = 0.3},
-    }
+    },
 }

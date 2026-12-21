@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "nitrogen-mustard",
     icon = "__pyalienlifegraphics__/graphics/icons/nitrogen-mustard.png",
@@ -9,5 +9,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alienlife-gases",
-    order = "f"
+    order = "f",
 }

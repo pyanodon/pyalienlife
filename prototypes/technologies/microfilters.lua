@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "microfilters",
     icon = "__pyalienlifegraphics__/graphics/technology/microfilters.png",
@@ -26,13 +26,13 @@ TECHNOLOGY {
         count = 150,
         ingredients = {
             {"automation-science-pack", 1},
-            {"logistic-science-pack",   1}
+            {"logistic-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "microfilters-mk02",
     icon = "__pyalienlifegraphics__/graphics/technology/microfilters-mk02.png",
@@ -68,6 +68,6 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"py-science-pack-2",       1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

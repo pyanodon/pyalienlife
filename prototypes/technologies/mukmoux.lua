@@ -18,9 +18,9 @@ TECHNOLOGY {
     }
 }
 ]]
-TECHNOLOGY("mukmoux"):set_fields {icon = "__pyalienlifegraphics__/graphics/technology/mukmoux.png"}
+TECHNOLOGY("mukmoux"):set_fields{icon = "__pyalienlifegraphics__/graphics/technology/mukmoux.png"}
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mukmoux-mk02",
     icon = "__pyalienlifegraphics__/graphics/technology/mukmoux-mk02.png",
@@ -37,11 +37,11 @@ TECHNOLOGY {
             {"py-science-pack-2",       1},
             {"chemical-science-pack",   1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mukmoux-mk03",
     icon = "__pyalienlifegraphics__/graphics/technology/mukmoux-mk03.png",
@@ -59,11 +59,11 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"py-science-pack-3",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mukmoux-mk04",
     icon = "__pyalienlifegraphics__/graphics/technology/mukmoux-mk04.png",
@@ -84,6 +84,6 @@ TECHNOLOGY {
             {"py-science-pack-4",       1},
 
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

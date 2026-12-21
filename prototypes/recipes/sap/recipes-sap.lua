@@ -3,7 +3,7 @@ for _, tree in pairs(data.raw.tree) do
         tree.minable.results = {{
             type = "item",
             name = tree.minable.result,
-            amount = tree.minable.count
+            amount = tree.minable.count,
         }}
         tree.minable.result = nil
     end
@@ -29,7 +29,7 @@ for _, tree in pairs(data.raw.tree) do
                         type = "item",
                         name = "saps",
                         amount = 1,
-                        independent_probability = 0.1
+                        independent_probability = 0.1,
                     })
                 end
                 break
@@ -38,7 +38,7 @@ for _, tree in pairs(data.raw.tree) do
     end
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sap-seeds",
     categories = {"nursery"},
@@ -48,11 +48,11 @@ RECIPE {
         {type = "item", name = "saps", amount = 5},
     },
     results = {
-        {type = "item", name = "sap-seeds", amount = 2}
+        {type = "item", name = "sap-seeds", amount = 2},
     },
 }:add_unlock("sap-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sap-tree",
     categories = {"nursery"},
@@ -63,6 +63,6 @@ RECIPE {
         {type = "item", name = "planter-box", amount = 1},
     },
     results = {
-        {type = "item", name = "sap-tree", amount = 1}
+        {type = "item", name = "sap-tree", amount = 1},
     },
 }:add_unlock("sap-mk01")

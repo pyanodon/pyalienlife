@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "assisted-embryology",
     icon = "__pyalienlifegraphics__/graphics/technology/assisted-embryology.png",
@@ -16,8 +16,8 @@ TECHNOLOGY {
             {"chemical-science-pack",   3},
             {"py-science-pack-3",       1},
             {"production-science-pack", 1},
-            {"military-science-pack",   1}
+            {"military-science-pack",   1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

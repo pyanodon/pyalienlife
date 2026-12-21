@@ -1,20 +1,20 @@
 if data then
-    data:extend {
+    data:extend{
         {
             type = "recipe",
             name = "sponge-pure-sand",
             enabled = false,
             ingredients = {
                 {type = "item",  name = "sand",         amount = 8},
-                {type = "fluid", name = "water-saline", amount = 20}
+                {type = "fluid", name = "water-saline", amount = 20},
             },
             results = {
-                {type = "item", name = "pure-sand", amount = 16}
+                {type = "item", name = "pure-sand", amount = 16},
             },
             categories = {"sponge"},
             subgroup = "py-alienlife-sponge",
             order = "x",
-            energy_required = 4
+            energy_required = 4,
         },
         {
             type = "recipe",
@@ -22,15 +22,15 @@ if data then
             enabled = false,
             ingredients = {
                 {type = "item",  name = "gravel",       amount = 8},
-                {type = "fluid", name = "water-saline", amount = 20}
+                {type = "fluid", name = "water-saline", amount = 20},
             },
             results = {
-                {type = "item", name = "stone-brick", amount = 9}
+                {type = "item", name = "stone-brick", amount = 9},
             },
             categories = {"sponge"},
             subgroup = "py-alienlife-sponge",
             order = "x",
-            energy_required = 4
+            energy_required = 4,
         },
         {
             type = "recipe",
@@ -38,21 +38,21 @@ if data then
             enabled = false,
             ingredients = {
                 {type = "item",  name = "clay",         amount = 8},
-                {type = "fluid", name = "water-saline", amount = 20}
+                {type = "fluid", name = "water-saline", amount = 20},
             },
             results = {
-                {type = "item", name = "rich-clay", amount = 12}
+                {type = "item", name = "rich-clay", amount = 12},
             },
             categories = {"sponge"},
             subgroup = "py-alienlife-sponge",
             order = "x",
-            energy_required = 4
-        }
+            energy_required = 4,
+        },
     }
 
     local productivity = {}
-    local sponges = {"sea-sponge", "sea-sponge-mk02", "sea-sponge-mk03", "sea-sponge-mk04"}--[[@as string[] ]]
-    for i, recipe in pairs {
+    local sponges = {"sea-sponge", "sea-sponge-mk02", "sea-sponge-mk03", "sea-sponge-mk04"} --[[@as string[] ]]
+    for i, recipe in pairs{
         RECIPE("sea-sponge-sprouts"):copy(),
         RECIPE("sea-sponge-sprouts-2"):copy(),
         RECIPE("sea-sponge-sprouts-3"):copy(),
@@ -60,15 +60,15 @@ if data then
     } do
         recipe.name = recipe.name .. "-flagellum"
         productivity[i] = recipe.name
-        recipe:add_result {name = sponges[i], independent_probability = 0.15 + i * 0.2, type = "item", amount = 1, ignored_by_productivity = 1, ignored_by_stats = 1}--[[@as data.ProductPrototype]]
-        recipe:add_ingredient {name = "limestone", type = "item", amount = 2}
-        recipe.energy_required = recipe.energy_required--[[@cast -?]] * 1.5
+        recipe:add_result{name = sponges[i], independent_probability = 0.15 + i * 0.2, type = "item", amount = 1, ignored_by_productivity = 1, ignored_by_stats = 1} --[[@as data.ProductPrototype]]
+        recipe:add_ingredient{name = "limestone", type = "item", amount = 2}
+        recipe.energy_required = recipe.energy_required --[[@cast -?]] * 1.5
         recipe.main_product = sponges[i]
         recipe:extend()
     end
     py.allow_productivity(productivity)
 
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("sea-sponge-1"):copy(),
         RECIPE("sea-sponge-2"):copy(),
     } do
@@ -100,8 +100,8 @@ return {
                 {"logistic-science-pack",   1},
                 {"py-science-pack-2",       1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -112,7 +112,7 @@ return {
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
                 {recipe = "sponge-pure-sand",   type = "unlock-recipe"},
                 {recipe = "sponge-stone-brick", type = "unlock-recipe"},
-                {recipe = "sponge-rich-clay",   type = "unlock-recipe"}
+                {recipe = "sponge-rich-clay",   type = "unlock-recipe"},
             },
         },
         {
@@ -125,7 +125,7 @@ return {
                 {old = "sea-sponge-sprouts-2", new = "sea-sponge-sprouts-2-flagellum", type = "recipe-replacement"},
                 {old = "sea-sponge-sprouts-3", new = "sea-sponge-sprouts-3-flagellum", type = "recipe-replacement"},
                 {old = "sea-sponge-sprouts-4", new = "sea-sponge-sprouts-4-flagellum", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "bacterial",
@@ -134,9 +134,9 @@ return {
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
                 {old = "sea-sponge-1", new = "sea-sponge-1-no-zonga", type = "recipe-replacement"},
-                {old = "sea-sponge-2", new = "sea-sponge-2-no-zonga", type = "recipe-replacement"}
-            }
-        }
+                {old = "sea-sponge-2", new = "sea-sponge-2-no-zonga", type = "recipe-replacement"},
+            },
+        },
     },
-    module_category = "sponge"
+    module_category = "sponge",
 }

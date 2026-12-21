@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "genetic-design",
     icon = "__pyalienlifegraphics__/graphics/technology/genetic-design.png",
@@ -13,6 +13,6 @@ TECHNOLOGY {
             {"logistic-science-pack",   2},
             {"chemical-science-pack",   2},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

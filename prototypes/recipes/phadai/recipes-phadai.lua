@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phadai",
     categories = {"creature-chamber"},
@@ -21,10 +21,10 @@ RECIPE {
     results = {
         {type = "item", name = "phadai", amount = 1},
     },
-    icons = py.composite_icon("phadai", "phadai-codex")
+    icons = py.composite_icon("phadai", "phadai-codex"),
 }:add_unlock("phadai")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phadai-codex",
     categories = {"crafting"},
@@ -40,7 +40,7 @@ RECIPE {
     },
 }:add_unlock("phadai")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "earth-tiger-sample",
     categories = {"data-array"},
@@ -58,7 +58,7 @@ RECIPE {
 
 ----food----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phadai-food-01",
     categories = {"crafting-with-fluid"},
@@ -74,14 +74,14 @@ RECIPE {
         {type = "item",  name = "casein",       amount = 10},
         {type = "item",  name = "ralesia",      amount = 10},
         {type = "item",  name = "bones",        amount = 10},
-        {type = "fluid", name = "steam",        amount = 100}
+        {type = "fluid", name = "steam",        amount = 100},
     },
     results = {
         {type = "item", name = "phadai-food-01", amount = 6},
     },
 }:add_unlock("phadai")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phadai-food-02",
     categories = {"crafting-with-fluid"},
@@ -100,7 +100,7 @@ RECIPE {
         {type = "item",  name = "ash",          amount = 10},
         {type = "item",  name = "fish",         amount = 5},
         {type = "item",  name = "ralesia",      amount = 10},
-        {type = "fluid", name = "steam",        amount = 100}
+        {type = "fluid", name = "steam",        amount = 100},
     },
     results = {
         {type = "item", name = "phadai-food-02", amount = 5},
@@ -156,7 +156,8 @@ RECIPE {
     subgroup = 'py-alienlife-phadai',
     order = 'a',
 }:add_unlock("growth-hormone")
-]] --
+]]
+--
 
 ----adverse products----
 
@@ -167,7 +168,7 @@ RECIPE {
 
 
 ---caged---
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "caged-phadai",
     categories = {"crafting"},
@@ -182,7 +183,7 @@ RECIPE {
     },
 }:add_unlock("phadai")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "uncaged-phadai",
     categories = {"crafting"},

@@ -1,12 +1,12 @@
 if data then
-    data:extend {
+    data:extend{
         {
             type = "item",
             name = "saddle",
             stack_size = 10,
             subgroup = "py-alienlife-items",
             icon = "__pyalienlifegraphics__/graphics/icons/saddle.png",
-            icon_size = 64
+            icon_size = 64,
         },
         {
             type = "recipe",
@@ -19,7 +19,7 @@ if data then
                 {name = "niobium-plate", amount = 1,   type = "item"},
                 {name = "flue-gas",      amount = 250, type = "fluid"},
             },
-            results = {{type = "item", name = "saddle", amount = 20}}
+            results = {{type = "item", name = "saddle", amount = 20}},
         },
         {
             type = "recipe",
@@ -32,7 +32,7 @@ if data then
                 {name = "nichrome",    amount = 1, type = "item"},
                 {name = "micro-fiber", amount = 1, type = "item"},
             },
-            results = {{type = "item", name = "saddle", amount = 40}}
+            results = {{type = "item", name = "saddle", amount = 40}},
         },
         {
             type = "recipe",
@@ -49,30 +49,30 @@ if data then
                 {name = "cage",  amount = 1, type = "item"},
             },
             main_product = "epoxy",
-            subgroup = "py-rawores-titanium"
-        }
+            subgroup = "py-rawores-titanium",
+        },
     }
 
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("ulric-cub-1"):copy(),
         RECIPE("ulric-cub-2"):copy(),
         RECIPE("ulric-cub-3"):copy(),
         RECIPE("ulric-cub-4"):copy(),
     } do
         recipe.name = recipe.name .. "-saddle"
-        recipe:add_ingredient {name = "saddle", amount = 1, type = "item"}
+        recipe:add_ingredient{name = "saddle", amount = 1, type = "item"}
         recipe:extend()
     end
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("ulric-1"):copy(),
         RECIPE("ulric-2"):copy(),
         RECIPE("ulric-3"):copy(),
         RECIPE("ulric-4"):copy(),
     } do
         recipe.name = recipe.name .. "-manure"
-        recipe:add_result {name = "manure", amount = 2, type = "item"}
-        if i ~= 1 then recipe:add_result {name = "bedding", amount_max = 1, type = "item", amount_min = 0} end
+        recipe:add_result{name = "manure", amount = 2, type = "item"}
+        if i ~= 1 then recipe:add_result{name = "bedding", amount_max = 1, type = "item", amount_min = 0} end
         recipe:extend()
     end
 end
@@ -98,8 +98,8 @@ return {
                 {"logistic-science-pack",   1},
                 {"py-science-pack-2",       1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -124,7 +124,7 @@ return {
                 {old = "ulric-cub-2", new = "ulric-cub-2-saddle", type = "recipe-replacement"},
                 {old = "ulric-cub-3", new = "ulric-cub-3-saddle", type = "recipe-replacement"},
                 {old = "ulric-cub-4", new = "ulric-cub-4-saddle", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "scraping-bots",
@@ -136,8 +136,8 @@ return {
                 {old = "ulric-2", new = "ulric-2-manure", type = "recipe-replacement"},
                 {old = "ulric-3", new = "ulric-3-manure", type = "recipe-replacement"},
                 {old = "ulric-4", new = "ulric-4-manure", type = "recipe-replacement"},
-            }
-        }
+            },
+        },
     },
-    module_category = "ulric"
+    module_category = "ulric",
 }

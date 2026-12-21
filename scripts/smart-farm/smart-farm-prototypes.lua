@@ -1,12 +1,12 @@
 local smart_farm = py.mod_data.smart_farm --[[@as SmartFarmData]]
 
-py.assert_type (
+py.assert_type(
     smart_farm,
     "table",
     "ERROR: pY mod data [smart_farm] is invalid"
 )
 
-py.assert_type (
+py.assert_type(
     smart_farm.crops,
     "table",
     "ERROR: pY mod data [smart_farm] has invalid field crops"
@@ -16,7 +16,7 @@ SmartFarm = SmartFarm or {}
 SmartFarm.crops = {}
 
 for launch_item, crop_data in pairs(smart_farm.crops) do
-    py.assert_type (
+    py.assert_type(
         launch_item,
         "string",
         "ERROR: pY mod data [smart_farm] SmartFarmCropData has invalid index"
@@ -31,25 +31,25 @@ for launch_item, crop_data in pairs(smart_farm.crops) do
         "ERROR: pY mod data [smart_farm] SmartFarmCropData [%s] launch item cannot be automatically launched",
         launch_item
     )
-    py.assert_type (
+    py.assert_type(
         crop_data,
         "table",
         "ERROR: pY mod data [smart_farm] has invalid SmartFarmCropData [%s]",
         launch_item
     )
-    py.assert_type (
+    py.assert_type(
         crop_data.resource,
         "string",
         "ERROR: pY mod data [smart_farm] SmartFarmCropData [%s] has invalid resource",
         launch_item
     )
-    py.assert_type (
+    py.assert_type(
         crop_data.resource,
         "string",
         "ERROR: pY mod data [smart_farm] SmartFarmCropData [%s] resource [%s] does not exist",
         launch_item, crop_data.resource
     )
-    py.assert_type (
+    py.assert_type(
         crop_data.recipes,
         "table",
         "ERROR: pY mod data [smart_farm] SmartFarmCropData [%s] has invalid recipes",
