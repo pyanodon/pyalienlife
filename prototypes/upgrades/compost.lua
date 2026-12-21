@@ -61,7 +61,7 @@ if data then
         name = "cheap-retrovirus",
         categories = {"incubator"},
         ingredients = {
-            {type = "item",  name = "retrovirus", amount = 1},
+            {type = "item",  name = "retrovirus", amount = 1, ignored_by_stats = 1},
             {type = "item",  name = "biomass",    amount = 2},
             {type = "fluid", name = "hot-air",    amount = 30},
         },
@@ -208,18 +208,16 @@ if data then
     } do
         recipe.name = recipe.name .. "-with-pump"
         recipe:add_ingredient {type = "item", name = "offshore-pump", amount = 2 * i}
-        data:extend {recipe}
+        recipe:extend()
     end
 
-    local fine_powdered_biomass = RECIPE("fine-powdered-biomass"):copy()
-    fine_powdered_biomass.name = "fine-powdered-biomass-irragration"
+    local fine_powdered_biomass = RECIPE("fine-powdered-biomass"):copy("fine-powdered-biomass-irragration"):extend()
     fine_powdered_biomass:add_ingredient {type = "fluid", name = "water", amount = 250}
     fine_powdered_biomass:replace_category("screener", "washer")
     fine_powdered_biomass.energy_required = 3
     fine_powdered_biomass.main_product = "steam"
     fine_powdered_biomass:add_result {type = "fluid", name = "steam", amount = 250, temperature = 250}
     fine_powdered_biomass:add_result {type = "item", name = "dried-biomass", amount = 4}
-    data:extend {fine_powdered_biomass}
 
     py.allow_productivity {"worm-wood", "cheap-retrovirus", "fine-powdered-biomass-irragration"}
 end

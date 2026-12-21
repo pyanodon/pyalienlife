@@ -1,21 +1,16 @@
 if data then
-    local manure = RECIPE("manure-bacteria"):copy()
-    manure.name = "manure-bacteria-fish"
+    local manure = RECIPE("manure-bacteria"):copy("manure-bacteria-fish"):extend()
     manure:add_ingredient {name = "fish-hydrolysate", type = "fluid", amount = 5}
     manure:multiply_result_amount("manure-bacteria", 1.5)
 
-    local darkness = RECIPE("zogna-bacteria"):copy()
+    local darkness = RECIPE("zogna-bacteria"):copy("zogna-bacteria-darkness"):extend()
     darkness:remove_ingredient("small-lamp")
-    darkness.name = "zogna-bacteria-darkness"
     darkness.energy_required = 8
 
-    local icd = RECIPE("bio-sample"):copy()
-    icd.name = "bio-sample-icd"
+    local icd = RECIPE("bio-sample"):copy("bio-sample-icd"):extend()
     icd:add_ingredient {name = "pressured-air", type = "fluid", amount = 50}
     icd:add_ingredient {name = "pressured-water", type = "fluid", amount = 50}
     icd.results = {{name = "bio-sample", amount_max = 2, type = "item", amount_min = 1}}
-
-    data:extend {darkness, manure, icd}
 end
 
 return {

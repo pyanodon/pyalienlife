@@ -96,11 +96,9 @@ if data then
         },
     }
 
-    local path3 = RECIPE("chitosan"):copy()
-    path3.name = "path-3-advanced-recipe"
+    local path3 = RECIPE("chitosan"):copy("path-3-advanced-recipe"):extend()
     path3.ingredients--[[@cast -?]][3] = {type = "fluid", name = "blood", amount = 50}
     path3:replace_category("bio-reactor", "advanced-bio-reactor")
-    data:extend {path3}
 end
 
 return {

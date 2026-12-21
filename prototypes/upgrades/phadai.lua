@@ -11,7 +11,7 @@ if data and not yafc_turd_integration then
         recipe:add_ingredient {name = "crystallographic-substrate", amount = 2 * i, type = "item"}
         recipe:add_result {name = "proton-donor", amount = 6 * i, type = "item"}
         recipe.main_product = "proton-donor"
-        data:extend {recipe}
+        recipe:extend()
     end
 
     for _, recipe in pairs {
@@ -23,7 +23,7 @@ if data and not yafc_turd_integration then
         recipe.name = recipe.name .. "-dubstep"
         recipe:multiply_result_amount("carapace", 2)
         recipe:add_result_amount("used-phadai", -1)
-        data:extend {recipe}
+        recipe:extend()
     end
 end
 

@@ -55,7 +55,7 @@ if data then
         recipe:add_result_amount("cridren", 1)
         recipe.energy_required = recipe.energy_required--[[@cast -?]] * 2
         recipe:multiply_result_amount("cage", 2)
-        data:extend {recipe}
+        recipe:extend()
     end
 
     --[[@type table<integer, string> ]]
@@ -68,7 +68,7 @@ if data then
     } do
         recipe.name = recipe.name .. "-with-mufflers"
         recipe:add_ingredient {type = "item", name = mufflers[i], amount = i * 35}--[[@as data.IngredientPrototype]]
-        data:extend {recipe}
+        recipe:extend()
     end
 end
 

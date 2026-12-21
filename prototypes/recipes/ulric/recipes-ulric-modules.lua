@@ -13,7 +13,7 @@ RECIPE {
     enabled = false,
     energy_required = 30,
     ingredients = {
-        {type = "item", name = "ulric",         amount = 2},
+        {type = "item", name = "ulric",         amount = 2, ignored_by_stats = 1},
         {type = "item", name = "ulric-food-01", amount = 2},
         {type = "item", name = "bedding",       amount = 4},
         {type = "item", name = "water-barrel",  amount = 7},
@@ -182,7 +182,7 @@ RECIPE {
     enabled = false,
     energy_required = 30,
     ingredients = {
-        {type = "item", name = "ulric-mk02",      amount = 2},
+        {type = "item", name = "ulric-mk02",      amount = 2, ignored_by_stats = 1},
         {type = "item", name = "alien-sample-03", amount = 1},
         {type = "item", name = "ulric-food-02",   amount = 3},
         {type = "item", name = "bedding",         amount = 4},
@@ -334,7 +334,7 @@ RECIPE {
     enabled = false,
     energy_required = 30,
     ingredients = {
-        {type = "item", name = "ulric-mk03",           amount = 2},
+        {type = "item", name = "ulric-mk03",           amount = 2, ignored_by_stats = 1},
         {type = "item", name = "zinc-finger-proteins", amount = 1},
         {type = "item", name = "ulric-food-02",        amount = 3},
         {type = "item", name = "bedding",              amount = 4},

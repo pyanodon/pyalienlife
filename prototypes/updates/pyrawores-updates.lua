@@ -216,6 +216,7 @@ RECIPE {
 }:add_unlock("casting-mk02"):add_ingredient {type = "item", name = "silicon", amount = 5}:add_ingredient {type = "item", name = "clay", amount = 1}
 
 RECIPE("nexelit-mine"):remove_unlock("big-mines"):hide()
+ITEM("nexelit-mine"):hide()
 data.raw["resource"]["nexelit-rock"].autoplace = nil
 data.raw["autoplace-control"]["nexelit-rock"] = nil
 ---@diagnostic disable-next-line: need-check-nil
