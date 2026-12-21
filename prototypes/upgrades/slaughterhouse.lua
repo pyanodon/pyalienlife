@@ -41,16 +41,16 @@ if data then
     local things_to_add = {
         laser = {ingredients = {{type = "item", name = "laser-turret", amount = 1, ignored_by_stats = 1}}, results = {{type = "item", name = "laser-turret", amount = 1, independent_probability = 0.999, ignored_by_stats = 1, ignored_by_productivity = 1}}},
         music = {ingredients = {{type = "item", name = "programmable-speaker", amount = 1, ignored_by_stats = 1}}, results = {{type = "item", name = "programmable-speaker", amount = 1, independent_probability = 0.99, ignored_by_stats = 1, ignored_by_productivity = 1}}},
-        lard = {ingredients = {{type = "fluid", name = "grease", amount = 3}}, results = {}}
+        lard = {ingredients = {{type = "fluid", name = "grease", amount = 3}}, results = {}},
     }
 
     local products_to_buff = {
         laser = {"blood", "mukmoux-fat", "sulfuric-acid", "bones", "brain"},
         music = {"skin", "carapace", "pelt", "chitin", "shell", "fish-oil", "photophore"},
-        lard = {"meat", "arthropod-blood", "guts", "formic-acid", "bonemeal", "tendon", "keratin"}
+        lard = {"meat", "arthropod-blood", "guts", "formic-acid", "bonemeal", "tendon", "keratin"},
     }
 
-    for _, path in pairs {"laser", "music", "lard"} do
+    for _, path in pairs{"laser", "music", "lard"} do
         for _, recipe_name in pairs(rendering_recipes) do
             local recipe = RECIPE(recipe_name):copy(function(r) return r.name .. "-" .. path end):extend()
             recipe.localised_name = recipe.localised_name or {"recipe-name." .. recipe_name}
@@ -62,9 +62,9 @@ if data then
             end
             for _, product in pairs(products_to_buff[path]) do
                 if product == "brain" then
-                    for _, result in pairs(recipe.results--[[@cast -?]]) do
+                    for _, result in pairs(recipe.results --[[@cast -?]]) do
                         if (result[1] or result.name) == "brain" then
-                            recipe:add_result {name = "brain", amount = 1, type = "item", independent_probability = 0.05}
+                            recipe:add_result{name = "brain", amount = 1, type = "item", independent_probability = 0.05}
                             break
                         end
                     end
@@ -76,7 +76,7 @@ if data then
         end
     end
 elseif script then
-    for _, path in pairs {"laser", "music", "lard"} do
+    for _, path in pairs{"laser", "music", "lard"} do
         for _, recipe_name in pairs(rendering_recipes) do
             table.insert(effects[path], {old = recipe_name, new = recipe_name .. "-" .. path, type = "recipe-replacement"})
         end
@@ -104,8 +104,8 @@ return {
                 {"military-science-pack",   1},
                 {"chemical-science-pack",   1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -120,14 +120,14 @@ return {
             icon = "__pyalienlifegraphics3__/graphics/technology/mercy-killing.png",
             icon_size = 128,
             order = "c-a",
-            effects = effects.music
+            effects = effects.music,
         },
         {
             name = "lard-machine",
             icon = "__pyalienlifegraphics3__/graphics/technology/lard-machine.png",
             icon_size = 128,
             order = "c-a",
-            effects = effects.lard
-        }
-    }
+            effects = effects.lard,
+        },
+    },
 }

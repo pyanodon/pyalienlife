@@ -20,8 +20,8 @@ mod_data.smart_farm = {
                 ["bioreserve-super-3"] = 3,
                 ["bioreserve-super-4"] = 4,
                 ["bioreserve-super-5"] = 5,
-                ["bioreserve-super-6"] = 6
-            }
+                ["bioreserve-super-6"] = 6,
+            },
         },
         ["replicator-grod"] = {
             resource = "grod-flower",
@@ -36,7 +36,7 @@ mod_data.smart_farm = {
                 ["grod-super-8"] = 8,
                 ["grod-super-9"] = 9,
                 ["grod-super-10"] = 10,
-            }
+            },
         },
         ["replicator-ralesia"] = {
             resource = "ralesia-flowers",
@@ -51,7 +51,7 @@ mod_data.smart_farm = {
                 ["ralesia-super-8"] = 8,
                 ["ralesia-super-9"] = 9,
                 ["ralesia-super-10"] = 10,
-            }
+            },
         },
         ["replicator-rennea"] = {
             resource = "rennea-flowers",
@@ -66,7 +66,7 @@ mod_data.smart_farm = {
                 ["rennea-super-8"] = 8,
                 ["rennea-super-9"] = 9,
                 ["rennea-super-10"] = 10,
-            }
+            },
         },
         ["replicator-tuuphra"] = {
             resource = "tuuphra-tuber",
@@ -81,7 +81,7 @@ mod_data.smart_farm = {
                 ["tuuphra-super-8"] = 8,
                 ["tuuphra-super-9"] = 9,
                 ["tuuphra-super-10"] = 10,
-            }
+            },
         },
         ["replicator-yotoi-fruit"] = {
             resource = "yotoi-tree-fruit",
@@ -96,7 +96,7 @@ mod_data.smart_farm = {
                 ["yotoi-fruit-super-8"] = 8,
                 ["yotoi-fruit-super-9"] = 9,
                 ["yotoi-fruit-super-10"] = 10,
-            }
+            },
         },
         ["replicator-yotoi"] = {
             resource = "yotoi-tree",
@@ -111,9 +111,9 @@ mod_data.smart_farm = {
                 ["yotoi-super-8"] = 8,
                 ["yotoi-super-9"] = 9,
                 ["yotoi-super-10"] = 10,
-            }
-        }
-    }
+            },
+        },
+    },
 }
 
 if helpers.stage == "prototype" then
@@ -126,7 +126,7 @@ if helpers.stage == "prototype" then
         local bioreserve_copy = table.deepcopy(data.raw["resource"]["ore-bioreserve"])
         bioreserve_copy.name = "ore-bioreserve-farming"
         bioreserve_copy.localised_name = {"entity-name.ore-bioreserve"}
-        data:extend {bioreserve_copy}
+        data:extend{bioreserve_copy}
 
         if mod_data.smart_farm.crops["replicator-bioreserve"] then
             mod_data.smart_farm.crops["replicator-bioreserve"].resource = "ore-bioreserve-farming"
@@ -135,7 +135,7 @@ if helpers.stage == "prototype" then
         for launch_item, crop_data in pairs(mod_data.smart_farm.crops) do
             local fluid_name = crop_data.resource .. "-farming-fluid"
             local resource = data.raw["resource"][crop_data.resource]
-            FLUID {
+            FLUID{
                 type = "fluid",
                 name = fluid_name,
                 localised_name = {"", "Smart farming with ", {"item-name." .. launch_item}},
@@ -143,7 +143,7 @@ if helpers.stage == "prototype" then
                 icon_size = resource.icon_size,
                 default_temperature = 15,
                 base_color = {1, 1, 1},
-                flow_color = {1, 1, 1}
+                flow_color = {1, 1, 1},
             }
             resource.minable.required_fluid = fluid_name
             resource.minable.fluid_amount = 10
@@ -151,7 +151,7 @@ if helpers.stage == "prototype" then
 
             for recipe_name, yield in pairs(crop_data.recipes) do
                 local recipe = RECIPE(recipe_name)
-                RECIPE(recipe):add_ingredient {name = launch_item, amount = 1, type = "item"} --[[@as data.IngredientPrototype]]
+                RECIPE(recipe):add_ingredient{name = launch_item, amount = 1, type = "item"} --[[@as data.IngredientPrototype]]
                 recipe.results[1] = {type = "fluid", name = fluid_name, amount = math.floor(yield * 529)}
             end
         end

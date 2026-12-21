@@ -5,7 +5,7 @@
 --mk02--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tuuphra-mk02",
     categories = {"tuuphra"},
@@ -33,10 +33,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-tuuphra",
-    order = "za"
+    order = "za",
 }:add_unlock("tuuphra-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tuuphra-mk02-breeder",
     categories = {"tuuphra"},
@@ -61,14 +61,14 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-tuuphra",
-    order = "za"
+    order = "za",
 }:add_unlock("tuuphra-mk02"):replace_ingredient("sulfuric-acid", {type = "fluid", name = "phosphoric-acid", amount = 300, fluidbox_index = 3})
 
 
 --mk03--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tuuphra-mk03",
     categories = {"tuuphra"},
@@ -96,10 +96,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-tuuphra",
-    order = "zb"
+    order = "zb",
 }:add_unlock("tuuphra-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tuuphra-mk03-breeder",
     categories = {"tuuphra"},
@@ -125,13 +125,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-tuuphra",
-    order = "zb"
+    order = "zb",
 }:add_unlock("tuuphra-mk03"):replace_ingredient("sulfuric-acid", {type = "fluid", name = "phosphoric-acid", amount = 300, fluidbox_index = 3})
 
 --mk04--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tuuphra-mk04",
     categories = {"tuuphra"},
@@ -160,10 +160,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-tuuphra",
-    order = "zc"
+    order = "zc",
 }:add_unlock("tuuphra-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tuuphra-mk04-breeder",
     categories = {"tuuphra"},
@@ -189,5 +189,5 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-tuuphra",
-    order = "zc"
+    order = "zc",
 }:add_unlock("tuuphra-mk04")

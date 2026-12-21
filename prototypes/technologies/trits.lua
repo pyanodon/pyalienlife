@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "trits",
     icon = "__pyalienlifegraphics__/graphics/technology/trits.png",
@@ -14,11 +14,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"py-science-pack-2",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "trits-mk02",
     icon = "__pyalienlifegraphics__/graphics/technology/trits-mk02.png",
@@ -35,11 +35,11 @@ TECHNOLOGY {
             {"py-science-pack-2",       1},
             {"chemical-science-pack",   1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "trits-mk03",
     icon = "__pyalienlifegraphics__/graphics/technology/trits-mk03.png",
@@ -57,11 +57,11 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"py-science-pack-3",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "trits-mk04",
     icon = "__pyalienlifegraphics__/graphics/technology/trits-mk04.png",
@@ -81,6 +81,6 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"py-science-pack-4",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

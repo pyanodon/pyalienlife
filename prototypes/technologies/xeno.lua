@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "xeno",
     icon = "__pyalienlifegraphics__/graphics/technology/xeno.png",
@@ -18,11 +18,11 @@ TECHNOLOGY {
             {"military-science-pack",   2},
             {"production-science-pack", 1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "xeno-mk02",
     icon = "__pyalienlifegraphics__/graphics/technology/xeno-mk02.png",
@@ -42,11 +42,11 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"military-science-pack",   2},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "xeno-mk03",
     icon = "__pyalienlifegraphics__/graphics/technology/xeno-mk03.png",
@@ -67,11 +67,11 @@ TECHNOLOGY {
             {"py-science-pack-4",       1},
             {"military-science-pack",   2},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "xeno-mk04",
     icon = "__pyalienlifegraphics__/graphics/technology/xeno-mk04.png",
@@ -93,6 +93,6 @@ TECHNOLOGY {
             {"py-science-pack-4",       1},
             {"utility-science-pack",    1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

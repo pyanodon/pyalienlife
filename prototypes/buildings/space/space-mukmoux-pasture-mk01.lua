@@ -1,6 +1,6 @@
 ---WIP---
 ---REDO RECIPE---
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "space-mukmoux-pasture-mk01",
     energy_required = 0.5,
@@ -10,14 +10,14 @@ RECIPE {
         {type = "item", name = "steel-plate",        amount = 100},
         {type = "item", name = "duralumin",          amount = 30},
         {type = "item", name = "storage-tank",       amount = 5},
-        {type = "item", name = "electronic-circuit", amount = 10}
+        {type = "item", name = "electronic-circuit", amount = 10},
     },
     results = {
-        {type = "item", name = "space-mukmoux-pasture-mk01", amount = 1}
-    }
+        {type = "item", name = "space-mukmoux-pasture-mk01", amount = 1},
+    },
 }:add_unlock("mukmoux")
 
-ITEM {
+ITEM{
     type = "item",
     name = "space-mukmoux-pasture-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/mukmoux-pasture-mk01.png",
@@ -26,10 +26,10 @@ ITEM {
     subgroup = "py-alienlife-buildings-mk01",
     order = "d",
     place_result = "space-mukmoux-pasture-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "space-mukmoux-pasture-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/mukmoux-pasture-mk01.png",
@@ -50,7 +50,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 3
+            pollution = 3,
         },
     },
     energy_usage = "190kW",
@@ -68,8 +68,8 @@ ENTITY {
                     line_length = 16,
                     width = 128,
                     height = 160,
-                    animation_speed = 0.25
-                }
+                    animation_speed = 0.25,
+                },
             },
             {
                 north_position = util.by_pixel(-155, 170),
@@ -83,8 +83,8 @@ ENTITY {
                     line_length = 16,
                     width = 128,
                     height = 96,
-                    animation_speed = 0.2
-                }
+                    animation_speed = 0.2,
+                },
             },
             {
                 north_position = util.by_pixel(-145, 66),
@@ -98,8 +98,8 @@ ENTITY {
                     line_length = 16,
                     width = 128,
                     height = 128,
-                    animation_speed = 0.2
-                }
+                    animation_speed = 0.2,
+                },
             },
             {
                 north_position = util.by_pixel(168, -32),
@@ -113,8 +113,8 @@ ENTITY {
                     line_length = 16,
                     width = 64,
                     height = 128,
-                    animation_speed = 0.2
-                }
+                    animation_speed = 0.2,
+                },
             },
             {
                 north_position = util.by_pixel(111, 139),
@@ -128,8 +128,8 @@ ENTITY {
                     line_length = 10,
                     width = 160,
                     height = 128,
-                    animation_speed = 0.2
-                }
+                    animation_speed = 0.2,
+                },
             },
             {
                 north_position = util.by_pixel(45, -143),
@@ -143,8 +143,8 @@ ENTITY {
                     line_length = 16,
                     width = 128,
                     height = 96,
-                    animation_speed = 0.2
-                }
+                    animation_speed = 0.2,
+                },
             },
             {
                 north_position = util.by_pixel(187, -138),
@@ -158,8 +158,8 @@ ENTITY {
                     line_length = 12,
                     width = 64,
                     height = 96,
-                    animation_speed = 0.2
-                }
+                    animation_speed = 0.2,
+                },
             },
 
         },
@@ -180,7 +180,7 @@ ENTITY {
                     frame_count = 1,
                     line_length = 1,
                     shift = util.by_pixel(0, -32),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
             },
         },
@@ -189,5 +189,5 @@ ENTITY {
     working_sound = {
         sound = {filename = "__pycoalprocessinggraphics__/sounds/mukmoux-pasture.ogg", volume = 1.3},
         idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/mukmoux-pasture.ogg", volume = 0.3},
-    }
+    },
 }

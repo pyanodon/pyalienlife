@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "auog",
     categories = {"creature-chamber"},
@@ -19,10 +19,10 @@ RECIPE {
     results = {
         {type = "item", name = "auog", amount = 1},
     },
-    icons = py.composite_icon("auog", "auog-codex")
+    icons = py.composite_icon("auog", "auog-codex"),
 }:add_unlock("auog")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "auog-codex",
     categories = {"crafting"},
@@ -39,7 +39,7 @@ RECIPE {
     },
 }:add_unlock("auog")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "earth-bear-sample",
     categories = {"data-array"},
@@ -56,7 +56,7 @@ RECIPE {
 }:add_unlock("auog")
 
 ----food----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "auog-food-01",
     categories = {"crafting-with-fluid"},
@@ -69,14 +69,14 @@ RECIPE {
         {type = "item",  name = "seaweed",      amount = 3},
         {type = "item",  name = "moss",         amount = 5},
         -- {type = 'item', name = 'starch', amount = 4},
-        {type = "fluid", name = "steam",        amount = 100}
+        {type = "fluid", name = "steam",        amount = 100},
     },
     results = {
         {type = "item", name = "auog-food-01", amount = 3},
     },
 }:add_unlock("auog")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "auog-food-02",
     categories = {"crafting-with-fluid"},
@@ -93,7 +93,7 @@ RECIPE {
         {type = "item",  name = "moss",         amount = 10},
         {type = "item",  name = "seaweed",      amount = 5},
         {type = "item",  name = "starch",       amount = 4},
-        {type = "fluid", name = "steam",        amount = 100}
+        {type = "fluid", name = "steam",        amount = 100},
     },
     results = {
         {type = "item", name = "auog-food-02", amount = 5},
@@ -145,13 +145,14 @@ RECIPE {
     subgroup = 'py-alienlife-auog',
     order = 'a',
 }:add_unlock("growth-hormone")
-]] --
+]]
+--
 ----adverse products----
 
 ----PROCESSING----
 
 ---caged---
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "caged-auog",
     categories = {"crafting"},
@@ -166,7 +167,7 @@ RECIPE {
     },
 }:add_unlock("auog")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "uncaged-auog",
     categories = {"crafting"},

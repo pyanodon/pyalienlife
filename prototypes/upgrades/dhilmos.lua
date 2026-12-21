@@ -1,5 +1,5 @@
 if data then
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("dhilmos-1"):copy(),
         RECIPE("dhilmos-2"):copy(),
         RECIPE("dhilmos-3"):copy(),
@@ -7,11 +7,11 @@ if data then
     } do
         recipe.name = recipe.name .. "-cover"
         recipe:remove_ingredient("phytoplankton")
-        recipe:add_ingredient {name = "bacteria-1", amount = 1, type = "fluid"}
+        recipe:add_ingredient{name = "bacteria-1", amount = 1, type = "fluid"}
         recipe:extend()
     end
 
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("dhilmos-1"):copy(),
         RECIPE("dhilmos-2"):copy(),
         RECIPE("dhilmos-3"):copy(),
@@ -27,7 +27,7 @@ if data then
         recipe:extend()
     end
 
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("dhilmos-1"):copy(),
         RECIPE("dhilmos-2"):copy(),
         RECIPE("dhilmos-3"):copy(),
@@ -35,8 +35,8 @@ if data then
     } do
         recipe.name = recipe.name .. "-double-intake"
         recipe:remove_ingredient("water-saline")
-        recipe:add_ingredient {type = "item", name = "salt", amount = 2}
-        recipe:add_ingredient {type = "fluid", name = "water", amount = 400}
+        recipe:add_ingredient{type = "item", name = "salt", amount = 2}
+        recipe:add_ingredient{type = "fluid", name = "water", amount = 400}
         recipe:multiply_result_amount("waste-water", 4)
         recipe:extend()
     end
@@ -69,8 +69,8 @@ return {
                 {"py-science-pack-4",       1},
                 {"utility-science-pack",    1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -101,7 +101,7 @@ return {
                 {old = "dhilmos-egg-2", new = "dhilmos-egg-2-skimmer", type = "recipe-replacement"},
                 {old = "dhilmos-egg-3", new = "dhilmos-egg-3-skimmer", type = "recipe-replacement"},
                 {old = "dhilmos-egg-4", new = "dhilmos-egg-4-skimmer", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "double-intake",
@@ -114,8 +114,8 @@ return {
                 {old = "dhilmos-2",  new = "dhilmos-2-double-intake", type = "recipe-replacement"},
                 {old = "dhilmos-3",  new = "dhilmos-3-double-intake", type = "recipe-replacement"},
                 {old = "dhilmos-4",  new = "dhilmos-4-double-intake", type = "recipe-replacement"},
-            }
-        }
+            },
+        },
     },
-    module_category = "dhilmos"
+    module_category = "dhilmos",
 }

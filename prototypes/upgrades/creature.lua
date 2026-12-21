@@ -9,7 +9,7 @@ local units = {
     "flyavan",
     "nukavan",
     "fluidavan",
-    "fluidflyavan"
+    "fluidflyavan",
 }
 
 local path_3_effects = {}
@@ -38,14 +38,14 @@ if data then
                 local replacement = recipe:copy()
                 replacement.name = replacement.name .. "-earth-sample-turd"
                 replacement.enabled = false
-                replacement.main_product = replacement.main_product or replacement.results--[[@cast -?]][1]--[[@cast -?]].name
+                replacement.main_product = replacement.main_product or replacement.results --[[@cast -?]][1] --[[@cast -?]].name
                 for _, sample in pairs(dna_samples) do
                     local amount = sample.amount or sample[2] or 1
                     local name = sample.name or sample[1]
                     if amount >= 5 then
                         replacement:multiply_ingredient_amount(name, 0.1)
                     else
-                        replacement:add_result {type = "item", name = name, amount = amount, independent_probability = 0.8, ignored_by_productivity = amount}
+                        replacement:add_result{type = "item", name = name, amount = amount, independent_probability = 0.8, ignored_by_productivity = amount}
                     end
                 end
                 to_add[#to_add + 1] = replacement
@@ -62,14 +62,14 @@ if data then
         "arthurian-mk03",
         "arthurian-mk04",
     }
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("creature-chamber-mk01"):copy(),
         RECIPE("creature-chamber-mk02"):copy(),
         RECIPE("creature-chamber-mk03"):copy(),
         RECIPE("creature-chamber-mk04"):copy(),
     } do
         recipe.name = recipe.name .. "-arthurian"
-        recipe:add_ingredient {type = "item", name = arthurians[i], amount = 1}--[[@as data.IngredientPrototype]]
+        recipe:add_ingredient{type = "item", name = arthurians[i], amount = 1} --[[@as data.IngredientPrototype]]
         recipe:extend()
     end
 
@@ -81,21 +81,21 @@ if data then
 
         unit.name = name
         unit.movement_speed = unit.movement_speed * 1.35
-        unit.max_health = unit.max_health--[[@cast -?]] * 1.35
+        unit.max_health = unit.max_health --[[@cast -?]] * 1.35
         unit.distance_per_frame = unit.distance_per_frame * 1.35
         if unit.minable and unit.minable.result then unit.minable.result = name end
         unit.localised_name = unit.localised_name or {"entity-name." .. unit_name}
         unit.localised_description = unit.localised_description or {"?", {"entity-description." .. unit_name}, ""}
 
         recipe.name = name
-        recipe.energy_required = recipe.energy_required--[[@cast -?]] * 4
+        recipe.energy_required = recipe.energy_required --[[@cast -?]] * 4
         recipe.results = {{type = "item", name = name, amount = 1}}
 
         item.name = name
         if item.place_result then item.place_result = name end
         item.icons = {
             {icon = item.icon, icon_size = item.icon_size, tint = {1, 1, 0.6}},
-        }--[[@as data.IconData[] ]]
+        } --[[@as data.IconData[] ]]
         item.icon = nil
 
         local convert_recipe = {
@@ -114,13 +114,13 @@ if data then
 
         recipe:extend()
         item:extend()
-        data:extend {unit, convert_recipe}
+        data:extend{unit, convert_recipe}
     end
 elseif script then
     ---@diagnostic disable-next-line: assign-type-mismatch
     path_1_effects = function()
         local result = {path_1_module_effect}
-        for _, recipe in pairs(prototypes.get_recipe_filtered {{filter = "category", category = category}}) do
+        for _, recipe in pairs(prototypes.get_recipe_filtered{{filter = "category", category = category}}) do
             if recipe.name:match(".+%-earth%-sample%-turd") then
                 result[#result + 1] = {type = "recipe-replacement", old = recipe.name:gsub("%-earth%-sample%-turd", ""), new = recipe.name}
             end
@@ -148,8 +148,8 @@ return {
                 {"automation-science-pack", 1},
                 {"py-science-pack-1",       1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -159,7 +159,7 @@ return {
             order = "c-a",
             -- why the fuck would this ever need to be a function is beyond me
             -- other upgrades may suffer from the same thing
-            effects = path_1_effects -- TODO find out if just calling the function here instead of using defunctionize_effect_table will break anything
+            effects = path_1_effects, -- TODO find out if just calling the function here instead of using defunctionize_effect_table will break anything
         },
         {
             name = "neural-fusion",
@@ -173,15 +173,15 @@ return {
                 {type = "recipe-replacement", old = "creature-chamber-mk02", new = "creature-chamber-mk02-arthurian"},
                 {type = "recipe-replacement", old = "creature-chamber-mk03", new = "creature-chamber-mk03-arthurian"},
                 {type = "recipe-replacement", old = "creature-chamber-mk04", new = "creature-chamber-mk04-arthurian"},
-            }
+            },
         },
         {
             name = "cc",
             icon = "__pyalienlifegraphics3__/graphics/technology/cc.png",
             icon_size = 128,
             order = "c-a",
-            effects = path_3_effects
-        }
+            effects = path_3_effects,
+        },
     },
     module_category = "creature-chamber",
 }

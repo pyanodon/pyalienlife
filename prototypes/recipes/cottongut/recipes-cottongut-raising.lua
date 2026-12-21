@@ -1,157 +1,157 @@
 ------------------CUB MAKER------------------
 
-py.autorecipes {
-	name = "cottongut-cub",
-	categories = {"rc"},
-	allowed_module_categories = {"cottongut"},
-	subgroup = "py-alienlife-cottongut",
-	order = "c",
-	main_product = "cottongut-pup",
-	crafting_speed = 20,
-	number_icons = true,
-	mats =
-	{
-		--red
-		{
-			ingredients =
-			{
-				{name = "cottongut",     amount = 4},
-				{name = "moondrop",      amount = 2, fallback = "fawogae"},
-				{name = "ralesia-seeds", amount = 15},
-				{name = "water-barrel",  amount = 3, return_barrel = true},
-			}--[[@as data.IngredientPrototype[] ]],
-			results =
-			{
-				{name = "cottongut-pup", amount = 10},
-			}--[[@as data.ProductPrototype[] ]],
-			tech = "cottongut-mk01"
-		},
-		--green
-		{
-			ingredients =
-			{
-				{name = "ralesia-seeds",     remove_item = true},
-				{name = "yotoi-seeds",       amount = 10},
-				{name = "bhoddos",           amount = 1},
-				{name = "bedding",           amount = 1},
-				{name = "cottongut-food-01", amount = 1},
-				{name = "barrel-milk",       amount = 2},
-			},
-			results =
-			{
-				{name = "empty-barrel-milk", amount = 2},
-				{name = "cottongut-pup",     add_amount = 6},
-			},
-			tech = "cottongut-mk02"
-		},
-		--py
-		{
-			ingredients =
-			{
-				{name = "cottongut-food-01", add_amount = 2},
-				{name = "cottongut-food-02", amount = 1},
-				{name = "bhoddos",           add_amount = 2},
+py.autorecipes{
+    name = "cottongut-cub",
+    categories = {"rc"},
+    allowed_module_categories = {"cottongut"},
+    subgroup = "py-alienlife-cottongut",
+    order = "c",
+    main_product = "cottongut-pup",
+    crafting_speed = 20,
+    number_icons = true,
+    mats =
+    {
+        --red
+        {
+            ingredients =
+            {
+                {name = "cottongut",     amount = 4},
+                {name = "moondrop",      amount = 2, fallback = "fawogae"},
+                {name = "ralesia-seeds", amount = 15},
+                {name = "water-barrel",  amount = 3, return_barrel = true},
+            } --[[@as data.IngredientPrototype[] ]],
+            results =
+            {
+                {name = "cottongut-pup", amount = 10},
+            } --[[@as data.ProductPrototype[] ]],
+            tech = "cottongut-mk01",
+        },
+        --green
+        {
+            ingredients =
+            {
+                {name = "ralesia-seeds",     remove_item = true},
+                {name = "yotoi-seeds",       amount = 10},
+                {name = "bhoddos",           amount = 1},
+                {name = "bedding",           amount = 1},
+                {name = "cottongut-food-01", amount = 1},
+                {name = "barrel-milk",       amount = 2},
+            },
+            results =
+            {
+                {name = "empty-barrel-milk", amount = 2},
+                {name = "cottongut-pup",     add_amount = 6},
+            },
+            tech = "cottongut-mk02",
+        },
+        --py
+        {
+            ingredients =
+            {
+                {name = "cottongut-food-01", add_amount = 2},
+                {name = "cottongut-food-02", amount = 1},
+                {name = "bhoddos",           add_amount = 2},
 
-			},
-			results =
-			{
-				{name = "cottongut-pup", add_amount = 12},
-			},
-			tech = "cottongut-mk03"
-		},
-		--prod
-		{
-			ingredients =
-			{
-				{name = "grod-seeds", amount = 10},
-			},
-			results =
-			{
-				{name = "cottongut-pup", add_amount = 18},
-			},
-			tech = "cottongut-mk04"
-		},
-	}
+            },
+            results =
+            {
+                {name = "cottongut-pup", add_amount = 12},
+            },
+            tech = "cottongut-mk03",
+        },
+        --prod
+        {
+            ingredients =
+            {
+                {name = "grod-seeds", amount = 10},
+            },
+            results =
+            {
+                {name = "cottongut-pup", add_amount = 18},
+            },
+            tech = "cottongut-mk04",
+        },
+    },
 }
 
 --raising
 
-py.autorecipes {
-	name = "caged-cottongut",
-	categories = {"cottongut"},
-	subgroup = "py-alienlife-cottongut",
-	order = "b",
-	main_product = "cottongut",
-	number_icons = true,
-	mats =
-	{
-		--red
-		{
-			ingredients =
-			{
-				{name = "cottongut-pup", amount = 7},
-				{name = "moondrop",      amount = 4, fallback = "fawogae"},
-				{name = "wood-seeds",    amount = 4},
-				{name = "water-barrel",  amount = 2, return_barrel = true},
-				{name = "ralesia-seeds", amount = 3},
-			}--[[@as data.IngredientPrototype[] ]],
-			results =
-			{
-				{name = "cottongut", amount = 6},
-			}--[[@as data.ProductPrototype[] ]],
-			crafting_speed = 150,
-			tech = "cottongut-mk01"
-		},
-		--green
-		{
-			ingredients =
-			{
-				{name = "cottongut-pup",     add_amount = 4},
-				{name = "wood-seeds",        remove_item = true},
-				{name = "ralesia-seeds",     remove_item = true},
-				{name = "cottongut-food-01", amount = 1},
-				{name = "bedding",           amount = 1},
-				{name = "tuuphra-seeds",     amount = 5},
-			},
-			results =
-			{
-				{name = "cottongut", add_amount = 3},
-			},
-			crafting_speed = 130,
-			tech = "cottongut-mk02"
-		},
-		--py
-		{
-			ingredients =
-			{
-				{name = "cottongut-pup",     add_amount = 5},
-				{name = "cottongut-food-01", add_amount = 2},
-				{name = "cottongut-food-02", amount = 1},
-				{name = "bhoddos",           amount = 4},
+py.autorecipes{
+    name = "caged-cottongut",
+    categories = {"cottongut"},
+    subgroup = "py-alienlife-cottongut",
+    order = "b",
+    main_product = "cottongut",
+    number_icons = true,
+    mats =
+    {
+        --red
+        {
+            ingredients =
+            {
+                {name = "cottongut-pup", amount = 7},
+                {name = "moondrop",      amount = 4, fallback = "fawogae"},
+                {name = "wood-seeds",    amount = 4},
+                {name = "water-barrel",  amount = 2, return_barrel = true},
+                {name = "ralesia-seeds", amount = 3},
+            } --[[@as data.IngredientPrototype[] ]],
+            results =
+            {
+                {name = "cottongut", amount = 6},
+            } --[[@as data.ProductPrototype[] ]],
+            crafting_speed = 150,
+            tech = "cottongut-mk01",
+        },
+        --green
+        {
+            ingredients =
+            {
+                {name = "cottongut-pup",     add_amount = 4},
+                {name = "wood-seeds",        remove_item = true},
+                {name = "ralesia-seeds",     remove_item = true},
+                {name = "cottongut-food-01", amount = 1},
+                {name = "bedding",           amount = 1},
+                {name = "tuuphra-seeds",     amount = 5},
+            },
+            results =
+            {
+                {name = "cottongut", add_amount = 3},
+            },
+            crafting_speed = 130,
+            tech = "cottongut-mk02",
+        },
+        --py
+        {
+            ingredients =
+            {
+                {name = "cottongut-pup",     add_amount = 5},
+                {name = "cottongut-food-01", add_amount = 2},
+                {name = "cottongut-food-02", amount = 1},
+                {name = "bhoddos",           amount = 4},
 
-			},
-			results =
-			{
-				{name = "cottongut", add_amount = 4},
-			},
-			crafting_speed = 110,
-			tech = "cottongut-mk03"
-		},
-		--prod
-		{
-			ingredients =
-			{
-				{name = "cottongut-pup", add_amount = 7},
-				{name = "grod-seeds",    amount = 10},
-			},
-			results =
-			{
-				{name = "cottongut", add_amount = 7},
-			},
-			crafting_speed = 90,
-			tech = "cottongut-mk04"
-		},
-	}
+            },
+            results =
+            {
+                {name = "cottongut", add_amount = 4},
+            },
+            crafting_speed = 110,
+            tech = "cottongut-mk03",
+        },
+        --prod
+        {
+            ingredients =
+            {
+                {name = "cottongut-pup", add_amount = 7},
+                {name = "grod-seeds",    amount = 10},
+            },
+            results =
+            {
+                {name = "cottongut", add_amount = 7},
+            },
+            crafting_speed = 90,
+            tech = "cottongut-mk04",
+        },
+    },
 }
 
 --[[
@@ -262,4 +262,5 @@ py.autorecipes {
 		},
 	}
 }
-]] --
+]]
+--

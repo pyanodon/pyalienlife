@@ -5,7 +5,7 @@
 --mk02--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fawogae-mk02",
     categories = {"fawogae"},
@@ -32,10 +32,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-fawogae",
-    order = "za"
+    order = "za",
 }:add_unlock("fawogae-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fawogae-mk02-breeder",
     categories = {"fawogae"},
@@ -49,7 +49,7 @@ RECIPE {
         {type = "fluid", name = "water",              amount = 750},
     },
     results = {
-        {type = "item", name = "fawogae-mk02", amount = 2,},
+        {type = "item", name = "fawogae-mk02", amount = 2},
         {type = "item", name = "fawogae-mk02", amount = 1, independent_probability = 0.5},
     },
     main_product = "fawogae-mk02",
@@ -60,13 +60,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-fawogae",
-    order = "za"
+    order = "za",
 }:add_unlock("fawogae-mk02")
 
 --mk03--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fawogae-mk03",
     categories = {"fawogae"},
@@ -94,10 +94,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-fawogae",
-    order = "zb"
+    order = "zb",
 }:add_unlock("fawogae-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fawogae-mk03-breeder",
     categories = {"fawogae"},
@@ -113,7 +113,7 @@ RECIPE {
         {type = "fluid", name = "blood",              amount = 100},
     },
     results = {
-        {type = "item", name = "fawogae-mk03", amount = 2,},
+        {type = "item", name = "fawogae-mk03", amount = 2},
         {type = "item", name = "fawogae-mk03", amount = 1, independent_probability = 0.5},
     },
     main_product = "fawogae-mk03",
@@ -124,13 +124,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-fawogae",
-    order = "zb"
+    order = "zb",
 }:add_unlock("fawogae-mk03")
 
 --mk04--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fawogae-mk04",
     categories = {"fawogae"},
@@ -158,10 +158,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-fawogae",
-    order = "zc"
+    order = "zc",
 }:add_unlock("fawogae-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fawogae-mk04-breeder",
     categories = {"fawogae"},
@@ -188,5 +188,5 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-fawogae",
-    order = "zc"
+    order = "zc",
 }:add_unlock("fawogae-mk04")

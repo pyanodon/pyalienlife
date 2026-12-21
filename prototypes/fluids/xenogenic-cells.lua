@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "xenogenic-cells",
     icon = "__pyalienlifegraphics__/graphics/icons/xenogenic-cells.png",
@@ -9,5 +9,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alienlife-xenogenic",
-    order = "f"
+    order = "f",
 }

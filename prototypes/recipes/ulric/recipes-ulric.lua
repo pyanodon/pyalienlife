@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ulric",
     categories = {"creature-chamber"},
@@ -19,10 +19,10 @@ RECIPE {
     results = {
         {type = "item", name = "ulric", amount = 1},
     },
-    icons = py.composite_icon("ulric", "ulric-codex")
+    icons = py.composite_icon("ulric", "ulric-codex"),
 }:add_unlock("ulric")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ulric-codex",
     categories = {"crafting"},
@@ -39,7 +39,7 @@ RECIPE {
     },
 }:add_unlock("ulric")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "earth-horse-sample",
     categories = {"data-array"},
@@ -56,7 +56,7 @@ RECIPE {
 }:add_unlock("ulric")
 
 ----food----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ulric-food-01",
     categories = {"crafting-with-fluid"},
@@ -70,14 +70,14 @@ RECIPE {
         {type = "item",  name = "native-flora", amount = 10},
         --        {type = 'item', name = 'guar', amount = 3},
         {type = "item",  name = "ash",          amount = 10},
-        {type = "fluid", name = "steam",        amount = 100}
+        {type = "fluid", name = "steam",        amount = 100},
     },
     results = {
         {type = "item", name = "ulric-food-01", amount = 6},
     },
 }:add_unlock("ulric")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ulric-food-02",
     categories = {"crafting-with-fluid"},
@@ -142,7 +142,8 @@ RECIPE {
     subgroup = 'py-alienlife-ulric',
     order = 'a',
 }:add_unlock("growth-hormone")
-]] --
+]]
+--
 ----adverse products----
 
 
@@ -152,7 +153,7 @@ RECIPE {
 
 
 ---caged---
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "caged-ulric",
     categories = {"crafting"},
@@ -167,7 +168,7 @@ RECIPE {
     },
 }:add_unlock("ulric")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "uncaged-ulric",
     categories = {"crafting"},

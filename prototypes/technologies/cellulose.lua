@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "cellulose-mk01",
     icon = "__pyalienlifegraphics2__/graphics/technology/cellulose-mk01.png",
@@ -10,11 +10,11 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "cellulose-mk02",
     icon = "__pyalienlifegraphics2__/graphics/technology/cellulose-mk02.png",
@@ -30,11 +30,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"py-science-pack-2",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "cellulose-mk03",
     icon = "__pyalienlifegraphics2__/graphics/technology/cellulose-mk03.png",
@@ -51,6 +51,6 @@ TECHNOLOGY {
             {"py-science-pack-2",       1},
             {"chemical-science-pack",   1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

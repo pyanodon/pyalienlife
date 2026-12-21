@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vessel",
     energy_required = 20,
@@ -12,11 +12,11 @@ RECIPE {
         {type = "fluid", name = "coal-slurry",          amount = 20},
     },
     results = {
-        {type = "item", name = "vessel", amount = 40}
-    }
+        {type = "item", name = "vessel", amount = 40},
+    },
 }:add_unlock("biofluid-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vessel-to-ground",
     energy_required = 40,
@@ -33,11 +33,11 @@ RECIPE {
         {type = "fluid", name = "fetal-serum",          amount = 10},
     },
     results = {
-        {type = "item", name = "vessel-to-ground", amount = 10}
-    }
+        {type = "item", name = "vessel-to-ground", amount = 10},
+    },
 }:add_unlock("biofluid-mk01")
 
-ITEM {
+ITEM{
     type = "item",
     name = "vessel",
     icon = "__pyalienlifegraphics2__/graphics/icons/vessel.png",
@@ -46,10 +46,10 @@ ITEM {
     subgroup = "py-alienlife-biofluid-network",
     order = "da",
     place_result = "vessel",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "vessel-to-ground",
     icon = "__pyalienlifegraphics2__/graphics/icons/vessel-to-ground.png",
@@ -58,7 +58,7 @@ ITEM {
     subgroup = "py-alienlife-biofluid-network",
     order = "db",
     place_result = "vessel-to-ground",
-    stack_size = 100
+    stack_size = 100,
 }
 
 local variants = {
@@ -112,7 +112,7 @@ for picture_location, variant in pairs(variants) do
                     line_length = 5,
                     shift = {0, 0},
                     scale = 0.335,
-                    animation_speed = 0.5
+                    animation_speed = 0.5,
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/vessel/vessel-" .. (glow_translations[variant] or variant) .. "-glow.png",
@@ -124,7 +124,7 @@ for picture_location, variant in pairs(variants) do
                     shift = {0, 0},
                     scale = 0.335,
                     animation_speed = 0.5,
-                    draw_as_glow = true
+                    draw_as_glow = true,
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/vessel/vessel-" .. (shadow_translations[variant] or variant) .. "-shadow.png",
@@ -136,7 +136,7 @@ for picture_location, variant in pairs(variants) do
                     shift = {0, 0},
                     scale = 0.335,
                     animation_speed = 0.5,
-                    draw_as_shadow = true
+                    draw_as_shadow = true,
                 },
                 {
                     filename = "__core__/graphics/light-small.png",
@@ -147,10 +147,10 @@ for picture_location, variant in pairs(variants) do
                     frame_count = 1,
                     repeat_count = 30,
                     draw_as_light = true,
-                    tint = {0.5, 0.5, 1, 0.4}
-                }
-            }
-        }
+                    tint = {0.5, 0.5, 1, 0.4},
+                },
+            },
+        },
     }
 end
 
@@ -163,7 +163,7 @@ local gap = {
     line_length = 5,
     shift = util.by_pixel(0, 8),
     scale = 0.335,
-    animation_speed = 0.5
+    animation_speed = 0.5,
 }
 
 local gap_glow = {
@@ -204,23 +204,23 @@ vessel.fluid_box = {
         {direction = defines.direction.north, position = {0, 0}, connection_category = "biofluid"},
         {direction = defines.direction.east,  position = {0, 0}, connection_category = "biofluid"},
         {direction = defines.direction.south, position = {0, 0}, connection_category = "biofluid"},
-        {direction = defines.direction.west,  position = {0, 0}, connection_category = "biofluid"}
+        {direction = defines.direction.west,  position = {0, 0}, connection_category = "biofluid"},
     },
-    hide_connection_info = true
+    hide_connection_info = true,
 }
 vessel.name = "vessel"
 vessel.pictures = animations
 vessel.icon = data.raw.item["vessel"].icon
 vessel.icon_size = data.raw.item["vessel"].icon_size
 vessel.corpse = "small-remnants"
-vessel.minable--[[@cast -?]].result = "vessel"
+vessel.minable --[[@cast -?]].result = "vessel"
 vessel.next_upgrade = nil
 
-data:extend {vessel}
+data:extend{vessel}
 
 local ug_pipe_animation = {}
 local ug_pipe_integration = {}
-for cardinal, direction in pairs {["north"] = "up", ["east"] = "right", ["south"] = "down", ["west"] = "left"} do
+for cardinal, direction in pairs{["north"] = "up", ["east"] = "right", ["south"] = "down", ["west"] = "left"} do
     ug_pipe_animation[#ug_pipe_animation + 1] = {
         layers = {
             {
@@ -232,10 +232,10 @@ for cardinal, direction in pairs {["north"] = "up", ["east"] = "right", ["south"
                 line_length = 5,
                 shift = {0, 0},
                 scale = 0.335,
-                animation_speed = 0.5
-            },			
+                animation_speed = 0.5,
+            },
             {
-               filename = "__pyalienlifegraphics2__/graphics/entity/vessel/vessel-to-ground-" .. direction .. "-glow.png",
+                filename = "__pyalienlifegraphics2__/graphics/entity/vessel/vessel-to-ground-" .. direction .. "-glow.png",
                 priority = "high",
                 width = 640 / 5,
                 height = 768 / 6,
@@ -245,9 +245,9 @@ for cardinal, direction in pairs {["north"] = "up", ["east"] = "right", ["south"
                 scale = 0.335,
                 animation_speed = 0.5,
                 draw_as_glow = true,
-           },
+            },
             {
-               filename = "__pyalienlifegraphics2__/graphics/entity/vessel/vessel-to-ground-" .. direction .. "-shadow.png",
+                filename = "__pyalienlifegraphics2__/graphics/entity/vessel/vessel-to-ground-" .. direction .. "-shadow.png",
                 priority = "high",
                 width = 640 / 5,
                 height = 768 / 6,
@@ -267,9 +267,9 @@ for cardinal, direction in pairs {["north"] = "up", ["east"] = "right", ["south"
                 frame_count = 1,
                 repeat_count = 30,
                 draw_as_light = true,
-                tint = {0.5, 0.5, 1, 0.4}
-            }
-        }
+                tint = {0.5, 0.5, 1, 0.4},
+            },
+        },
     }
     ug_pipe_integration[cardinal] = ug_pipe_animation[#ug_pipe_animation]
 end
@@ -285,7 +285,7 @@ table.insert(ug_pipe_integration["south"].layers, {
     line_length = 5,
     shift = util.by_pixel(0, 12),
     scale = 0.335,
-    animation_speed = 0.5
+    animation_speed = 0.5,
 })
 
 
@@ -300,22 +300,22 @@ underground_pipe.fluid_box = {
     volume = 1,
     max_pipeline_extent = 2000000, -- The radius of nauvis
     hide_connection_info = true,
-      pipe_connections = {
-        { 
-            direction = defines.direction.north, 
+    pipe_connections = {
+        {
+            direction = defines.direction.north,
             position = {0, 0},
-            connection_category = "biofluid"
+            connection_category = "biofluid",
         },
         {
             connection_type = "underground",
             direction = defines.direction.south,
             position = {0, 0},
             max_underground_distance = 48,
-            connection_category = "biofluid"
-        }
-      },
+            connection_category = "biofluid",
+        },
+    },
 }
 underground_pipe.pictures = ug_pipe_integration
 underground_pipe.integration_patch = nil
 underground_pipe.integration_patch_render_layer = "lower-object"
-data:extend {underground_pipe}
+data:extend{underground_pipe}

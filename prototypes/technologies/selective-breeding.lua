@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "selective-breeding",
     icon = "__pyalienlifegraphics__/graphics/technology/selective-breeding.png",
@@ -13,6 +13,6 @@ TECHNOLOGY {
             {"logistic-science-pack",   2},
             -- {'py-science-pack-3', 3},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

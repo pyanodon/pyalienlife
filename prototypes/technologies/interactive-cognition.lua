@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "interactive-cognition",
     icon = "__pyalienlifegraphics__/graphics/technology/interactive-cognition.png",
@@ -14,11 +14,11 @@ TECHNOLOGY {
             {"chemical-science-pack",   2},
             {"py-science-pack-3",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "metamide5",
     icon = "__pyalienlifegraphics__/graphics/technology/metamide-5.png",
@@ -35,6 +35,6 @@ TECHNOLOGY {
             {"production-science-pack", 2},
             {"py-science-pack-4",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

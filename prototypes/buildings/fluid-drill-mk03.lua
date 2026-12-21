@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fluid-drill-mk03",
     energy_required = 0.5,
@@ -12,11 +12,11 @@ RECIPE {
         {type = "item", name = "niobium-pipe",         amount = 20},
     },
     results = {
-        {type = "item", name = "fluid-drill-mk03", amount = 1}
-    }
+        {type = "item", name = "fluid-drill-mk03", amount = 1},
+    },
 }:add_unlock("machines-mk03")
 
-ITEM {
+ITEM{
     type = "item",
     name = "fluid-drill-mk03",
     icon = "__pyalienlifegraphics2__/graphics/icons/fluid-drill-mk03.png",
@@ -25,10 +25,10 @@ ITEM {
     subgroup = "py-cp-buildings-mk03",
     order = "a",
     place_result = "fluid-drill-mk03",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "mining-drill",
     name = "fluid-drill-mk03",
     icon = "__pyalienlifegraphics2__/graphics/icons/fluid-drill-mk03.png",
@@ -52,16 +52,16 @@ ENTITY {
         pipe_connections = {
             {flow_direction = "input-output", position = {-2.0, 0}, direction = defines.direction.west},
             {flow_direction = "input-output", position = {2.0, 0},  direction = defines.direction.east},
-            {flow_direction = "input-output", position = {0, 2.0},  direction = defines.direction.south}
-        }
+            {flow_direction = "input-output", position = {0, 2.0},  direction = defines.direction.south},
+        },
     },
     energy_source =
     {
         type = "electric",
         emissions_per_minute = {
-            pollution = 10
+            pollution = 10,
         },
-        usage_priority = "secondary-input"
+        usage_priority = "secondary-input",
     },
     energy_usage = "1200kW",
     resource_searching_radius = 5.49,
@@ -69,7 +69,7 @@ ENTITY {
     radius_visualisation_picture = {
         filename = "__base__/graphics/entity/electric-mining-drill/electric-mining-drill-radius-visualization.png",
         width = 12,
-        height = 12
+        height = 12,
     },
     circuit_connector = circuit_connector_definitions["fluid-drill-mkxx"],
     circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
@@ -117,7 +117,7 @@ ENTITY {
                     animation_speed = 0.15,
                     shift = util.by_pixel(16, 0),
                 },
-            }
+            },
         },
     },
     impact_category = "metal-large",
@@ -130,6 +130,6 @@ ENTITY {
             audible_distance_modifier = 0.6,
         },
         fade_in_ticks = 4,
-        fade_out_ticks = 20
+        fade_out_ticks = 20,
     },
 }

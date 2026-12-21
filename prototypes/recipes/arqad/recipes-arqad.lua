@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arqad",
     categories = {"creature-chamber"},
@@ -20,10 +20,10 @@ RECIPE {
         {type = "item", name = "arqad",     amount = 1},
     },
     main_product = "arqad",
-    icons = py.composite_icon("arqad", "arqad-codex")
+    icons = py.composite_icon("arqad", "arqad-codex"),
 }:add_unlock("arqad")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arqad-codex",
     categories = {"crafting"},
@@ -40,7 +40,7 @@ RECIPE {
     },
 }:add_unlock("arqad")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "earth-bee-sample",
     categories = {"data-array"},
@@ -58,7 +58,7 @@ RECIPE {
 
 
 ----combs----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "empty-comb",
     categories = {"crafting-with-fluid"},
@@ -76,7 +76,7 @@ RECIPE {
     },
 }:add_unlock("arqad")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bitumen-comb",
     categories = {"advanced-crafting"},
@@ -92,7 +92,7 @@ RECIPE {
     main_product = "tar",
 }:add_unlock("arqad")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "honey-comb",
     categories = {"carbonfilter"},
@@ -108,7 +108,7 @@ RECIPE {
     main_product = "arqad-honey",
 }:add_unlock("arqad")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "empty-comb-2",
     categories = {"casting"},
@@ -122,7 +122,7 @@ RECIPE {
     },
 }:add_unlock("arqad")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "empty-honeycomb-2",
     categories = {"casting"},
@@ -136,7 +136,7 @@ RECIPE {
     },
 }:add_unlock("arqad")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "wax",
     categories = {"hpf"},
@@ -144,14 +144,14 @@ RECIPE {
     energy_required = 4,
     ingredients = {
         {type = "item",  name = "used-comb", amount = 5},
-        {type = "fluid", name = "steam",     amount = 100}
+        {type = "fluid", name = "steam",     amount = 100},
     },
     results = {
         {type = "fluid", name = "wax", amount = 50},
     },
-}:add_unlock("arqad"):remove_ingredient("steam"):add_ingredient {type = "fluid", name = "hot-air", amount = 25}
+}:add_unlock("arqad"):remove_ingredient("steam"):add_ingredient{type = "fluid", name = "hot-air", amount = 25}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "wax-honeycomb",
     categories = {"hpf"},
@@ -159,16 +159,16 @@ RECIPE {
     energy_required = 4,
     ingredients = {
         {type = "item",  name = "empty-honeycomb", amount = 5},
-        {type = "fluid", name = "steam",           amount = 100}
+        {type = "fluid", name = "steam",           amount = 100},
     },
     results = {
         {type = "fluid", name = "wax", amount = 50},
     },
-}:add_unlock("arqad"):remove_ingredient("steam"):add_ingredient {type = "fluid", name = "hot-air", amount = 25}
+}:add_unlock("arqad"):remove_ingredient("steam"):add_ingredient{type = "fluid", name = "hot-air", amount = 25}
 
 ---products---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sugar-wax",
     categories = {"arqad"},
@@ -184,7 +184,7 @@ RECIPE {
     main_product = "wax-barrel",
 }:add_unlock("arqad")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "honey-wax",
     categories = {"arqad"},
@@ -217,9 +217,10 @@ RECIPE {
     },
     main_product = "empty-honeycomb",
 }:add_unlock("arqad")
-]] --
+]]
+--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arqad-jelly-01",
     categories = {"arqad"},
@@ -233,11 +234,11 @@ RECIPE {
     results = {
         {type = "item", name = "arqad-jelly-barrel", amount = 3}, --FUTURE USE IN PESTICIDE PRODUCTION--
     },
-    subgroup = "py-alienlife-arqad"
+    subgroup = "py-alienlife-arqad",
     --main_product = "arqad-jelly-barrel",
 }:add_unlock("arqad-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arqad-propolis-01",
     categories = {"arqad"},
@@ -257,7 +258,7 @@ RECIPE {
     main_product = "arqad-propolis",
 }:add_unlock("arqad-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "propolis-diesel-01",
     categories = {"olefin"},
@@ -273,7 +274,7 @@ RECIPE {
     --main_product = "tar",
 }:add_unlock("arqad-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "jelly-to-kerosene-01",
     categories = {"olefin"},
@@ -289,7 +290,7 @@ RECIPE {
     --main_product = "tar",
 }:add_unlock("arqad-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "wax-to-lube",
     categories = {"mixer"},
@@ -304,7 +305,7 @@ RECIPE {
     },
 }:add_unlock("arqad-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "wax-to-tar",
     categories = {"gasifier"},
@@ -319,7 +320,7 @@ RECIPE {
     },
 }:add_unlock("arqad-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "honey-to-sugar",
     categories = {"evaporator"},
@@ -333,7 +334,7 @@ RECIPE {
     },
 }:add_unlock("arqad-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "honey-to-ethanol",
     categories = {"bio-reactor"},
@@ -390,9 +391,10 @@ RECIPE {
     subgroup = 'py-alienlife-arqad',
     order = 'a',
 }:add_unlock("growth-hormone")
-]] --
+]]
+--
 
-RECIPE {
+RECIPE{
     name = "used-comb-oil-recycling",
     type = "recipe",
     categories = {"upgrader"},

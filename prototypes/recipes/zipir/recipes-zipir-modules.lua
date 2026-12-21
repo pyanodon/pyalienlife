@@ -5,7 +5,7 @@
 --mk02--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "zipir-mk02",
     categories = {"rc"},
@@ -32,13 +32,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-zipir",
-    order = "za"
-}:add_unlock("zipir-mk02"):add_ingredient {type = "item", name = "stone-wool", amount = 4}
+    order = "za",
+}:add_unlock("zipir-mk02"):add_ingredient{type = "item", name = "stone-wool", amount = 4}
 
 --mk03--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "zipir-mk03",
     categories = {"rc"},
@@ -65,13 +65,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-zipir",
-    order = "zb"
-}:add_unlock("zipir-mk03"):replace_ingredient("saps", "blood-meal"):add_ingredient {type = "item", name = "stone-wool", amount = 4}
+    order = "zb",
+}:add_unlock("zipir-mk03"):replace_ingredient("saps", "blood-meal"):add_ingredient{type = "item", name = "stone-wool", amount = 4}
 
 --mk04--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "zipir-mk04",
     categories = {"rc"},
@@ -98,12 +98,12 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-zipir",
-    order = "zc"
-}:add_unlock("zipir-mk04"):replace_ingredient("saps", "blood-meal"):add_ingredient {type = "item", name = "stone-wool", amount = 4}
+    order = "zc",
+}:add_unlock("zipir-mk04"):replace_ingredient("saps", "blood-meal"):add_ingredient{type = "item", name = "stone-wool", amount = 4}
 
 --MK02 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "zipir-mk02r",
     categories = {"bio-printer"},
@@ -132,10 +132,10 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-zipir",
-    order = "za"
+    order = "za",
 }:add_unlock("zipir-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-zipir-codex",
     categories = {"data-array"},
@@ -153,7 +153,7 @@ RECIPE {
 
 --MK03 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "zipir-mk03r",
     categories = {"bio-printer"},
@@ -181,11 +181,11 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-zipir",
-    order = "za"
-}:add_unlock("zipir-mk03"):add_ingredient {type = "fluid", name = "fatty-acids", amount = 40}
+    order = "za",
+}:add_unlock("zipir-mk03"):add_ingredient{type = "fluid", name = "fatty-acids", amount = 40}
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-zipir-im",
     categories = {"data-array"},
@@ -203,7 +203,7 @@ RECIPE {
 
 --MK04 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "zipir-mk04r",
     categories = {"bio-printer"},
@@ -231,10 +231,10 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-zipir",
-    order = "za"
-}:add_unlock("zipir-mk04"):add_ingredient {type = "fluid", name = "clean-organic-pulp", amount = 50}:add_ingredient {type = "item", name = "nanocarrier", amount = 1}
+    order = "za",
+}:add_unlock("zipir-mk04"):add_ingredient{type = "fluid", name = "clean-organic-pulp", amount = 50}:add_ingredient{type = "item", name = "nanocarrier", amount = 1}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-zipir-ai",
     categories = {"data-array"},

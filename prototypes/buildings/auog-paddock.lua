@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "auog-paddock-mk01",
     energy_required = 0.5,
@@ -7,14 +7,14 @@ RECIPE {
         {type = "item", name = "stone",      amount = 100},
         {type = "item", name = "soil",       amount = 300},
         {type = "item", name = "iron-plate", amount = 80},
-        {type = "item", name = "bolts",      amount = 50}
+        {type = "item", name = "bolts",      amount = 50},
     },
     results = {
-        {type = "item", name = "auog-paddock-mk01", amount = 1}
-    }
+        {type = "item", name = "auog-paddock-mk01", amount = 1},
+    },
 }:add_unlock("auog")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "auog-paddock-mk02",
     energy_required = 0.5,
@@ -24,14 +24,14 @@ RECIPE {
         {type = "item", name = "titanium-plate",     amount = 35},
         {type = "item", name = "electronic-circuit", amount = 10},
         {type = "item", name = "duralumin",          amount = 50},
-        {type = "item", name = "small-parts-02",     amount = 30}
+        {type = "item", name = "small-parts-02",     amount = 30},
     },
     results = {
-        {type = "item", name = "auog-paddock-mk02", amount = 1}
-    }
+        {type = "item", name = "auog-paddock-mk02", amount = 1},
+    },
 }:add_unlock("land-animals-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "auog-paddock-mk03",
     energy_required = 0.5,
@@ -42,14 +42,14 @@ RECIPE {
         {type = "item", name = "advanced-circuit",  amount = 20},
         {type = "item", name = "neuromorphic-chip", amount = 30},
         {type = "item", name = "py-heat-exchanger", amount = 1},
-        {type = "item", name = "small-parts-03",    amount = 30}
+        {type = "item", name = "small-parts-03",    amount = 30},
     },
     results = {
-        {type = "item", name = "auog-paddock-mk03", amount = 1}
-    }
+        {type = "item", name = "auog-paddock-mk03", amount = 1},
+    },
 }:add_unlock("land-animals-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "auog-paddock-mk04",
     energy_required = 0.5,
@@ -62,8 +62,8 @@ RECIPE {
         {type = "item", name = "metallic-glass",        amount = 10},
     },
     results = {
-        {type = "item", name = "auog-paddock-mk04", amount = 1}
-    }
+        {type = "item", name = "auog-paddock-mk04", amount = 1},
+    },
 }:add_unlock("land-animals-mk04")
 
 local base_craft_speed = 2 -- crafting speed for mk01 full of mk01 modules
@@ -77,7 +77,7 @@ for tier = 1, 4 do
     local name = base_name .. tier
     local module_slots = module_slots_base + module_slots_per_tier * tier
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = "__pyalienlifegraphics__/graphics/icons/" .. name .. ".png",
@@ -86,10 +86,10 @@ for tier = 1, 4 do
         subgroup = base_subgroup .. tier,
         order = "d",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = "__pyalienlifegraphics__/graphics/icons/" .. name .. ".png",
@@ -111,7 +111,7 @@ for tier = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 2
+                pollution = 2,
             },
         },
         energy_usage = energy_tiers[tier],
@@ -128,8 +128,8 @@ for tier = 1, 4 do
                         line_length = 12,
                         width = 160,
                         height = 256,
-                        animation_speed = 0.3
-                    }
+                        animation_speed = 0.3,
+                    },
                 },
                 {
                     north_position = util.by_pixel(82, 63),
@@ -142,8 +142,8 @@ for tier = 1, 4 do
                         line_length = 12,
                         width = 160,
                         height = 256,
-                        animation_speed = 0.3
-                    }
+                        animation_speed = 0.3,
+                    },
                 },
             },
             animation = {
@@ -153,7 +153,7 @@ for tier = 1, 4 do
                         width = 448,
                         height = 448,
                         frame_count = 1,
-                        shift = util.by_pixel(2, -1)
+                        shift = util.by_pixel(2, -1),
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/auog-paddock/off-mask.png",
@@ -161,9 +161,9 @@ for tier = 1, 4 do
                         height = 448,
                         frame_count = 1,
                         shift = util.by_pixel(2, -1),
-                        tint = py.tints[tier]
+                        tint = py.tints[tier],
                     },
-                }
+                },
             },
         },
 
@@ -171,6 +171,6 @@ for tier = 1, 4 do
         working_sound = {
             sound = {filename = "__pyalienlifegraphics__/sounds/auog-paddock.ogg", volume = 1.5},
             idle_sound = {filename = "__pyalienlifegraphics__/sounds/auog-paddock.ogg", volume = 0.3},
-        }
+        },
     }
 end

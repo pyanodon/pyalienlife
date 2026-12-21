@@ -1,5 +1,5 @@
 if data then
-    data:extend {{
+    data:extend{{
         type = "recipe",
         name = "vonix-direct-raising",
         enabled = false,
@@ -24,25 +24,25 @@ if data then
         energy_required = 85,
         categories = {"rc"},
         allowed_module_categories = {"vonix"},
-        main_product = "vonix-cub"
+        main_product = "vonix-cub",
     }}
 
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("vonix-raising-1"):copy(),
         RECIPE("vonix-raising-2"):copy(),
         RECIPE("vonix-raising-3"):copy(),
     } do
         recipe.name = recipe.name .. "-cancer"
-        local _, barrel_count = recipe:remove_result("barrel")--[[@cast barrel_count int]]
-        recipe:add_result {type = "item", name = "mutant-enzymes-barrel", amount = barrel_count * 5}
+        local _, barrel_count = recipe:remove_result("barrel") --[[@cast barrel_count int]]
+        recipe:add_result{type = "item", name = "mutant-enzymes-barrel", amount = barrel_count * 5}
         recipe:multiply_ingredient_amount("arqad-honey-barrel", 5)
         recipe.icon = "__pyalienlifegraphics__/graphics/icons/mutant-enzymes.png"
         recipe.icon_size = 64
         recipe:extend()
     end
 
-    local previous = {{type = "item", name = "soil", amount = 20}, {type = "item", name = "vonix-den-mk01", amount = 1}, {type = "item", name = "vonix-den-mk02", amount = 1}}--[[@as data.ItemIngredientPrototype[] ]]
-    for i, recipe in pairs {
+    local previous = {{type = "item", name = "soil", amount = 20}, {type = "item", name = "vonix-den-mk01", amount = 1}, {type = "item", name = "vonix-den-mk02", amount = 1}} --[[@as data.ItemIngredientPrototype[] ]]
+    for i, recipe in pairs{
         RECIPE("vonix-den-mk01"):copy(),
         RECIPE("vonix-den-mk02"):copy(),
         RECIPE("vonix-den-mk03"):copy(),
@@ -52,13 +52,13 @@ if data then
         recipe:extend()
     end
 
-    data:extend {{
+    data:extend{{
         type = "recipe",
         enabled = false,
         energy_required = 1,
         name = "vonix-den-mk04-free",
         ingredients = {{type = "item", name = "vonix-den-mk03", amount = 1}},
-        results = {{type = "item", name = "vonix-den-mk04", amount = 1}}
+        results = {{type = "item", name = "vonix-den-mk04", amount = 1}},
     }}
 end
 
@@ -84,8 +84,8 @@ return {
                 {"py-science-pack-3",       1},
                 {"production-science-pack", 1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -95,7 +95,7 @@ return {
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
                 {speed = 1,              type = "module-effects"},
-                {type = "unlock-recipe", recipe = "vonix-direct-raising"}
+                {type = "unlock-recipe", recipe = "vonix-direct-raising"},
             },
         },
         {
@@ -107,7 +107,7 @@ return {
                 {old = "vonix-raising-1", new = "vonix-raising-1-cancer", type = "recipe-replacement"},
                 {old = "vonix-raising-2", new = "vonix-raising-2-cancer", type = "recipe-replacement"},
                 {old = "vonix-raising-3", new = "vonix-raising-3-cancer", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "dermal",
@@ -120,8 +120,8 @@ return {
                 {old = "vonix-den-mk02",         new = "vonix-den-mk02-free", type = "recipe-replacement"},
                 {old = "vonix-den-mk03",         new = "vonix-den-mk03-free", type = "recipe-replacement"},
                 {recipe = "vonix-den-mk04-free", type = "unlock-recipe"},
-            }
-        }
+            },
+        },
     },
-    module_category = "vonix"
+    module_category = "vonix",
 }

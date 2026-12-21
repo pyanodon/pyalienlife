@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "zungror",
     categories = {"creature-chamber"},
@@ -23,10 +23,10 @@ RECIPE {
     results = {
         {type = "item", name = "zungror", amount = 1},
     },
-    icons = py.composite_icon("zungror", "zungror-codex")
+    icons = py.composite_icon("zungror", "zungror-codex"),
 }:add_unlock("zungror")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "earth-spider-sample",
     categories = {"data-array"},
@@ -42,7 +42,7 @@ RECIPE {
     },
 }:add_unlock("zungror")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "earth-goat-sample",
     categories = {"data-array"},
@@ -58,7 +58,7 @@ RECIPE {
     },
 }:add_unlock("zungror")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "zungror-codex",
     categories = {"crafting"},
@@ -75,7 +75,7 @@ RECIPE {
 }:add_unlock("zungror")
 
 ---caged---
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "caged-zungror",
     categories = {"crafting"},
@@ -90,7 +90,7 @@ RECIPE {
     },
 }:add_unlock("zungror")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "uncaged-zungror",
     categories = {"crafting"},

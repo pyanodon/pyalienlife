@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "research-center-mk03",
     energy_required = 0.5,
@@ -13,11 +13,11 @@ RECIPE {
         {type = "item", name = "molybdenum-plate",     amount = 100},
     },
     results = {
-        {type = "item", name = "research-center-mk03", amount = 1}
-    }
+        {type = "item", name = "research-center-mk03", amount = 1},
+    },
 }:add_unlock("biotech-machines-mk03")
 
-ITEM {
+ITEM{
     type = "item",
     name = "research-center-mk03",
     icon = "__pyalienlifegraphics__/graphics/icons/research-center-mk03.png",
@@ -26,10 +26,10 @@ ITEM {
     subgroup = "py-alienlife-buildings-mk03",
     order = "a",
     place_result = "research-center-mk03",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "research-center-mk03",
     icon = "__pyalienlifegraphics__/graphics/icons/research-center-mk03.png",
@@ -51,7 +51,7 @@ ENTITY {
         type = "electric",
         usage_priority = "primary-input",
         emissions_per_minute = {
-            pollution = 1
+            pollution = 1,
         },
     },
     energy_usage = "1200kW",
@@ -69,7 +69,7 @@ ENTITY {
                     height = 512,
                     frame_count = 1,
                     draw_as_glow = true,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(16, -128),
@@ -81,8 +81,8 @@ ENTITY {
                     width = 352,
                     height = 512,
                     frame_count = 1,
-                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0}
-                }
+                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0},
+                },
             },
             {
                 north_position = util.by_pixel(-96, -52),
@@ -97,7 +97,7 @@ ENTITY {
                     line_length = 5,
                     animation_speed = 0.5,
                     draw_as_glow = true,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(84, -53),
@@ -112,7 +112,7 @@ ENTITY {
                     line_length = 5,
                     animation_speed = 0.5,
                     draw_as_glow = true,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(0, -63),
@@ -128,7 +128,7 @@ ENTITY {
                     animation_speed = 0.8,
                     scale = 0.9,
                     draw_as_glow = true,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(0, -112),
@@ -143,7 +143,7 @@ ENTITY {
                     line_length = 16,
                     animation_speed = 0.3,
                     draw_as_glow = true,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(0, -224),
@@ -158,7 +158,7 @@ ENTITY {
                     line_length = 16,
                     animation_speed = 0.3,
                     draw_as_glow = true,
-                }
+                },
             },
         },
         animation = {
@@ -168,14 +168,14 @@ ENTITY {
                     width = 352,
                     height = 32,
                     frame_count = 1,
-                    shift = util.by_pixel(16, 144)
+                    shift = util.by_pixel(16, 144),
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/research-center/off.png",
                     width = 352,
                     height = 512,
                     frame_count = 1,
-                    shift = util.by_pixel(16, -128)
+                    shift = util.by_pixel(16, -128),
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/research-center/off-mask.png",
@@ -183,9 +183,9 @@ ENTITY {
                     height = 512,
                     frame_count = 1,
                     shift = util.by_pixel(16, -128),
-                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0}
+                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0},
                 },
-            }
+            },
         },
     },
     fluid_boxes_off_when_no_fluid_recipe = true,
@@ -196,47 +196,47 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(true, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {0.5, -4.5}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {0.5, -4.5}, direction = defines.direction.north}},
         },
         {
             production_type = "input",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(true, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {-1.5, -4.5}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {-1.5, -4.5}, direction = defines.direction.north}},
         },
         {
             production_type = "input",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(true, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {2.5, -4.5}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {2.5, -4.5}, direction = defines.direction.north}},
         },
         {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(true, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {0.5, 4.5}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "output", position = {0.5, 4.5}, direction = defines.direction.south}},
         },
         {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {-1.5, 4.5}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "output", position = {-1.5, 4.5}, direction = defines.direction.south}},
         },
         {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {2.5, 4.5}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "output", position = {2.5, 4.5}, direction = defines.direction.south}},
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyalienlifegraphics3__/sounds/research-center.ogg", volume = 1.5},
         idle_sound = {filename = "__pyalienlifegraphics3__/sounds/research-center.ogg", volume = 0.3},
-    }
+    },
 }

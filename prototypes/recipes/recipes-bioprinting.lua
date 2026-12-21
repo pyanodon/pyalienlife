@@ -1,6 +1,6 @@
 ------------------------------------------------bio-scafold-------------------------------
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bio-scafold",
     categories = {"nmf"},
@@ -16,10 +16,10 @@ RECIPE {
         {type = "item", name = "bio-scafold", amount = 1},
     },
     --main_product = "cocoon",
-    icons = py.composite_icon("bio-scafold", "bonemeal")
+    icons = py.composite_icon("bio-scafold", "bonemeal"),
 }:add_unlock("organ-printing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bio-scafold-2",
     categories = {"nmf"},
@@ -36,10 +36,10 @@ RECIPE {
         {type = "item", name = "bio-scafold", amount = 5},
     },
     --main_product = "cocoon",
-    icons = py.composite_icon("bio-scafold", "guts")
+    icons = py.composite_icon("bio-scafold", "guts"),
 }:add_unlock("organ-printing-mk02"):replace_ingredient("guts", "collagen")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bio-scafold-3",
     categories = {"nmf"},
@@ -56,10 +56,10 @@ RECIPE {
         {type = "item", name = "bio-scafold", amount = 8},
     },
     --main_product = "cocoon",
-    icons = py.composite_icon("bio-scafold", "chitosan")
+    icons = py.composite_icon("bio-scafold", "chitosan"),
 }:add_unlock("organ-printing-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bio-scafold-4",
     categories = {"nmf"},
@@ -76,12 +76,12 @@ RECIPE {
         {type = "item", name = "bio-scafold", amount = 15},
     },
     --main_product = "cocoon",
-    icons = py.composite_icon("bio-scafold", "nanofibrils")
+    icons = py.composite_icon("bio-scafold", "nanofibrils"),
 }:add_unlock("organ-printing-mk03")
 
 ------------------------------------PARTS CONVERSION-----------------------------------------------
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "xenogenic-from-bones",
     categories = {"incubator"},
@@ -95,10 +95,10 @@ RECIPE {
         {type = "fluid", name = "xenogenic-cells", amount = 45},
     },
     --main_product = "cocoon",
-    icons = py.composite_icon("xenogenic-cells", "bones")
+    icons = py.composite_icon("xenogenic-cells", "bones"),
 }:add_unlock("organ-printing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "xenogenic-from-bonemeal",
     categories = {"incubator"},
@@ -112,10 +112,10 @@ RECIPE {
         {type = "fluid", name = "xenogenic-cells", amount = 85},
     },
     --main_product = "cocoon",
-    icons = py.composite_icon("xenogenic-cells", "bonemeal")
+    icons = py.composite_icon("xenogenic-cells", "bonemeal"),
 }:add_unlock("organ-printing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "xenogenic-from-skin",
     categories = {"incubator"},
@@ -129,10 +129,10 @@ RECIPE {
         {type = "fluid", name = "xenogenic-cells", amount = 60},
     },
     --main_product = "cocoon",
-    icons = py.composite_icon("xenogenic-cells", "skin")
+    icons = py.composite_icon("xenogenic-cells", "skin"),
 }:add_unlock("organ-printing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "xenogenic-from-chitin",
     categories = {"incubator"},
@@ -146,10 +146,10 @@ RECIPE {
         {type = "fluid", name = "xenogenic-cells", amount = 70},
     },
     --main_product = "cocoon",
-    icons = py.composite_icon("xenogenic-cells", "chitin")
+    icons = py.composite_icon("xenogenic-cells", "chitin"),
 }:add_unlock("organ-printing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "xenogenic-from-guts",
     categories = {"incubator"},
@@ -163,10 +163,10 @@ RECIPE {
         {type = "fluid", name = "xenogenic-cells", amount = 40},
     },
     --main_product = "cocoon",
-    icons = py.composite_icon("xenogenic-cells", "guts")
+    icons = py.composite_icon("xenogenic-cells", "guts"),
 }:add_unlock("organ-printing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "xenogenic-from-fat",
     categories = {"incubator"},
@@ -180,10 +180,10 @@ RECIPE {
         {type = "fluid", name = "xenogenic-cells", amount = 20},
     },
     --main_product = "cocoon",
-    icons = py.composite_icon("xenogenic-cells", "mukmoux-fat")
+    icons = py.composite_icon("xenogenic-cells", "mukmoux-fat"),
 }:add_unlock("organ-printing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "xenogenic-from-meat",
     categories = {"incubator"},
@@ -197,10 +197,10 @@ RECIPE {
         {type = "fluid", name = "xenogenic-cells", amount = 30},
     },
     --main_product = "cocoon",
-    icons = py.composite_icon("xenogenic-cells", "meat")
+    icons = py.composite_icon("xenogenic-cells", "meat"),
 }:add_unlock("organ-printing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "xenogenic-from-brains",
     categories = {"incubator"},
@@ -214,7 +214,7 @@ RECIPE {
         {type = "fluid", name = "xenogenic-cells", amount = 20},
     },
     --main_product = "cocoon",
-    icons = py.composite_icon("xenogenic-cells", "brain")
+    icons = py.composite_icon("xenogenic-cells", "brain"),
 }:add_unlock("organ-printing")
 
 
@@ -225,7 +225,7 @@ RECIPE {
 
 ------------------------------------PARTS CONVERSION with PLASMIDS-----------------------------------------------
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "plasmid-xenogenic-from-bones",
     categories = {"incubator"},
@@ -240,10 +240,10 @@ RECIPE {
         {type = "fluid", name = "xenogenic-cells", amount = 90},
     },
     --main_product = "cocoon",
-    icons = py.composite_icon("xenogenic-cells", "bones", nil, "plasmids")
+    icons = py.composite_icon("xenogenic-cells", "bones", nil, "plasmids"),
 }:add_unlock("organ-printing-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "plasmid-xenogenic-from-bonemeal",
     categories = {"incubator"},
@@ -258,10 +258,10 @@ RECIPE {
         {type = "fluid", name = "xenogenic-cells", amount = 160},
     },
     --main_product = "cocoon",
-    icons = py.composite_icon("xenogenic-cells", "bonemeal", nil, "plasmids")
+    icons = py.composite_icon("xenogenic-cells", "bonemeal", nil, "plasmids"),
 }:add_unlock("organ-printing-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "plasmid-xenogenic-from-skin",
     categories = {"incubator"},
@@ -276,10 +276,10 @@ RECIPE {
         {type = "fluid", name = "xenogenic-cells", amount = 75},
     },
     --main_product = "cocoon",
-    icons = py.composite_icon("xenogenic-cells", "skin", nil, "plasmids")
+    icons = py.composite_icon("xenogenic-cells", "skin", nil, "plasmids"),
 }:add_unlock("organ-printing-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "plasmid-xenogenic-from-guts",
     categories = {"incubator"},
@@ -294,10 +294,10 @@ RECIPE {
         {type = "fluid", name = "xenogenic-cells", amount = 60},
     },
     --main_product = "cocoon",
-    icons = py.composite_icon("xenogenic-cells", "guts", nil, "plasmids")
+    icons = py.composite_icon("xenogenic-cells", "guts", nil, "plasmids"),
 }:add_unlock("organ-printing-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "plasmid-xenogenic-from-fat",
     categories = {"incubator"},
@@ -312,10 +312,10 @@ RECIPE {
         {type = "fluid", name = "xenogenic-cells", amount = 45},
     },
     --main_product = "cocoon",
-    icons = py.composite_icon("xenogenic-cells", "mukmoux-fat", nil, "plasmids")
+    icons = py.composite_icon("xenogenic-cells", "mukmoux-fat", nil, "plasmids"),
 }:add_unlock("organ-printing-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "plasmid-xenogenic-from-meat",
     categories = {"incubator"},
@@ -330,10 +330,10 @@ RECIPE {
         {type = "fluid", name = "xenogenic-cells", amount = 60},
     },
     --main_product = "cocoon",
-    icons = py.composite_icon("xenogenic-cells", "meat", nil, "plasmids")
+    icons = py.composite_icon("xenogenic-cells", "meat", nil, "plasmids"),
 }:add_unlock("organ-printing-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "plasmid-xenogenic-from-brains",
     categories = {"incubator"},
@@ -348,13 +348,13 @@ RECIPE {
         {type = "fluid", name = "xenogenic-cells", amount = 50},
     },
     --main_product = "cocoon",
-    icons = py.composite_icon("xenogenic-cells", "brain", nil, "plasmids")
+    icons = py.composite_icon("xenogenic-cells", "brain", nil, "plasmids"),
 }:add_unlock("organ-printing-mk02")
 
 
 ------------------------------------PARTS CONVERSION WITH GH-----------------------------------------------
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gh-xenogenic-from-bones",
     categories = {"incubator"},
@@ -370,10 +370,10 @@ RECIPE {
         {type = "fluid", name = "xenogenic-cells", amount = 155},
     },
     --main_product = "cocoon",
-    icons = py.composite_icon("xenogenic-cells", "bones", nil, "gh")
+    icons = py.composite_icon("xenogenic-cells", "bones", nil, "gh"),
 }:add_unlock("organ-printing-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gh-xenogenic-from-bonemeal",
     categories = {"incubator"},
@@ -389,10 +389,10 @@ RECIPE {
         {type = "fluid", name = "xenogenic-cells", amount = 260},
     },
     --main_product = "cocoon",
-    icons = py.composite_icon("xenogenic-cells", "bonemeal", nil, "gh")
+    icons = py.composite_icon("xenogenic-cells", "bonemeal", nil, "gh"),
 }:add_unlock("organ-printing-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gh-xenogenic-from-skin",
     categories = {"incubator"},
@@ -408,10 +408,10 @@ RECIPE {
         {type = "fluid", name = "xenogenic-cells", amount = 140},
     },
     --main_product = "cocoon",
-    icons = py.composite_icon("xenogenic-cells", "skin", nil, "gh")
+    icons = py.composite_icon("xenogenic-cells", "skin", nil, "gh"),
 }:add_unlock("organ-printing-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gh-xenogenic-from-guts",
     categories = {"incubator"},
@@ -427,10 +427,10 @@ RECIPE {
         {type = "fluid", name = "xenogenic-cells", amount = 110},
     },
     --main_product = "cocoon",
-    icons = py.composite_icon("xenogenic-cells", "guts", nil, "gh")
+    icons = py.composite_icon("xenogenic-cells", "guts", nil, "gh"),
 }:add_unlock("organ-printing-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gh-xenogenic-from-fat",
     categories = {"incubator"},
@@ -446,10 +446,10 @@ RECIPE {
         {type = "fluid", name = "xenogenic-cells", amount = 120},
     },
     --main_product = "cocoon",
-    icons = py.composite_icon("xenogenic-cells", "mukmoux-fat", nil, "gh")
+    icons = py.composite_icon("xenogenic-cells", "mukmoux-fat", nil, "gh"),
 }:add_unlock("organ-printing-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gh-xenogenic-from-meat",
     categories = {"incubator"},
@@ -465,10 +465,10 @@ RECIPE {
         {type = "fluid", name = "xenogenic-cells", amount = 100},
     },
     --main_product = "cocoon",
-    icons = py.composite_icon("xenogenic-cells", "meat", nil, "gh")
+    icons = py.composite_icon("xenogenic-cells", "meat", nil, "gh"),
 }:add_unlock("organ-printing-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gh-xenogenic-from-brains",
     categories = {"incubator"},
@@ -484,7 +484,7 @@ RECIPE {
         {type = "fluid", name = "xenogenic-cells", amount = 125},
     },
     --main_product = "cocoon",
-    icons = py.composite_icon("xenogenic-cells", "brain", nil, "gh")
+    icons = py.composite_icon("xenogenic-cells", "brain", nil, "gh"),
 }:add_unlock("organ-printing-mk03")
 
 
@@ -495,7 +495,7 @@ RECIPE {
 
 --------------------------------------------------------PSC------------------------------------
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "psc",
     categories = {"bio-reactor"},
@@ -514,7 +514,7 @@ RECIPE {
     main_product = "psc",
 }:add_unlock("organ-printing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "psc-cbp",
     categories = {"bio-reactor"},
@@ -532,10 +532,10 @@ RECIPE {
         {type = "fluid", name = "carbon-dioxide", amount = 50},
     },
     main_product = "psc",
-    icons = py.composite_icon("psc", "cbp")
+    icons = py.composite_icon("psc", "cbp"),
 }:add_unlock("organ-printing-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "psc-mutant",
     categories = {"bio-reactor"},
@@ -553,10 +553,10 @@ RECIPE {
         {type = "fluid", name = "carbon-dioxide", amount = 50},
     },
     main_product = "psc",
-    icons = py.composite_icon("psc", "mutant-enzymes")
+    icons = py.composite_icon("psc", "mutant-enzymes"),
 }:add_unlock("organ-printing-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "psc-gh",
     categories = {"bio-reactor"},
@@ -574,7 +574,7 @@ RECIPE {
         {type = "fluid", name = "carbon-dioxide", amount = 50},
     },
     main_product = "psc",
-    icons = py.composite_icon("psc", "gh")
+    icons = py.composite_icon("psc", "gh"),
 }:add_unlock("organ-printing-mk03")
 
 
@@ -583,7 +583,7 @@ RECIPE {
 
 ------------------------------------ORGAN PRINTING--------------------------
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-bones",
     categories = {"bio-printer"},
@@ -597,10 +597,10 @@ RECIPE {
     results = {
         {type = "item", name = "bones", amount = 3},
     },
-    icons = py.composite_icon("bones", "psc")
+    icons = py.composite_icon("bones", "psc"),
 }:add_unlock("organ-printing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-bonemeal",
     categories = {"bio-printer"},
@@ -614,10 +614,10 @@ RECIPE {
     results = {
         {type = "item", name = "bonemeal", amount = 4},
     },
-    icons = py.composite_icon("bonemeal", "psc")
+    icons = py.composite_icon("bonemeal", "psc"),
 }:add_unlock("organ-printing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-meat",
     categories = {"bio-printer"},
@@ -631,10 +631,10 @@ RECIPE {
     results = {
         {type = "item", name = "meat", amount = 4},
     },
-    icons = py.composite_icon("meat", "psc")
+    icons = py.composite_icon("meat", "psc"),
 }:add_unlock("organ-printing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-fat",
     categories = {"bio-printer"},
@@ -648,10 +648,10 @@ RECIPE {
     results = {
         {type = "item", name = "mukmoux-fat", amount = 5},
     },
-    icons = py.composite_icon("mukmoux-fat", "psc")
+    icons = py.composite_icon("mukmoux-fat", "psc"),
 }:add_unlock("organ-printing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-brain",
     categories = {"bio-printer"},
@@ -665,10 +665,10 @@ RECIPE {
     results = {
         {type = "item", name = "brain", amount = 2},
     },
-    icons = py.composite_icon("brain", "psc")
+    icons = py.composite_icon("brain", "psc"),
 }:add_unlock("organ-printing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-skin",
     categories = {"bio-printer"},
@@ -682,10 +682,10 @@ RECIPE {
     results = {
         {type = "item", name = "skin", amount = 5},
     },
-    icons = py.composite_icon("skin", "psc")
+    icons = py.composite_icon("skin", "psc"),
 }:add_unlock("organ-printing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-guts",
     categories = {"bio-printer"},
@@ -699,7 +699,7 @@ RECIPE {
     results = {
         {type = "item", name = "guts", amount = 6},
     },
-    icons = py.composite_icon("guts", "psc")
+    icons = py.composite_icon("guts", "psc"),
 }:add_unlock("organ-printing")
 
 
@@ -711,7 +711,7 @@ RECIPE {
 
 ------------------------------------ORGAN PRINTING with FETAL SERUM--------------------------
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-bones-fs",
     categories = {"bio-printer"},
@@ -726,10 +726,10 @@ RECIPE {
     results = {
         {type = "item", name = "bones", amount = 5},
     },
-    icons = py.composite_icon("bones", "psc", nil, "fetal-serum")
+    icons = py.composite_icon("bones", "psc", nil, "fetal-serum"),
 }:add_unlock("organ-printing-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-meat-fs",
     categories = {"bio-printer"},
@@ -744,10 +744,10 @@ RECIPE {
     results = {
         {type = "item", name = "meat", amount = 7},
     },
-    icons = py.composite_icon("meat", "psc", nil, "fetal-serum")
+    icons = py.composite_icon("meat", "psc", nil, "fetal-serum"),
 }:add_unlock("organ-printing-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-fat-fs",
     categories = {"bio-printer"},
@@ -762,10 +762,10 @@ RECIPE {
     results = {
         {type = "item", name = "mukmoux-fat", amount = 8},
     },
-    icons = py.composite_icon("mukmoux-fat", "psc", nil, "fetal-serum")
+    icons = py.composite_icon("mukmoux-fat", "psc", nil, "fetal-serum"),
 }:add_unlock("organ-printing-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-brain-fs",
     categories = {"bio-printer"},
@@ -780,10 +780,10 @@ RECIPE {
     results = {
         {type = "item", name = "brain", amount = 4},
     },
-    icons = py.composite_icon("brain", "psc", nil, "fetal-serum")
+    icons = py.composite_icon("brain", "psc", nil, "fetal-serum"),
 }:add_unlock("organ-printing-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-skin-fs",
     categories = {"bio-printer"},
@@ -798,10 +798,10 @@ RECIPE {
     results = {
         {type = "item", name = "skin", amount = 8},
     },
-    icons = py.composite_icon("skin", "psc", nil, "fetal-serum")
+    icons = py.composite_icon("skin", "psc", nil, "fetal-serum"),
 }:add_unlock("organ-printing-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-guts-fs",
     categories = {"bio-printer"},
@@ -816,7 +816,7 @@ RECIPE {
     results = {
         {type = "item", name = "guts", amount = 10},
     },
-    icons = py.composite_icon("guts", "psc", nil, "fetal-serum")
+    icons = py.composite_icon("guts", "psc", nil, "fetal-serum"),
 }:add_unlock("organ-printing-mk02")
 
 
@@ -824,7 +824,7 @@ RECIPE {
 
 ------------------------------------ORGAN PRINTING with IMMUNOSUPPRESSANT--------------------------
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-bones-immunosupressants",
     categories = {"bio-printer"},
@@ -840,10 +840,10 @@ RECIPE {
     results = {
         {type = "item", name = "bones", amount = 15},
     },
-    icons = py.composite_icon("bones", "psc", nil, "immunosupressants")
+    icons = py.composite_icon("bones", "psc", nil, "immunosupressants"),
 }:add_unlock("organ-printing-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-meat-immunosupressants",
     categories = {"bio-printer"},
@@ -859,10 +859,10 @@ RECIPE {
     results = {
         {type = "item", name = "meat", amount = 21},
     },
-    icons = py.composite_icon("meat", "psc", nil, "immunosupressants")
+    icons = py.composite_icon("meat", "psc", nil, "immunosupressants"),
 }:add_unlock("organ-printing-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-fat-immunosupressants",
     categories = {"bio-printer"},
@@ -878,10 +878,10 @@ RECIPE {
     results = {
         {type = "item", name = "mukmoux-fat", amount = 25},
     },
-    icons = py.composite_icon("mukmoux-fat", "psc", nil, "immunosupressants")
+    icons = py.composite_icon("mukmoux-fat", "psc", nil, "immunosupressants"),
 }:add_unlock("organ-printing-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-brain-immunosupressants",
     categories = {"bio-printer"},
@@ -897,10 +897,10 @@ RECIPE {
     results = {
         {type = "item", name = "brain", amount = 13},
     },
-    icons = py.composite_icon("brain", "psc", nil, "immunosupressants")
+    icons = py.composite_icon("brain", "psc", nil, "immunosupressants"),
 }:add_unlock("organ-printing-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-skin-immunosupressants",
     categories = {"bio-printer"},
@@ -916,10 +916,10 @@ RECIPE {
     results = {
         {type = "item", name = "skin", amount = 25},
     },
-    icons = py.composite_icon("skin", "psc", nil, "immunosupressants")
+    icons = py.composite_icon("skin", "psc", nil, "immunosupressants"),
 }:add_unlock("organ-printing-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-guts-immunosupressants",
     categories = {"bio-printer"},
@@ -935,7 +935,7 @@ RECIPE {
     results = {
         {type = "item", name = "guts", amount = 35},
     },
-    icons = py.composite_icon("guts", "psc", nil, "immunosupressants")
+    icons = py.composite_icon("guts", "psc", nil, "immunosupressants"),
 }:add_unlock("organ-printing-mk03")
 
 
@@ -943,7 +943,7 @@ RECIPE {
 
 ------------------------------------SPECIAL ORGAN PRINTING with FETAL SERUM--------------------------
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-chitin-fs",
     categories = {"bio-printer"},
@@ -958,10 +958,10 @@ RECIPE {
     results = {
         {type = "item", name = "chitin", amount = 30},
     },
-    icons = py.composite_icon("chitin", "psc", nil, "fetal-serum")
+    icons = py.composite_icon("chitin", "psc", nil, "fetal-serum"),
 }:add_unlock("organ-printing-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-carapace-fs",
     categories = {"bio-printer"},
@@ -976,10 +976,10 @@ RECIPE {
     results = {
         {type = "item", name = "carapace", amount = 4},
     },
-    icons = py.composite_icon("carapace", "psc", nil, "fetal-serum")
+    icons = py.composite_icon("carapace", "psc", nil, "fetal-serum"),
 }:add_unlock("organ-printing-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-pelt-fs",
     categories = {"bio-printer"},
@@ -994,10 +994,10 @@ RECIPE {
     results = {
         {type = "item", name = "pelt", amount = 10},
     },
-    icons = py.composite_icon("pelt", "psc", nil, "fetal-serum")
+    icons = py.composite_icon("pelt", "psc", nil, "fetal-serum"),
 }:add_unlock("organ-printing-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-dingrit-spike-fs",
     categories = {"bio-printer"},
@@ -1012,10 +1012,10 @@ RECIPE {
     results = {
         {type = "item", name = "dingrit-spike", amount = 5},
     },
-    icons = py.composite_icon("dingrit-spike", "psc", nil, "fetal-serum")
+    icons = py.composite_icon("dingrit-spike", "psc", nil, "fetal-serum"),
 }:add_unlock("organ-printing-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-pineal-fs",
     categories = {"bio-printer"},
@@ -1030,10 +1030,10 @@ RECIPE {
     results = {
         {type = "item", name = "pineal-gland", amount = 5},
     },
-    icons = py.composite_icon("pineal-gland", "psc", nil, "fetal-serum")
+    icons = py.composite_icon("pineal-gland", "psc", nil, "fetal-serum"),
 }:add_unlock("organ-printing-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-tendon-fs",
     categories = {"bio-printer"},
@@ -1048,10 +1048,10 @@ RECIPE {
     results = {
         {type = "item", name = "tendon", amount = 2},
     },
-    icons = py.composite_icon("tendon", "psc", nil, "fetal-serum")
+    icons = py.composite_icon("tendon", "psc", nil, "fetal-serum"),
 }:add_unlock("organ-printing-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-gas-bladder-fs",
     categories = {"bio-printer"},
@@ -1066,7 +1066,7 @@ RECIPE {
     results = {
         {type = "item", name = "gas-bladder", amount = 10},
     },
-    icons = py.composite_icon("gas-bladder", "psc", nil, "fetal-serum")
+    icons = py.composite_icon("gas-bladder", "psc", nil, "fetal-serum"),
 }:add_unlock("organ-printing-mk02")
 
 -- RECIPE {
@@ -1086,7 +1086,7 @@ RECIPE {
 --     --main_product = "psc",
 -- }:add_unlock("organ-printing-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-shell-fs",
     categories = {"bio-printer"},
@@ -1101,7 +1101,7 @@ RECIPE {
     results = {
         {type = "item", name = "shell", amount = 35},
     },
-    icons = py.composite_icon("shell", "psc", nil, "fetal-serum")
+    icons = py.composite_icon("shell", "psc", nil, "fetal-serum"),
 }:add_unlock("organ-printing-mk02")
 
 -- RECIPE {
@@ -1124,7 +1124,7 @@ RECIPE {
 
 ------------------------------------SPECIAL ORGAN PRINTING with IMMUNOSUPPRESSANT--------------------------
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-chitin-immunosupressants",
     categories = {"bio-printer"},
@@ -1140,10 +1140,10 @@ RECIPE {
     results = {
         {type = "item", name = "chitin", amount = 40},
     },
-    icons = py.composite_icon("chitin", "psc", nil, "immunosupressants")
+    icons = py.composite_icon("chitin", "psc", nil, "immunosupressants"),
 }:add_unlock("organ-printing-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-carapace-immunosupressants",
     categories = {"bio-printer"},
@@ -1159,10 +1159,10 @@ RECIPE {
     results = {
         {type = "item", name = "carapace", amount = 7},
     },
-    icons = py.composite_icon("carapace", "psc", nil, "immunosupressants")
+    icons = py.composite_icon("carapace", "psc", nil, "immunosupressants"),
 }:add_unlock("organ-printing-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-pelt-immunosupressants",
     categories = {"bio-printer"},
@@ -1178,10 +1178,10 @@ RECIPE {
     results = {
         {type = "item", name = "pelt", amount = 12},
     },
-    icons = py.composite_icon("pelt", "psc", nil, "immunosupressants")
+    icons = py.composite_icon("pelt", "psc", nil, "immunosupressants"),
 }:add_unlock("organ-printing-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-dingrit-spike-immunosupressants",
     categories = {"bio-printer"},
@@ -1197,10 +1197,10 @@ RECIPE {
     results = {
         {type = "item", name = "dingrit-spike", amount = 8},
     },
-    icons = py.composite_icon("dingrit-spike", "psc", nil, "immunosupressants")
+    icons = py.composite_icon("dingrit-spike", "psc", nil, "immunosupressants"),
 }:add_unlock("organ-printing-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-pineal-immunosupressants",
     categories = {"bio-printer"},
@@ -1216,10 +1216,10 @@ RECIPE {
     results = {
         {type = "item", name = "pineal-gland", amount = 12},
     },
-    icons = py.composite_icon("pineal-gland", "psc", nil, "immunosupressants")
+    icons = py.composite_icon("pineal-gland", "psc", nil, "immunosupressants"),
 }:add_unlock("organ-printing-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-tendon-immunosupressants",
     categories = {"bio-printer"},
@@ -1235,10 +1235,10 @@ RECIPE {
     results = {
         {type = "item", name = "tendon", amount = 5},
     },
-    icons = py.composite_icon("tendon", "psc", nil, "immunosupressants")
+    icons = py.composite_icon("tendon", "psc", nil, "immunosupressants"),
 }:add_unlock("organ-printing-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-gas-bladder-immunosupressants",
     categories = {"bio-printer"},
@@ -1254,10 +1254,10 @@ RECIPE {
     results = {
         {type = "item", name = "gas-bladder", amount = 16},
     },
-    icons = py.composite_icon("gas-bladder", "psc", nil, "immunosupressants")
+    icons = py.composite_icon("gas-bladder", "psc", nil, "immunosupressants"),
 }:add_unlock("organ-printing-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-venon-immunosupressants",
     categories = {"bio-printer"},
@@ -1273,10 +1273,10 @@ RECIPE {
     results = {
         {type = "item", name = "venom-gland", amount = 4},
     },
-    icons = py.composite_icon("venom-gland", "psc", nil, "immunosupressants")
+    icons = py.composite_icon("venom-gland", "psc", nil, "immunosupressants"),
 }:add_unlock("organ-printing-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-shell-immunosupressants",
     categories = {"bio-printer"},
@@ -1292,10 +1292,10 @@ RECIPE {
     results = {
         {type = "item", name = "shell", amount = 55}, -- this is limestone it has to be HUGE
     },
-    icons = py.composite_icon("shell", "psc", nil, "immunosupressants")
+    icons = py.composite_icon("shell", "psc", nil, "immunosupressants"),
 }:add_unlock("organ-printing-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "print-adrenal-immunosupressants",
     categories = {"bio-printer"},
@@ -1311,7 +1311,7 @@ RECIPE {
     results = {
         {type = "item", name = "adrenal-cortex", amount = 8},
     },
-    icons = py.composite_icon("adrenal-cortex", "psc", nil, "immunosupressants")
+    icons = py.composite_icon("adrenal-cortex", "psc", nil, "immunosupressants"),
 }:add_unlock("organ-printing-mk03")
 
 
@@ -1324,7 +1324,7 @@ RECIPE {
 
 ------------------------------------SUPER SPECIAL ORGAN PRINTING with IMMUNOSUPPRESSANT--------------------------
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bioartificial-guts",
     categories = {"bio-printer"},
@@ -1343,7 +1343,7 @@ RECIPE {
     },
 }:add_unlock("organ-printing-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "biomimetic-skin",
     categories = {"bio-printer"},
@@ -1362,7 +1362,7 @@ RECIPE {
     },
 }:add_unlock("organ-printing-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "in-vitro-meat",
     categories = {"bio-printer"},
@@ -1381,7 +1381,7 @@ RECIPE {
     },
 }:add_unlock("organ-printing-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "laboratory-grown-brain",
     categories = {"bio-printer"},
@@ -1400,7 +1400,7 @@ RECIPE {
     },
 }:add_unlock("organ-printing-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "scafold-free-bones",
     categories = {"bio-printer"},
@@ -1420,7 +1420,7 @@ RECIPE {
     },
 }:add_unlock("organ-printing-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tissue-engineered-fat",
     categories = {"bio-printer"},
@@ -1442,7 +1442,7 @@ RECIPE {
 
 ------------------------------------CREATURE CREATION--------------------------
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "art-auog",
     categories = {"creature-chamber"},
@@ -1463,7 +1463,7 @@ RECIPE {
     },
 }:add_unlock("mass-production")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "art-ulric",
     categories = {"creature-chamber"},
@@ -1484,7 +1484,7 @@ RECIPE {
     },
 }:add_unlock("mass-production")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "art-mukmoux",
     categories = {"creature-chamber"},
@@ -1505,7 +1505,7 @@ RECIPE {
     },
 }:add_unlock("mass-production")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "art-arqad",
     categories = {"creature-chamber"},
@@ -1526,7 +1526,7 @@ RECIPE {
     },
 }:add_unlock("mass-production")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "art-cottongut",
     categories = {"creature-chamber"},
@@ -1547,7 +1547,7 @@ RECIPE {
     },
 }:add_unlock("mass-production")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "art-vrauks",
     categories = {"creature-chamber"},
@@ -1568,7 +1568,7 @@ RECIPE {
     },
 }:add_unlock("mass-production")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "art-arthurian",
     categories = {"creature-chamber"},
@@ -1589,7 +1589,7 @@ RECIPE {
     },
 }:add_unlock("mass-production")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "art-dhilmos",
     categories = {"creature-chamber"},
@@ -1610,7 +1610,7 @@ RECIPE {
     },
 }:add_unlock("mass-production")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "art-scrondrix",
     categories = {"creature-chamber"},
@@ -1631,7 +1631,7 @@ RECIPE {
     },
 }:add_unlock("mass-production")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "art-phadai",
     categories = {"creature-chamber"},
@@ -1652,7 +1652,7 @@ RECIPE {
     },
 }:add_unlock("mass-production")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "art-dingrits",
     categories = {"creature-chamber"},
@@ -1673,7 +1673,7 @@ RECIPE {
     },
 }:add_unlock("mass-production")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "art-xenos",
     categories = {"creature-chamber"},
@@ -1694,7 +1694,7 @@ RECIPE {
     },
 }:add_unlock("mass-production")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "art-vonix",
     categories = {"creature-chamber"},
@@ -1715,7 +1715,7 @@ RECIPE {
     },
 }:add_unlock("mass-production")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "art-phagnot",
     categories = {"creature-chamber"},
@@ -1736,7 +1736,7 @@ RECIPE {
     },
 }:add_unlock("mass-production")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "art-zipir",
     categories = {"creature-chamber"},
@@ -1757,7 +1757,7 @@ RECIPE {
     },
 }:add_unlock("mass-production")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "art-trits",
     categories = {"creature-chamber"},
@@ -1778,7 +1778,7 @@ RECIPE {
     },
 }:add_unlock("mass-production")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "art-xyhiphoe",
     categories = {"creature-chamber"},
@@ -1799,7 +1799,7 @@ RECIPE {
     },
 }:add_unlock("mass-production")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "art-simik",
     categories = {"creature-chamber"},

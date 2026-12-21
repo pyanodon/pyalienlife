@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "water-gmo-mk01",
     icon = "__pyalienlifegraphics__/graphics/technology/water-gmo-mk01.png",
@@ -10,13 +10,13 @@ TECHNOLOGY {
         count = 200,
         ingredients = {
             {"automation-science-pack", 1},
-            {"logistic-science-pack",   2}
+            {"logistic-science-pack",   2},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "water-gmo-mk02",
     icon = "__pyalienlifegraphics__/graphics/technology/water-gmo-mk02.png",
@@ -30,11 +30,11 @@ TECHNOLOGY {
             {"automation-science-pack", 3},
             {"logistic-science-pack",   2},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "water-gmo-mk03",
     icon = "__pyalienlifegraphics__/graphics/technology/water-gmo-mk03.png",
@@ -49,11 +49,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   3},
             -- {'py-science-pack-3', 3},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "water-gmo-mk04",
     icon = "__pyalienlifegraphics__/graphics/technology/water-gmo-mk04.png",
@@ -68,6 +68,6 @@ TECHNOLOGY {
             {"logistic-science-pack",   3},
             -- {'py-science-pack-3', 3},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

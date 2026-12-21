@@ -1,5 +1,5 @@
 if data then
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("xyhiphoe-1"):copy(),
         RECIPE("xyhiphoe-2"):copy(),
         RECIPE("xyhiphoe-3"):copy(),
@@ -11,27 +11,27 @@ if data then
         if i == 4 then
             recipe:add_result_amount("xyhiphoe", 1)
         else
-            recipe:add_result {type = "item", name = "xyhiphoe", amount = 1}
+            recipe:add_result{type = "item", name = "xyhiphoe", amount = 1}
         end
 
         local _, phyto_barrel_count = recipe:remove_ingredient("phytoplankton")
         phyto_barrel_count = math.ceil(phyto_barrel_count / 50)
         if phyto_barrel_count > 0 then
-            recipe:add_ingredient {type = "item", name = "phytoplankton-barrel", amount = phyto_barrel_count}
-            recipe:add_result {type = "item", name = "barrel", amount = phyto_barrel_count}
+            recipe:add_ingredient{type = "item", name = "phytoplankton-barrel", amount = phyto_barrel_count}
+            recipe:add_result{type = "item", name = "barrel", amount = phyto_barrel_count}
         end
 
-        recipe:add_ingredient {name = "liquid-nitrogen", amount = 5, type = "fluid", fluidbox_index = 1}
-        recipe:add_result {type = "fluid", name = "nitrogen", amount = 50}
+        recipe:add_ingredient{name = "liquid-nitrogen", amount = 5, type = "fluid", fluidbox_index = 1}
+        recipe:add_result{type = "fluid", name = "nitrogen", amount = 50}
 
-        recipe:add_ingredient {name = "redhot-coke", amount = 1, type = "item"}
-        recipe:add_result {type = "item", name = "coke", amount = 1}
+        recipe:add_ingredient{name = "redhot-coke", amount = 1, type = "item"}
+        recipe:add_result{type = "item", name = "coke", amount = 1}
 
-        recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 8 / 14)
+        recipe.energy_required = math.ceil(recipe.energy_required --[[@cast -?]] * 8 / 14)
         recipe:extend()
     end
 
-    data:extend {{
+    data:extend{{
         type = "recipe",
         name = "xyhiphoe-single",
         ingredients = {
@@ -42,15 +42,15 @@ if data then
         },
         results = {
             {type = "fluid", name = "waste-water", amount = 100},
-            {type = "item",  name = "xyhiphoe",    amount = 1}
+            {type = "item",  name = "xyhiphoe",    amount = 1},
         },
         main_product = "xyhiphoe",
         enabled = false,
         categories = {"xyhiphoe"},
-        energy_required = 140
+        energy_required = 140,
     }}
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("xyhiphoe-cub-1"):copy(),
         RECIPE("xyhiphoe-cub-2"):copy(),
         RECIPE("xyhiphoe-cub-3"):copy(),
@@ -58,10 +58,10 @@ if data then
     } do
         recipe.name = recipe.name .. "-acetone"
         recipe:remove_result("waste-water")
-        recipe:add_ingredient {type = "fluid", name = "waste-water", amount = 250, fluidbox_index = 2}
+        recipe:add_ingredient{type = "fluid", name = "waste-water", amount = 250, fluidbox_index = 2}
         recipe:add_result_amount("xyhiphoe-cub", 2)
         recipe:remove_ingredient("pressured-water")
-        recipe:add_result {type = "fluid", name = "acetone", amount = i * 150}
+        recipe:add_result{type = "fluid", name = "acetone", amount = i * 150}
         recipe:extend()
     end
 end
@@ -85,8 +85,8 @@ return {
                 {"automation-science-pack", 1},
                 {"logistic-science-pack",   1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -107,8 +107,8 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {recipe = "xyhiphoe-single", type = "unlock-recipe"}
-            }
+                {recipe = "xyhiphoe-single", type = "unlock-recipe"},
+            },
         },
         {
             name = "reuse-ev",
@@ -120,8 +120,8 @@ return {
                 {old = "xyhiphoe-cub-2", new = "xyhiphoe-cub-2-acetone", type = "recipe-replacement"},
                 {old = "xyhiphoe-cub-3", new = "xyhiphoe-cub-3-acetone", type = "recipe-replacement"},
                 {old = "xyhiphoe-cub-4", new = "xyhiphoe-cub-4-acetone", type = "recipe-replacement"},
-            }
-        }
+            },
+        },
     },
-    module_category = "xyhiphoe"
+    module_category = "xyhiphoe",
 }

@@ -1,7 +1,7 @@
 local MODULE_SLOTS = 10
 local FULL_CRAFTING_SPEED = 1 -- crafting speed when full of mk01 modules
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phagnot-corral-mk01",
     energy_required = 1,
@@ -15,11 +15,11 @@ RECIPE {
         {type = "item", name = "electronic-circuit", amount = 35},
     },
     results = {
-        {type = "item", name = "phagnot-corral-mk01", amount = 1}
-    }
+        {type = "item", name = "phagnot-corral-mk01", amount = 1},
+    },
 }:add_unlock("phagnot")
 
-ITEM {
+ITEM{
     type = "item",
     name = "phagnot-corral-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/phagnot-corral-mk01.png",
@@ -28,10 +28,10 @@ ITEM {
     subgroup = "py-alienlife-farm-buildings-mk01",
     order = "d",
     place_result = "phagnot-corral-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "phagnot-corral-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/phagnot-corral-mk01.png",
@@ -53,7 +53,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 3
+            pollution = 3,
         },
     },
     energy_usage = "300kW",
@@ -70,8 +70,8 @@ ENTITY {
                     line_length = 10,
                     width = 96,
                     height = 128,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(-56, -121),
@@ -84,8 +84,8 @@ ENTITY {
                     line_length = 10,
                     width = 64,
                     height = 96,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(143, -28),
@@ -98,8 +98,8 @@ ENTITY {
                     line_length = 10,
                     width = 64,
                     height = 96,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(-98, -27),
@@ -112,8 +112,8 @@ ENTITY {
                     line_length = 10,
                     width = 64,
                     height = 96,
-                    animation_speed = 0.3
-                }
+                    animation_speed = 0.3,
+                },
             },
             {
                 north_position = util.by_pixel(-16, 17),
@@ -126,8 +126,8 @@ ENTITY {
                     line_length = 16,
                     width = 128,
                     height = 205,
-                    animation_speed = 0.3
-                }
+                    animation_speed = 0.3,
+                },
             },
             {
                 north_position = util.by_pixel(100, 17),
@@ -140,8 +140,8 @@ ENTITY {
                     line_length = 16,
                     width = 105,
                     height = 205,
-                    animation_speed = 0.3
-                }
+                    animation_speed = 0.3,
+                },
             },
         },
         animation = {
@@ -152,7 +152,7 @@ ENTITY {
                     height = 448,
                     frame_count = 1,
                     line_length = 1,
-                    shift = util.by_pixel(16, -32)
+                    shift = util.by_pixel(16, -32),
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/phagnot-corral/off-mask.png",
@@ -161,7 +161,7 @@ ENTITY {
                     frame_count = 1,
                     line_length = 1,
                     shift = util.by_pixel(16, -32),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
             },
         },
@@ -170,5 +170,5 @@ ENTITY {
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/phagnot-corral.ogg", volume = 1.0},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/phagnot-corral.ogg", volume = 0.3},
-    }
+    },
 }

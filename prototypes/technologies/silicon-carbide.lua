@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "silicon-carbide",
     icon = "__pyalienlifegraphics2__/graphics/technology/sic.png",
@@ -11,6 +11,6 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

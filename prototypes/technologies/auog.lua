@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "auog",
     icon = "__pyalienlifegraphics__/graphics/technology/auog.png",
@@ -10,13 +10,13 @@ TECHNOLOGY {
         count = 100,
         ingredients = {
             {"automation-science-pack", 1},
-            {"py-science-pack-1",       1}
+            {"py-science-pack-1",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "auog-mk02",
     icon = "__pyalienlifegraphics__/graphics/technology/auog-mk02.png",
@@ -30,13 +30,13 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"py-science-pack-1",       1},
             {"logistic-science-pack",   1},
-            {"py-science-pack-2",       1}
+            {"py-science-pack-2",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "auog-mk03",
     icon = "__pyalienlifegraphics__/graphics/technology/auog-mk03.png",
@@ -54,11 +54,11 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"py-science-pack-3",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "auog-mk04",
     icon = "__pyalienlifegraphics__/graphics/technology/auog-mk04.png",
@@ -77,6 +77,6 @@ TECHNOLOGY {
             {"py-science-pack-3",       1},
             {"production-science-pack", 1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

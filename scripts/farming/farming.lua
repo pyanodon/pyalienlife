@@ -35,7 +35,7 @@ function Farming.process(farm_data)
         farm_data.alert_id = farm_data.alert_id or py.generate_alert(entity, {type = "virtual", name = "no_module_" .. kingdom}, "no_module_" .. kingdom, message, true)
         entity.custom_status = {
             diode = defines.entity_status_diode.red,
-            label = message
+            label = message,
         }
     else
         py.clear_alert(farm_data.alert_id)
@@ -90,10 +90,10 @@ py.register_on_nth_tick(121, "Farming121", "pyal", function()
     while i <= limit do
         local index, farm_data = next(storage.farms, storage.last_farm_index)
         if remove_previous then
-          local farm = storage.farms[storage.last_farm_index]
-          if farm and farm.entity and farm.entity.valid then farm.destroy() end
-          storage.farms[storage.last_farm_index] = nil
-          remove_previous = false
+            local farm = storage.farms[storage.last_farm_index]
+            if farm and farm.entity and farm.entity.valid then farm.destroy() end
+            storage.farms[storage.last_farm_index] = nil
+            remove_previous = false
         end
         storage.last_farm_index = index
         if farm_data and farm_data.entity and farm_data.entity.valid then

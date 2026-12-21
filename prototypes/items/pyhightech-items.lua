@@ -1,4 +1,4 @@
-ITEM {
+ITEM{
     type = "item",
     name = "fiber",
     fuel_categories = {"biomass"},
@@ -8,10 +8,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-kicalk",
     order = "h",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "kicalk-seeds",
     icon = "__pyalienlifegraphics__/graphics/icons/kicalk-seeds.png",
@@ -19,10 +19,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-kicalk",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "kicalk-seeds-mk02",
     icons =
@@ -34,10 +34,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-kicalk",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "kicalk-seeds-mk03",
     icons =
@@ -49,10 +49,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-kicalk",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "kicalk-seeds-mk04",
     icons =
@@ -64,10 +64,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-kicalk",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "kicalk-codex",
     icon = "__pyalienlifegraphics__/graphics/icons/kicalk-codex.png",
@@ -75,10 +75,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-codex",
     order = "x",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "earth-palmtree-sample",
     icon = "__pyalienlifegraphics__/graphics/icons/earth-palmtree-sample.png",
@@ -86,10 +86,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-samples",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "module",
     name = "kicalk",
     icon = "__pyalienlifegraphics__/graphics/icons/kicalk.png",
@@ -103,7 +103,7 @@ ITEM {
     effect = {pollution = 1, speed = 1},
 }
 
-ITEM {
+ITEM{
     type = "module",
     name = "kicalk-mk02",
     icons =
@@ -121,7 +121,7 @@ ITEM {
     effect = {pollution = 1, speed = 2},
 }
 
-ITEM {
+ITEM{
     type = "module",
     name = "kicalk-mk03",
     icons =
@@ -139,7 +139,7 @@ ITEM {
     effect = {pollution = 1, speed = 3},
 }
 
-ITEM {
+ITEM{
     type = "module",
     name = "kicalk-mk04",
     icons =
@@ -157,7 +157,7 @@ ITEM {
     effect = {pollution = 1, speed = 4},
 }
 
-data:extend {{
+data:extend{{
     type = "item",
     name = "kicalk-dry",
     icon = "__pyalienlifegraphics__/graphics/icons/kicalk-dry.png",
@@ -168,7 +168,7 @@ data:extend {{
     stack_size = data.raw.module["kicalk"].stack_size * 2,
 }}
 
-ITEM {
+ITEM{
     type = "item",
     name = "urea",
     icon = "__pyalienlifegraphics__/graphics/icons/urea.png",
@@ -176,10 +176,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-items",
     order = "d",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "moondrop-codex",
     icon = "__pyalienlifegraphics__/graphics/icons/moondrop-codex.png",
@@ -187,10 +187,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-codex",
     order = "x",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "moondrop-seeds",
     icon = "__pyalienlifegraphics__/graphics/icons/moondrop-seeds.png",
@@ -198,10 +198,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-moon",
     order = "x",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "moondrop-seeds-mk02",
     icons =
@@ -213,10 +213,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-moon",
     order = "x",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "moondrop-seeds-mk03",
     icons =
@@ -228,10 +228,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-moon",
     order = "x",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "moondrop-seeds-mk04",
     icons =
@@ -243,10 +243,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-moon",
     order = "x",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "module",
     name = "moondrop",
     icons =
@@ -263,7 +263,7 @@ ITEM {
     effect = {pollution = 1, speed = 1},
 }
 
-ITEM {
+ITEM{
     type = "module",
     name = "moondrop-mk02",
     icons =
@@ -281,7 +281,7 @@ ITEM {
     effect = {pollution = 1, speed = 2},
 }
 
-ITEM {
+ITEM{
     type = "module",
     name = "moondrop-mk03",
     icons =
@@ -299,7 +299,7 @@ ITEM {
     effect = {pollution = 1, speed = 3},
 }
 
-ITEM {
+ITEM{
     type = "module",
     name = "moondrop-mk04",
     icons =
@@ -317,7 +317,7 @@ ITEM {
     effect = {pollution = 1, speed = 4},
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "moondrop-gas",
     icon = "__pyalienlifegraphics__/graphics/icons/moondrop-flower-iron.png",
@@ -325,10 +325,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-moon",
     order = "k-c",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "moondrop-diesel",
     icon = "__pyalienlifegraphics__/graphics/icons/moondrop-flower-cobalt.png",
@@ -336,10 +336,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-moon",
     order = "k-c",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "moondrop-kerosene",
     icon = "__pyalienlifegraphics__/graphics/icons/moondrop-flower-zinc.png",
@@ -347,10 +347,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-moon",
     order = "k-c",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "moondrop-fueloil",
     icon = "__pyalienlifegraphics__/graphics/icons/moondrop-flower-gold.png",
@@ -358,10 +358,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-moon",
     order = "k-c",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "s-biomass",
     icon = "__pyalienlifegraphics__/graphics/icons/s-biomass.png",
@@ -369,10 +369,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-phytomining",
     order = "h",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "earth-antelope-sample",
     icon = "__pyalienlifegraphics__/graphics/icons/earth-antelope-sample.png",
@@ -380,10 +380,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-samples",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "caged-antelope",
     icon = "__pyalienlifegraphics__/graphics/icons/caged-antelope.png",
@@ -391,10 +391,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-antelope",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "antelope-codex",
     icon = "__pyalienlifegraphics__/graphics/icons/antelope-codex.png",
@@ -402,10 +402,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-codex",
     order = "x",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "dimensional-gastricorg",
     icon = "__pyalienlifegraphics3__/graphics/icons/dimensional-gastricorg.png",
@@ -413,10 +413,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-antelope",
     order = "x",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "cadaveric-arum-seeds",
     icon = "__pyalienlifegraphics__/graphics/icons/cadaveric-arum-seeds.png",
@@ -424,49 +424,49 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-cadaveric",
     order = "x",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "cadaveric-arum-seeds-mk02",
     icons = {
         {icon = "__pyalienlifegraphics__/graphics/icons/cadaveric-arum-seeds.png", icon_size = 64},
-        {icon = "__pyalienlifegraphics__/graphics/icons/over-mk02.png",            icon_size = 64}
+        {icon = "__pyalienlifegraphics__/graphics/icons/over-mk02.png",            icon_size = 64},
     },
     flags = {},
     subgroup = "py-alienlife-cadaveric",
     order = "x",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "cadaveric-arum-seeds-mk03",
     icons = {
         {icon = "__pyalienlifegraphics__/graphics/icons/cadaveric-arum-seeds.png", icon_size = 64},
-        {icon = "__pyalienlifegraphics__/graphics/icons/over-mk03.png",            icon_size = 64}
+        {icon = "__pyalienlifegraphics__/graphics/icons/over-mk03.png",            icon_size = 64},
     },
     flags = {},
     subgroup = "py-alienlife-cadaveric",
     order = "x",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "cadaveric-arum-seeds-mk04",
     icons = {
         {icon = "__pyalienlifegraphics__/graphics/icons/cadaveric-arum-seeds.png", icon_size = 64},
-        {icon = "__pyalienlifegraphics__/graphics/icons/over-mk04.png",            icon_size = 64}
+        {icon = "__pyalienlifegraphics__/graphics/icons/over-mk04.png",            icon_size = 64},
     },
     flags = {},
     subgroup = "py-alienlife-cadaveric",
     order = "x",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "module",
     name = "cadaveric-arum",
     icons =
@@ -483,7 +483,7 @@ ITEM {
     effect = {pollution = 1, speed = 1},
 }
 
-ITEM {
+ITEM{
     type = "module",
     name = "cadaveric-arum-mk02-a",
     icons =
@@ -501,7 +501,7 @@ ITEM {
     effect = {pollution = 1, speed = 2},
 }
 
-ITEM {
+ITEM{
     type = "module",
     name = "cadaveric-arum-mk03-a",
     icons =
@@ -519,7 +519,7 @@ ITEM {
     effect = {pollution = 1, speed = 3},
 }
 
-ITEM {
+ITEM{
     type = "module",
     name = "cadaveric-arum-mk04-a",
     icons =
@@ -537,7 +537,7 @@ ITEM {
     effect = {pollution = 1, speed = 4},
 }
 
-ITEM {
+ITEM{
     type = "module",
     name = "antelope",
     icon = "__pyalienlifegraphics__/graphics/icons/antelope.png",

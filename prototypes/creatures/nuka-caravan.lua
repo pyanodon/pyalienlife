@@ -2,7 +2,7 @@
 local util = require "util"
 local sounds = require "__base__.prototypes.entity.sounds"
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nukavan",
     energy_required = 50,
@@ -15,12 +15,12 @@ RECIPE {
         {type = "item",  name = "moss-gen",                                                       amount = 15},
         {type = "item",  name = "earth-bear-sample",                                              amount = 1},
         {type = "fluid", name = "water-saline",                                                   amount = 100},
-        {type = "item",  name = mods.pyalternativeenergy and "atomic-bomb" or "explosive-rocket", amount = 1}
+        {type = "item",  name = mods.pyalternativeenergy and "atomic-bomb" or "explosive-rocket", amount = 1},
     },
-    results = {{type = "item", name = "nukavan", amount = 1}}
+    results = {{type = "item", name = "nukavan", amount = 1}},
 }:add_unlock("domestication-mk04")
 
-ITEM {
+ITEM{
     type = "item-with-tags",
     name = "nukavan",
     icon = "__pyalienlifegraphics2__/graphics/icons/nuka-van.png",
@@ -29,7 +29,7 @@ ITEM {
     order = "a",
     place_result = "nukavan",
     stack_size = 1,
-    flags = {"not-stackable"}
+    flags = {"not-stackable"},
 }
 
 ---@as data.UnitPrototype
@@ -55,28 +55,28 @@ local unit = {
         {
             type = "fire",
             decrease = 0,
-            percent = 100
+            percent = 100,
         },
         {
             type = "physical",
             decrease = 0,
-            percent = 100
+            percent = 100,
         },
         {
             type = "impact",
             decrease = 0,
-            percent = 100
+            percent = 100,
         },
         {
             type = "explosion",
             decrease = 0,
-            percent = 100
+            percent = 100,
         },
         {
             type = "acid",
             decrease = 0,
-            percent = 100
-        }
+            percent = 100,
+        },
     },
     healing_per_tick = 0.01,
     collision_box = {{-0.6, -0.6}, {0.6, 0.6}},
@@ -99,7 +99,7 @@ local unit = {
                         "__pyalienlifegraphics2__/graphics/entity/nukavan/caravan-walk-04.png",
                         "__pyalienlifegraphics2__/graphics/entity/nukavan/caravan-walk-05.png",
                         "__pyalienlifegraphics2__/graphics/entity/nukavan/caravan-walk-06.png",
-                        "__pyalienlifegraphics2__/graphics/entity/nukavan/caravan-walk-07.png"
+                        "__pyalienlifegraphics2__/graphics/entity/nukavan/caravan-walk-07.png",
                     },
                     slice = 8,
                     lines_per_file = 8,
@@ -108,7 +108,7 @@ local unit = {
                     height = 256,
                     frame_count = 26,
                     direction_count = 16,
-                    shift = util.mul_shift(util.by_pixel(-0, -0), 0.5)
+                    shift = util.mul_shift(util.by_pixel(-0, -0), 0.5),
                     --scale = scale,
                 },
                 {
@@ -119,7 +119,7 @@ local unit = {
                         "__pyalienlifegraphics2__/graphics/entity/nukavan/sh-caravan-walk-04.png",
                         "__pyalienlifegraphics2__/graphics/entity/nukavan/sh-caravan-walk-05.png",
                         "__pyalienlifegraphics2__/graphics/entity/nukavan/sh-caravan-walk-06.png",
-                        "__pyalienlifegraphics2__/graphics/entity/nukavan/sh-caravan-walk-07.png"
+                        "__pyalienlifegraphics2__/graphics/entity/nukavan/sh-caravan-walk-07.png",
                     },
                     slice = 8,
                     lines_per_file = 8,
@@ -130,10 +130,10 @@ local unit = {
                     shift = util.mul_shift(util.by_pixel(16, 32)),
                     direction_count = 16,
                     --scale = scale,
-                    draw_as_shadow = true
-                }
-            }
-        }
+                    draw_as_shadow = true,
+                },
+            },
+        },
     },
     vision_distance = 50,
     movement_speed = 0.10,
@@ -158,7 +158,7 @@ local unit = {
                     "__pyalienlifegraphics2__/graphics/entity/nukavan/caravan-walk-04.png",
                     "__pyalienlifegraphics2__/graphics/entity/nukavan/caravan-walk-05.png",
                     "__pyalienlifegraphics2__/graphics/entity/nukavan/caravan-walk-06.png",
-                    "__pyalienlifegraphics2__/graphics/entity/nukavan/caravan-walk-07.png"
+                    "__pyalienlifegraphics2__/graphics/entity/nukavan/caravan-walk-07.png",
                 },
                 slice = 8,
                 lines_per_file = 8,
@@ -177,7 +177,7 @@ local unit = {
                     "__pyalienlifegraphics2__/graphics/entity/nukavan/sh-caravan-walk-04.png",
                     "__pyalienlifegraphics2__/graphics/entity/nukavan/sh-caravan-walk-05.png",
                     "__pyalienlifegraphics2__/graphics/entity/nukavan/sh-caravan-walk-06.png",
-                    "__pyalienlifegraphics2__/graphics/entity/nukavan/sh-caravan-walk-07.png"
+                    "__pyalienlifegraphics2__/graphics/entity/nukavan/sh-caravan-walk-07.png",
                 },
                 slice = 8,
                 lines_per_file = 8,
@@ -188,10 +188,10 @@ local unit = {
                 shift = util.mul_shift(util.by_pixel(16, 32)),
                 direction_count = 16,
                 --scale = scale,
-                draw_as_shadow = true
-            }
-        }
-    }
+                draw_as_shadow = true,
+            },
+        },
+    },
 }
 
-data:extend {unit}
+data:extend{unit}

@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cottongut",
     categories = {"creature-chamber"},
@@ -19,10 +19,10 @@ RECIPE {
     results = {
         {type = "item", name = "cottongut-mk01", amount = 1},
     },
-    icons = py.composite_icon("cottongut-mk01", "cottongut-codex")
+    icons = py.composite_icon("cottongut-mk01", "cottongut-codex"),
 }:add_unlock("cottongut-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cottongut-codex",
     categories = {"crafting"},
@@ -39,7 +39,7 @@ RECIPE {
     },
 }:add_unlock("cottongut-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "earth-mouse-sample",
     categories = {"data-array"},
@@ -56,7 +56,7 @@ RECIPE {
 }:add_unlock("cottongut-mk01")
 
 ----food----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cottongut-food-01",
     categories = {"crafting-with-fluid"},
@@ -68,14 +68,14 @@ RECIPE {
         {type = "item",  name = "seaweed",       amount = 5},
         {type = "item",  name = "wood-seeds",    amount = 5},
         {type = "item",  name = "starch",        amount = 4},
-        {type = "fluid", name = "steam",         amount = 100}
+        {type = "fluid", name = "steam",         amount = 100},
     },
     results = {
         {type = "item", name = "cottongut-food-01", amount = 4},
     },
 }:add_unlock("cottongut-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cottongut-food-02",
     categories = {"crafting-with-fluid"},
@@ -89,18 +89,18 @@ RECIPE {
         {type = "item",  name = "seaweed",       amount = 10},
         {type = "item",  name = "wood-seeds",    amount = 15},
         {type = "item",  name = "ash",           amount = 10},
-        {type = "fluid", name = "steam",         amount = 100}
+        {type = "fluid", name = "steam",         amount = 100},
     },
     results = {
         {type = "item", name = "cottongut-food-02", amount = 6},
     },
-}:add_unlock("cottongut-mk02"):add_ingredient {type = "item", name = "moondrop", amount = 10}
+}:add_unlock("cottongut-mk02"):add_ingredient{type = "item", name = "moondrop", amount = 10}
 
 ---breeding---
 
 ---BASIC-MATURING---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cottongut-pup-mk01-raising",
     categories = {"cottongut"},
@@ -114,20 +114,20 @@ RECIPE {
         {type = "item", name = "cottongut-food-01", amount = 1},
     },
     results = {
-        {type = "item", name = "cottongut-mk01",     amount = 1,     ignored_by_stats = 1, ignored_by_productivity = 1},
-        {type = "item", name = "cottongut-mk01",     amount = 1,     independent_probability = 0.5,    ignored_by_productivity = 1},
+        {type = "item", name = "cottongut-mk01",     amount = 1,     ignored_by_stats = 1,          ignored_by_productivity = 1},
+        {type = "item", name = "cottongut-mk01",     amount = 1,     independent_probability = 0.5, ignored_by_productivity = 1},
         {type = "item", name = "cottongut-pup",      amount = 1,     independent_probability = 0.5},
-        {type = "item", name = "cottongut-pup-mk01", amount_min = 3, amount_max = 8,       independent_probability = 0.8},
+        {type = "item", name = "cottongut-pup-mk01", amount_min = 3, amount_max = 8,                independent_probability = 0.8},
     },
     main_product = "cottongut-pup-mk01",
     --icon = '__pyalienlifegraphics__/graphics/icons/evolution-mk02.png',
     icon_size = 64,
     subgroup = "py-alienlife-cottongut",
-    order = "za"
+    order = "za",
 }:add_unlock("cottongut-mk01")
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cottongut-mature-basic-01",
     categories = {"cottongut"},
@@ -144,7 +144,7 @@ RECIPE {
     main_product = "cottongut-mk01",
     subgroup = "py-alienlife-cottongut",
     order = "a",
-}:add_unlock("cottongut-mk01"):add_ingredient {type = "item", name = "moondrop", amount = 3}
+}:add_unlock("cottongut-mk01"):add_ingredient{type = "item", name = "moondrop", amount = 3}
 
 ---pup maker---
 
@@ -191,4 +191,5 @@ RECIPE {
     subgroup = 'py-alienlife-cottongut',
     order = 'a',
 }:add_unlock("growth-hormone")
-]] --
+]]
+--

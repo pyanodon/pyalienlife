@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "organ-printing",
     icon = "__pyalienlifegraphics__/graphics/technology/organ-printing.png",
@@ -14,11 +14,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"py-science-pack-2",       2},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "organ-printing-mk02",
     icon = "__pyalienlifegraphics__/graphics/technology/organ-printing-mk02.png",
@@ -37,11 +37,11 @@ TECHNOLOGY {
             {"py-science-pack-3",       2},
             {"production-science-pack", 1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "organ-printing-mk03",
     icon = "__pyalienlifegraphics__/graphics/technology/organ-printing-mk03.png",
@@ -61,11 +61,11 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"py-science-pack-4",       1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mass-production",
     icon = "__pyalienlifegraphics__/graphics/technology/mass-production.png",
@@ -87,6 +87,6 @@ TECHNOLOGY {
             {"py-science-pack-4",       1},
             {"utility-science-pack",    1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

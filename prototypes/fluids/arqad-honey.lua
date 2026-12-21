@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "arqad-honey",
     icon = "__pyalienlifegraphics2__/graphics/icons/arqad-honey.png",
@@ -9,5 +9,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alienlife-arqad",
-    order = "f"
+    order = "f",
 }

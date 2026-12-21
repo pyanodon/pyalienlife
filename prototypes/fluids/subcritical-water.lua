@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "subcritical-water-01",
     categories = {"combustion"},
@@ -11,10 +11,10 @@ RECIPE {
     results = {
         {type = "fluid", name = "subcritical-water", amount = 50},
     },
-    main_product = "subcritical-water"
+    main_product = "subcritical-water",
 }:add_unlock("cottongut-science-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "subcritical-water-02",
     categories = {"bhoddos"},
@@ -26,10 +26,10 @@ RECIPE {
     results = {
         {type = "fluid", name = "subcritical-water", amount = 1500},
     },
-    main_product = "subcritical-water"
+    main_product = "subcritical-water",
 }:add_unlock("bhoddos-mk02")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "subcritical-water",
     icon = "__pyalienlifegraphics__/graphics/icons/subcritical-water.png",
@@ -40,5 +40,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alienlife-fluids",
-    order = "f"
+    order = "f",
 }

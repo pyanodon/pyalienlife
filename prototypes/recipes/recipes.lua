@@ -6,7 +6,7 @@
 --*required
 --**optional. whole numbers only
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fungal-substrate",
     categories = {"crafting-with-fluid"},
@@ -23,7 +23,7 @@ RECIPE {
     allow_productivity = true,
 }:add_unlock("mycology-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fungal-substrate-02",
     categories = {"crafting-with-fluid"},
@@ -43,7 +43,7 @@ RECIPE {
     allow_productivity = true,
 }:add_unlock("mycology-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fungal-substrate-03",
     categories = {"crafting-with-fluid"},
@@ -62,9 +62,9 @@ RECIPE {
         {type = "item", name = "fungal-substrate-03", amount = 10},
     },
     allow_productivity = true,
-}:add_unlock("mycology-mk03"):add_ingredient {type = "item", name = "raw-fiber", amount = 5}
+}:add_unlock("mycology-mk03"):add_ingredient{type = "item", name = "raw-fiber", amount = 5}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "wood-seedling",
     categories = {"nursery"},
@@ -80,7 +80,7 @@ RECIPE {
     },
 }:add_unlock("wood-processing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "wood-seeds",
     categories = {"crafting"},
@@ -94,7 +94,7 @@ RECIPE {
     },
 }:add_unlock("wood-processing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "empty-petri-dish",
     categories = {"glassworks"},
@@ -108,7 +108,7 @@ RECIPE {
     },
 }:add_unlock("petri-dish")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "coke-co2",
     categories = {"hpf"},
@@ -122,7 +122,7 @@ RECIPE {
     },
 }:add_unlock("coal-processing-1")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "agar",
     categories = {"hpf"},
@@ -137,7 +137,7 @@ RECIPE {
     },
 }:add_unlock("petri-dish")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "petri-dish",
     categories = {"crafting"},
@@ -152,7 +152,7 @@ RECIPE {
     },
 }:add_unlock("petri-dish")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "moss-gen",
     categories = {"genlab"},
@@ -167,7 +167,7 @@ RECIPE {
     },
 }:add_unlock("genetics-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cage",
     categories = {"crafting"},
@@ -184,7 +184,7 @@ RECIPE {
 }:add_unlock("land-animals-mk01")
 
 if mods.pyalternativeenergy then
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "cage-recycle-into-titanium",
         categories = {"crafting"},
@@ -200,11 +200,11 @@ if mods.pyalternativeenergy then
         },
         icons = {
             {
-                icon = "__pyalternativeenergygraphics__/graphics/icons/reprocessing.png"
+                icon = "__pyalternativeenergygraphics__/graphics/icons/reprocessing.png",
             },
             {
                 icon = data.raw.item.cage.icon,
-                scale = 0.4
+                scale = 0.4,
             },
         },
         localised_name = {"recipe-name.cage-recycle-into-titanium"},
@@ -214,7 +214,7 @@ if mods.pyalternativeenergy then
     }:add_unlock((not mods.pystellarexpedition) and "titanium-mk03" or "land-animals-mk02")
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "neuroprocessor",
     categories = {"data-array"},
@@ -232,9 +232,9 @@ RECIPE {
     results = {
         {type = "item", name = "neuroprocessor", amount = 2},
     },
-}:add_unlock("neuro-electronics-mk01"):add_ingredient {type = "item", name = "cermet", amount = 5}
+}:add_unlock("neuro-electronics-mk01"):add_ingredient{type = "item", name = "cermet", amount = 5}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-science-pack-1",
     categories = {"research"},
@@ -242,14 +242,14 @@ RECIPE {
     energy_required = 15,
     ingredients = {
         {type = "item", name = "fawogae-substrate", amount = 18},
-        {type = "item", name = "flask",             amount = 3}
+        {type = "item", name = "flask",             amount = 3},
     },
     results = {
         {type = "item", name = "py-science-pack-1", amount = 3},
     },
 }:add_unlock("py-science-pack-1")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-science-pack-2",
     categories = {"research"},
@@ -273,7 +273,7 @@ RECIPE {
     },
 }:add_unlock("py-science-pack-2")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-science-pack-3",
     categories = {"research"},
@@ -296,7 +296,7 @@ RECIPE {
     },
 }:add_unlock("py-science-pack-3")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-science-pack-4",
     categories = {"research"},
@@ -319,7 +319,7 @@ RECIPE {
     },
 }:add_unlock("py-science-pack-4")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fertilizer-1",
     categories = {"biofactory"},
@@ -330,14 +330,14 @@ RECIPE {
         {type = "item",  name = "bones",   amount = 6},
         {type = "item",  name = "manure",  amount = 5},
         {type = "item",  name = "ash",     amount = 10},
-        {type = "item",  name = "biomass", amount = 20}
+        {type = "item",  name = "biomass", amount = 20},
     },
     results = {
-        {type = "item", name = "fertilizer", amount = 10}
-    }
+        {type = "item", name = "fertilizer", amount = 10},
+    },
 }:add_unlock("fertilizer-mk02"):replace_ingredient("manure", "urea")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fertilizer-4",
     categories = {"biofactory"},
@@ -349,11 +349,11 @@ RECIPE {
         {type = "fluid", name = "zogna-bacteria", amount = 20},
     },
     results = {
-        {type = "item", name = "fertilizer", amount = 5}
-    }
+        {type = "item", name = "fertilizer", amount = 5},
+    },
 }:add_unlock("fertilizer-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fertilizer-fish-1",
     categories = {"biofactory"},
@@ -363,11 +363,11 @@ RECIPE {
         {type = "fluid", name = "fish-hydrolysate", amount = 150},
     },
     results = {
-        {type = "item", name = "fertilizer", amount = 3}
-    }
+        {type = "item", name = "fertilizer", amount = 3},
+    },
 }:add_unlock("fertilizer-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fertilizer-fish-2",
     categories = {"biofactory"},
@@ -377,11 +377,11 @@ RECIPE {
         {type = "fluid", name = "fish-emulsion", amount = 100},
     },
     results = {
-        {type = "item", name = "fertilizer", amount = 3}
-    }
+        {type = "item", name = "fertilizer", amount = 3},
+    },
 }:add_unlock("fertilizer-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fertilizer-fish-3",
     categories = {"biofactory"},
@@ -391,11 +391,11 @@ RECIPE {
         {type = "item", name = "fishmeal", amount = 10},
     },
     results = {
-        {type = "item", name = "fertilizer", amount = 2}
-    }
+        {type = "item", name = "fertilizer", amount = 2},
+    },
 }:add_unlock("fertilizer-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "flutec-pp6",
     categories = {"biofactory"},
@@ -406,11 +406,11 @@ RECIPE {
         {type = "item",  name = "cobalt-fluoride", amount = 5},
     },
     results = {
-        {type = "fluid", name = "flutec-pp6", amount = 100}
-    }
+        {type = "fluid", name = "flutec-pp6", amount = 100},
+    },
 }:add_unlock("biotech-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cobalt-fluoride",
     categories = {"chemistry"},
@@ -423,11 +423,11 @@ RECIPE {
         {type = "item",  name = "chromium",       amount = 3},
     },
     results = {
-        {type = "item", name = "cobalt-fluoride", amount = 3}
-    }
+        {type = "item", name = "cobalt-fluoride", amount = 3},
+    },
 }:add_unlock("cobalt-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "decalin",
     categories = {"chemistry"},
@@ -440,11 +440,11 @@ RECIPE {
         {type = "item",  name = "titanium-plate", amount = 2},
     },
     results = {
-        {type = "fluid", name = "decalin", amount = 50}
-    }
+        {type = "fluid", name = "decalin", amount = 50},
+    },
 }:add_unlock("biotech-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "flavonoids",
     categories = {"biofactory"},
@@ -455,11 +455,11 @@ RECIPE {
         {type = "item", name = "yaedols", amount = 4},
     },
     results = {
-        {type = "fluid", name = "flavonoids", amount = 30}
-    }
+        {type = "fluid", name = "flavonoids", amount = 30},
+    },
 }:add_unlock("yaedols")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cytostatics",
     categories = {"genlab"},
@@ -473,11 +473,11 @@ RECIPE {
         {type = "item",  name = "plastic-bar", amount = 10},
     },
     results = {
-        {type = "item", name = "cytostatics", amount = 1}
-    }
+        {type = "item", name = "cytostatics", amount = 1},
+    },
 }:add_unlock("genetics-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cytostatics-2",
     categories = {"genlab"},
@@ -492,11 +492,11 @@ RECIPE {
         {type = "item",  name = "plastic-bar",    amount = 10},
     },
     results = {
-        {type = "item", name = "cytostatics", amount = 3}
-    }
+        {type = "item", name = "cytostatics", amount = 3},
+    },
 }:add_unlock("genetics-mk05")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "microcin-j25",
     categories = {"bio-reactor"},
@@ -509,14 +509,14 @@ RECIPE {
         {type = "item",  name = "lab-instrument", amount = 2},
         {type = "item",  name = "arthurian-egg",  amount = 5},
         {type = "item",  name = "navens",         amount = 5},
-        {type = "fluid", name = "flavonoids",     amount = 30}
+        {type = "fluid", name = "flavonoids",     amount = 30},
     },
     results = {
-        {type = "item", name = "microcin-j25", amount = 1}
-    }
+        {type = "item", name = "microcin-j25", amount = 1},
+    },
 }:add_unlock("genetics-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "resveratrol",
     categories = {"biofactory"},
@@ -533,11 +533,11 @@ RECIPE {
         {type = "fluid", name = "arqad-honey",     amount = 100},
     },
     results = {
-        {type = "item", name = "resveratrol", amount = 10}
-    }
+        {type = "item", name = "resveratrol", amount = 10},
+    },
 }:add_unlock("genetics-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gh",
     categories = {"research"},
@@ -551,14 +551,14 @@ RECIPE {
         {type = "item",  name = "flask",          amount = 10},
         {type = "item",  name = "lab-instrument", amount = 4},
         {type = "fluid", name = "bacteria-1",     amount = 200},
-        {type = "item",  name = "pineal-gland",   amount = 3}
+        {type = "item",  name = "pineal-gland",   amount = 3},
     },
     results = {
-        {type = "item", name = "gh", amount = 50}
-    }
+        {type = "item", name = "gh", amount = 50},
+    },
 }:add_unlock("growth-hormone")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gh-2",
     categories = {"research"},
@@ -574,14 +574,14 @@ RECIPE {
         {type = "item",  name = "flask",                  amount = 10},
         {type = "item",  name = "lab-instrument",         amount = 4},
         {type = "fluid", name = "bacteria-1",             amount = 200},
-        {type = "item",  name = "pineal-gland",           amount = 3}
+        {type = "item",  name = "pineal-gland",           amount = 3},
     },
     results = {
-        {type = "item", name = "gh", amount = 80}
-    }
+        {type = "item", name = "gh", amount = 80},
+    },
 }:add_unlock("growth-hormone")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "lard-from-brains",
     categories = {"bio-reactor"},
@@ -591,11 +591,11 @@ RECIPE {
         {type = "item", name = "brain", amount = 10},
     },
     results = {
-        {type = "item", name = "mukmoux-fat", amount = 10}
-    }
+        {type = "item", name = "mukmoux-fat", amount = 10},
+    },
 }:add_unlock("biotech-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "hcl-from-guts",
     categories = {"bio-reactor"},
@@ -605,11 +605,11 @@ RECIPE {
         {type = "item", name = "guts", amount = 10},
     },
     results = {
-        {type = "fluid", name = "hydrogen-chloride", amount = 50}
-    }
+        {type = "fluid", name = "hydrogen-chloride", amount = 50},
+    },
 }:add_unlock("biotech-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "olechemicals-from-skin",
     categories = {"bio-reactor"},
@@ -624,10 +624,10 @@ RECIPE {
         {type = "fluid", name = "bacteria-1",    amount = 11, ignored_by_productivity = 10, ignored_by_stats = 10},
     },
     main_product = "bacteria-1",
-    allow_productivity = true
+    allow_productivity = true,
 }:add_unlock("biotech-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pelt-processing",
     categories = {"biofactory"},
@@ -646,7 +646,7 @@ RECIPE {
     main_product = "fur",
 }:add_unlock("pharmacogenomics")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "reca",
     categories = {"research"},
@@ -665,11 +665,11 @@ RECIPE {
         {type = "item",  name = "flask",           amount = 50},
     },
     results = {
-        {type = "item", name = "reca", amount = 250}
-    }
+        {type = "item", name = "reca", amount = 250},
+    },
 }:add_unlock("reca")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "reca-2",
     categories = {"research"},
@@ -689,11 +689,11 @@ RECIPE {
         {type = "item",  name = "denatured-seismite", amount = 2},
     },
     results = {
-        {type = "item", name = "reca", amount = 300}
-    }
+        {type = "item", name = "reca", amount = 300},
+    },
 }:add_unlock("reca")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mixed-ores",
     categories = {"ball-mill"},
@@ -708,9 +708,9 @@ RECIPE {
         {type = "item", name = "stone",      amount = 1, independent_probability = 0.5},
     },
     main_product = "mixed-ores",
-}:add_unlock("cobalt-mk01"):add_ingredient {type = "item", name = "rare-earth-ore", amount = 4}
+}:add_unlock("cobalt-mk01"):add_ingredient{type = "item", name = "rare-earth-ore", amount = 4}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cobalt-extract",
     categories = {"flotation"},
@@ -728,7 +728,7 @@ RECIPE {
     main_product = "cobalt-extract",
 }:add_unlock("cobalt-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cobalt-sulfate",
     categories = {"leaching"},
@@ -744,7 +744,7 @@ RECIPE {
     },
 }:add_unlock("cobalt-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cobalt-sulfate-02",
     categories = {"leaching"},
@@ -759,7 +759,7 @@ RECIPE {
     },
 }:add_unlock("cobalt-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cobalt-oxide",
     categories = {"leaching"},
@@ -776,7 +776,7 @@ RECIPE {
     main_product = "cobalt-oxide",
 }:add_unlock("cobalt-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cobalt-nx",
     categories = {"nmf"},
@@ -789,9 +789,9 @@ RECIPE {
     results = {
         {type = "item", name = "cobalt-nx", amount = 3},
     },
-}:add_unlock("cobalt-mk02"):add_ingredient {type = "item", name = "ceramic", amount = 10}
+}:add_unlock("cobalt-mk02"):add_ingredient{type = "item", name = "ceramic", amount = 10}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dried-grods",
     categories = {"evaporator"},
@@ -805,7 +805,7 @@ RECIPE {
     },
 }:add_unlock("grod")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bedding",
     categories = {"wpu"},
@@ -820,9 +820,9 @@ RECIPE {
         {type = "item", name = "bedding", amount = 2},
     },
     allow_productivity = true,
-}:add_unlock("grod"):add_ingredient {type = "item", name = "raw-fiber", amount = 5}
+}:add_unlock("grod"):add_ingredient{type = "item", name = "raw-fiber", amount = 5}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bedding-improve",
     categories = {"biofactory"},
@@ -838,9 +838,9 @@ RECIPE {
         {type = "item", name = "bedding", amount = 4},
     },
     allow_productivity = true,
-}:add_unlock("grod-mk02"):add_ingredient {type = "item", name = "raw-fiber", amount = 5}
+}:add_unlock("grod-mk02"):add_ingredient{type = "item", name = "raw-fiber", amount = 5}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "zymogens",
     categories = {"genlab"},
@@ -855,14 +855,14 @@ RECIPE {
         {type = "item",  name = "retrovirus",     amount = 2},
         {type = "item",  name = "guts",           amount = 5},
         {type = "item",  name = "plastic-bar",    amount = 10},
-        {type = "fluid", name = "water",          amount = 300}
+        {type = "fluid", name = "water",          amount = 300},
     },
     results = {
-        {type = "item", name = "zymogens", amount = 1}
-    }
+        {type = "item", name = "zymogens", amount = 1},
+    },
 }:add_unlock("pharmacogenomics")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mmp",
     categories = {"bio-reactor"},
@@ -879,11 +879,11 @@ RECIPE {
         {type = "fluid", name = "fetal-serum",      amount = 50},
     },
     results = {
-        {type = "item", name = "mmp", amount = 1}
-    }
+        {type = "item", name = "mmp", amount = 1},
+    },
 }:add_unlock("pharmacogenomics"):replace_ingredient("fetal-serum", "dms")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "peptidase-m58",
     categories = {"biofactory"},
@@ -894,11 +894,11 @@ RECIPE {
         {type = "item", name = "nickel-plate", amount = 3},
     },
     results = {
-        {type = "item", name = "peptidase-m58", amount = 1}
-    }
+        {type = "item", name = "peptidase-m58", amount = 1},
+    },
 }:add_unlock("pharmacogenomics")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "alien-enzymes",
     categories = {"incubator"},
@@ -916,11 +916,11 @@ RECIPE {
         {type = "item", name = "microcin-j25",   amount = 1},
     },
     results = {
-        {type = "item", name = "alien-enzymes", amount = 1}
-    }
-}:add_unlock("pharmacogenomics"):add_ingredient {type = "item", name = "paramagnetic-material", amount = 1} --:add_ingredient({type = "item", name = "diamagnetic-material", amount = 1})
+        {type = "item", name = "alien-enzymes", amount = 1},
+    },
+}:add_unlock("pharmacogenomics"):add_ingredient{type = "item", name = "paramagnetic-material", amount = 1} --:add_ingredient({type = "item", name = "diamagnetic-material", amount = 1})
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "antiviral",
     categories = {"research"},
@@ -937,11 +937,11 @@ RECIPE {
         {type = "fluid", name = "bee-venom",      amount = 50},
     },
     results = {
-        {type = "item", name = "antiviral", amount = 50}
-    }
+        {type = "item", name = "antiviral", amount = 50},
+    },
 }:add_unlock("antiviral")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "antiviral-02",
     categories = {"research"},
@@ -960,11 +960,11 @@ RECIPE {
         {type = "fluid", name = "bee-venom",           amount = 50},
     },
     results = {
-        {type = "item", name = "antiviral", amount = 70}
-    }
+        {type = "item", name = "antiviral", amount = 70},
+    },
 }:add_unlock("antiviral")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nitrogen-mustard",
     categories = {"wet-scrubber"},
@@ -976,11 +976,11 @@ RECIPE {
         {type = "fluid", name = "anthraquinone",     amount = 50},
     },
     results = {
-        {type = "fluid", name = "nitrogen-mustard", amount = 100}
-    }
+        {type = "fluid", name = "nitrogen-mustard", amount = 100},
+    },
 }:add_unlock("immunosupressants")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pacifastin",
     categories = {"biofactory"},
@@ -992,11 +992,11 @@ RECIPE {
         {type = "item",  name = "moss-gen",        amount = 5},
     },
     results = {
-        {type = "item", name = "pacifastin", amount = 1}
-    }
-}:add_unlock("immunosupressants"):add_ingredient {type = "item", name = "bolts", amount = 15}
+        {type = "item", name = "pacifastin", amount = 1},
+    },
+}:add_unlock("immunosupressants"):add_ingredient{type = "item", name = "bolts", amount = 15}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "metallic-glass",
     categories = {"nmf"},
@@ -1011,11 +1011,11 @@ RECIPE {
         {type = "fluid", name = "vacuum",          amount = 50},
     },
     results = {
-        {type = "item", name = "metallic-glass", amount = 1}
-    }
-}:add_unlock("bio-implants"):add_ingredient {type = "item", name = "paramagnetic-material", amount = 2}:replace_ingredient("nickel-plate", "powdered-phosphate-rock"):replace_category("nmf", "nano")
+        {type = "item", name = "metallic-glass", amount = 1},
+    },
+}:add_unlock("bio-implants"):add_ingredient{type = "item", name = "paramagnetic-material", amount = 2}:replace_ingredient("nickel-plate", "powdered-phosphate-rock"):replace_category("nmf", "nano")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ticocr-alloy",
     categories = {"py-rawores-smelter"},
@@ -1028,11 +1028,11 @@ RECIPE {
         {type = "fluid", name = "vacuum",         amount = 50},
     },
     results = {
-        {type = "item", name = "ticocr-alloy", amount = 1}
-    }
+        {type = "item", name = "ticocr-alloy", amount = 1},
+    },
 }:add_unlock("bio-implants")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nanochondria",
     categories = {"research"},
@@ -1051,11 +1051,11 @@ RECIPE {
         {type = "fluid", name = "arqad-jelly",    amount = 150},
     },
     results = {
-        {type = "item", name = "nanochondria", amount = 200}
-    }
-}:add_unlock("nanochondria"):add_ingredient {type = "item", name = "resilin", amount = 1}:add_ingredient {type = "item", name = "collagen", amount = 5}:replace_ingredient("bacteria-1", "bacteria-2"):replace_category("research", "nano")
+        {type = "item", name = "nanochondria", amount = 200},
+    },
+}:add_unlock("nanochondria"):add_ingredient{type = "item", name = "resilin", amount = 1}:add_ingredient{type = "item", name = "collagen", amount = 5}:replace_ingredient("bacteria-1", "bacteria-2"):replace_category("research", "nano")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bmp",
     categories = {"research"},
@@ -1074,11 +1074,11 @@ RECIPE {
         {type = "item",  name = "purine-analogues", amount = 2},
     },
     results = {
-        {type = "item", name = "bmp", amount = 300}
-    }
-}:add_unlock("bmp"):replace_ingredient("bacteria-1", "bacteria-2"):replace_ingredient("sea-sponge", "collagen"):add_ingredient {type = "fluid", name = "dms", amount = 100}
+        {type = "item", name = "bmp", amount = 300},
+    },
+}:add_unlock("bmp"):replace_ingredient("bacteria-1", "bacteria-2"):replace_ingredient("sea-sponge", "collagen"):add_ingredient{type = "fluid", name = "dms", amount = 100}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bmp-2",
     categories = {"research"},
@@ -1099,11 +1099,11 @@ RECIPE {
         {type = "item",  name = "purine-analogues", amount = 2},
     },
     results = {
-        {type = "item", name = "bmp", amount = 350}
-    }
-}:add_unlock("bmp"):replace_ingredient("bacteria-1", "bacteria-2"):replace_ingredient("sea-sponge", "collagen"):add_ingredient {type = "fluid", name = "dms", amount = 100}
+        {type = "item", name = "bmp", amount = 350},
+    },
+}:add_unlock("bmp"):replace_ingredient("bacteria-1", "bacteria-2"):replace_ingredient("sea-sponge", "collagen"):add_ingredient{type = "fluid", name = "dms", amount = 100}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "hyaline",
     categories = {"biofactory"},
@@ -1115,11 +1115,11 @@ RECIPE {
         {type = "item", name = "chitin", amount = 2},
     },
     results = {
-        {type = "item", name = "hyaline", amount = 1}
-    }
-}:add_unlock("biotech-mk04"):add_ingredient {type = "item", name = "collagen", amount = 3}
+        {type = "item", name = "hyaline", amount = 1},
+    },
+}:add_unlock("biotech-mk04"):add_ingredient{type = "item", name = "collagen", amount = 3}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cellulose-00",
     categories = {"hpf"},
@@ -1130,11 +1130,11 @@ RECIPE {
         {type = "item", name = "limestone", amount = 4},
     },
     results = {
-        {type = "item", name = "cellulose", amount = 1}
-    }
+        {type = "item", name = "cellulose", amount = 1},
+    },
 }:add_unlock("cellulose-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cellulose-02",
     categories = {"biofactory"},
@@ -1145,11 +1145,11 @@ RECIPE {
         {type = "item", name = "sodium-hydroxide", amount = 3},
     },
     results = {
-        {type = "item", name = "cellulose", amount = 2}
-    }
+        {type = "item", name = "cellulose", amount = 2},
+    },
 }:add_unlock("cellulose-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "lignin",
     categories = {"biofactory"},
@@ -1165,7 +1165,7 @@ RECIPE {
     },
 }:add_unlock("cellulose-mk02"):replace_category("biofactory", "cracker")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "lignin-to-aromatics",
     categories = {"distilator"},
@@ -1179,7 +1179,7 @@ RECIPE {
     },
 }:add_unlock("cellulose-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pheromones",
     categories = {"bio-reactor"},
@@ -1197,11 +1197,11 @@ RECIPE {
         {type = "fluid", name = "bacteria-1",     amount = 300},
     },
     results = {
-        {type = "item", name = "pheromones", amount = 100}
-    }
-}:add_unlock("pheromones"):add_ingredient {type = "item", name = "biopolymer", amount = 10}
+        {type = "item", name = "pheromones", amount = 100},
+    },
+}:add_unlock("pheromones"):add_ingredient{type = "item", name = "biopolymer", amount = 10}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "empty-neuromorphic-chip",
     categories = {"bio-printer"},
@@ -1221,7 +1221,7 @@ RECIPE {
     },
 }:add_unlock("neuro-electronics-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "format-neuromorphic-chip",
     categories = {"data-array"},
@@ -1236,7 +1236,7 @@ RECIPE {
     allowed_module_categories = {"data-array", "speed", "efficiency", "quality"},
 }:add_unlock("neuro-electronics-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nano-cellulose",
     categories = {"nmf"},
@@ -1253,7 +1253,7 @@ RECIPE {
     },
 }:add_unlock("cellulose-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gasoline-cellulose",
     categories = {"bio-reactor"},
@@ -1269,7 +1269,7 @@ RECIPE {
     },
 }:add_unlock("fuel-production")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "filtration-media-3",
     categories = {"crafting"},
@@ -1286,7 +1286,7 @@ RECIPE {
     },
 }:add_unlock("cellulose-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cellulose-gasification",
     categories = {"gasifier"},
@@ -1302,7 +1302,7 @@ RECIPE {
     },
 }:add_unlock("cellulose-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yotoi-cellulose",
     categories = {"biofactory"},
@@ -1317,7 +1317,7 @@ RECIPE {
     },
 }:add_unlock("cellulose-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "biofilm-3",
     categories = {"crafting"},
@@ -1334,7 +1334,7 @@ RECIPE {
     },
 }:add_unlock("biofilm")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "manure-to-crude",
     categories = {"biofactory"},
@@ -1352,10 +1352,10 @@ RECIPE {
     },
     main_product = "crude-oil",
     subgroup = "py-alienlife-fluids",
-    order = "a"
+    order = "a",
 }:add_unlock("biotech-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sodium-alginate",
     categories = {"hpf"},
@@ -1368,11 +1368,11 @@ RECIPE {
         {type = "item",  name = "limestone", amount = 4},
     },
     results = {
-        {type = "item", name = "sodium-alginate", amount = 1}
-    }
+        {type = "item", name = "sodium-alginate", amount = 1},
+    },
 }:add_unlock("latex")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "latex-slab",
     categories = {"distilator"},
@@ -1384,11 +1384,11 @@ RECIPE {
         {type = "fluid", name = "formic-acid",     amount = 100},
     },
     results = {
-        {type = "item", name = "latex-slab", amount = 1}
-    }
+        {type = "item", name = "latex-slab", amount = 1},
+    },
 }:add_unlock("latex")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "latex",
     categories = {"hpf"},
@@ -1399,11 +1399,11 @@ RECIPE {
         {type = "fluid", name = "steam",      amount = 150},
     },
     results = {
-        {type = "item", name = "latex", amount = 1}
-    }
+        {type = "item", name = "latex", amount = 1},
+    },
 }:add_unlock("latex")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "stopper",
     categories = {"crafting"},
@@ -1414,26 +1414,26 @@ RECIPE {
         {type = "item", name = "coal",  amount = 5},
     },
     results = {
-        {type = "item", name = "stopper", amount = 4}
-    }
+        {type = "item", name = "stopper", amount = 4},
+    },
 }:add_unlock("py-science-pack-1")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "adrenal-cortex",
     categories = {"slaughterhouse"},
     enabled = false,
     energy_required = 15,
     ingredients = {
-        {type = "item", name = "cridren", amount = 1}
+        {type = "item", name = "cridren", amount = 1},
     },
     results = {
-        {type = "item", name = "adrenal-cortex", amount = 1}
+        {type = "item", name = "adrenal-cortex", amount = 1},
     },
     main_product = "adrenal-cortex",
 }:add_unlock("cridren")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bio-container",
     categories = {"crafting"},
@@ -1446,12 +1446,12 @@ RECIPE {
         {type = "item", name = "titanium-plate", amount = 2},
     },
     results = {
-        {type = "item", name = "bio-container", amount = 1}
+        {type = "item", name = "bio-container", amount = 1},
     },
     --main_product = "adrenal-cortex",
 }:add_unlock("biotech-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "naven-coal",
     categories = {"hpf"},
@@ -1461,14 +1461,14 @@ RECIPE {
         {type = "item", name = "navens", amount = 1},
     },
     results = {
-        {type = "item", name = "raw-coal", amount = 10}
+        {type = "item", name = "raw-coal", amount = 10},
     },
-    icons = py.composite_icon("raw-coal", "navens")
+    icons = py.composite_icon("raw-coal", "navens"),
     --main_product = "adrenal-cortex",
 }:add_unlock("navens")
 
 --oleochemicals to CM1
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "oleochemical-combustion",
     categories = {"combustion"},
@@ -1477,21 +1477,21 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "oleochemicals", amount = 100},
         {type = "fluid", name = "water",         amount = 500},
-        {type = "item",  name = "coke",          amount = 3}
+        {type = "item",  name = "coke",          amount = 3},
     },
     results = {
         {type = "fluid", name = "combustion-mixture1", amount = 150, temperature = 600},
-        {type = "fluid", name = "steam",               amount = 500, temperature = 150, ignored_by_productivity = 500, ignored_by_stats = 500}
+        {type = "fluid", name = "steam",               amount = 500, temperature = 150, ignored_by_productivity = 500, ignored_by_stats = 500},
     },
     icon = "__pyalienlifegraphics__/graphics/icons/combustion-oleochemical.png",
     icon_size = 32,
     --main_product = "combustion-mixture1",
     subgroup = "py-combustion",
-    order = "a"
+    order = "a",
 }:add_unlock("energy-2")
 
 --fish oil to CM1
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fish-oil-combustion",
     categories = {"combustion"},
@@ -1500,21 +1500,21 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "fish-oil", amount = 50},
         {type = "fluid", name = "water",    amount = 500},
-        {type = "item",  name = "coke",     amount = 3}
+        {type = "item",  name = "coke",     amount = 3},
     },
     results = {
         {type = "fluid", name = "combustion-mixture1", amount = 150, temperature = 650},
-        {type = "fluid", name = "steam",               amount = 500, temperature = 150, ignored_by_productivity = 500, ignored_by_stats = 500}
+        {type = "fluid", name = "steam",               amount = 500, temperature = 150, ignored_by_productivity = 500, ignored_by_stats = 500},
     },
     icon = "__pyalienlifegraphics__/graphics/icons/combustion-fish-oil.png",
     icon_size = 32,
     --main_product = "combustion-mixture1",
     subgroup = "py-combustion",
-    order = "a"
+    order = "a",
 }:add_unlock("energy-2")
 
 --mukmoux-fat to CM1
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "lard-combustion",
     categories = {"combustion"},
@@ -1523,22 +1523,22 @@ RECIPE {
     ingredients = {
         {type = "item",  name = "mukmoux-fat", amount = 10},
         {type = "fluid", name = "water",       amount = 500},
-        {type = "item",  name = "coke",        amount = 3}
+        {type = "item",  name = "coke",        amount = 3},
     },
     results = {
         {type = "fluid", name = "combustion-mixture1", amount = 200, temperature = 600},
-        {type = "fluid", name = "steam",               amount = 500, temperature = 150, ignored_by_productivity = 500, ignored_by_stats = 500}
+        {type = "fluid", name = "steam",               amount = 500, temperature = 150, ignored_by_productivity = 500, ignored_by_stats = 500},
     },
     icon = "__pyalienlifegraphics__/graphics/icons/combustion-lard.png",
     icon_size = 32,
     --main_product = "combustion-mixture1",
     subgroup = "py-combustion",
-    order = "a"
+    order = "a",
 }:add_unlock("energy-1")
 
 -----ethanol to CM1---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ethanol-combustion",
     categories = {"combustion"},
@@ -1547,21 +1547,21 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "ethanol", amount = 100},
         {type = "fluid", name = "water",   amount = 500},
-        {type = "item",  name = "coke",    amount = 3}
+        {type = "item",  name = "coke",    amount = 3},
     },
     results = {
         {type = "fluid", name = "combustion-mixture1", amount = 200, temperature = 680},
-        {type = "fluid", name = "steam",               amount = 500, temperature = 150, ignored_by_productivity = 500, ignored_by_stats = 500}
+        {type = "fluid", name = "steam",               amount = 500, temperature = 150, ignored_by_productivity = 500, ignored_by_stats = 500},
     },
     icon = "__pyalienlifegraphics__/graphics/icons/combustion-ethanol.png",
     icon_size = 32,
     --main_product = "combustion-mixture1",
     subgroup = "py-combustion",
-    order = "a"
+    order = "a",
 }:add_unlock("energy-3")
 
 --bio-oil to CM1
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bio-oil-combustion",
     categories = {"combustion"},
@@ -1570,22 +1570,22 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "bio-oil", amount = 100},
         {type = "fluid", name = "water",   amount = 500},
-        {type = "item",  name = "coke",    amount = 3}
+        {type = "item",  name = "coke",    amount = 3},
     },
     results = {
         {type = "fluid", name = "combustion-mixture1", amount = 150, temperature = 600},
-        {type = "fluid", name = "steam",               amount = 500, temperature = 150, ignored_by_productivity = 500, ignored_by_stats = 500}
+        {type = "fluid", name = "steam",               amount = 500, temperature = 150, ignored_by_productivity = 500, ignored_by_stats = 500},
     },
     icon = "__pyalienlifegraphics__/graphics/icons/combustion-bio-oil.png",
     icon_size = 32,
     --main_product = "combustion-mixture1",
     subgroup = "py-combustion",
-    order = "a"
+    order = "a",
 }:add_unlock("energy-2")
 
 ----energy drink----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "seeds-extract-01",
     categories = {"crafting"},
@@ -1597,12 +1597,12 @@ RECIPE {
         {type = "item", name = "wood-seeds",   amount = 10},
     },
     results = {
-        {type = "item", name = "seeds-extract-01", amount = 5}
+        {type = "item", name = "seeds-extract-01", amount = 5},
     },
     --main_product = "adrenal-cortex",
 }:add_unlock("energy-drink"):replace_category("crafting", "pulp")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "syrup-01",
     categories = {"scrubber"},
@@ -1614,12 +1614,12 @@ RECIPE {
         {type = "fluid", name = "water",            amount = 1000},
     },
     results = {
-        {type = "fluid", name = "syrup-01", amount = 50}
+        {type = "fluid", name = "syrup-01", amount = 50},
     },
     --main_product = "adrenal-cortex",
 }:add_unlock("energy-drink")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "energy-drink",
     categories = {"chemistry"},
@@ -1632,12 +1632,12 @@ RECIPE {
         {type = "fluid", name = "carbon-dioxide",  amount = 100},
     },
     results = {
-        {type = "item", name = "energy-drink", amount = 7}
+        {type = "item", name = "energy-drink", amount = 7},
     },
     --main_product = "adrenal-cortex",
 }:add_unlock("energy-drink")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "a-molasse",
     categories = {"biofactory"},
@@ -1648,12 +1648,12 @@ RECIPE {
     },
     results = {
         {type = "fluid", name = "a-molasse", amount = 100},
-        {type = "item",  name = "biomass",   amount = 8}
+        {type = "item",  name = "biomass",   amount = 8},
     },
     main_product = "a-molasse",
 }:add_unlock("sugar"):replace_category("biofactory", "pulp")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sweet-syrup",
     categories = {"mixer"},
@@ -1669,7 +1669,7 @@ RECIPE {
     --main_product = "a-molasse",
 }:add_unlock("sugar")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sugar",
     categories = {"evaporator"},
@@ -1685,7 +1685,7 @@ RECIPE {
     --main_product = "a-molasse",
 }:add_unlock("sugar")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "b-molasse",
     categories = {"carbonfilter"},
@@ -1702,7 +1702,7 @@ RECIPE {
     --main_product = "b-molasse",
 }:add_unlock("ethanol")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ethanol",
     categories = {"bio-reactor"},
@@ -1719,7 +1719,7 @@ RECIPE {
     --main_product = "b-molasse",
 }:add_unlock("ethanol")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "lime-from-shell",
     categories = {"ball-mill"},
@@ -1734,7 +1734,7 @@ RECIPE {
     --main_product = "b-molasse",
 }:add_unlock("water-invertebrates-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "replicator-bioreserve",
     categories = {"advanced-crafting"},
@@ -1754,7 +1754,7 @@ RECIPE {
 }:add_unlock("mega-farm-bioreserve") --:add_ingredient({type = "item", name = "nems", amount = 10}):add_ingredient({type = "item", name = "carbon-nanotube", amount = 10})
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "oleochemicals-3",
     categories = {"biofactory"},
@@ -1771,7 +1771,7 @@ RECIPE {
     --main_product = "b-molasse",
 }:add_unlock("mycology-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sporopollenin",
     categories = {"bio-reactor"},
@@ -1788,7 +1788,7 @@ RECIPE {
     --main_product = "b-molasse",
 }:add_unlock("rennea")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "crude-from-manure",
     categories = {"lor"},
@@ -1806,7 +1806,7 @@ RECIPE {
     main_product = "crude-oil",
 }:add_unlock("light-oil-mk01")
 
-local bonemeal_recipe = RECIPE {
+local bonemeal_recipe = RECIPE{
     type = "recipe",
     name = "bone-to-bonemeal-2",
     categories = {"biofactory"},
@@ -1827,7 +1827,7 @@ else
     RECIPE(bonemeal_recipe):add_unlock("logistic-science-pack"):replace_category("biofactory", "bio-reactor")
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "magnetic-beads",
     categories = {"nmf"},
@@ -1844,7 +1844,7 @@ RECIPE {
     },
 }:add_unlock("chitin"):replace_category("nmf", "nano")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "chitosan",
     categories = {"bio-reactor"},
@@ -1861,7 +1861,7 @@ RECIPE {
     },
 }:add_unlock("chitin")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nanofibrils",
     categories = {"nmf"},
@@ -1876,7 +1876,7 @@ RECIPE {
     },
 }:add_unlock("chitin")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "filtration-media-2",
     categories = {"crafting"},
@@ -1891,9 +1891,9 @@ RECIPE {
     results = {
         {type = "item", name = "filtration-media", amount = 200},
     },
-}:add_unlock("filtration-mk02"):add_ingredient {type = "item", name = "micro-fiber", amount = 15}
+}:add_unlock("filtration-mk02"):add_ingredient{type = "item", name = "micro-fiber", amount = 15}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "biobattery",
     categories = {"crafting-with-fluid"},
@@ -1910,9 +1910,9 @@ RECIPE {
     results = {
         {type = "item", name = "biobattery", amount = 5},
     },
-}:add_unlock("biobattery"):add_ingredient {type = "item", name = "ceramic", amount = 5}
+}:add_unlock("biobattery"):add_ingredient{type = "item", name = "ceramic", amount = 5}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "extract-lead",
     categories = {"carbonfilter"},
@@ -1927,7 +1927,7 @@ RECIPE {
     },
 }:add_unlock("chitin")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "extract-aluminium",
     categories = {"carbonfilter"},
@@ -1942,7 +1942,7 @@ RECIPE {
     },
 }:add_unlock("chitin")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fish-oil-to-lube",
     categories = {"biofactory"},
@@ -1957,7 +1957,7 @@ RECIPE {
     },
 }:add_unlock("fish-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "albumin-1",
     categories = {"genlab"},
@@ -1972,7 +1972,7 @@ RECIPE {
     --main_product = "cocoon",
 }:add_unlock("biotech-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "albumin-2",
     categories = {"genlab"},
@@ -1987,7 +1987,7 @@ RECIPE {
     --main_product = "cocoon",
 }:add_unlock("biotech-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "perfect-samples",
     categories = {"research"},
@@ -2016,7 +2016,7 @@ RECIPE {
     },
 }:add_unlock("py-science-pack-4")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "casein-mixture-02",
     categories = {"mixer"},
@@ -2033,7 +2033,7 @@ RECIPE {
     main_product = "casein-mixture",
 }:add_unlock("korlex")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "casein-mixture-03",
     categories = {"mixer"},
@@ -2050,7 +2050,7 @@ RECIPE {
     main_product = "casein-mixture",
 }:add_unlock("korlex-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "casein-pulp-01",
     categories = {"agitator"},
@@ -2067,7 +2067,7 @@ RECIPE {
     main_product = "casein-pulp-01",
 }:add_unlock("korlex")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "casein-pulp-02",
     categories = {"pan"},
@@ -2084,7 +2084,7 @@ RECIPE {
     --main_product = "casein-pulp-01",
 }:add_unlock("korlex")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "casein",
     categories = {"evaporator"},
@@ -2099,7 +2099,7 @@ RECIPE {
     --main_product = "casein-pulp-01",
 }:add_unlock("korlex")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "plastic-from-casein",
     categories = {"chemistry"},
@@ -2112,9 +2112,9 @@ RECIPE {
         {type = "item", name = "plastic-bar", amount = 20},
     },
     --main_product = "casein-pulp-01",
-}:add_unlock("korlex"):add_ingredient {type = "fluid", name = "hot-air", amount = 100}
+}:add_unlock("korlex"):add_ingredient{type = "fluid", name = "hot-air", amount = 100}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "barrel-milk",
     categories = {"crafting"},
@@ -2129,7 +2129,7 @@ RECIPE {
     --main_product = "casein-pulp-01",
 }:add_unlock("korlex")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "flask-2",
     categories = {"glassworks"},
@@ -2141,15 +2141,15 @@ RECIPE {
         {type = "item",  name = "stopper",        amount = 4},
     },
     results = {
-        {type = "item", name = "flask", amount = 4}
+        {type = "item", name = "flask", amount = 4},
     },
     icon = "__pycoalprocessinggraphics__/graphics/icons/mip/glassware-01.png",
     icon_size = 64,
     subgroup = "py-items",
-    order = "f"
+    order = "f",
 }:add_unlock("quartz-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "flask-3",
     enabled = false,
@@ -2160,18 +2160,18 @@ RECIPE {
         {type = "fluid", name = "refsyngas",       amount = 300, fluidbox_index = 1},
         {type = "item",  name = "purified-quartz", amount = 1},
         {type = "item",  name = "stopper",         amount = 20},
-        {type = "item",  name = "boron-trioxide",  amount = 10}
+        {type = "item",  name = "boron-trioxide",  amount = 10},
     },
     results = {
-        {type = "item", name = "flask", amount = 32}
+        {type = "item", name = "flask", amount = 32},
     },
     icon = "__pycoalprocessinggraphics__/graphics/icons/mip/glassware-01.png",
     icon_size = 64,
     subgroup = "py-items",
-    order = "f"
+    order = "f",
 }:add_unlock("quartz-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "biomass-cooking",
     categories = {"hpf"},
@@ -2186,7 +2186,7 @@ RECIPE {
     --main_product = "casein-pulp-01",
 }:add_unlock("compost")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "flue-gas-1",
     categories = {"gasifier"},
@@ -2201,7 +2201,7 @@ RECIPE {
     --main_product = "casein-pulp-01",
 }:add_unlock("compost"):replace_category("gasifier", "gas-refinery")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "flue-gas-2",
     categories = {"gasifier"},
@@ -2233,42 +2233,43 @@ RECIPE {
     --main_product = "casein-pulp-01",
 }:add_unlock("compost")
 
-]] --
+]]
+--
 
 --if not mods['pyhightech'] then
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dried-meat-01",
     categories = {"smelting"},
     enabled = false,
     energy_required = 5,
     ingredients = {
-        {type = "item", name = "meat", amount = 10}
+        {type = "item", name = "meat", amount = 10},
     },
     results = {
-        {type = "item", name = "dried-meat", amount = 5}
+        {type = "item", name = "dried-meat", amount = 5},
     },
-    main_product = "dried-meat"
+    main_product = "dried-meat",
 }:add_unlock("rendering")
 
 --end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sample-cup",
     categories = {"crafting"},
     enabled = false,
     energy_required = 2,
     ingredients = {
-        {type = "item", name = "plastic-bar", amount = 2}
+        {type = "item", name = "plastic-bar", amount = 2},
     },
     results = {
-        {type = "item", name = "sample-cup", amount = 4}
-    }
+        {type = "item", name = "sample-cup", amount = 4},
+    },
 }:add_unlock("ulric-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "space-suit",
     categories = {"crafting"},
@@ -2288,11 +2289,11 @@ RECIPE {
         {type = "item", name = "exoskeleton-equipment", amount = 1},
     },
     results = {
-        {type = "item", name = "space-suit", amount = 1}
-    }
+        {type = "item", name = "space-suit", amount = 1},
+    },
 }:add_unlock("laika")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "space-dingrit",
     categories = {"crafting"},
@@ -2305,11 +2306,11 @@ RECIPE {
         {type = "item", name = "immunosupressants",   amount = 2},
     },
     results = {
-        {type = "item", name = "space-dingrit", amount = 1}
-    }
+        {type = "item", name = "space-dingrit", amount = 1},
+    },
 }:add_unlock("laika")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mcb",
     categories = {"wet-scrubber"},
@@ -2327,7 +2328,7 @@ RECIPE {
     main_product = "mcb",
 }:add_unlock("pesticides-mk01"):replace_ingredient("btx", "benzene")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "chloral",
     categories = {"gas-refinery"},
@@ -2344,7 +2345,7 @@ RECIPE {
     main_product = "chloral",
 }:add_unlock("pesticides-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pre-pesticide-01",
     categories = {"biofactory"},
@@ -2362,7 +2363,7 @@ RECIPE {
     --main_product = "chloral",
 }:add_unlock("pesticides-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pesticide-mk01",
     categories = {"crafting-with-fluid"},
@@ -2381,7 +2382,7 @@ RECIPE {
 
 ----pest 2-----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ethyl-mercaptan",
     categories = {"mixer"},
@@ -2399,7 +2400,7 @@ RECIPE {
     --main_product = "mcb",
 }:add_unlock("pesticides-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dda",
     categories = {"agitator"},
@@ -2415,7 +2416,7 @@ RECIPE {
     --main_product = "mcb",
 }:add_unlock("pesticides-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pre-pesticide-02",
     categories = {"biofactory"},
@@ -2432,7 +2433,7 @@ RECIPE {
     --main_product = "chloral",
 }:add_unlock("pesticides-mk02"):replace_ingredient("methanol", "methanal")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pesticide-mk02",
     categories = {"biofactory"},
@@ -2449,7 +2450,7 @@ RECIPE {
     --main_product = "chloral",
 }:add_unlock("pesticides-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "quartz-tube",
     categories = {"glassworks"},
@@ -2463,9 +2464,9 @@ RECIPE {
         {type = "item", name = "quartz-tube", amount = 3},
     },
     --main_product = "chloral",
-}:add_unlock("quartz-mk02"):add_ingredient {type = "item", name = "reo", amount = 5}
+}:add_unlock("quartz-mk02"):add_ingredient{type = "item", name = "reo", amount = 5}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "powedered-biomass",
     categories = {"secondary-crusher"},
@@ -2480,7 +2481,7 @@ RECIPE {
     --main_product = "chloral",
 }:add_unlock("bioprocessing"):replace_category("secondary-crusher", "pulp")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fine-powdered-biomass",
     categories = {"screener"},
@@ -2497,7 +2498,7 @@ RECIPE {
     main_product = "fine-powdered-biomass",
 }:add_unlock("bioprocessing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dried-biomass",
     categories = {"evaporator"},
@@ -2512,7 +2513,7 @@ RECIPE {
     --main_product = "chloral",
 }:add_unlock("bioprocessing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "green-sic",
     categories = {"eaf"},
@@ -2528,7 +2529,7 @@ RECIPE {
     --main_product = "chloral",
 }:add_unlock("silicon-carbide")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sic",
     categories = {"secondary-crusher"},
@@ -2543,10 +2544,10 @@ RECIPE {
     --main_product = "chloral",
     icon = "__pyalienlifegraphics__/graphics/icons/green-sic-recrush.png",
     icon_size = 64,
-    order = "h"
+    order = "h",
 }:add_unlock("silicon-carbide")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bio-oil-1",
     categories = {"distilator"},
@@ -2563,7 +2564,7 @@ RECIPE {
     main_product = "condensates",
 }:add_unlock("bioprocessing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bio-oil-2",
     categories = {"lor"},
@@ -2580,7 +2581,7 @@ RECIPE {
     main_product = "condensates",
 }:add_unlock("light-oil-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bio-oil-3",
     categories = {"reformer"},
@@ -2595,7 +2596,7 @@ RECIPE {
     --main_product = "chloral",
 }:add_unlock("bioprocessing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bio-oil-4",
     categories = {"gas-refinery"},
@@ -2611,7 +2612,7 @@ RECIPE {
     main_product = "natural-gas",
 }:add_unlock("petroleum-gas-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bio-oil-5",
     categories = {"gas-refinery"},
@@ -2627,7 +2628,7 @@ RECIPE {
     --main_product = "chloral",
 }:add_unlock("petroleum-gas-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bio-oil-6",
     categories = {"gas-refinery"},
@@ -2643,7 +2644,7 @@ RECIPE {
     --main_product = "chloral",
 }:add_unlock("petroleum-gas-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arthropod-blood-to-organic-solvent",
     categories = {"rectisol"},
@@ -2655,10 +2656,10 @@ RECIPE {
     },
     results = {
         {type = "fluid", name = "organic-solvent", amount = 130},
-    }
-}:add_unlock("biotech-mk03"):add_ingredient {type = "fluid", name = "cumene", amount = 20}
+    },
+}:add_unlock("biotech-mk03"):add_ingredient{type = "fluid", name = "cumene", amount = 20}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fetal-serum-01",
     categories = {"biofactory"},
@@ -2675,7 +2676,7 @@ RECIPE {
     --main_product = "cocoon",
 }:add_unlock("biotech-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "earth-generic-sample",
     categories = {"data-array"},
@@ -2691,7 +2692,7 @@ RECIPE {
     },
 }:add_unlock("xenobiology")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bio-sample",
     categories = {"incubator"},
@@ -2706,7 +2707,7 @@ RECIPE {
     },
 }:add_unlock("biotech-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fertilizer-3",
     categories = {"bio-reactor"},
@@ -2716,14 +2717,14 @@ RECIPE {
         {type = "item", name = "seaweed", amount = 10},
         {type = "item", name = "manure",  amount = 2},
         {type = "item", name = "ash",     amount = 20},
-        {type = "item", name = "biomass", amount = 20}
+        {type = "item", name = "biomass", amount = 20},
     },
     results = {
-        {type = "item", name = "fertilizer", amount = 10}
-    }
+        {type = "item", name = "fertilizer", amount = 10},
+    },
 }:add_unlock("fertilizer-mk02"):replace_ingredient("manure", "urea")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fiber-01",
     categories = {"wpu"},
@@ -2733,11 +2734,11 @@ RECIPE {
         {type = "item", name = "wood", amount = 10},
     },
     results = {
-        {type = "item", name = "raw-fiber", amount = 2}
-    }
+        {type = "item", name = "raw-fiber", amount = 2},
+    },
 }:add_unlock("wood-processing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yotoi-fiber",
     categories = {"wpu"},
@@ -2752,7 +2753,7 @@ RECIPE {
     allow_productivity = true,
 }:add_unlock("yotoi"):replace_category("wpu", "pulp")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "concrete-02",
     categories = {"advanced-crafting"},
@@ -2770,29 +2771,29 @@ RECIPE {
     --main_product = "cocoon",
 }:add_unlock("cellulose-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "soil-separation-2",
     categories = {"solid-separator"},
     enabled = false,
     energy_required = 3,
     ingredients = {
-        {type = "item", name = "soil", amount = 20}
+        {type = "item", name = "soil", amount = 20},
     },
     results = {
         {type = "item", name = "sand",      amount = 13},
         {type = "item", name = "coarse",    amount = 3},
         {type = "item", name = "limestone", amount = 2},
-        {type = "item", name = "biomass",   amount = 3}
+        {type = "item", name = "biomass",   amount = 3},
     },
     main_product = "sand",
     icon = "__pycoalprocessinggraphics__/graphics/icons/soil-separation.png",
     icon_size = 32,
     subgroup = "py-items-class",
-    order = "e"
+    order = "e",
 }:add_unlock("separation")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "empty-planter-box",
     enabled = true,
@@ -2807,7 +2808,7 @@ RECIPE {
     },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "planter-box",
     enabled = true,
@@ -2822,7 +2823,7 @@ RECIPE {
     },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "charcoal-briquette",
     categories = {"fts-reactor"},
@@ -2838,17 +2839,17 @@ RECIPE {
         {type = "fluid", name = "nitrogen",         amount = 50},
         {type = "fluid", name = "wax",              amount = 25},
         {type = "fluid", name = "creosote",         amount = 25},
-        {type = "item",  name = "raw-fiber",        amount = 10}
+        {type = "item",  name = "raw-fiber",        amount = 10},
     },
     results = {
-        {type = "item", name = "charcoal-briquette", amount = 10}
+        {type = "item", name = "charcoal-briquette", amount = 10},
     },
     main_product = "charcoal-briquette",
     --icon = "__pycoalprocessinggraphics__/graphics/icons/missing-icon.png",
     --icon_size = 32
 }:add_unlock("energy-3")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "animal-sample-01",
     categories = {"genlab"},
@@ -2869,7 +2870,7 @@ RECIPE {
     },
 }:add_unlock("logistic-science-pack")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gastrocapacitor",
     categories = {"research"},
@@ -2887,9 +2888,9 @@ RECIPE {
     results = {
         {type = "item", name = "gastrocapacitor", amount = 1},
     },
-}:add_unlock("domestication-mk03"):add_unlock("spidertron"):add_ingredient {type = "item", name = "nexelit-battery", amount = 1}
+}:add_unlock("domestication-mk03"):add_unlock("spidertron"):add_ingredient{type = "item", name = "nexelit-battery", amount = 1}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "workers-food",
     categories = {"advanced-crafting"},
@@ -2911,7 +2912,7 @@ RECIPE {
     },
 }:add_unlock("starch-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "workers-food-02",
     categories = {"advanced-crafting"},
@@ -2934,7 +2935,7 @@ RECIPE {
     },
 }:add_unlock("nexelit-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "workers-food-03",
     categories = {"crafting-with-fluid"},
@@ -2958,10 +2959,10 @@ RECIPE {
         {type = "item", name = "workers-food-03", amount = 8},
         {type = "item", name = "cage",            amount = 1},
     },
-    main_product = "workers-food-03"
+    main_product = "workers-food-03",
 }:add_unlock("biofluid-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "battery-mk01",
     categories = {"chemistry"},

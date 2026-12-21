@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vat-brain",
     energy_required = 0.5,
@@ -13,11 +13,11 @@ RECIPE {
         {type = "item", name = "nickel-plate",       amount = 25},
     },
     results = {
-        {type = "item", name = "vat-brain", amount = 1}
-    }
+        {type = "item", name = "vat-brain", amount = 1},
+    },
 }:add_unlock("vatbrain-mk01")
 
-ITEM {
+ITEM{
     type = "item",
     name = "vat-brain",
     icon = "__pyalienlifegraphics__/graphics/icons/vat-brain.png",
@@ -26,10 +26,10 @@ ITEM {
     subgroup = "py-alienlife-vatbrain",
     order = "a",
     place_result = "vat-brain",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "vat-brain",
     icon = "__pyalienlifegraphics__/graphics/icons/vat-brain.png",
@@ -49,7 +49,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 0.2
+            pollution = 0.2,
         },
     },
     energy_usage = "900kW",
@@ -64,7 +64,7 @@ ENTITY {
                     line_length = 8,
                     frame_count = 120,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(16, 95)
+                    shift = util.by_pixel(16, 95),
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/vat-brain/1.png",
@@ -73,7 +73,7 @@ ENTITY {
                     line_length = 32,
                     frame_count = 120,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(-80, -80)
+                    shift = util.by_pixel(-80, -80),
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/vat-brain/2.png",
@@ -82,7 +82,7 @@ ENTITY {
                     line_length = 32,
                     frame_count = 120,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(-16, -80)
+                    shift = util.by_pixel(-16, -80),
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/vat-brain/3.png",
@@ -91,7 +91,7 @@ ENTITY {
                     line_length = 32,
                     frame_count = 120,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(48, -80)
+                    shift = util.by_pixel(48, -80),
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/vat-brain/4.png",
@@ -100,9 +100,9 @@ ENTITY {
                     line_length = 32,
                     frame_count = 120,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(112, -80)
+                    shift = util.by_pixel(112, -80),
                 },
-            }
+            },
         },
     },
     fluid_boxes_off_when_no_fluid_recipe = true,
@@ -113,49 +113,49 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {2.0, -3.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {2.0, -3.0}, direction = defines.direction.north}},
         },
         {
             production_type = "input",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {-2.0, -3.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {-2.0, -3.0}, direction = defines.direction.north}},
         },
         {
             production_type = "input",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {0.0, -3.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {0.0, -3.0}, direction = defines.direction.north}},
         },
         {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {1.0, 3.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "output", position = {1.0, 3.0}, direction = defines.direction.south}},
         },
         {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {-1.0, 3.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "output", position = {-1.0, 3.0}, direction = defines.direction.south}},
         },
     },
     radius_visualisation_specification = {
         sprite = {
             filename = "__base__/graphics/entity/electric-mining-drill/electric-mining-drill-radius-visualization.png",
             width = 1,
-            height = 1
+            height = 1,
         },
         distance = 11.5,
-        offset = {0, 0}
+        offset = {0, 0},
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/vat-brain.ogg", volume = 1.5},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/vat-brain.ogg", volume = 0.3},
-    }
+    },
 }

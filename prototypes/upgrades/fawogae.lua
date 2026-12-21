@@ -1,5 +1,5 @@
 if data then
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("fawogae-1"):copy(),
         RECIPE("fawogae-2"):copy(),
         RECIPE("fawogae-3"):copy(),
@@ -11,12 +11,12 @@ if data then
         recipe:remove_ingredient("manure")
         recipe:remove_ingredient("biomass")
         recipe:remove_ingredient("urea")
-        recipe:add_ingredient {type = "fluid", name = "purest-nitrogen-gas", amount = 50 * i}
+        recipe:add_ingredient{type = "fluid", name = "purest-nitrogen-gas", amount = 50 * i}
         recipe:multiply_result_amount("fawogae", 1.5)
         recipe:extend()
     end
 
-    data:extend {{
+    data:extend{{
         type = "recipe",
         name = "acid-gas-fawogae",
         enabled = false,
@@ -29,37 +29,37 @@ if data then
         },
         results = {
             {type = "fluid", name = "acidgas", amount = 250},
-        }
+        },
     }}
 
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("fawogae-sample"):copy(),
         RECIPE("fawogae-mk02"):copy(),
         RECIPE("fawogae-mk03"):copy(),
         RECIPE("fawogae-mk04"):copy(),
     } do
         recipe.name = recipe.name .. "-with-xeno-codex"
-        recipe:add_ingredient {type = "item", name = "xeno-codex", amount = 1}
+        recipe:add_ingredient{type = "item", name = "xeno-codex", amount = 1}
         recipe:extend()
     end
 
     local coal_fawogae = RECIPE("coal-fawogae"):copy("coal-fawogae-buffed"):extend()
-    coal_fawogae.energy_required = coal_fawogae.energy_required--[[@cast -?]] * 4
-    coal_fawogae.ingredients--[[@cast -?]][1]--[[@cast -?]].amount = 10
+    coal_fawogae.energy_required = coal_fawogae.energy_required --[[@cast -?]] * 4
+    coal_fawogae.ingredients --[[@cast -?]][1] --[[@cast -?]].amount = 10
     coal_fawogae:remove_result("raw-coal")
-    coal_fawogae:add_result {type = "item", name = "active-carbon", amount = 3}
+    coal_fawogae:add_result{type = "item", name = "active-carbon", amount = 3}
     coal_fawogae.icons = nil
     coal_fawogae.icon = nil
     coal_fawogae.main_product = "active-carbon"
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("fawogae-plantation-mk01"):copy(),
         RECIPE("fawogae-plantation-mk02"):copy(),
         RECIPE("fawogae-plantation-mk03"):copy(),
         RECIPE("fawogae-plantation-mk04"):copy(),
     } do
         recipe.name = recipe.name .. "-with-pressure-pump"
-        recipe:add_ingredient {name = "vacuum-pump-mk0" .. i, amount = 1, type = "item"}
+        recipe:add_ingredient{name = "vacuum-pump-mk0" .. i, amount = 1, type = "item"}
         recipe:extend()
     end
 end
@@ -85,8 +85,8 @@ return {
                 {"logistic-science-pack",   1},
                 {"py-science-pack-2",       1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -100,7 +100,7 @@ return {
                 {old = "fawogae-3", new = "fawogae-3-nitrogen", type = "recipe-replacement"},
                 {old = "fawogae-4", new = "fawogae-4-nitrogen", type = "recipe-replacement"},
                 {old = "fawogae-5", new = "fawogae-5-nitrogen", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "acidosis",
@@ -116,7 +116,7 @@ return {
                 {old = "fawogae-mk02",           new = "fawogae-mk02-with-xeno-codex",   type = "recipe-replacement"},
                 {old = "fawogae-mk03",           new = "fawogae-mk03-with-xeno-codex",   type = "recipe-replacement"},
                 {old = "fawogae-mk04",           new = "fawogae-mk04-with-xeno-codex",   type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "dry",
@@ -130,8 +130,8 @@ return {
                 {old = "fawogae-plantation-mk02", new = "fawogae-plantation-mk02-with-pressure-pump", type = "recipe-replacement"},
                 {old = "fawogae-plantation-mk03", new = "fawogae-plantation-mk03-with-pressure-pump", type = "recipe-replacement"},
                 {old = "fawogae-plantation-mk04", new = "fawogae-plantation-mk04-with-pressure-pump", type = "recipe-replacement"},
-            }
-        }
+            },
+        },
     },
-    module_category = "fawogae"
+    module_category = "fawogae",
 }

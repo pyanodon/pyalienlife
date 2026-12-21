@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "petri-dish-bacteria",
     categories = {"micro-mine"},
@@ -12,7 +12,7 @@ RECIPE {
     },
 }:add_unlock("basic-substrate")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "plasmids",
     categories = {"biofactory"},
@@ -30,7 +30,7 @@ RECIPE {
     --main_product = "cocoon",
 }:add_unlock("genetics-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "retrovirus",
     categories = {"incubator"},
@@ -48,7 +48,7 @@ RECIPE {
     },
 }:add_unlock("genetics-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "retrovirus-2",
     categories = {"incubator"},
@@ -67,7 +67,7 @@ RECIPE {
     },
 }:add_unlock("genetics-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cdna",
     categories = {"genlab"},
@@ -88,7 +88,7 @@ RECIPE {
     },
 }:add_unlock("genetics-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "primers",
     categories = {"biofactory"},
@@ -106,7 +106,7 @@ RECIPE {
     },
 }:add_unlock("genetics-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "primers-02",
     categories = {"biofactory"},
@@ -125,7 +125,7 @@ RECIPE {
     },
 }:add_unlock("genetics-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "primers-03",
     categories = {"biofactory"},
@@ -145,7 +145,7 @@ RECIPE {
     },
 }:add_unlock("genetics-mk05")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dna-polymerase",
     categories = {"genlab"},
@@ -163,7 +163,7 @@ RECIPE {
     },
 }:add_unlock("genetics-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dna-polymerase-2",
     categories = {"genlab"},
@@ -181,7 +181,7 @@ RECIPE {
     },
 }:add_unlock("genetics-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "alien-sample-02",
     categories = {"genlab"},
@@ -203,7 +203,7 @@ RECIPE {
     },
 }:add_unlock("genetics-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "alien-sample-03",
     categories = {"genlab"},
@@ -226,7 +226,7 @@ RECIPE {
     },
 }:add_unlock("genetics-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gta",
     categories = {"bio-reactor"},
@@ -248,7 +248,7 @@ RECIPE {
     --main_product = "cocoon",
 }:add_unlock("genetics-mk05")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cysteine",
     categories = {"genlab"},
@@ -266,7 +266,7 @@ RECIPE {
     },
 }:add_unlock("genetics-mk05"):replace_ingredient("bacteria-1", "bacteria-2")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "adam42-gen",
     categories = {"genlab"},
@@ -290,7 +290,7 @@ RECIPE {
     },
 }:add_unlock("genetics-mk05")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "zinc-finger-proteins",
     categories = {"genlab"},
@@ -312,7 +312,7 @@ RECIPE {
     },
 }:add_unlock("genetics-mk05")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "anabolic-rna",
     categories = {"research"},
@@ -334,7 +334,7 @@ RECIPE {
     },
 }:add_unlock("anabolic-rna")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "anabolic-rna-2",
     categories = {"research"},
@@ -357,7 +357,7 @@ RECIPE {
     },
 }:add_unlock("anabolic-rna")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "propeptides",
     categories = {"genlab"},
@@ -374,11 +374,11 @@ RECIPE {
         {type = "item", name = "lab-instrument", amount = 1},
     },
     results = {
-        {type = "item", name = "propeptides", amount = 1}
-    }
+        {type = "item", name = "propeptides", amount = 1},
+    },
 }:add_unlock("chitin")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "purine-analogues",
     categories = {"hpf"},
@@ -391,11 +391,11 @@ RECIPE {
         {type = "item",  name = "serine",    amount = 5},
     },
     results = {
-        {type = "item", name = "purine-analogues", amount = 1}
-    }
+        {type = "item", name = "purine-analogues", amount = 1},
+    },
 }:add_unlock("immunosupressants")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "immunosupressants",
     categories = {"research"},
@@ -410,11 +410,11 @@ RECIPE {
         {type = "fluid", name = "arqad-jelly",      amount = 150},
     },
     results = {
-        {type = "item", name = "immunosupressants", amount = 1}
-    }
+        {type = "item", name = "immunosupressants", amount = 1},
+    },
 }:add_unlock("immunosupressants")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "antitumor",
     categories = {mods.pyhightech and "nano" or "research"},
@@ -437,7 +437,7 @@ RECIPE {
     },
 }:add_unlock("antitumor"):replace_ingredient("cytostatics", "superconductor-servomechanims")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "antitumor-2",
     categories = {mods.pyhightech and "nano" or "research"},
@@ -461,7 +461,7 @@ RECIPE {
     },
 }:add_unlock("antitumor"):replace_ingredient("cytostatics", "superconductor-servomechanims")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dynemicin",
     categories = {"genlab"},
@@ -481,7 +481,7 @@ RECIPE {
     },
 }:add_unlock("genetics-mk05"):replace_ingredient("bacteria-1", "bacteria-2")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "enediyne",
     categories = {"biofactory"},
@@ -501,7 +501,7 @@ RECIPE {
     },
 }:add_unlock("genetics-mk05")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "enzyme-pks",
     categories = {"genlab"},
@@ -522,7 +522,7 @@ RECIPE {
     },
 }:add_unlock("pharmacogenomics")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "recombinant-ery",
     categories = {"genlab"},
@@ -544,7 +544,7 @@ RECIPE {
     },
 }:add_unlock("recombinant-ery")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "recombinant-ery-3",
     categories = {"genlab"},
@@ -568,7 +568,7 @@ RECIPE {
     },
 }:add_unlock("recombinant-ery")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "orexigenic",
     categories = {"research"},
@@ -592,7 +592,7 @@ RECIPE {
     },
 }:add_unlock("orexigenic")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "orexigenic-2",
     categories = {"research"},
@@ -618,7 +618,7 @@ RECIPE {
     },
 }:add_unlock("orexigenic")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cbp",
     categories = {"genlab"},
@@ -636,7 +636,7 @@ RECIPE {
     },
 }:add_unlock("chitin")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "chimeric-proteins",
     categories = {"genlab"},
@@ -650,4 +650,4 @@ RECIPE {
     results = {
         {type = "item", name = "chimeric-proteins", amount = 5},
     },
-}:add_unlock("chitin"):add_ingredient {type = "fluid", name = "ethylene-glycol", amount = 50}
+}:add_unlock("chitin"):add_ingredient{type = "fluid", name = "ethylene-glycol", amount = 50}

@@ -4,7 +4,7 @@
 
 --mk02--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yaedols-mk02",
     categories = {"yaedols"},
@@ -30,10 +30,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-yaedols",
-    order = "za"
+    order = "za",
 }:add_unlock("yaedols-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yaedols-mk02-breeder",
     categories = {"yaedols"},
@@ -49,7 +49,7 @@ RECIPE {
     },
     results = {
         {type = "item", name = "yaedols-mk02", amount = 2},
-        {type = "item", name = "yaedols-mk02", amount = 1, independent_probability = 0.25}
+        {type = "item", name = "yaedols-mk02", amount = 1, independent_probability = 0.25},
     },
     main_product = "yaedols-mk02",
     icons =
@@ -59,10 +59,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-yaedols",
-    order = "za"
+    order = "za",
 }:add_unlock("yaedols-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yaedols-spore-mk02",
     categories = {"spore"},
@@ -79,7 +79,7 @@ RECIPE {
 
 --mk03--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yaedols-mk03",
     categories = {"yaedols"},
@@ -106,10 +106,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-yaedols",
-    order = "zb"
+    order = "zb",
 }:add_unlock("yaedols-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yaedols-mk03-breeder",
     categories = {"yaedols"},
@@ -125,7 +125,7 @@ RECIPE {
     },
     results = {
         {type = "item", name = "yaedols-mk03", amount = 2},
-        {type = "item", name = "yaedols-mk03", amount = 1, independent_probability = 0.225}
+        {type = "item", name = "yaedols-mk03", amount = 1, independent_probability = 0.225},
     },
     main_product = "yaedols-mk03",
     icons =
@@ -135,10 +135,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-yaedols",
-    order = "za"
+    order = "za",
 }:add_unlock("yaedols-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yaedols-spore-mk03",
     categories = {"spore"},
@@ -155,7 +155,7 @@ RECIPE {
 
 --mk04--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yaedols-mk04",
     categories = {"yaedols"},
@@ -182,10 +182,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-yaedols",
-    order = "zc"
+    order = "zc",
 }:add_unlock("yaedols-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yaedols-mk04-breeder",
     categories = {"yaedols"},
@@ -201,7 +201,7 @@ RECIPE {
     },
     results = {
         {type = "item", name = "yaedols-mk04", amount = 2},
-        {type = "item", name = "yaedols-mk04", amount = 1, independent_probability = 0.2}
+        {type = "item", name = "yaedols-mk04", amount = 1, independent_probability = 0.2},
     },
     main_product = "yaedols-mk04",
     icons =
@@ -211,10 +211,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-yaedols",
-    order = "za"
+    order = "za",
 }:add_unlock("yaedols-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yaedols-spore-mk04",
     categories = {"spore"},

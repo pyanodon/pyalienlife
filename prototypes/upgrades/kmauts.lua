@@ -1,5 +1,5 @@
 if data then
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("kmauts-cub-1"):copy(),
         RECIPE("kmauts-cub-2"):copy(),
         RECIPE("kmauts-cub-3"):copy(),
@@ -10,34 +10,34 @@ if data then
         recipe:extend()
     end
 
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("kmauts-1"):copy(),
         RECIPE("kmauts-2"):copy(),
         RECIPE("kmauts-3"):copy(),
         RECIPE("kmauts-4"):copy(),
     } do
         recipe.name = recipe.name .. "-ratio"
-        for _, result in pairs(recipe.results--[[@cast -?]]) do
+        for _, result in pairs(recipe.results --[[@cast -?]]) do
             if result.name == "kmauts" then
                 result.independent_probability = 0.65
                 break
             end
         end
-        local _, amount = recipe:remove_result("barrel")--[[@cast amount int]]
-        recipe:add_result {type = "item", name = "soaked-gel-barrel", amount = amount}
+        local _, amount = recipe:remove_result("barrel") --[[@cast amount int]]
+        recipe:add_result{type = "item", name = "soaked-gel-barrel", amount = amount}
         recipe:extend()
     end
 
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("kmauts-cub-1"):copy(),
         RECIPE("kmauts-cub-2"):copy(),
         RECIPE("kmauts-cub-3"):copy(),
         RECIPE("kmauts-cub-4"):copy(),
     } do
         recipe.name = recipe.name .. "-eye-out"
-        for _, result in pairs(recipe.results--[[@cast -?]]) do
+        for _, result in pairs(recipe.results --[[@cast -?]]) do
             if result.name == "kmauts-cub" then
-                recipe:add_result {type = "item", name = "animal-eye", amount = result.amount}--[[@as data.ProductPrototype]]
+                recipe:add_result{type = "item", name = "animal-eye", amount = result.amount} --[[@as data.ProductPrototype]]
                 break
             end
         end
@@ -45,7 +45,7 @@ if data then
     end
 
     local food = RECIPE("kmauts-ration"):copy("kmauts-ration-chitin"):extend()
-    food:add_ingredient {type = "item", name = "chitin", amount = 3}
+    food:add_ingredient{type = "item", name = "chitin", amount = 3}
     food:add_result_amount("kmauts-ration", 4)
 end
 
@@ -75,8 +75,8 @@ return {
                 {"production-science-pack", 1},
                 {"py-science-pack-4",       1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -105,7 +105,7 @@ return {
                 {old = "kmauts-cub-2", new = "kmauts-cub-2-eye-out", type = "recipe-replacement"},
                 {old = "kmauts-cub-3", new = "kmauts-cub-3-eye-out", type = "recipe-replacement"},
                 {old = "kmauts-cub-4", new = "kmauts-cub-4-eye-out", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "moult-recycle",
@@ -113,9 +113,9 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {old = "kmauts-ration", new = "kmauts-ration-chitin", type = "recipe-replacement"}
-            }
-        }
+                {old = "kmauts-ration", new = "kmauts-ration-chitin", type = "recipe-replacement"},
+            },
+        },
     },
-    module_category = "kmauts"
+    module_category = "kmauts",
 }

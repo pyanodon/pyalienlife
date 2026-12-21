@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "organic-breeding",
     icon = "__pyalienlifegraphics__/graphics/technology/organic-breeding.png",
@@ -10,8 +10,8 @@ TECHNOLOGY {
         count = 200,
         ingredients = {
             {"automation-science-pack", 1},
-            {"logistic-science-pack",   2}
+            {"logistic-science-pack",   2},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

@@ -56,7 +56,7 @@ local function build_inventory_slot(inventory, table, slot_index, tags, default_
         filter = inventory.get_filter(slot_index)
     end
 
-    local button_style = filter and "filter_inventory_slot" or "inventory_slot" 
+    local button_style = filter and "filter_inventory_slot" or "inventory_slot"
     local sprite = default_empty_slot and default_empty_slot.sprite
     local tooltip = default_empty_slot and default_empty_slot.tooltip
     local elem_tooltip
@@ -74,13 +74,13 @@ local function build_inventory_slot(inventory, table, slot_index, tags, default_
         if prototype.stack_size > 1 then
             number = item_stack.count
         end
-        sprite = "item/" .. item_stack.name 
+        sprite = "item/" .. item_stack.name
     elseif filter then
         sprite = "item/" .. filter.name
     end
 
     tags.slot_index = slot_index
-    local button = table.add {type = "sprite-button", name = slot_name, style = button_style, tags = tags, enabled = table.enabled}
+    local button = table.add{type = "sprite-button", name = slot_name, style = button_style, tags = tags, enabled = table.enabled}
     button.sprite = sprite
     button.number = number
     button.tooltip = tooltip
@@ -91,7 +91,7 @@ end
 
 local function build_inventory_table(parent, inventory, name, tags, default_empty_slot)
     local enabled = parent.parent.parent.enabled -- pane<-flow<-flow (disabled)
-    local inventory_table = parent.add {type = "table", name = name, column_count = 10, enabled = enabled}
+    local inventory_table = parent.add{type = "table", name = name, column_count = 10, enabled = enabled}
     inventory_table.style.horizontal_spacing = 0
     inventory_table.style.vertical_spacing = 0
 
@@ -103,11 +103,11 @@ local function build_inventory_table(parent, inventory, name, tags, default_empt
 end
 
 local function build_inventory_flow(parent, inventory, name, tags, default_empty_slot)
-    local flow = parent.add {type = "flow", name = "horizontal_flow", style = "packed_horizontal_flow", tags = tags}
+    local flow = parent.add{type = "flow", name = "horizontal_flow", style = "packed_horizontal_flow", tags = tags}
     flow.style.vertical_align = "center"
     flow.style.horizontal_spacing = 10
 
-    local pane = flow.add {type = "scroll-pane", name = "scroll_pane"}
+    local pane = flow.add{type = "scroll-pane", name = "scroll_pane"}
     pane.style.natural_height = 150
     pane.horizontal_scroll_policy = "never"
     pane.vertical_scroll_policy = "auto"
@@ -120,7 +120,7 @@ local function build_fuel_inventory_flow(parent, caravan_data, fuel_inventory, n
     local favorite_food_tooltip = py.generate_favorite_food_tooltip(caravan_prototypes[caravan_data.entity.name].favorite_foods, "caravan-gui")
 
     local flow = build_inventory_flow(parent, fuel_inventory, name, tags, {sprite = "slot_icon_food", tooltip = favorite_food_tooltip})
-    local bar = flow.add {type = "progressbar", style = "burning_progressbar"}
+    local bar = flow.add{type = "progressbar", style = "burning_progressbar"}
     bar.value = caravan_data.fuel_bar / caravan_data.last_eaten_fuel_value
     bar.style.horizontally_stretchable = true
     bar.style.right_margin = 8
@@ -138,19 +138,19 @@ function P.build_character_inventory(parent, player, caravan_data)
     end
 
     local name = "py_caravan_player_inventory"
-    local inventory_frame = parent.add {type = "frame", name = name, style = "inventory_frame", enabled = parent.enabled}
+    local inventory_frame = parent.add{type = "frame", name = name, style = "inventory_frame", enabled = parent.enabled}
     build_inventory_flow(inventory_frame, inventory, name, {unit_number = caravan_data.unit_number})
 end
 
 function P.build_caravan_inventory(parent, caravan_data)
     local name = "py_caravan_caravan_inventory"
-    local inventory_frame = parent.add {type = "frame", name = name, style = "inventory_frame", enabled = parent.enabled}
+    local inventory_frame = parent.add{type = "frame", name = name, style = "inventory_frame", enabled = parent.enabled}
     build_inventory_flow(inventory_frame, caravan_data.inventory, name, {unit_number = caravan_data.unit_number})
 end
 
 function P.build_fuel_inventory(parent, caravan_data)
     local name = "py_caravan_fuel_inventory"
-    local inventory_frame = parent.add {type = "frame", name = name, style = "inventory_frame", enabled = parent.enabled}
+    local inventory_frame = parent.add{type = "frame", name = name, style = "inventory_frame", enabled = parent.enabled}
     build_fuel_inventory_flow(inventory_frame, caravan_data, caravan_data.fuel_inventory, name, {unit_number = caravan_data.unit_number})
 end
 
@@ -189,7 +189,7 @@ function P.update_fuel_inventory(player, caravan_data)
 end
 
 local function handle_slot_click(event, caravan_data, inventory, target_inventory, is_supported_pred)
-    local player = game.get_player(event.player_index)--[[@as LuaPlayer]]
+    local player = game.get_player(event.player_index) --[[@as LuaPlayer]]
     -- spectators, begone
     if not player.cursor_stack then return end
     if not inventory or not target_inventory then return end -- fluidavan
@@ -205,7 +205,7 @@ local function handle_slot_click(event, caravan_data, inventory, target_inventor
     if is_ctrl and is_shift then return end
 
     local slot_index = event.element.tags.slot_index
-    
+
     if is_lmb and not (is_ctrl or is_alt or is_shift) then
         if has_items_in_cursor and is_supported_pred(player.cursor_stack) then
             if inventory[slot_index].valid_for_read and inventory[slot_index].name ~= player.cursor_stack.name then
@@ -264,7 +264,7 @@ gui_events[defines.events.on_gui_click]["py_caravan_player_inventory_slot_."] = 
     local is_solid = not caravan_data.entity.name:find("^fluid")
     --TODO: fix that this doesn't allow left-click-to-drop items within the player inventory on a fluid caravan UI
     --Probably by checking the inventory index (-1 is caravan, 1 is player)
-    local pred = is_solid and function (s) return true end or function (s) return caravan_prototypes[caravan_data.entity.name].favorite_foods[s.name] ~= nil end
+    local pred = is_solid and function(s) return true end or function(s) return caravan_prototypes[caravan_data.entity.name].favorite_foods[s.name] ~= nil end
     local target_inv = is_solid and caravan_data.inventory or caravan_data.fuel_inventory
 
     handle_slot_click(event, caravan_data, inventory, target_inv, pred)
@@ -280,7 +280,7 @@ gui_events[defines.events.on_gui_click]["py_caravan_caravan_inventory_slot_."] =
     local player = game.get_player(event.player_index)
     local inventory = get_inventory(player)
     local caravan_data = storage.caravans[event.element.tags.unit_number]
-    local pred = function (s) return true end
+    local pred = function(s) return true end
 
     handle_slot_click(event, caravan_data, caravan_data.inventory, inventory, pred)
     P.update_caravan_inventory(player, caravan_data)
@@ -291,7 +291,7 @@ gui_events[defines.events.on_gui_click]["py_caravan_fuel_inventory_slot_."] = fu
     local main_inventory = get_inventory(player)
     local caravan_data = storage.caravans[event.element.tags.unit_number]
 
-    local pred = function (s) return caravan_prototypes[caravan_data.entity.name].favorite_foods[s.name] ~= nil end
+    local pred = function(s) return caravan_prototypes[caravan_data.entity.name].favorite_foods[s.name] ~= nil end
 
     handle_slot_click(event, caravan_data, caravan_data.fuel_inventory, main_inventory, pred)
 
@@ -299,33 +299,33 @@ gui_events[defines.events.on_gui_click]["py_caravan_fuel_inventory_slot_."] = fu
     MainFrameComponents.update_status_flow(player)
 end
 
-py.on_event(defines.events.on_player_main_inventory_changed, function (event)
-    local player = game.get_player(event.player_index)--[[@as LuaPlayer]]
+py.on_event(defines.events.on_player_main_inventory_changed, function(event)
+    local player = game.get_player(event.player_index) --[[@as LuaPlayer]]
     local gui = player.gui.screen.caravan_gui
     if not gui then return end
 
-    local caravan_data = storage.caravans[gui.tags.unit_number--[[@as int]]]
+    local caravan_data = storage.caravans[ gui.tags.unit_number --[[@as int]] ]
     P.update_character_inventory(player, caravan_data)
 end)
 
 -- needed to handle edge-case: power armor is click-dragged to the player
 -- bottom-left corner armor equipment. The hand location must then be reset.
-py.on_event(defines.events.on_player_cursor_stack_changed, function (event)
-    local player = game.get_player(event.player_index)--[[@as LuaPlayer]]
+py.on_event(defines.events.on_player_cursor_stack_changed, function(event)
+    local player = game.get_player(event.player_index) --[[@as LuaPlayer]]
     local gui = player.gui.screen.caravan_gui
     if not gui then return end
     if player.controller_type ~= defines.controllers.character then return end
 
-    if player.cursor_stack--[[@cast -?]].count > 0 then return end
+    if player.cursor_stack --[[@cast -?]].count > 0 then return end
     player.hand_location = nil
-    local caravan_data = storage.caravans[gui.tags.unit_number--[[@as int]]]
+    local caravan_data = storage.caravans[ gui.tags.unit_number --[[@as int]] ]
     P.update_character_inventory(player, caravan_data)
 end)
 
 -- allow pipette on fuel slots to quick-grab fuel from the player inventory
 -- TODO: expand to regular slots
 py.on_event("py_caravan_pipette", function(event)
-    local player = game.get_player(event.player_index)--[[@as LuaPlayer]]
+    local player = game.get_player(event.player_index) --[[@as LuaPlayer]]
     local element = event.element
     -- element meets requirements?
     if not element or not element.name or not element.name:match("^py_caravan_fuel_inventory_slot_") then return end
@@ -334,7 +334,7 @@ py.on_event("py_caravan_pipette", function(event)
     local main_inventory = get_inventory(player)
     if not main_inventory or not player.is_cursor_empty() then return end
     -- edge case (not handled): god controller/cheat mode where pipette gives you a full stack
-    local target_slot = caravan_data.fuel_inventory--[[@cast -?]][event.element.tags.slot_index]--[[@as LuaItemStack]]
+    local target_slot = caravan_data.fuel_inventory --[[@cast -?]][event.element.tags.slot_index] --[[@as LuaItemStack]]
     -- fuel slot has something in it, so find that item in the player inventory
     if target_slot.valid_for_read then
         local _, index = main_inventory.find_item_stack(target_slot.name)

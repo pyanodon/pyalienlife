@@ -1,7 +1,7 @@
 local MODULE_SLOTS = 8
 local FULL_CRAFTING_SPEED = 1.6 -- crafting speed when full of mk01 modules
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mukmoux-pasture-mk01",
     energy_required = 0.5,
@@ -11,14 +11,14 @@ RECIPE {
         {type = "item", name = "steel-plate",        amount = 100},
         {type = "item", name = "duralumin",          amount = 30},
         {type = "item", name = "storage-tank",       amount = 5},
-        {type = "item", name = "electronic-circuit", amount = 10}
+        {type = "item", name = "electronic-circuit", amount = 10},
     },
     results = {
-        {type = "item", name = "mukmoux-pasture-mk01", amount = 1}
-    }
+        {type = "item", name = "mukmoux-pasture-mk01", amount = 1},
+    },
 }:add_unlock("mukmoux")
 
-ITEM {
+ITEM{
     type = "item",
     name = "mukmoux-pasture-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/mukmoux-pasture-mk01.png",
@@ -27,10 +27,10 @@ ITEM {
     subgroup = "py-alienlife-farm-buildings-mk01",
     order = "d",
     place_result = "mukmoux-pasture-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "mukmoux-pasture-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/mukmoux-pasture-mk01.png",
@@ -52,7 +52,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 3
+            pollution = 3,
         },
     },
     energy_usage = "1000kW",
@@ -70,8 +70,8 @@ ENTITY {
                     line_length = 10,
                     width = 224,
                     height = 192,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = util.by_pixel(-160, 128),
@@ -84,8 +84,8 @@ ENTITY {
                     line_length = 10,
                     width = 224,
                     height = 192,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             --HAY
             {
@@ -99,8 +99,8 @@ ENTITY {
                     line_length = 16,
                     width = 128,
                     height = 128,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = util.by_pixel(208, 186),
@@ -113,8 +113,8 @@ ENTITY {
                     line_length = 16,
                     width = 128,
                     height = 128,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             --DRINK
             {
@@ -128,8 +128,8 @@ ENTITY {
                     line_length = 12,
                     width = 128,
                     height = 128,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = util.by_pixel(224, -192),
@@ -142,8 +142,8 @@ ENTITY {
                     line_length = 12,
                     width = 128,
                     height = 128,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             --LEFT EAT
             {
@@ -157,8 +157,8 @@ ENTITY {
                     line_length = 16,
                     width = 160,
                     height = 128,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = util.by_pixel(-212, -32),
@@ -171,8 +171,8 @@ ENTITY {
                     line_length = 16,
                     width = 160,
                     height = 128,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             --MID
             {
@@ -186,8 +186,8 @@ ENTITY {
                     line_length = 12,
                     width = 96,
                     height = 96,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = util.by_pixel(-80, -64),
@@ -200,8 +200,8 @@ ENTITY {
                     line_length = 12,
                     width = 96,
                     height = 96,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             --MID RIGHT
             {
@@ -215,8 +215,8 @@ ENTITY {
                     line_length = 16,
                     width = 96,
                     height = 96,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = util.by_pixel(144, -32),
@@ -229,8 +229,8 @@ ENTITY {
                     line_length = 16,
                     width = 96,
                     height = 96,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             --MOTHER
             {
@@ -244,8 +244,8 @@ ENTITY {
                     line_length = 12,
                     width = 128,
                     height = 128,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             {
                 north_position = util.by_pixel(128, -224),
@@ -258,8 +258,8 @@ ENTITY {
                     line_length = 12,
                     width = 128,
                     height = 128,
-                    animation_speed = 0.4
-                }
+                    animation_speed = 0.4,
+                },
             },
             --DRONE
             {
@@ -273,8 +273,8 @@ ENTITY {
                     line_length = 50,
                     width = 32,
                     height = 416,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(-112, -320),
@@ -287,8 +287,8 @@ ENTITY {
                     line_length = 50,
                     width = 32,
                     height = 416,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(-80, -320),
@@ -301,8 +301,8 @@ ENTITY {
                     line_length = 50,
                     width = 32,
                     height = 416,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(-48, -320),
@@ -315,8 +315,8 @@ ENTITY {
                     line_length = 50,
                     width = 32,
                     height = 416,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(-16, -320),
@@ -329,8 +329,8 @@ ENTITY {
                     line_length = 50,
                     width = 32,
                     height = 416,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(16, -320),
@@ -343,8 +343,8 @@ ENTITY {
                     line_length = 50,
                     width = 32,
                     height = 416,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(48, -320),
@@ -357,8 +357,8 @@ ENTITY {
                     line_length = 50,
                     width = 32,
                     height = 416,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(80, -320),
@@ -371,8 +371,8 @@ ENTITY {
                     line_length = 50,
                     width = 32,
                     height = 416,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(112, -320),
@@ -385,8 +385,8 @@ ENTITY {
                     line_length = 50,
                     width = 32,
                     height = 416,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(144, -320),
@@ -399,8 +399,8 @@ ENTITY {
                     line_length = 50,
                     width = 32,
                     height = 416,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(176, -320),
@@ -413,8 +413,8 @@ ENTITY {
                     line_length = 50,
                     width = 32,
                     height = 416,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(208, -320),
@@ -427,8 +427,8 @@ ENTITY {
                     line_length = 50,
                     width = 32,
                     height = 416,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(240, -320),
@@ -441,8 +441,8 @@ ENTITY {
                     line_length = 50,
                     width = 32,
                     height = 416,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(272, -320),
@@ -455,8 +455,8 @@ ENTITY {
                     line_length = 50,
                     width = 32,
                     height = 416,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(304, -320),
@@ -469,8 +469,8 @@ ENTITY {
                     line_length = 50,
                     width = 32,
                     height = 416,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(336, -320),
@@ -483,8 +483,8 @@ ENTITY {
                     line_length = 50,
                     width = 32,
                     height = 416,
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             --DRONE SHADOW
             {
@@ -499,8 +499,8 @@ ENTITY {
                     width = 64,
                     height = 288,
                     tint = {a = 0.4},
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(128, -128),
@@ -514,8 +514,8 @@ ENTITY {
                     width = 64,
                     height = 288,
                     tint = {a = 0.4},
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(192, -128),
@@ -529,8 +529,8 @@ ENTITY {
                     width = 64,
                     height = 288,
                     tint = {a = 0.4},
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(256, -128),
@@ -544,8 +544,8 @@ ENTITY {
                     width = 64,
                     height = 288,
                     tint = {a = 0.4},
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(320, -128),
@@ -559,8 +559,8 @@ ENTITY {
                     width = 64,
                     height = 288,
                     tint = {a = 0.4},
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
             {
                 north_position = util.by_pixel(384, -128),
@@ -574,8 +574,8 @@ ENTITY {
                     width = 64,
                     height = 288,
                     tint = {a = 0.4},
-                    animation_speed = 0.5
-                }
+                    animation_speed = 0.5,
+                },
             },
         },
         animation = {
@@ -595,7 +595,7 @@ ENTITY {
                     frame_count = 1,
                     line_length = 1,
                     shift = util.by_pixel(16, -32),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/mukmoux-pasture/ao.png",
@@ -612,5 +612,5 @@ ENTITY {
     working_sound = {
         sound = {filename = "__pycoalprocessinggraphics__/sounds/mukmoux-pasture.ogg", volume = 1.3},
         idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/mukmoux-pasture.ogg", volume = 0.3},
-    }
+    },
 }

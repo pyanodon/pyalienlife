@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dingrits",
     categories = {"creature-chamber"},
@@ -21,10 +21,10 @@ RECIPE {
     results = {
         {type = "item", name = "dingrits", amount = 1},
     },
-    icons = py.composite_icon("dingrits", "dingrits-codex")
+    icons = py.composite_icon("dingrits", "dingrits-codex"),
 }:add_unlock("dingrits")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dingrits-codex",
     categories = {"crafting"},
@@ -40,7 +40,7 @@ RECIPE {
     },
 }:add_unlock("dingrits")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "earth-wolf-sample",
     categories = {"data-array"},
@@ -57,7 +57,7 @@ RECIPE {
 }:add_unlock("dingrits")
 
 ----food----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dingrits-food-01",
     categories = {"crafting-with-fluid"},
@@ -80,7 +80,7 @@ RECIPE {
     },
 }:add_unlock("dingrits")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dingrits-food-02",
     categories = {"crafting-with-fluid"},
@@ -150,7 +150,8 @@ RECIPE {
     subgroup = 'py-alienlife-dingrits',
     order = 'a',
 }:add_unlock("growth-hormone")
-]] --
+]]
+--
 
 
 
@@ -158,7 +159,7 @@ RECIPE {
 
 
 ---caged---
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "caged-dingrits",
     categories = {"crafting"},
@@ -173,7 +174,7 @@ RECIPE {
     },
 }:add_unlock("dingrits")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "uncaged-dingrits",
     categories = {"crafting"},

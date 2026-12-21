@@ -1,6 +1,6 @@
 local util = require "util"
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "outpost",
     energy_required = 1,
@@ -13,10 +13,10 @@ RECIPE {
         {type = "item", name = "concrete",       amount = 20},
         {type = "item", name = "glass",          amount = 5},
     },
-    results = {{type = "item", name = "outpost", amount = 1}}
+    results = {{type = "item", name = "outpost", amount = 1}},
 }:add_unlock("zoology")
 
-ITEM {
+ITEM{
     type = "item",
     name = "outpost",
     icon = "__pyalienlifegraphics2__/graphics/icons/outpost.png",
@@ -24,10 +24,10 @@ ITEM {
     subgroup = "py-alienlife-buildings-others",
     order = "b-a",
     place_result = "outpost",
-    stack_size = 10
+    stack_size = 10,
 }
 
-data:extend {{
+data:extend{{
     inventory_type = "with_filters_and_bar",
     ---@diagnostic disable-next-line: assign-type-mismatch
     name = "outpost",
@@ -36,17 +36,17 @@ data:extend {{
     circuit_wire_max_distance = 9,
     close_sound = {
         filename = "__base__/sound/metallic-chest-close.ogg",
-        volume = 0.42999999999999998
+        volume = 0.42999999999999998,
     },
     collision_box = {
         {
             -2.9,
-            -2.9
+            -2.9,
         },
         {
             2.9,
-            2.9
-        }
+            2.9,
+        },
     },
     corpse = "big-remnants",
     damaged_trigger_effect = {
@@ -55,25 +55,25 @@ data:extend {{
         offset_deviation = {
             {
                 -0.5,
-                -0.5
+                -0.5,
             },
             {
                 0.5,
-                0.5
-            }
+                0.5,
+            },
         },
         offsets = {
             {
                 0,
-                1
-            }
+                1,
+            },
         },
-        type = "create-entity"
+        type = "create-entity",
     },
     dying_explosion = "steel-chest-explosion",
     flags = {
         "placeable-neutral",
-        "player-creation"
+        "player-creation",
     },
     icon = "__pyalienlifegraphics2__/graphics/icons/outpost.png",
     icon_size = 64,
@@ -81,11 +81,11 @@ data:extend {{
     max_health = 600,
     minable = {
         mining_time = 0.2,
-        result = "outpost"
+        result = "outpost",
     },
     open_sound = {
         filename = "__base__/sound/metallic-chest-open.ogg",
-        volume = 0.42999999999999998
+        volume = 0.42999999999999998,
     },
     picture = {
         layers = {
@@ -96,26 +96,26 @@ data:extend {{
                 priority = "extra-high",
                 shift = util.by_pixel(16, -16),
             },
-        }
+        },
     },
     resistances = {
         {
             percent = 90,
-            type = "fire"
+            type = "fire",
         },
         {
             percent = 60,
-            type = "impact"
-        }
+            type = "impact",
+        },
     },
     selection_box = {
         {
             -3.0,
-            -3.0
+            -3.0,
         },
         {
             3.0,
-            3.0
-        }
-    }
+            3.0,
+        },
+    },
 }}

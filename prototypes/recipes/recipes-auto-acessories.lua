@@ -347,14 +347,14 @@
 
 ------------------MAGNETIC ORGAN------------------
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "magnetic-organ",
     categories = {"slaughterhouse"},
     enabled = false,
     energy_required = 40,
     ingredients = {
-        {type = "item", name = "guts-caged-ulric", amount = 1}
+        {type = "item", name = "guts-caged-ulric", amount = 1},
     },
     results = {
         {type = "item", name = "magnetic-organ", amount = 1},
@@ -365,14 +365,14 @@ RECIPE {
 
 ------------------Intestinal electrical epithelium------------------
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "intestinal-ee",
     categories = {"slaughterhouse"},
     enabled = false,
     energy_required = 40,
     ingredients = {
-        {type = "item", name = "guts-caged-scrondrix", amount = 1}
+        {type = "item", name = "guts-caged-scrondrix", amount = 1},
     },
     results = {
         {type = "item", name = "intestinal-ee", amount = 1},
@@ -383,14 +383,14 @@ RECIPE {
 
 ------------------cognition-osteochain------------------
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cognition-osteochain",
     categories = {"slaughterhouse"},
     enabled = false,
     energy_required = 40,
     ingredients = {
-        {type = "item", name = "bone-caged-xeno", amount = 1}
+        {type = "item", name = "bone-caged-xeno", amount = 1},
     },
     results = {
         {type = "item", name = "cognition-osteochain", amount = 1},
@@ -401,14 +401,14 @@ RECIPE {
 
 ------------------adaptable-automucosa------------------
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "adaptable-automucosa",
     categories = {"slaughterhouse"},
     enabled = false,
     energy_required = 40,
     ingredients = {
-        {type = "item", name = "skin-zipir", amount = 1}
+        {type = "item", name = "skin-zipir", amount = 1},
     },
     results = {
         {type = "item", name = "adaptable-automucosa", amount = 1},
@@ -418,14 +418,14 @@ RECIPE {
 
 ------------------polynuclear-ganglion------------------
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "polynuclear-ganglion",
     categories = {"slaughterhouse"},
     enabled = false,
     energy_required = 40,
     ingredients = {
-        {type = "item", name = "brain-caged-arthurian", amount = 1}
+        {type = "item", name = "brain-caged-arthurian", amount = 1},
     },
     results = {
         {type = "item", name = "polynuclear-ganglion", amount = 1},
@@ -436,7 +436,7 @@ RECIPE {
 
 ------------------Geostabilization Tissue------------------
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "geostabilization-tissue",
     categories = {"slaughterhouse"},
@@ -455,7 +455,7 @@ RECIPE {
 
 ------------------Limno Circulation Cluster-----------------
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "lcc",
     categories = {"slaughterhouse"},
@@ -473,14 +473,14 @@ RECIPE {
 
 ------------------cryogland------------------
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cryogland",
     categories = {"slaughterhouse"},
     enabled = false,
     energy_required = 40,
     ingredients = {
-        {type = "item", name = "fat-caged-korlex", amount = 1}
+        {type = "item", name = "fat-caged-korlex", amount = 1},
     },
     results = {
         {type = "item", name = "cryogland", amount = 1},
@@ -491,14 +491,14 @@ RECIPE {
 
 ------------------subdermal-chemosnare------------------
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "subdermal-chemosnare",
     categories = {"slaughterhouse"},
     enabled = false,
     energy_required = 40,
     ingredients = {
-        {type = "item", name = "skin-caged-phadai", amount = 1}
+        {type = "item", name = "skin-caged-phadai", amount = 1},
     },
     results = {
         {type = "item", name = "subdermal-chemosnare", amount = 1},
@@ -509,14 +509,14 @@ RECIPE {
 
 ------------------snarer-heart------------------
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "snarer-heart",
     categories = {"slaughterhouse"},
     enabled = false,
     energy_required = 40,
     ingredients = {
-        {type = "item", name = "space-dingrit-return", amount = 1}
+        {type = "item", name = "space-dingrit-return", amount = 1},
     },
     results = {
         {type = "item", name = "snarer-heart", amount = 1},
@@ -526,14 +526,14 @@ RECIPE {
 
 ------------------glandular-myocluster------------------
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "glandular-myocluster",
     categories = {"slaughterhouse"},
     enabled = false,
     energy_required = 40,
     ingredients = {
-        {type = "item", name = "meat-caged-auog", amount = 1}
+        {type = "item", name = "meat-caged-auog", amount = 1},
     },
     results = {
         {type = "item", name = "glandular-myocluster", amount = 1},
@@ -544,33 +544,33 @@ RECIPE {
 
 ------------------autoantigens------------------
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "autoantigens",
     categories = {"slaughterhouse"},
     enabled = false,
     energy_required = 40,
     ingredients = {
-        {type = "item", name = "blood-dhilmos", amount = 1}
+        {type = "item", name = "blood-dhilmos", amount = 1},
     },
     results = {
         {type = "fluid", name = "autoantigens", amount = 50},
     },
     main_product = "autoantigens",
-    subgroup = "py-alienlife-dhilmos"
+    subgroup = "py-alienlife-dhilmos",
 }:add_unlock("recombinant-ery")
 
 ------------------dimensional-gastricorg------------------
 
 if mods["pyhightech"] then
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "dimensional-gastricorg",
         categories = {"slaughterhouse"},
         enabled = false,
         energy_required = 10,
         ingredients = {
-            {type = "item", name = "caged-antelope", amount = 1}
+            {type = "item", name = "caged-antelope", amount = 1},
         },
         results = {
             {type = "item", name = "dimensional-gastricorg", amount = 1, independent_probability = 0.5},
@@ -582,14 +582,14 @@ end
 
 ------------------Sternite-lung------------------
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sternite-lung",
     categories = {"slaughterhouse"},
     enabled = false,
     energy_required = 40,
     ingredients = {
-        {type = "item", name = "guts-arqad", amount = 1}
+        {type = "item", name = "guts-arqad", amount = 1},
     },
     results = {
         {type = "item", name = "sternite-lung", amount = 1},
@@ -599,14 +599,14 @@ RECIPE {
 
 ------------------Hormonal-thoughtorg------------------
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "hormonal",
     categories = {"slaughterhouse"},
     enabled = false,
     energy_required = 40,
     ingredients = {
-        {type = "item", name = "guts-caged-simik", amount = 1}
+        {type = "item", name = "guts-caged-simik", amount = 1},
     },
     results = {
         {type = "item", name = "hormonal", amount = 1},
@@ -619,14 +619,14 @@ RECIPE {
 if mods["pyalternativeenergy"] then
     ------------------Variable Spinneret Kiloglider------------------
 
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "vsk",
         categories = {"slaughterhouse"},
         enabled = false,
         energy_required = 40,
         ingredients = {
-            {type = "item", name = "blood-caged-zungror", amount = 1}
+            {type = "item", name = "blood-caged-zungror", amount = 1},
         },
         results = {
             {type = "item", name = "vsk",  amount = 1},
@@ -635,14 +635,14 @@ if mods["pyalternativeenergy"] then
         main_product = "vsk",
     }:add_unlock("recombinant-ery")
 
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "aeroorgan",
         categories = {"slaughterhouse"},
         enabled = false,
         energy_required = 40,
         ingredients = {
-            {type = "item", name = "guts-numal", amount = 1}
+            {type = "item", name = "guts-numal", amount = 1},
         },
         results = {
             {type = "item", name = "aeroorgan", amount = 1},
@@ -653,7 +653,7 @@ end
 
 ------phadai alcoholic energy drink-----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "energy-drinkb",
     categories = {"mixer"},
@@ -666,7 +666,7 @@ RECIPE {
         {type = "fluid", name = "carbon-dioxide",  amount = 100},
     },
     results = {
-        {type = "item", name = "energy-drink", amount = 10}
+        {type = "item", name = "energy-drink", amount = 10},
     },
     --main_product = "adrenal-cortex",
 }:add_unlock("ethanol-boost")

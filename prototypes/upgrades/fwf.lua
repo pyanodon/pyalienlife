@@ -31,10 +31,10 @@
 
 if data then
     local fiber = RECIPE("fiber-01"):copy("fiber-dry-storage"):extend()
-    fiber.energy_required = fiber.energy_required--[[@cast -?]] * 2
+    fiber.energy_required = fiber.energy_required --[[@cast -?]] * 2
     fiber:multiply_result_amount("raw-fiber", 4)
-    fiber:add_result {type = "item", name = "biomass", amount = 6}
-    fiber:add_result {type = "item", name = "fiber", amount_min = 1, amount_max = 2}
+    fiber:add_result{type = "item", name = "biomass", amount = 6}
+    fiber:add_result{type = "item", name = "fiber", amount_min = 1, amount_max = 2}
     fiber.icon = nil
     fiber.icon_size = nil
     fiber.main_product = "fiber"
@@ -44,9 +44,9 @@ if data then
     wood_fast.energy_required = 1
     wood_fast.enabled = false
 
-    RECIPE("fwf-mk01"):copy("fwf-mk01-with-furnace"):extend():add_ingredient {name = "stone-furnace", amount = 1, type = "item"}
+    RECIPE("fwf-mk01"):copy("fwf-mk01-with-furnace"):extend():add_ingredient{name = "stone-furnace", amount = 1, type = "item"}
 
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("log3"):copy(),
         RECIPE("log6"):copy(),
     } do
@@ -74,8 +74,8 @@ return {
             ingredients = {
                 {"automation-science-pack", 1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -84,7 +84,7 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {old = "fiber-01", new = "fiber-dry-storage", type = "recipe-replacement"}
+                {old = "fiber-01", new = "fiber-dry-storage", type = "recipe-replacement"},
             },
         },
         {
@@ -93,8 +93,8 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {old = "log-wood", new = "log-wood-fast", type = "recipe-replacement"}
-            }
+                {old = "log-wood", new = "log-wood-fast", type = "recipe-replacement"},
+            },
         },
         {
             name = "self-generation",
@@ -105,9 +105,9 @@ return {
                 {consumption = -0.50, productivity = 0.5,            speed = 0.5,                type = "module-effects"},
                 {old = "fwf-mk01",    new = "fwf-mk01-with-furnace", type = "recipe-replacement"},
                 {old = "log3",        new = "log3-cheap",            type = "recipe-replacement"},
-                {old = "log6",        new = "log6-cheap",            type = "recipe-replacement"}
-            }
-        }
+                {old = "log6",        new = "log6-cheap",            type = "recipe-replacement"},
+            },
+        },
     },
-    module_category = "tree"
+    module_category = "tree",
 }

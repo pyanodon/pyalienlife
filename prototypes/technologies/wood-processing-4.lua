@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "wood-processing-4",
     icon = "__pycoalprocessinggraphics__/graphics/technology/wood-processing-2.png",
@@ -17,6 +17,6 @@ TECHNOLOGY {
             {"py-science-pack-3",       1},
             {"production-science-pack", 1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

@@ -1,6 +1,6 @@
 local data = py.mod_data.digosaurus --[[@as DigosaursData]]
 
-py.assert_type (
+py.assert_type(
     data,
     "table",
     "ERROR: pY mod data [digosaurus] is invalid"
@@ -13,23 +13,23 @@ py.assert_type(
 )
 
 for creature, creature_data in pairs(data.creatures) do
-    py.assert (
+    py.assert(
         prototypes.entity[creature],
         "ERROR: pY mod data [digosaurus] has invalid creature EntityID: %s",
         creature
     )
-    py.assert_type (
+    py.assert_type(
         creature_data.proxy,
         "string",
         "ERROR: pY mod data [digosaurus] creature [%s] has invalid proxy",
         creature
     )
-    py.assert (
+    py.assert(
         prototypes.entity[creature_data.proxy],
         "ERROR: pY mod data [digosaurus] creature [%s] has invalid proxy EntityID. Entity [%s] does not exist",
         creature, creature_data.proxy
     )
-    py.assert_type (
+    py.assert_type(
         creature_data.mining_bonus,
         {"number", "gtzero"},
         "ERROR: pY mod data [digosaurus] creature [%s] has invalid mining_bonus",
@@ -46,18 +46,18 @@ py.assert_type(
 )
 
 for food, mult in pairs(data.foods) do
-    py.assert_type (
+    py.assert_type(
         food,
         "string",
         "ERROR: pY mod data [digosaurus] has invalid food ItemID",
         food
     )
-    py.assert (
+    py.assert(
         prototypes.item[food],
         "ERROR: pY mod data [digosaurus] has invalid food ItemID. Item [%s] does not exist",
         food
     )
-    py.assert_type (
+    py.assert_type(
         mult,
         {"number", "gtzero"},
         "ERROR: pY mod data [digosaurus] food [%s] has invalid multiplier",
@@ -74,13 +74,13 @@ py.assert_type(
 )
 
 for category in pairs(data.resource_categories) do
-    py.assert_type (
+    py.assert_type(
         category,
         "string",
         "ERROR: pY mod data [digosaurus] has invalid ResourceCategoryID",
         category
     )
-    py.assert (
+    py.assert(
         prototypes.resource_category[category],
         "ERROR: pY mod data [digosaurus] has invalid ResourceCategoryID. ResourceCategory [%s] does not exist",
         category
@@ -96,30 +96,30 @@ py.assert_type(
 )
 
 for site, site_data in pairs(data.dig_sites) do
-    py.assert_type (
+    py.assert_type(
         site,
         "string",
         "ERROR: pY mod data [digosaurus] has invalid site EntityID",
         site
     )
-    py.assert (
+    py.assert(
         prototypes.entity[site],
         "ERROR: pY mod data [digosaurus] has invalid site EntityID. Entity [%s] does not exist",
         site
     )
-    py.assert_type (
+    py.assert_type(
         site_data.mining_range_offsets,
         "table",
         "ERROR: pY mod data [digosaurus] site [%s] has invalid mining_range_offsets",
         site
     )
-    py.assert_type (
+    py.assert_type(
         site_data.spawn_point,
         "table",
         "ERROR: pY mod data [digosaurus] site [%s] has invalid spawn_point",
         site
     )
-    py.assert_type (
+    py.assert_type(
         site_data.mining_range,
         {"number", "gtzero"},
         "ERROR: pY mod data [digosaurus] site [%s] has invalid mining_range",
@@ -129,30 +129,30 @@ for site, site_data in pairs(data.dig_sites) do
         "north",
         "east",
         "south",
-        "west"
+        "west",
     } do
         ---@diagnostic disable-next-line: undefined-field
         local offset = site_data.mining_range_offsets[defines.direction[direction] .. ""]
         ---@diagnostic disable-next-line: undefined-field
         local spawn = site_data.spawn_point[defines.direction[direction] .. ""]
-        py.assert_type (
+        py.assert_type(
             offset,
             "table",
             "ERROR: pY mod data [digosaurus] site [%s] has invalid mining_range_offset [defines.direction.%s]",
             site, direction, offset or "nil"
         )
-        py.assert (
+        py.assert(
             (offset.x and offset.y or offset[1] and offset[2]) and type(offset.x or offset[1]) == "number" and type(offset.y or offset[1]) == "number",
             "ERROR: pY mod data [digosaurus] site [%s] has invalid mining_range_offset [%s]: %s",
             site, direction, serpent.line(offset)
         )
-        py.assert_type (
+        py.assert_type(
             spawn,
             "table",
             "ERROR: pY mod data [digosaurus] site [%s] has invalid spawn_point [defines.direction.%s]",
             site, direction, offset or "nil"
         )
-        py.assert (
+        py.assert(
             (spawn.x and spawn.y or spawn[1] and spawn[2]) and type(spawn.x or spawn[1]) == "number" and type(spawn.y or spawn[1]) == "number",
             "ERROR: pY mod data [digosaurus] site [%s] has invalid spawn_point [%s]: %s",
             site, direction, serpent.line(offset)

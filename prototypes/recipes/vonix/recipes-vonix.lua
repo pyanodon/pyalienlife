@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vonix",
     categories = {"creature-chamber"},
@@ -22,10 +22,10 @@ RECIPE {
     results = {
         {type = "item", name = "vonix", amount = 1},
     },
-    icons = py.composite_icon("vonix", "vonix-codex")
+    icons = py.composite_icon("vonix", "vonix-codex"),
 }:add_unlock("vonix")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vonix-codex",
     categories = {"crafting"},

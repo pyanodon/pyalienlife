@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "incubator-mk01",
     energy_required = 1,
@@ -13,11 +13,11 @@ RECIPE {
         {type = "item", name = "duralumin",       amount = 15},
     },
     results = {
-        {type = "item", name = "incubator-mk01", amount = 1}
-    }
+        {type = "item", name = "incubator-mk01", amount = 1},
+    },
 }:add_unlock("biotech-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "incubator-mk02",
     energy_required = 1,
@@ -34,11 +34,11 @@ RECIPE {
         {type = "item", name = "neuroprocessor",   amount = 15},
     },
     results = {
-        {type = "item", name = "incubator-mk02", amount = 1}
-    }
-}:add_unlock("biotech-machines-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 30}
+        {type = "item", name = "incubator-mk02", amount = 1},
+    },
+}:add_unlock("biotech-machines-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 30}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "incubator-mk03",
     energy_required = 1,
@@ -54,11 +54,11 @@ RECIPE {
         {type = "item", name = "sc-unit",               amount = 15},
     },
     results = {
-        {type = "item", name = "incubator-mk03", amount = 1}
-    }
-}:add_unlock("biotech-machines-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 30}
+        {type = "item", name = "incubator-mk03", amount = 1},
+    },
+}:add_unlock("biotech-machines-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 30}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "incubator-mk04",
     energy_required = 1,
@@ -73,8 +73,8 @@ RECIPE {
         {type = "item", name = "nbfe-alloy",     amount = 50},
     },
     results = {
-        {type = "item", name = "incubator-mk04", amount = 1}
-    }
+        {type = "item", name = "incubator-mk04", amount = 1},
+    },
 }:add_unlock("biotech-machines-mk04")
 
 local function working_visualizations()
@@ -86,8 +86,8 @@ local function working_visualizations()
             height = 163,
             line_length = 14,
             animation_speed = 0.3,
-            shift = {-0.25, -1.624}
-        }
+            shift = {-0.25, -1.624},
+        },
     }}
 end
 
@@ -96,7 +96,7 @@ for i = 1, 4 do
     local icon = "__pyalienlifegraphics__/graphics/icons/incubator-mk0" .. i .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -105,10 +105,10 @@ for i = 1, 4 do
         subgroup = "py-alienlife-buildings-mk0" .. i,
         order = "a",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -130,11 +130,11 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = i
+                pollution = i,
             },
         },
         energy_usage = (600 * i) .. "kW",
-        graphics_set = py.finite_state_machine_working_visualisations {
+        graphics_set = py.finite_state_machine_working_visualisations{
             states = {
                 {
                     name = "idle",
@@ -152,13 +152,13 @@ for i = 1, 4 do
                     name = "active-1",
                     next_active = "lowering",
                     next_inactive = "lowering",
-                    frame_sequence = py.range(23, 99)
+                    frame_sequence = py.range(23, 99),
                 },
                 {
                     name = "lowering",
                     next_active = "idle",
                     next_inactive = "idle",
-                    frame_sequence = py.range(99, 23)
+                    frame_sequence = py.range(99, 23),
                 },
             },
             working_visualisations = working_visualizations(),
@@ -169,7 +169,7 @@ for i = 1, 4 do
                         width = 224,
                         height = 257,
                         frame_count = 1,
-                        shift = {-0.00, -0.15}
+                        shift = {-0.00, -0.15},
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/incubator/off-mask.png",
@@ -177,10 +177,10 @@ for i = 1, 4 do
                         height = 257,
                         frame_count = 1,
                         shift = {-0.00, -0.15},
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
-                }
-            }
+                },
+            },
         },
         fluid_boxes_off_when_no_fluid_recipe = true,
         fluid_boxes = {
@@ -207,7 +207,7 @@ for i = 1, 4 do
         }--]]
     }
 
-    table.insert(data.raw["assembling-machine"][name].graphics_set--[[@cast -?]].working_visualisations--[[@cast -?]], {
+    table.insert(data.raw["assembling-machine"][name].graphics_set --[[@cast -?]].working_visualisations --[[@cast -?]], {
         animation = {
             filename = "__pyalienlifegraphics__/graphics/entity/incubator/cooler.png",
             frame_count = 80,
@@ -222,7 +222,7 @@ for i = 1, 4 do
         constant_speed = true,
     })
 
-    table.insert(data.raw["assembling-machine"][name].graphics_set--[[@cast -?]].working_visualisations--[[@cast -?]], {
+    table.insert(data.raw["assembling-machine"][name].graphics_set --[[@cast -?]].working_visualisations --[[@cast -?]], {
         animation = {
             filename = "__pyalienlifegraphics__/graphics/entity/incubator/smoke.png",
             frame_count = 50,
@@ -231,7 +231,7 @@ for i = 1, 4 do
             line_length = 20,
             animation_speed = 0.5,
             shift = {2.0, -0.556},
-            priority = "high"
+            priority = "high",
         },
         fadeout = true,
         constant_speed = true,

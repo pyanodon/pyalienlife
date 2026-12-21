@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "formic-acid",
     icon = "__pyalienlifegraphics__/graphics/icons/formic-acid.png",
@@ -9,10 +9,10 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alienlife-latex",
-    order = "c"
+    order = "c",
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "formic-acid",
     categories = {"distilator"},

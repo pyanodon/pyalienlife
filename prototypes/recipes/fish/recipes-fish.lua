@@ -3,7 +3,7 @@
 
 ----food----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fish-food-01",
     categories = {"crafting-with-fluid"},
@@ -18,14 +18,14 @@ RECIPE {
         {type = "item",  name = "skin",         amount = 5},
         {type = "item",  name = "fish",         amount = 2},
         {type = "item",  name = "bones",        amount = 5},
-        {type = "fluid", name = "steam",        amount = 100}
+        {type = "fluid", name = "steam",        amount = 100},
     },
     results = {
         {type = "item", name = "fish-food-01", amount = 3},
     },
 }:add_unlock("fish-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fish-food-02",
     categories = {"crafting-with-fluid"},
@@ -80,4 +80,5 @@ RECIPE {
     subgroup = 'py-alienlife-fish',
     order = 'a',
 }:add_unlock("assisted-embryology")
-]] --
+]]
+--

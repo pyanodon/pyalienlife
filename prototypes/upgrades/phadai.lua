@@ -1,20 +1,20 @@
 if data and not yafc_turd_integration then
     RECIPE("energy-drinkb"):replace_category("mixer", "chemistry")
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("Phadai-Dance-Dance-Revolution-1"):copy(),
         RECIPE("Phadai-Dance-Dance-Revolution-2"):copy(),
         RECIPE("Phadai-Dance-Dance-Revolution-3"):copy(),
         RECIPE("Phadai-Dance-Dance-Revolution-4"):copy(),
     } do
         recipe.name = recipe.name .. "-piezoelectric"
-        recipe:add_ingredient {name = "crystallographic-substrate", amount = 2 * i, type = "item"}
-        recipe:add_result {name = "proton-donor", amount = 6 * i, type = "item"}
+        recipe:add_ingredient{name = "crystallographic-substrate", amount = 2 * i, type = "item"}
+        recipe:add_result{name = "proton-donor", amount = 6 * i, type = "item"}
         recipe.main_product = "proton-donor"
         recipe:extend()
     end
 
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("Phadai-Dance-Dance-Revolution-1"):copy(),
         RECIPE("Phadai-Dance-Dance-Revolution-2"):copy(),
         RECIPE("Phadai-Dance-Dance-Revolution-3"):copy(),
@@ -50,8 +50,8 @@ return {
                 {"chemical-science-pack",   1},
                 {"py-science-pack-3",       1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -61,7 +61,7 @@ return {
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
                 {speed = 0.25,         productivity = 0.1,    type = "module-effects"},
-                {old = "energy-drink", new = "energy-drinkb", type = "recipe-replacement"}
+                {old = "energy-drink", new = "energy-drinkb", type = "recipe-replacement"},
             },
         },
         {
@@ -74,7 +74,7 @@ return {
                 {old = "Phadai-Dance-Dance-Revolution-2", new = "Phadai-Dance-Dance-Revolution-2-piezoelectric", type = "recipe-replacement"},
                 {old = "Phadai-Dance-Dance-Revolution-3", new = "Phadai-Dance-Dance-Revolution-3-piezoelectric", type = "recipe-replacement"},
                 {old = "Phadai-Dance-Dance-Revolution-4", new = "Phadai-Dance-Dance-Revolution-4-piezoelectric", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "dubstep-track",
@@ -86,8 +86,8 @@ return {
                 {old = "Phadai-Dance-Dance-Revolution-2", new = "Phadai-Dance-Dance-Revolution-2-dubstep", type = "recipe-replacement"},
                 {old = "Phadai-Dance-Dance-Revolution-3", new = "Phadai-Dance-Dance-Revolution-3-dubstep", type = "recipe-replacement"},
                 {old = "Phadai-Dance-Dance-Revolution-4", new = "Phadai-Dance-Dance-Revolution-4-dubstep", type = "recipe-replacement"},
-            }
-        }
+            },
+        },
     },
-    module_category = "phadai"
+    module_category = "phadai",
 }

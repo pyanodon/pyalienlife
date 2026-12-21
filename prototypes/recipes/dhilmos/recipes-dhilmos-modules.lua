@@ -5,7 +5,7 @@
 --mk02--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dhilmos-mk02",
     categories = {"rc"},
@@ -32,13 +32,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-dhilmos",
-    order = "za"
+    order = "za",
 }:add_unlock("dhilmos-mk02")
 
 --mk03--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dhilmos-mk03",
     categories = {"rc"},
@@ -66,13 +66,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-dhilmos",
-    order = "zb"
+    order = "zb",
 }:add_unlock("dhilmos-mk03")
 
 --mk04--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dhilmos-mk04",
     categories = {"rc"},
@@ -100,14 +100,14 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-dhilmos",
-    order = "zc"
+    order = "zc",
 }:add_unlock("dhilmos-mk04")
 
 
 
 --MK02 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dhilmos-mk02r",
     categories = {"bio-printer"},
@@ -135,10 +135,10 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-dhilmos",
-    order = "za"
+    order = "za",
 }:add_unlock("dhilmos-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-dhilmos-codex",
     categories = {"data-array"},
@@ -156,7 +156,7 @@ RECIPE {
 
 --MK03 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dhilmos-mk03r",
     categories = {"bio-printer"},
@@ -184,11 +184,11 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-dhilmos",
-    order = "za"
-}:add_unlock("dhilmos-mk03"):add_ingredient {type = "fluid", name = "fatty-acids", amount = 50}
+    order = "za",
+}:add_unlock("dhilmos-mk03"):add_ingredient{type = "fluid", name = "fatty-acids", amount = 50}
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-dhilmos-im",
     categories = {"data-array"},
@@ -206,7 +206,7 @@ RECIPE {
 
 --MK04 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dhilmos-mk04r",
     categories = {"bio-printer"},
@@ -235,10 +235,10 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-dhilmos",
-    order = "za"
+    order = "za",
 }:add_unlock("dhilmos-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-dhilmos-ai",
     categories = {"data-array"},

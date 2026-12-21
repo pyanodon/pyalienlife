@@ -4,7 +4,7 @@
 
 --mk02--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fish-mk02",
     categories = {"fish-farm"},
@@ -30,10 +30,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-fish",
-    order = "za"
+    order = "za",
 }:add_unlock("fish-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fish-egg-mk02-breeder",
     categories = {"fish-farm"},
@@ -57,10 +57,10 @@ RECIPE {
         {icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk02.png", icon_size = 64, scale = 0.25, shift = {-7.5, -7.5}},
     },
     subgroup = "py-alienlife-fish",
-    order = "za"
+    order = "za",
 }:add_unlock("fish-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fish-mk02-breeder",
     categories = {"fish-farm"},
@@ -88,12 +88,12 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-fish",
-    order = "za"
+    order = "za",
 }:add_unlock("fish-mk02")
 
 --mk03--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fish-mk03",
     categories = {"fish-farm"},
@@ -119,10 +119,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-fish",
-    order = "zb"
+    order = "zb",
 }:add_unlock("fish-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fish-egg-mk03-breeder",
     categories = {"fish-farm"},
@@ -146,10 +146,10 @@ RECIPE {
         {icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk03.png", icon_size = 64, scale = 0.25, shift = {-7.5, -7.5}},
     },
     subgroup = "py-alienlife-fish",
-    order = "za"
+    order = "za",
 }:add_unlock("fish-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fish-mk03-breeder",
     categories = {"fish-farm"},
@@ -177,12 +177,12 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-fish",
-    order = "za"
+    order = "za",
 }:add_unlock("fish-mk03")
 
 --mk04--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fish-mk04",
     categories = {"fish-farm"},
@@ -209,10 +209,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-fish",
-    order = "zc"
+    order = "zc",
 }:add_unlock("fish-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fish-egg-mk04-breeder",
     categories = {"fish-farm"},
@@ -237,10 +237,10 @@ RECIPE {
         {icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk04.png", icon_size = 64, scale = 0.25, shift = {-7.5, -7.5}},
     },
     subgroup = "py-alienlife-fish",
-    order = "za"
+    order = "za",
 }:add_unlock("fish-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fish-mk04-breeder",
     categories = {"fish-farm"},
@@ -268,5 +268,5 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-fish",
-    order = "za"
+    order = "za",
 }:add_unlock("fish-mk04")

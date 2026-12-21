@@ -97,7 +97,7 @@ py.on_event(defines.events.on_gui_opened, function(event)
         return
     end
 
-    local main_frame = player.gui.relative.add {
+    local main_frame = player.gui.relative.add{
         type = "frame",
         name = "digosaurus_gui",
         caption = {"entity-name.dino-dig-site"},
@@ -105,42 +105,42 @@ py.on_event(defines.events.on_gui_opened, function(event)
         tags = {unit_number = entity.unit_number},
         anchor = {
             gui = defines.relative_gui_type.assembling_machine_gui,
-            position = defines.relative_gui_position.left
-        }
+            position = defines.relative_gui_position.left,
+        },
     }
     main_frame.style.width = 448
 
-    local content_frame = main_frame.add {type = "frame", name = "content_frame", direction = "vertical", style = "inside_shallow_frame_with_padding"}
+    local content_frame = main_frame.add{type = "frame", name = "content_frame", direction = "vertical", style = "inside_shallow_frame_with_padding"}
     content_frame.style.vertically_stretchable = true
-    local content_flow = content_frame.add {type = "flow", name = "content_flow", direction = "vertical"}
+    local content_flow = content_frame.add{type = "flow", name = "content_flow", direction = "vertical"}
     content_flow.style.vertical_spacing = 8
     content_flow.style.margin = {-4, 0, -4, 0}
     content_flow.style.vertical_align = "center"
 
-    local status_flow = content_flow.add {type = "flow", name = "status_flow", direction = "horizontal"}
+    local status_flow = content_flow.add{type = "flow", name = "status_flow", direction = "horizontal"}
     status_flow.style.vertical_align = "center"
     status_flow.style.top_margin = 4
-    local status_sprite = status_flow.add {type = "sprite", name = "status_sprite"}
+    local status_sprite = status_flow.add{type = "sprite", name = "status_sprite"}
     status_sprite.resize_to_sprite = false
     status_sprite.style.size = {16, 16}
-    status_flow.add {type = "label", name = "status_text"}
+    status_flow.add{type = "label", name = "status_text"}
 
-    status_flow.add {type = "empty-widget", style = "py_empty_widget"}
-    status_flow.add {type = "label", name = "consumption"}.style.right_margin = 4
-    local electricity = status_flow.add {type = "progressbar", name = "electricity", style = "electric_satisfaction_progressbar"}
+    status_flow.add{type = "empty-widget", style = "py_empty_widget"}
+    status_flow.add{type = "label", name = "consumption"}.style.right_margin = 4
+    local electricity = status_flow.add{type = "progressbar", name = "electricity", style = "electric_satisfaction_progressbar"}
     electricity.style.horizontally_squashable = true
 
-    local deep_frame_in_shallow_frame = content_flow.add {type = "frame", direction = "vertical", style = "py_nice_frame"}
-    local entity_preview = deep_frame_in_shallow_frame.add {type = "entity-preview", name = "entity_preview", style = "py_entity_preview"}
+    local deep_frame_in_shallow_frame = content_flow.add{type = "frame", direction = "vertical", style = "py_nice_frame"}
+    local entity_preview = deep_frame_in_shallow_frame.add{type = "entity-preview", name = "entity_preview", style = "py_entity_preview"}
     entity_preview.entity = entity
     entity_preview.visible = true
     entity_preview.style.height = 148
 
-    content_flow.add {type = "label", caption = {"digosaurus-gui.food"}, style = "heading_2_label"}
-    local food_flow = content_flow.add {type = "flow", name = "food_flow", direction = "horizontal"}
+    content_flow.add{type = "label", caption = {"digosaurus-gui.food"}, style = "heading_2_label"}
+    local food_flow = content_flow.add{type = "flow", name = "food_flow", direction = "horizontal"}
     for i = 1, #dig_data.food_inventory do
-        local slot = food_flow.add {type = "sprite-button", name = "dig_food_" .. i, style = "inventory_slot"}
-        slot.tags = {unit_number = dig_data.unit_number, i = i}--[[@as Tags]]
+        local slot = food_flow.add{type = "sprite-button", name = "dig_food_" .. i, style = "inventory_slot"}
+        slot.tags = {unit_number = dig_data.unit_number, i = i} --[[@as Tags]]
     end
 
     Digosaurus.update_gui(main_frame)

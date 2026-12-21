@@ -1,6 +1,6 @@
 local tile_count = 529
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yotoi-super-1",
     categories = {"yotoi-farm"},
@@ -14,10 +14,10 @@ RECIPE {
     results = {
         {type = "item", name = "yotoi", amount = tile_count * 1},
     },
-    order = "ya-a-a"
+    order = "ya-a-a",
 }:add_unlock("mega-farm-yotoi")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yotoi-super-2",
     categories = {"yotoi-farm"},
@@ -32,10 +32,10 @@ RECIPE {
     results = {
         {type = "item", name = "yotoi", amount = tile_count * 2},
     },
-    order = "ya-a-b"
+    order = "ya-a-b",
 }:add_unlock("mega-farm-yotoi")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yotoi-super-3",
     categories = {"yotoi-farm"},
@@ -51,10 +51,10 @@ RECIPE {
     results = {
         {type = "item", name = "yotoi", amount = tile_count * 3},
     },
-    order = "ya-a-c"
+    order = "ya-a-c",
 }:add_unlock("mega-farm-yotoi")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yotoi-super-4",
     categories = {"yotoi-farm"},
@@ -70,10 +70,10 @@ RECIPE {
     results = {
         {type = "item", name = "yotoi", amount = tile_count * 4},
     },
-    order = "ya-a-d"
+    order = "ya-a-d",
 }:add_unlock("mega-farm-yotoi")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yotoi-super-5",
     categories = {"yotoi-farm"},
@@ -90,10 +90,10 @@ RECIPE {
     results = {
         {type = "item", name = "yotoi", amount = tile_count * 5},
     },
-    order = "ya-a-e"
+    order = "ya-a-e",
 }:add_unlock("mega-farm-yotoi")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yotoi-super-6",
     categories = {"yotoi-farm"},
@@ -111,10 +111,10 @@ RECIPE {
     results = {
         {type = "item", name = "yotoi", amount = tile_count * 6},
     },
-    order = "ya-a-f"
+    order = "ya-a-f",
 }:add_unlock("mega-farm-yotoi")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yotoi-super-7",
     categories = {"yotoi-farm"},
@@ -133,10 +133,10 @@ RECIPE {
     results = {
         {type = "item", name = "yotoi", amount = tile_count * 7},
     },
-    order = "ya-a-g"
-}:add_unlock("mega-farm-yotoi"):add_ingredient {type = "item", name = "urea", amount = 300}
+    order = "ya-a-g",
+}:add_unlock("mega-farm-yotoi"):add_ingredient{type = "item", name = "urea", amount = 300}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yotoi-super-8",
     categories = {"yotoi-farm"},
@@ -156,10 +156,10 @@ RECIPE {
     results = {
         {type = "item", name = "yotoi", amount = tile_count * 8},
     },
-    order = "ya-a-h"
+    order = "ya-a-h",
 }:add_unlock("mega-farm-yotoi")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yotoi-super-10",
     categories = {"yotoi-farm"},
@@ -179,5 +179,5 @@ RECIPE {
     results = {
         {type = "item", name = "yotoi", amount = tile_count * 10},
     },
-    order = "ya-a-j"
-}:add_unlock("mega-farm-yotoi"):add_ingredient {type = "item", name = "urea", amount = 300}:add_ingredient {type = "item", name = "blood-meal", amount = 120}
+    order = "ya-a-j",
+}:add_unlock("mega-farm-yotoi"):add_ingredient{type = "item", name = "urea", amount = 300}:add_ingredient{type = "item", name = "blood-meal", amount = 120}

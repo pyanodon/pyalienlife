@@ -1,81 +1,81 @@
 ------------------CUB MAKER------------------
 
-py.autorecipes {
-	name = "phagnot-cub",
-	categories = {"rc"},
-	allowed_module_categories = {"phagnot"},
-	main_product = "phagnot-cub",
-	subgroup = "py-alienlife-phagnot",
-	order = "c",
-	number_icons = true,
-	mats =
-	{
-		--logistic
-		{
-			ingredients =
-			{
-				--{name = 'phagnot', amount = 2},
-				{name = "bhoddos",         amount = 3},
-				{name = "yotoi-seeds",     amount = 30},
-				{name = "phagnot-food-01", amount = 2},
-				{name = "bedding",         amount = 1},
-				{name = "water-barrel",    amount = 10, return_barrel = true},
-			}--[[@as data.IngredientPrototype[] ]],
-			results =
-			{
-				{name = "phagnot-cub", amount = 6},
-				--{name = 'manure', amount = 2},
-			}--[[@as data.ProductPrototype[] ]],
-			crafting_speed = 20,
-			tech = "phagnot"
-		},
-		--py
-		{
-			ingredients =
-			{
-				{name = "salt",      amount = 10},
-				{name = "raw-fiber", amount = 15},
-			},
-			results =
-			{
-				{name = "phagnot-cub", add_amount = 2},
-				{name = "manure",      add_amount = 2},
-			},
-			crafting_speed = 18,
-			tech = "phagnot-mk02"
-		},
-		--chem
-		{
-			ingredients =
-			{
-				{name = "phagnot-food-01", remove_item = true},
-				{name = "phagnot-food-02", amount = 2},
-				{name = "salt",            add_amount = 10},
+py.autorecipes{
+    name = "phagnot-cub",
+    categories = {"rc"},
+    allowed_module_categories = {"phagnot"},
+    main_product = "phagnot-cub",
+    subgroup = "py-alienlife-phagnot",
+    order = "c",
+    number_icons = true,
+    mats =
+    {
+        --logistic
+        {
+            ingredients =
+            {
+                --{name = 'phagnot', amount = 2},
+                {name = "bhoddos",         amount = 3},
+                {name = "yotoi-seeds",     amount = 30},
+                {name = "phagnot-food-01", amount = 2},
+                {name = "bedding",         amount = 1},
+                {name = "water-barrel",    amount = 10, return_barrel = true},
+            } --[[@as data.IngredientPrototype[] ]],
+            results =
+            {
+                {name = "phagnot-cub", amount = 6},
+                --{name = 'manure', amount = 2},
+            } --[[@as data.ProductPrototype[] ]],
+            crafting_speed = 20,
+            tech = "phagnot",
+        },
+        --py
+        {
+            ingredients =
+            {
+                {name = "salt",      amount = 10},
+                {name = "raw-fiber", amount = 15},
+            },
+            results =
+            {
+                {name = "phagnot-cub", add_amount = 2},
+                {name = "manure",      add_amount = 2},
+            },
+            crafting_speed = 18,
+            tech = "phagnot-mk02",
+        },
+        --chem
+        {
+            ingredients =
+            {
+                {name = "phagnot-food-01", remove_item = true},
+                {name = "phagnot-food-02", amount = 2},
+                {name = "salt",            add_amount = 10},
 
-			},
-			results =
-			{
-				{name = "phagnot-cub", add_amount = 2},
-				{name = "manure",      add_amount = 2},
-			},
-			crafting_speed = 16,
-			tech = "phagnot-mk03"
-		},
-		--prod
-		{
-			ingredients =
-			{
-				{name = "raw-fiber", add_amount = 15},
-			},
-			results =
-			{
-				{name = "phagnot-cub", add_amount = 2},
-				{name = "manure",      add_amount = 2},
-			},
-			crafting_speed = 14,
-			tech = "phagnot-mk04"
-		},
-	}
+            },
+            results =
+            {
+                {name = "phagnot-cub", add_amount = 2},
+                {name = "manure",      add_amount = 2},
+            },
+            crafting_speed = 16,
+            tech = "phagnot-mk03",
+        },
+        --prod
+        {
+            ingredients =
+            {
+                {name = "raw-fiber", add_amount = 15},
+            },
+            results =
+            {
+                {name = "phagnot-cub", add_amount = 2},
+                {name = "manure",      add_amount = 2},
+            },
+            crafting_speed = 14,
+            tech = "phagnot-mk04",
+        },
+    },
 }
 
 --[[
@@ -186,114 +186,115 @@ py.autorecipes {
 		},
 	}
 }
-]] --
+]]
+--
 
 --raising
 
-py.autorecipes {
-	name = "phagnot",
-	categories = {"phagnot"},
-	main_product = "phagnot",
-	subgroup = "py-alienlife-phagnot",
-	order = "b",
-	number_icons = true,
-	upgrades =
-	{
-		{
-			tech = "bigger-colon",
-			ingredient_changes =
-			{
-				{name = "fiber", amount = 4}
-			},
-			result_changes =
-			{
-				{name = "manure",  add_amount = 4},
-				{name = "phagnot", subtract_percent_amount = 0.1, round_direction = "up"}
-			},
-		},
-		{
-			tech = "explosive-diarrhea",
-			ingredient_changes =
-			{
-				{name = "ethylene-glycol", amount = 100}
-			},
-			result_changes =
-			{
-				{name = "manure",  add_amount = 6},
-				{name = "phagnot", subtract_percent_amount = 0.2, round_direction = "up"}
-			}
-		},
-	},
-	mats =
-	{
-		--logistic
-		{
-			ingredients =
-			{
-				{name = "phagnot-cub",     amount = 6},
-				{name = "bhoddos",         amount = 3},
-				{name = "phagnot-food-01", amount = 1},
-				{name = "water-barrel",    amount = 3, return_barrel = true},
-			}--[[@as data.IngredientPrototype[] ]],
-			results =
-			{
-				{name = "phagnot", amount = 3},
-				--{name = 'manure', amount = 4},
-			}--[[@as data.ProductPrototype[] ]],
-			crafting_speed = 150,
-			tech = "phagnot"
-		},
-		--py
-		{
-			ingredients =
-			{
-				{name = "phagnot-cub", add_amount = 4},
-				{name = "salt",        amount = 3},
-				{name = "raw-fiber",   amount = 10},
-				{name = "bedding",     amount = 1},
-			},
-			results =
-			{
-				{name = "phagnot", add_amount = 3},
-				{name = "manure",  add_amount = 4},
-			},
-			crafting_speed = 130,
-			tech = "phagnot-mk02"
-		},
-		--chem
-		{
-			ingredients =
-			{
-				{name = "phagnot-cub",     add_amount = 4},
-				{name = "phagnot-food-01", remove_item = true},
-				{name = "phagnot-food-02", amount = 1},
-				{name = "salt",            amount = 3},
+py.autorecipes{
+    name = "phagnot",
+    categories = {"phagnot"},
+    main_product = "phagnot",
+    subgroup = "py-alienlife-phagnot",
+    order = "b",
+    number_icons = true,
+    upgrades =
+    {
+        {
+            tech = "bigger-colon",
+            ingredient_changes =
+            {
+                {name = "fiber", amount = 4},
+            },
+            result_changes =
+            {
+                {name = "manure",  add_amount = 4},
+                {name = "phagnot", subtract_percent_amount = 0.1, round_direction = "up"},
+            },
+        },
+        {
+            tech = "explosive-diarrhea",
+            ingredient_changes =
+            {
+                {name = "ethylene-glycol", amount = 100},
+            },
+            result_changes =
+            {
+                {name = "manure",  add_amount = 6},
+                {name = "phagnot", subtract_percent_amount = 0.2, round_direction = "up"},
+            },
+        },
+    },
+    mats =
+    {
+        --logistic
+        {
+            ingredients =
+            {
+                {name = "phagnot-cub",     amount = 6},
+                {name = "bhoddos",         amount = 3},
+                {name = "phagnot-food-01", amount = 1},
+                {name = "water-barrel",    amount = 3, return_barrel = true},
+            } --[[@as data.IngredientPrototype[] ]],
+            results =
+            {
+                {name = "phagnot", amount = 3},
+                --{name = 'manure', amount = 4},
+            } --[[@as data.ProductPrototype[] ]],
+            crafting_speed = 150,
+            tech = "phagnot",
+        },
+        --py
+        {
+            ingredients =
+            {
+                {name = "phagnot-cub", add_amount = 4},
+                {name = "salt",        amount = 3},
+                {name = "raw-fiber",   amount = 10},
+                {name = "bedding",     amount = 1},
+            },
+            results =
+            {
+                {name = "phagnot", add_amount = 3},
+                {name = "manure",  add_amount = 4},
+            },
+            crafting_speed = 130,
+            tech = "phagnot-mk02",
+        },
+        --chem
+        {
+            ingredients =
+            {
+                {name = "phagnot-cub",     add_amount = 4},
+                {name = "phagnot-food-01", remove_item = true},
+                {name = "phagnot-food-02", amount = 1},
+                {name = "salt",            amount = 3},
 
-			},
-			results =
-			{
-				{name = "phagnot", add_amount = 3},
-				{name = "manure",  add_amount = 4},
-			},
-			crafting_speed = 110,
-			tech = "phagnot-mk03"
-		},
-		--prod
-		{
-			ingredients =
-			{
-				{name = "phagnot-cub", add_amount = 4},
-				{name = "raw-fiber",   amount = 10},
-			},
-			results =
-			{
-				{name = "phagnot", add_amount = 3},
-				{name = "manure",  add_amount = 4},
-			},
-			crafting_speed = 90,
-			tech = "phagnot-mk04"
-		},
-	}
+            },
+            results =
+            {
+                {name = "phagnot", add_amount = 3},
+                {name = "manure",  add_amount = 4},
+            },
+            crafting_speed = 110,
+            tech = "phagnot-mk03",
+        },
+        --prod
+        {
+            ingredients =
+            {
+                {name = "phagnot-cub", add_amount = 4},
+                {name = "raw-fiber",   amount = 10},
+            },
+            results =
+            {
+                {name = "phagnot", add_amount = 3},
+                {name = "manure",  add_amount = 4},
+            },
+            crafting_speed = 90,
+            tech = "phagnot-mk04",
+        },
+    },
 }
 
 --[[
@@ -519,4 +520,5 @@ py.autorecipes {
 		},
 	}
 }
-]] --
+]]
+--

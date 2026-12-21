@@ -5,7 +5,7 @@
 --mk02--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "korlex-mk02",
     categories = {"rc"},
@@ -33,13 +33,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-korlex",
-    order = "za"
+    order = "za",
 }:add_unlock("korlex-mk02")
 
 --mk03--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "korlex-mk03",
     categories = {"rc"},
@@ -68,13 +68,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-korlex",
-    order = "zb"
+    order = "zb",
 }:add_unlock("korlex-mk03")
 
 --mk04--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "korlex-mk04",
     categories = {"rc"},
@@ -103,12 +103,12 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-korlex",
-    order = "zc"
+    order = "zc",
 }:add_unlock("korlex-mk04")
 
 --MK02 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "korlex-mk02r",
     categories = {"bio-printer"},
@@ -134,10 +134,10 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-korlex",
-    order = "za"
-}:add_unlock("korlex-mk02"):add_ingredient {type = "fluid", name = "fatty-acids", amount = 20}
+    order = "za",
+}:add_unlock("korlex-mk02"):add_ingredient{type = "fluid", name = "fatty-acids", amount = 20}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-korlex-codex",
     categories = {"data-array"},
@@ -155,7 +155,7 @@ RECIPE {
 
 --MK03 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "korlex-mk03r",
     categories = {"bio-printer"},
@@ -183,11 +183,11 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-korlex",
-    order = "za"
-}:add_unlock("korlex-mk03"):add_ingredient {type = "fluid", name = "fatty-acids", amount = 50}
+    order = "za",
+}:add_unlock("korlex-mk03"):add_ingredient{type = "fluid", name = "fatty-acids", amount = 50}
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-korlex-im",
     categories = {"data-array"},
@@ -205,7 +205,7 @@ RECIPE {
 
 --MK04 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "korlex-mk04r",
     categories = {"bio-printer"},
@@ -233,10 +233,10 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-korlex",
-    order = "za"
-}:add_unlock("korlex-mk04"):add_ingredient {type = "item", name = "mpa", amount = 1}:add_ingredient {type = "fluid", name = "clean-organic-pulp", amount = 50}
+    order = "za",
+}:add_unlock("korlex-mk04"):add_ingredient{type = "item", name = "mpa", amount = 1}:add_ingredient{type = "fluid", name = "clean-organic-pulp", amount = 50}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-korlex-ai",
     categories = {"data-array"},

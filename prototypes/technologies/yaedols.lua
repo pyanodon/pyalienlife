@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "yaedols",
     icon = "__pyalienlifegraphics__/graphics/technology/yaedols.png",
@@ -13,11 +13,11 @@ TECHNOLOGY {
             {"py-science-pack-1",       1},
             {"logistic-science-pack",   1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "yaedols-mk02",
     icon = "__pyalienlifegraphics__/graphics/technology/yaedols-mk02.png",
@@ -33,11 +33,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"py-science-pack-2",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "yaedols-mk03",
     icon = "__pyalienlifegraphics__/graphics/technology/yaedols-mk03.png",
@@ -55,11 +55,11 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"py-science-pack-3",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "yaedols-mk04",
     icon = "__pyalienlifegraphics__/graphics/technology/yaedols-mk04.png",
@@ -79,6 +79,6 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"py-science-pack-4",       1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

@@ -1,22 +1,22 @@
 ---@diagnostic disable: missing-parameter
 local util = require "util"
 
-data:extend {{
+data:extend{{
     type = "collision-layer",
-    name = "caravan_collision_mask"
+    name = "caravan_collision_mask",
 }}
 
 local zoology = data.raw.technology["zoology"]
-zoology.effects--[[@cast -?]][#zoology.effects + 1] = {
+zoology.effects --[[@cast -?]][#zoology.effects + 1] = {
     modifier = true,
-    type = "character-logistic-requests"
+    type = "character-logistic-requests",
 }
-zoology.effects--[[@cast -?]][#zoology.effects + 1] = {
+zoology.effects --[[@cast -?]][#zoology.effects + 1] = {
     modifier = 20,
-    type = "character-logistic-trash-slots"
+    type = "character-logistic-trash-slots",
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "caravan",
     energy_required = 50,
@@ -27,12 +27,12 @@ RECIPE {
         {type = "item",  name = "bio-sample",           amount = 10},
         {type = "item",  name = "moss-gen",             amount = 15},
         {type = "item",  name = "earth-generic-sample", amount = 1},
-        {type = "fluid", name = "water-saline",         amount = 100}
+        {type = "fluid", name = "water-saline",         amount = 100},
     },
-    results = {{type = "item", name = "caravan", amount = 1}}
+    results = {{type = "item", name = "caravan", amount = 1}},
 }:add_unlock("zoology")
 
-ITEM {
+ITEM{
     type = "item-with-tags",
     name = "caravan",
     icon = "__pyalienlifegraphics2__/graphics/icons/caravan.png",
@@ -41,10 +41,10 @@ ITEM {
     order = "a",
     place_result = "caravan",
     stack_size = 1,
-    flags = {"not-stackable"}
+    flags = {"not-stackable"},
 }
 
-data:extend {{
+data:extend{{
     type = "unit",
     tall = true,
     ai_settings = {do_separation = false},
@@ -84,7 +84,7 @@ data:extend {{
                         "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-05.png",
                         "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-06.png",
                         "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-07.png",
-                        "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-08.png"
+                        "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-08.png",
                     },
                     slice = 8,
                     lines_per_file = 8,
@@ -105,7 +105,7 @@ data:extend {{
                         "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-05-mask.png",
                         "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-06-mask.png",
                         "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-07-mask.png",
-                        "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-08-mask.png"
+                        "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-08-mask.png",
                     },
                     slice = 8,
                     tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
@@ -127,7 +127,7 @@ data:extend {{
                         "__pyalienlifegraphics2__/graphics/entity/caravan/sh-caravan-walk-05.png",
                         "__pyalienlifegraphics2__/graphics/entity/caravan/sh-caravan-walk-06.png",
                         "__pyalienlifegraphics2__/graphics/entity/caravan/sh-caravan-walk-07.png",
-                        "__pyalienlifegraphics2__/graphics/entity/caravan/sh-caravan-walk-08.png"
+                        "__pyalienlifegraphics2__/graphics/entity/caravan/sh-caravan-walk-08.png",
                     },
                     slice = 8,
                     lines_per_file = 8,
@@ -140,9 +140,9 @@ data:extend {{
                     --scale = scale,
                     draw_as_shadow = true,
                     flags = {"no-scale"},
-                }
-            }
-        }
+                },
+            },
+        },
     },
     vision_distance = 30,
     movement_speed = 0.1 * 1.4,
@@ -165,7 +165,7 @@ data:extend {{
                     "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-05.png",
                     "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-06.png",
                     "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-07.png",
-                    "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-08.png"
+                    "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-08.png",
                 },
                 slice = 8,
                 lines_per_file = 8,
@@ -186,7 +186,7 @@ data:extend {{
                     "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-05-mask.png",
                     "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-06-mask.png",
                     "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-07-mask.png",
-                    "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-08-mask.png"
+                    "__pyalienlifegraphics2__/graphics/entity/caravan/caravan-walk-08-mask.png",
                 },
                 slice = 8,
                 tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
@@ -208,7 +208,7 @@ data:extend {{
                     "__pyalienlifegraphics2__/graphics/entity/caravan/sh-caravan-walk-05.png",
                     "__pyalienlifegraphics2__/graphics/entity/caravan/sh-caravan-walk-06.png",
                     "__pyalienlifegraphics2__/graphics/entity/caravan/sh-caravan-walk-07.png",
-                    "__pyalienlifegraphics2__/graphics/entity/caravan/sh-caravan-walk-08.png"
+                    "__pyalienlifegraphics2__/graphics/entity/caravan/sh-caravan-walk-08.png",
                 },
                 slice = 8,
                 lines_per_file = 8,
@@ -220,18 +220,18 @@ data:extend {{
                 direction_count = 16,
                 draw_as_shadow = true,
                 flags = {"no-scale"},
-            }
-        }
-    }
+            },
+        },
+    },
 }}
 
-data:extend {{
+data:extend{{
     type = "ammo-category",
     name = "caravan-control",
-    localised_name = ""
+    localised_name = "",
 }}
 
-ITEM {
+ITEM{
     type = "item",
     name = "caravan-control",
     icon = "__pyalienlifegraphics2__/graphics/icons/carrot-on-a-stick.png",
@@ -242,14 +242,14 @@ ITEM {
     flags = {"not-stackable", "only-in-cursor"},
 }
 
-data:extend {
+data:extend{
     {
         type = "virtual-signal",
         icon = "__pyalienlifegraphics2__/graphics/icons/caravan-map-tag-mk01.png",
         name = "caravan-map-tag-mk01",
         subgroup = "py-alienlife-special-creatures",
         icon_size = 64,
-        localised_name = {"virtual-signal-name.caravan-map-tag"}
+        localised_name = {"virtual-signal-name.caravan-map-tag"},
     },
     {
         type = "virtual-signal",
@@ -257,7 +257,7 @@ data:extend {
         name = "caravan-map-tag-mk02",
         subgroup = "py-alienlife-special-creatures",
         icon_size = 64,
-        localised_name = {"virtual-signal-name.caravan-map-tag"}
+        localised_name = {"virtual-signal-name.caravan-map-tag"},
     },
     {
         type = "virtual-signal",
@@ -265,7 +265,7 @@ data:extend {
         name = "caravan-map-tag-mk03",
         subgroup = "py-alienlife-special-creatures",
         icon_size = 64,
-        localised_name = {"virtual-signal-name.caravan-map-tag"}
+        localised_name = {"virtual-signal-name.caravan-map-tag"},
     },
     {
         type = "virtual-signal",
@@ -273,7 +273,7 @@ data:extend {
         name = "no-fuel",
         subgroup = "virtual-signal",
         icon_size = 64,
-        localised_name = {"virtual-signal-name.no-fuel"}
+        localised_name = {"virtual-signal-name.no-fuel"},
     },
     {
         type = "virtual-signal",
@@ -282,7 +282,7 @@ data:extend {
         subgroup = "virtual-signal",
         icon_size = 64,
         hidden = true,
-        localised_name = {"virtual-signal-name.no-food"}
+        localised_name = {"virtual-signal-name.no-food"},
     },
     {
         type = "virtual-signal",
@@ -291,6 +291,6 @@ data:extend {
         subgroup = "virtual-signal",
         icon_size = 64,
         hidden = true,
-        localised_name = {"virtual-signal-name.destination-destroyed"}
+        localised_name = {"virtual-signal-name.destination-destroyed"},
     },
 }

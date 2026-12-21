@@ -1,20 +1,20 @@
 if data then
     local zungror = RECIPE("zungror"):copy("zungror-with-yaedols-codex"):extend()
-    zungror:add_ingredient {name = "yaedols-codex", amount = 6, type = "item"}
+    zungror:add_ingredient{name = "yaedols-codex", amount = 6, type = "item"}
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("zungror-cocoon-1"):copy(),
         RECIPE("zungror-cocoon-2"):copy(),
         RECIPE("zungror-cocoon-3"):copy(),
     } do
         recipe.name = recipe.name .. "-rich-clay"
-        recipe:add_ingredient {name = "rich-clay", amount = 2, type = "item"}
+        recipe:add_ingredient{name = "rich-clay", amount = 2, type = "item"}
         recipe:multiply_result_amount("zungror-cocoon", 2)
         recipe:extend()
     end
 
     local duplicated_spinner = RECIPE("vsk"):copy("vsk-duplicated"):extend()
-    duplicated_spinner.energy_required = duplicated_spinner.energy_required--[[@cast -?]] * 5
+    duplicated_spinner.energy_required = duplicated_spinner.energy_required --[[@cast -?]] * 5
     duplicated_spinner:multiply_result_amount("vsk", 5)
 
     local buffed_fiber = RECIPE("pre-fiber-1"):copy("pre-fiber-1-buffed"):extend()
@@ -65,8 +65,8 @@ return {
                 {"production-science-pack", 1},
                 {"py-science-pack-4",       1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -90,7 +90,7 @@ return {
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
                 {consumption = 5, speed = 5,              type = "module-effects"},
                 {old = "vsk",     new = "vsk-duplicated", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "oviduct-bombardment",
@@ -102,8 +102,8 @@ return {
                 {old = "zungror-raising-1", new = "zungror-raising-1-with-funny-rock", type = "recipe-replacement"},
                 {old = "zungror-raising-2", new = "zungror-raising-2-with-funny-rock", type = "recipe-replacement"},
                 {old = "zungror-raising-3", new = "zungror-raising-3-with-funny-rock", type = "recipe-replacement"},
-            }
-        }
+            },
+        },
     },
-    module_category = "zungror"
+    module_category = "zungror",
 }

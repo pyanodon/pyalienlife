@@ -1,31 +1,31 @@
 if data then
     local recipe = RECIPE("yotoi-seeds"):copy("yotoi-seeds-cold"):extend()
-    recipe:add_ingredient {type = "fluid", name = "cold-air", amount = 30}
-    recipe:add_ingredient {type = "item", name = "yotoi-leaves", amount = 1}
+    recipe:add_ingredient{type = "fluid", name = "cold-air", amount = 30}
+    recipe:add_ingredient{type = "item", name = "yotoi-leaves", amount = 1}
     recipe:multiply_result_amount("yotoi-seeds", 3)
-    recipe.energy_required = recipe.energy_required--[[@cast -?]] * 4
+    recipe.energy_required = recipe.energy_required --[[@cast -?]] * 4
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("yotoi-1"):copy(),
         RECIPE("yotoi-2"):copy(),
         RECIPE("yotoi-3"):copy(),
         RECIPE("yotoi-4"):copy(),
     } do
         recipe.name = recipe.name .. "-free-leaves"
-        recipe:add_ingredient {type = "item", name = "burner-inserter", amount = 1}
-        recipe:add_result {name = "yotoi-leaves", amount = i * 4, type = "item"}
+        recipe:add_ingredient{type = "item", name = "burner-inserter", amount = 1}
+        recipe:add_result{name = "yotoi-leaves", amount = i * 4, type = "item"}
         recipe.main_product = "yotoi-leaves"
         recipe:extend()
     end
 
-    data:extend {
+    data:extend{
         {
             type = "item",
             name = "nutrient",
             icon_size = 64,
             icon = "__pyalienlifegraphics__/graphics/icons/nutrient.png",
             stack_size = 50,
-            subgroup = "py-alienlife-items"
+            subgroup = "py-alienlife-items",
         },
         {
             type = "recipe",
@@ -44,11 +44,11 @@ if data then
                 {type = "item",  name = "controler-mk03",        amount = 1},
                 {type = "item",  name = "polycrystalline-cell",  amount = 12},
                 {type = "item",  name = "processing-unit",       amount = 20},
-            }
-        }
+            },
+        },
     }
 
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("yotoi-2"):copy(),
         RECIPE("yotoi-3"):copy(),
         RECIPE("yotoi-4"):copy(),
@@ -57,22 +57,22 @@ if data then
         RECIPE("yotoi-fruit-4"):copy(),
     } do
         recipe.name = recipe.name .. "-nutrient"
-        local _, amount = recipe:remove_ingredient("fertilizer")--[[@cast amount int]]
-        recipe:add_result {type = "item", name = "fertilizer", amount = amount}
+        local _, amount = recipe:remove_ingredient("fertilizer") --[[@cast amount int]]
+        recipe:add_result{type = "item", name = "fertilizer", amount = amount}
         recipe:add_result_amount("yotoi", 1)
         recipe:add_result_amount("yotoi-fruit", 1)
         recipe.main_product = "fertilizer"
         recipe:extend()
     end
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("yotoi-aloe-orchard-mk01"):copy(),
         RECIPE("yotoi-aloe-orchard-mk02"):copy(),
         RECIPE("yotoi-aloe-orchard-mk03"):copy(),
         RECIPE("yotoi-aloe-orchard-mk04"):copy(),
     } do
         recipe.name = recipe.name .. "-with-nutrient"
-        recipe:add_ingredient {type = "item", name = "nutrient", amount = 2 ^ (i - 1)}
+        recipe:add_ingredient{type = "item", name = "nutrient", amount = 2 ^ (i - 1)}
         recipe:extend()
     end
 end
@@ -101,8 +101,8 @@ return {
                 {"chemical-science-pack",   1},
                 {"py-science-pack-3",       1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -111,7 +111,7 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {old = "yotoi-seeds", new = "yotoi-seeds-cold", type = "recipe-replacement"}
+                {old = "yotoi-seeds", new = "yotoi-seeds-cold", type = "recipe-replacement"},
             },
         },
         {
@@ -124,7 +124,7 @@ return {
                 {old = "yotoi-2", new = "yotoi-2-free-leaves", type = "recipe-replacement"},
                 {old = "yotoi-3", new = "yotoi-3-free-leaves", type = "recipe-replacement"},
                 {old = "yotoi-4", new = "yotoi-4-free-leaves", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "nutrinet",
@@ -143,8 +143,8 @@ return {
                 {old = "yotoi-fruit-2",           new = "yotoi-fruit-2-nutrient",                type = "recipe-replacement"},
                 {old = "yotoi-fruit-3",           new = "yotoi-fruit-3-nutrient",                type = "recipe-replacement"},
                 {old = "yotoi-fruit-4",           new = "yotoi-fruit-4-nutrient",                type = "recipe-replacement"},
-            }
-        }
+            },
+        },
     },
-    module_category = "yotoi"
+    module_category = "yotoi",
 }

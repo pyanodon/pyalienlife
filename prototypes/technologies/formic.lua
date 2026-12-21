@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "formic",
     icon = "__pyalienlifegraphics__/graphics/technology/formic.png",
@@ -13,6 +13,6 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             -- {'py-science-pack-3', 1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

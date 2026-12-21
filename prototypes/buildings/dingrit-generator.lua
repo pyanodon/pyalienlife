@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "generator-2",
     energy_required = 0.5,
@@ -11,14 +11,14 @@ RECIPE {
         {type = "item", name = "dingrits",         amount = 1},
         {type = "item", name = "engine-unit",      amount = 5},
         {type = "item", name = "nbfe-alloy",       amount = 20},
-        {type = "item", name = "iron-gear-wheel",  amount = 40}
+        {type = "item", name = "iron-gear-wheel",  amount = 40},
     },
     results = {
-        {type = "item", name = "generator-2", amount = 1}
-    }
+        {type = "item", name = "generator-2", amount = 1},
+    },
 }:add_unlock("domestication-mk03")
 
-ITEM {
+ITEM{
     type = "item",
     name = "generator-2",
     icon = "__pyalienlifegraphics__/graphics/icons/generator-2.png",
@@ -27,10 +27,10 @@ ITEM {
     subgroup = "py-alienlife-buildings-others",
     order = "a",
     place_result = "generator-2",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "burner-generator",
     name = "generator-2",
     icon = "__pyalienlifegraphics__/graphics/icons/generator-2.png",
@@ -42,8 +42,8 @@ ENTITY {
     resistances = {
         {
             type = "fire",
-            percent = 70
-        }
+            percent = 70,
+        },
     },
     collision_box = {{-3.4, -3.4}, {3.4, 3.4}},
     selection_box = {{-3.5, -3.5}, {3.5, 3.5}},
@@ -58,7 +58,7 @@ ENTITY {
         fuel_inventory_size = 1,
         burnt_inventory_size = 1,
         emissions_per_minute = {
-            pollution = 0
+            pollution = 0,
         },
     },
     max_power_output = "60MW",
@@ -71,7 +71,7 @@ ENTITY {
                 line_length = 16,
                 frame_count = 85,
                 animation_speed = 0.4,
-                shift = util.by_pixel(-48, -16)
+                shift = util.by_pixel(-48, -16),
             },
             {
                 filename = "__pyalienlifegraphics__/graphics/entity/generator-2/a2.png",
@@ -80,7 +80,7 @@ ENTITY {
                 line_length = 16,
                 frame_count = 85,
                 animation_speed = 0.4,
-                shift = util.by_pixel(80, -16)
+                shift = util.by_pixel(80, -16),
             },
             {
                 filename = "__pyalienlifegraphics__/graphics/entity/generator-2/a1.png",
@@ -89,7 +89,7 @@ ENTITY {
                 line_length = 16,
                 frame_count = 85,
                 animation_speed = 0.4,
-                shift = util.by_pixel(-48, -16)
+                shift = util.by_pixel(-48, -16),
             },
             {
                 filename = "__pyalienlifegraphics__/graphics/entity/generator-2/a2.png",
@@ -98,7 +98,7 @@ ENTITY {
                 line_length = 16,
                 frame_count = 85,
                 animation_speed = 0.4,
-                shift = util.by_pixel(80, -16)
+                shift = util.by_pixel(80, -16),
             },
         },
     },
@@ -108,6 +108,6 @@ ENTITY {
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/generator-2.ogg", volume = 0.9},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/generator-2.ogg", volume = 0.3},
-        activity_to_speed_modifiers = {multiplier = 0}
-    }
+        activity_to_speed_modifiers = {multiplier = 0},
+    },
 }

@@ -30,4 +30,4 @@ P = table.merge(P, control_components)
 P = table.merge(P, gui_components)
 P = table.merge(P, schedule_components)
 
-return P--[[@as CaravanImpl]]
+return P --[[@as CaravanImpl]]

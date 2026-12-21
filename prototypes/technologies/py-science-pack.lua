@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "py-science-pack-1",
     icon = "__pyalienlifegraphics2__/graphics/technology/py-science-pack-mk01.png",
@@ -10,12 +10,12 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
         },
-        time = 50
+        time = 50,
     },
-    show_levels_info = false
+    show_levels_info = false,
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "py-science-pack-2",
     icon = "__pyalienlifegraphics2__/graphics/technology/py-science-pack-mk02.png",
@@ -29,12 +29,12 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
         },
-        time = 50
+        time = 50,
     },
-    show_levels_info = false
+    show_levels_info = false,
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "py-science-pack-3",
     icon = "__pyalienlifegraphics2__/graphics/technology/py-science-pack-mk03.png",
@@ -51,12 +51,12 @@ TECHNOLOGY {
             {"py-science-pack-2",       1},
             {"chemical-science-pack",   1},
         },
-        time = 50
+        time = 50,
     },
-    show_levels_info = false
+    show_levels_info = false,
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "py-science-pack-4",
     icon = "__pyalienlifegraphics2__/graphics/technology/py-science-pack-mk04.png",
@@ -76,7 +76,7 @@ TECHNOLOGY {
             {"py-science-pack-3",       1},
             {"production-science-pack", 1},
         },
-        time = 50
+        time = 50,
     },
-    show_levels_info = false
+    show_levels_info = false,
 }

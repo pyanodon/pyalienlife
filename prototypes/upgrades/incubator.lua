@@ -1,6 +1,6 @@
 if data then
     local manure = RECIPE("manure-bacteria"):copy("manure-bacteria-fish"):extend()
-    manure:add_ingredient {name = "fish-hydrolysate", type = "fluid", amount = 5}
+    manure:add_ingredient{name = "fish-hydrolysate", type = "fluid", amount = 5}
     manure:multiply_result_amount("manure-bacteria", 1.5)
 
     local darkness = RECIPE("zogna-bacteria"):copy("zogna-bacteria-darkness"):extend()
@@ -8,8 +8,8 @@ if data then
     darkness.energy_required = 8
 
     local icd = RECIPE("bio-sample"):copy("bio-sample-icd"):extend()
-    icd:add_ingredient {name = "pressured-air", type = "fluid", amount = 50}
-    icd:add_ingredient {name = "pressured-water", type = "fluid", amount = 50}
+    icd:add_ingredient{name = "pressured-air", type = "fluid", amount = 50}
+    icd:add_ingredient{name = "pressured-water", type = "fluid", amount = 50}
     icd.results = {{name = "bio-sample", amount_max = 2, type = "item", amount_min = 1}}
 end
 
@@ -33,8 +33,8 @@ return {
                 {"py-science-pack-1",       1},
                 {"logistic-science-pack",   1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -43,7 +43,7 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {old = "manure-bacteria", new = "manure-bacteria-fish", type = "recipe-replacement"}
+                {old = "manure-bacteria", new = "manure-bacteria-fish", type = "recipe-replacement"},
             },
         },
         {
@@ -52,8 +52,8 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {old = "zogna-bacteria", new = "zogna-bacteria-darkness", type = "recipe-replacement"}
-            }
+                {old = "zogna-bacteria", new = "zogna-bacteria-darkness", type = "recipe-replacement"},
+            },
         },
         {
             name = "icd",
@@ -61,8 +61,8 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {old = "bio-sample", new = "bio-sample-icd", type = "recipe-replacement"}
-            }
-        }
-    }
+                {old = "bio-sample", new = "bio-sample-icd", type = "recipe-replacement"},
+            },
+        },
+    },
 }

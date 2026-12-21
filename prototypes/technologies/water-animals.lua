@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "water-animals-mk01",
     icon = "__pyalienlifegraphics__/graphics/technology/water-animals-mk01.png",
@@ -12,11 +12,11 @@ TECHNOLOGY {
             {"automation-science-pack", 2},
             {"py-science-pack-1",       2},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "water-animals-mk02",
     icon = "__pyalienlifegraphics__/graphics/technology/water-animals-mk02.png",
@@ -33,11 +33,11 @@ TECHNOLOGY {
             {"py-science-pack-2",       1},
             {"chemical-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "water-animals-mk03",
     icon = "__pyalienlifegraphics__/graphics/technology/water-animals-mk03.png",
@@ -55,11 +55,11 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"production-science-pack", 1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "water-animals-mk04",
     icon = "__pyalienlifegraphics__/graphics/technology/water-animals-mk04.png",
@@ -78,6 +78,6 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"utility-science-pack",    1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

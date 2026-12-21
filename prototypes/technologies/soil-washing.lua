@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "soil-washing",
     icon = "__pyalienlifegraphics2__/graphics/technology/washing-soil.png",
@@ -11,6 +11,6 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
         },
-        time = 30
-    }
+        time = 30,
+    },
 }

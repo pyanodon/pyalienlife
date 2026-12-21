@@ -1,7 +1,7 @@
 ---@diagnostic disable: missing-parameter
 local util = require "util"
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "flyavan",
     energy_required = 50,
@@ -22,10 +22,10 @@ RECIPE {
         {type = "fluid", name = "hydrogen",          amount = 500},
         {type = "item",  name = "small-parts-01",    amount = 100},
     },
-    results = {{type = "item", name = "flyavan", amount = 1}}
+    results = {{type = "item", name = "flyavan", amount = 1}},
 }:add_unlock("domestication-mk03")
 
-ITEM {
+ITEM{
     type = "item-with-tags",
     name = "flyavan",
     icon = "__pyalienlifegraphics2__/graphics/icons/flyavan.png",
@@ -34,7 +34,7 @@ ITEM {
     order = "a",
     place_result = "flyavan",
     stack_size = 1,
-    flags = {"not-stackable"}
+    flags = {"not-stackable"},
 }
 
 data:extend
@@ -43,7 +43,7 @@ data:extend
         ai_settings = {do_separation = false, path_resolution_modifier = -1},
         type = "unit",
         tall = true,
-        additional_pastable_entities = {"fluidflyavan","flyavan", "flyavan-turd", "caravan", "caravan-turd", "fluidavan", "fluidavan-turd"},
+        additional_pastable_entities = {"fluidflyavan", "flyavan", "flyavan-turd", "caravan", "caravan-turd", "fluidavan", "fluidavan-turd"},
         name = "flyavan",
         map_color = {1, 1, 1},
         icon = "__pyalienlifegraphics2__/graphics/icons/flyavan.png",
@@ -133,8 +133,8 @@ data:extend
                         direction_count = 16,
                         scale = 0.8,
                         draw_as_shadow = true,
-                    }
-                }
+                    },
+                },
             },
         },
         vision_distance = 0,
@@ -215,9 +215,9 @@ data:extend
                     scale = 0.8,
                     draw_as_shadow = true,
                 },
-            }
+            },
         },
-    }
+    },
     --[[
 	flyavan.add_arthur_die_animation(scale, --small_biter_tint1, small_biter_tint2,
 	{

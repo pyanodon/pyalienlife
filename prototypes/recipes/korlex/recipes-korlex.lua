@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "korlex",
     categories = {"creature-chamber"},
@@ -21,10 +21,10 @@ RECIPE {
     results = {
         {type = "item", name = "korlex", amount = 1},
     },
-    icons = py.composite_icon("korlex", "korlex-codex")
+    icons = py.composite_icon("korlex", "korlex-codex"),
 }:add_unlock("korlex")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "korlex-codex",
     categories = {"crafting"},
@@ -42,7 +42,7 @@ RECIPE {
 }:add_unlock("korlex")
 
 ----food----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "korlex-food-01",
     categories = {"crafting-with-fluid"},
@@ -65,7 +65,7 @@ RECIPE {
     },
 }:add_unlock("korlex"):replace_ingredient("wood-seeds", "kicalk-seeds")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "korlex-food-02",
     categories = {"crafting-with-fluid"},
@@ -88,7 +88,7 @@ RECIPE {
     results = {
         {type = "item", name = "korlex-food-02", amount = 6},
     },
-}:add_unlock("korlex-mk03"):add_ingredient {type = "item", name = "fiberboard", amount = 2}
+}:add_unlock("korlex-mk03"):add_ingredient{type = "item", name = "fiberboard", amount = 2}
 
 ---breeding---
 
@@ -135,7 +135,8 @@ RECIPE {
     subgroup = 'py-alienlife-korlex',
     order = 'a',
 }:add_unlock("growth-hormone")
-]] --
+]]
+--
 ----adverse products----
 
 
@@ -144,7 +145,7 @@ RECIPE {
 
 
 ---caged---
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "caged-korlex",
     categories = {"crafting"},
@@ -159,7 +160,7 @@ RECIPE {
     },
 }:add_unlock("korlex")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "uncaged-korlex",
     categories = {"crafting"},

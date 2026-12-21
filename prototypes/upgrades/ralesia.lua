@@ -1,12 +1,12 @@
 if data then
-    data:extend {
+    data:extend{
         {
             name = "paper-towel",
             type = "item",
             stack_size = 50,
             subgroup = "py-alienlife-items",
             icon = "__pyalienlifegraphics__/graphics/icons/paper-towel.png",
-            icon_size = 64
+            icon_size = 64,
         },
         {
             name = "paper-towel",
@@ -20,24 +20,24 @@ if data then
                 {name = "hot-air",   type = "fluid", amount = 25},
             },
             results = {{type = "item", name = "paper-towel", amount = 4}},
-        }
+        },
     }
 
-    RECIPE("ralesia-seeds"):copy("ralesia-seeds-paper-towel"):extend():add_ingredient {type = "item", name = "paper-towel", amount = 1}:multiply_result_amount("ralesia-seeds", 2).energy_required = 3
+    RECIPE("ralesia-seeds"):copy("ralesia-seeds-paper-towel"):extend():add_ingredient{type = "item", name = "paper-towel", amount = 1}:multiply_result_amount("ralesia-seeds", 2).energy_required = 3
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("ralesia-plantation-mk01"):copy(),
         RECIPE("ralesia-plantation-mk02"):copy(),
         RECIPE("ralesia-plantation-mk03"):copy(),
         RECIPE("ralesia-plantation-mk04"):copy(),
     } do
         recipe.name = recipe.name .. "-with-ceramic"
-        recipe:add_ingredient {name = "mirror-mk0" .. i, amount = 50 * i, type = "item"}
+        recipe:add_ingredient{name = "mirror-mk0" .. i, amount = 50 * i, type = "item"}
         recipe:extend()
     end
 
-    local fluidbox_indexs = {2, 2, 1, 1}--[[@as int[] ]]
-    for i, recipe in pairs {
+    local fluidbox_indexs = {2, 2, 1, 1} --[[@as int[] ]]
+    for i, recipe in pairs{
         RECIPE("ralesia-1"):copy(),
         RECIPE("ralesia-2"):copy(),
         RECIPE("ralesia-3"):copy(),
@@ -46,8 +46,8 @@ if data then
         recipe.name = recipe.name .. "-hydrogen-burn"
         recipe:remove_ingredient("water")
         local _, old_hydrogen = recipe:remove_ingredient("hydrogen")
-        recipe:add_ingredient {name = "hydrogen", amount = old_hydrogen + 50, type = "fluid", fluidbox_index = fluidbox_indexs[i]}
-        recipe:add_result {name = "helium", type = "fluid", amount = i * 2}
+        recipe:add_ingredient{name = "hydrogen", amount = old_hydrogen + 50, type = "fluid", fluidbox_index = fluidbox_indexs[i]}
+        recipe:add_result{name = "helium", type = "fluid", amount = i * 2}
         recipe.main_product = "helium"
         recipe:extend()
     end
@@ -76,8 +76,8 @@ return {
                 {"py-science-pack-2",       1},
                 {"chemical-science-pack",   1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -87,7 +87,7 @@ return {
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
                 {recipe = "paper-towel", type = "unlock-recipe"},
-                {old = "ralesia-seeds",  new = "ralesia-seeds-paper-towel", type = "recipe-replacement"}
+                {old = "ralesia-seeds",  new = "ralesia-seeds-paper-towel", type = "recipe-replacement"},
             },
         },
         {
@@ -101,7 +101,7 @@ return {
                 {old = "ralesia-plantation-mk02", new = "ralesia-plantation-mk02-with-ceramic", type = "recipe-replacement"},
                 {old = "ralesia-plantation-mk03", new = "ralesia-plantation-mk03-with-ceramic", type = "recipe-replacement"},
                 {old = "ralesia-plantation-mk04", new = "ralesia-plantation-mk04-with-ceramic", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "h2-recycle",
@@ -113,8 +113,8 @@ return {
                 {old = "ralesia-2", new = "ralesia-2-hydrogen-burn", type = "recipe-replacement"},
                 {old = "ralesia-3", new = "ralesia-3-hydrogen-burn", type = "recipe-replacement"},
                 {old = "ralesia-4", new = "ralesia-4-hydrogen-burn", type = "recipe-replacement"},
-            }
-        }
+            },
+        },
     },
-    module_category = "ralesia"
+    module_category = "ralesia",
 }

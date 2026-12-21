@@ -1,5 +1,5 @@
 if data then
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "naphtha-arqad",
         enabled = false,
@@ -9,16 +9,16 @@ if data then
             {type = "fluid", name = "high-distillate", amount = 100},
             {type = "fluid", name = "pitch",           amount = 50},
             {type = "fluid", name = "natural-gas",     amount = 5},
-            {type = "item",  name = "arqad-maggot",    amount = 10, ignored_by_stats = 10}
+            {type = "item",  name = "arqad-maggot",    amount = 10, ignored_by_stats = 10},
         },
         results = {
             {type = "fluid", name = "naphtha",              amount = 650},
             {type = "fluid", name = "condensed-distillate", amount = 50},
-            {type = "item",  name = "arqad-maggot",         amount_min = 10, amount_max = 11, ignored_by_productivity = 10, ignored_by_stats = 10}
+            {type = "item",  name = "arqad-maggot",         amount_min = 10, amount_max = 11, ignored_by_productivity = 10, ignored_by_stats = 10},
         },
-        main_product = "naphtha"
+        main_product = "naphtha",
     }
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "carbon-black-phytoplankton",
         enabled = false,
@@ -28,7 +28,7 @@ if data then
             {type = "item",  name = "biomass",       amount = 1},
             {type = "item",  name = "dried-meat",    amount = 8},
             {type = "fluid", name = "phytoplankton", amount = 40, ignored_by_stats = 40},
-            {type = "fluid", name = "water-saline",  amount = 10}
+            {type = "fluid", name = "water-saline",  amount = 10},
         },
         results = {
             {type = "fluid", name = "phytoplankton", amount = 45, fluidbox_index = 1, ignored_by_stats = 40, ignored_by_productivity = 40},
@@ -36,9 +36,9 @@ if data then
             {type = "item",  name = "carbon-black",  amount = 20},
             {type = "item",  name = "kerogen",       amount = 10},
         },
-        main_product = "carbon-black"
+        main_product = "carbon-black",
     }
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "nanofibrils-xyhiphoe",
         enabled = false,
@@ -55,9 +55,9 @@ if data then
             {type = "item",  name = "dried-biomass", amount = 1},
             {type = "fluid", name = "waste-water",   amount = 100},
         },
-        main_product = "nanofibrils"
+        main_product = "nanofibrils",
     }
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "filtration-media-2-nanofibril-turd",
         categories = {"crafting"},
@@ -72,7 +72,7 @@ if data then
         results = {
             {type = "item", name = "filtration-media", amount = 150},
         },
-    }:add_ingredient {type = "item", name = "micro-fiber", amount = 15}
+    }:add_ingredient{type = "item", name = "micro-fiber", amount = 15}
 end
 
 return {
@@ -97,8 +97,8 @@ return {
                 {"chemical-science-pack",   1},
                 {"py-science-pack-3",       1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -107,7 +107,7 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {recipe = "naphtha-arqad", type = "unlock-recipe"}
+                {recipe = "naphtha-arqad", type = "unlock-recipe"},
             },
         },
         {
@@ -116,8 +116,8 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {recipe = "carbon-black-phytoplankton", type = "unlock-recipe"}
-            }
+                {recipe = "carbon-black-phytoplankton", type = "unlock-recipe"},
+            },
         },
         {
             name = "resonant",
@@ -127,7 +127,7 @@ return {
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
                 {recipe = "nanofibrils-xyhiphoe", type = "unlock-recipe"},
                 {old = "filtration-media-2",      new = "filtration-media-2-nanofibril-turd", type = "recipe-replacement"},
-            }
-        }
-    }
+            },
+        },
+    },
 }

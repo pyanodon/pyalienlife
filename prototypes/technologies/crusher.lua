@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "crusher-2",
     icon = "__pycoalprocessinggraphics__/graphics/technology/crusher.png",
@@ -10,8 +10,8 @@ TECHNOLOGY {
         count = 25,
         ingredients = {
             {"automation-science-pack", 3},
-            {"py-science-pack-1",       1}
+            {"py-science-pack-1",       1},
         },
-        time = 55
-    }
+        time = 55,
+    },
 }

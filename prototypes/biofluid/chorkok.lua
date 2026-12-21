@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "chorkok",
     energy_required = 120,
@@ -16,11 +16,11 @@ RECIPE {
         {type = "fluid", name = "fetal-serum",            amount = 100},
     },
     results = {
-        {type = "item", name = "chorkok", amount = 1}
-    }
-}:add_unlock {"biofluid-mk03"}
+        {type = "item", name = "chorkok", amount = 1},
+    },
+}:add_unlock{"biofluid-mk03"}
 
-ITEM {
+ITEM{
     type = "item",
     name = "chorkok",
     icon = "__pyalienlifegraphics2__/graphics/icons/chorkok.png",
@@ -29,10 +29,10 @@ ITEM {
     subgroup = "py-alienlife-biofluid-network",
     order = "z",
     place_result = "chorkok",
-    stack_size = 10
+    stack_size = 10,
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "earth-bat-sample",
     energy_required = 300,
@@ -44,11 +44,11 @@ RECIPE {
         {type = "item", name = "bat-codex",            amount = 1},
     },
     results = {
-        {type = "item", name = "earth-bat-sample", amount = 1}
-    }
-}:add_unlock {"biofluid-mk03"}
+        {type = "item", name = "earth-bat-sample", amount = 1},
+    },
+}:add_unlock{"biofluid-mk03"}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bat-codex",
     categories = {"crafting"},
@@ -62,7 +62,7 @@ RECIPE {
     results = {
         {type = "item", name = "bat-codex", amount = 2},
     },
-}:add_unlock {"biofluid-mk03"}:add_ingredient {type = "item", name = "intelligent-unit", amount = 1}
+}:add_unlock{"biofluid-mk03"}:add_ingredient{type = "item", name = "intelligent-unit", amount = 1}
 
 local animation = {
     layers = {
@@ -75,7 +75,7 @@ local animation = {
             frame_count = 25,
             shift = util.by_pixel(39.5, 23.75),
             draw_as_shadow = true,
-            direction_count = 16
+            direction_count = 16,
         },
         {
             filename = "__pyalienlifegraphics2__/graphics/entity/bots/chorkok/carry.png",
@@ -86,8 +86,8 @@ local animation = {
             frame_count = 25,
             shift = util.by_pixel(0, 0),
             direction_count = 16,
-        }
-    }
+        },
+    },
 }
 
 ---@as data.UnitPrototype
@@ -115,7 +115,7 @@ local unit = {
         cooldown = 0,
         ammo_category = "melee",
         ammo_type = _G.make_unit_melee_ammo_type(0),
-        animation = animation
+        animation = animation,
     },
     vision_distance = 0,
     movement_speed = 0.3,
@@ -129,13 +129,13 @@ local unit = {
     working_sound = {
         aggregation = {
             max_count = 2,
-            remove = true
+            remove = true,
         },
         filename = "__pyalienlifegraphics3__/sounds/ocula-walk.ogg",
-        volume = 0.4
+        volume = 0.4,
     },
     map_color = {0, 0.5, 0},
-    selection_priority = 51
+    selection_priority = 51,
 }
 
-data:extend {unit}
+data:extend{unit}

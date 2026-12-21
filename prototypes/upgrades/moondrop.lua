@@ -1,5 +1,5 @@
 if data then
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("moondrop-1"):copy(),
         RECIPE("moondrop-2"):copy(),
         RECIPE("moondrop-3"):copy(),
@@ -7,9 +7,9 @@ if data then
         RECIPE("moondrop-5"):copy(),
     } do
         recipe.name = recipe.name .. "-cu"
-        recipe:add_ingredient {name = "copper-ore", amount = 10, type = "item"}
+        recipe:add_ingredient{name = "copper-ore", amount = 10, type = "item"}
         recipe:multiply_result_amount("moondrop", 2)
-        recipe.energy_required = math.ceil(recipe.energy_required--[[@cast -?]] * 0.5)
+        recipe.energy_required = math.ceil(recipe.energy_required --[[@cast -?]] * 0.5)
         recipe:remove_ingredient("hydrogen")
         recipe:remove_ingredient("biomass")
         recipe:remove_ingredient("fertilizer")
@@ -19,7 +19,7 @@ if data then
         recipe:extend()
     end
 
-    data:extend {{
+    data:extend{{
         name = "methane-co2-with-lamp",
         energy_required = 2,
         ingredients = {
@@ -34,17 +34,17 @@ if data then
         categories = {"moon"},
         enabled = false,
         type = "recipe",
-        main_product = "methane"
+        main_product = "methane",
     }}
 
-    data:extend {{
+    data:extend{{
         name = "moondrop-co2",
         results = {{type = "fluid", amount = 200, name = "carbon-dioxide", fluidbox_index = 1}},
         energy_required = 5,
         ingredients = {},
         categories = {"moon"},
         enabled = false,
-        type = "recipe"
+        type = "recipe",
     }}
 end
 
@@ -66,8 +66,8 @@ return {
             ingredients = {
                 {"automation-science-pack", 1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -91,7 +91,7 @@ return {
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
                 {productivity = 0.35,              speed = -0.5,          type = "module-effects"},
                 {recipe = "methane-co2-with-lamp", type = "unlock-recipe"},
-            }
+            },
         },
         {
             name = "carbon-capture",
@@ -100,9 +100,9 @@ return {
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
                 {consumption = 2,         speed = 0.5,           type = "module-effects"},
-                {recipe = "moondrop-co2", type = "unlock-recipe"}
-            }
-        }
+                {recipe = "moondrop-co2", type = "unlock-recipe"},
+            },
+        },
     },
-    module_category = "moondrop"
+    module_category = "moondrop",
 }

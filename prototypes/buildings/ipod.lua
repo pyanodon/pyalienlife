@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ipod",
     energy_required = 1,
@@ -10,14 +10,14 @@ RECIPE {
         {type = "item", name = "duralumin",          amount = 50},
         {type = "item", name = "electronic-circuit", amount = 30},
         {type = "item", name = "iron-gear-wheel",    amount = 50},
-        {type = "item", name = "iron-plate",         amount = 1}
+        {type = "item", name = "iron-plate",         amount = 1},
     },
     results = {
-        {type = "item", name = "ipod", amount = 1}
-    }
+        {type = "item", name = "ipod", amount = 1},
+    },
 }:add_unlock("domestication-mk02")
 
-ITEM {
+ITEM{
     type = "item",
     name = "ipod",
     icon = "__pyalienlifegraphics__/graphics/icons/eye-pod.png",
@@ -26,10 +26,10 @@ ITEM {
     subgroup = "py-alienlife-buildings-others",
     order = "c",
     place_result = "ipod",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "container",
     name = "ipod",
     icon = "__pyalienlifegraphics__/graphics/icons/eye-pod.png",
@@ -57,6 +57,6 @@ ENTITY {
                 height = 96,
                 --shift = util.by_pixel(0.5, -2),
             },
-        }
-    }
+        },
+    },
 }

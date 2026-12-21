@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arqad-hive-mk01",
     energy_required = 0.5,
@@ -13,11 +13,11 @@ RECIPE {
         {type = "item", name = "pipe",                   amount = 20},
     },
     results = {
-        {type = "item", name = "arqad-hive-mk01", amount = 1}
-    }
+        {type = "item", name = "arqad-hive-mk01", amount = 1},
+    },
 }:add_unlock("arqad")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arqad-hive-mk02",
     energy_required = 0.5,
@@ -34,11 +34,11 @@ RECIPE {
         {type = "item", name = "neuroprocessor",  amount = 20},
     },
     results = {
-        {type = "item", name = "arqad-hive-mk02", amount = 1}
-    }
+        {type = "item", name = "arqad-hive-mk02", amount = 1},
+    },
 }:add_unlock("land-animals-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arqad-hive-mk03",
     energy_required = 0.5,
@@ -55,11 +55,11 @@ RECIPE {
         {type = "item", name = "molybdenum-plate",     amount = 20},
     },
     results = {
-        {type = "item", name = "arqad-hive-mk03", amount = 1}
-    }
+        {type = "item", name = "arqad-hive-mk03", amount = 1},
+    },
 }:add_unlock("land-animals-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arqad-hive-mk04",
     energy_required = 0.5,
@@ -72,8 +72,8 @@ RECIPE {
         {type = "item", name = "metallic-glass",        amount = 10},
     },
     results = {
-        {type = "item", name = "arqad-hive-mk04", amount = 1}
-    }
+        {type = "item", name = "arqad-hive-mk04", amount = 1},
+    },
 }:add_unlock("land-animals-mk04")
 
 local FULL_CRAFTING_SPEED = 1.5 -- crafting speed when full of mk01 modules
@@ -84,7 +84,7 @@ for i = 1, 4 do
     local icon_size = 64
     local MODULE_SLOTS = 10 * i
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -93,10 +93,10 @@ for i = 1, 4 do
         subgroup = "py-alienlife-farm-buildings-mk0" .. i,
         order = "d",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -118,7 +118,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 2 * i
+                pollution = 2 * i,
             },
         },
         energy_usage = i .. "MW",
@@ -137,8 +137,8 @@ for i = 1, 4 do
                         height = 128,
                         line_length = 12,
                         animation_speed = 0.3,
-                        priority = "medium"
-                    }
+                        priority = "medium",
+                    },
                 },
                 --PULSE
                 {
@@ -153,8 +153,8 @@ for i = 1, 4 do
                         height = 192,
                         line_length = 5,
                         animation_speed = 0.25,
-                        priority = "medium"
-                    }
+                        priority = "medium",
+                    },
                 },
                 --BEES
                 {
@@ -169,8 +169,8 @@ for i = 1, 4 do
                         height = 512,
                         line_length = 64,
                         animation_speed = 0.4,
-                        priority = "medium"
-                    }
+                        priority = "medium",
+                    },
                 },
                 {
                     north_position = util.by_pixel(-144, -64),
@@ -184,8 +184,8 @@ for i = 1, 4 do
                         height = 512,
                         line_length = 64,
                         animation_speed = 0.4,
-                        priority = "medium"
-                    }
+                        priority = "medium",
+                    },
                 },
                 {
                     north_position = util.by_pixel(-112, -64),
@@ -199,8 +199,8 @@ for i = 1, 4 do
                         height = 512,
                         line_length = 64,
                         animation_speed = 0.4,
-                        priority = "medium"
-                    }
+                        priority = "medium",
+                    },
                 },
                 {
                     north_position = util.by_pixel(-80, -64),
@@ -214,8 +214,8 @@ for i = 1, 4 do
                         height = 512,
                         line_length = 64,
                         animation_speed = 0.4,
-                        priority = "medium"
-                    }
+                        priority = "medium",
+                    },
                 },
                 {
                     north_position = util.by_pixel(-48, -64),
@@ -229,8 +229,8 @@ for i = 1, 4 do
                         height = 512,
                         line_length = 64,
                         animation_speed = 0.4,
-                        priority = "medium"
-                    }
+                        priority = "medium",
+                    },
                 },
                 {
                     north_position = util.by_pixel(-16, -64),
@@ -244,8 +244,8 @@ for i = 1, 4 do
                         height = 512,
                         line_length = 64,
                         animation_speed = 0.4,
-                        priority = "medium"
-                    }
+                        priority = "medium",
+                    },
                 },
                 {
                     north_position = util.by_pixel(16, -64),
@@ -259,8 +259,8 @@ for i = 1, 4 do
                         height = 512,
                         line_length = 64,
                         animation_speed = 0.4,
-                        priority = "medium"
-                    }
+                        priority = "medium",
+                    },
                 },
                 {
                     north_position = util.by_pixel(48, -64),
@@ -274,8 +274,8 @@ for i = 1, 4 do
                         height = 512,
                         line_length = 64,
                         animation_speed = 0.4,
-                        priority = "medium"
-                    }
+                        priority = "medium",
+                    },
                 },
                 {
                     north_position = util.by_pixel(80, -64),
@@ -289,8 +289,8 @@ for i = 1, 4 do
                         height = 512,
                         line_length = 64,
                         animation_speed = 0.4,
-                        priority = "medium"
-                    }
+                        priority = "medium",
+                    },
                 },
                 {
                     north_position = util.by_pixel(112, -64),
@@ -304,8 +304,8 @@ for i = 1, 4 do
                         height = 512,
                         line_length = 64,
                         animation_speed = 0.4,
-                        priority = "medium"
-                    }
+                        priority = "medium",
+                    },
                 },
                 {
                     north_position = util.by_pixel(144, -64),
@@ -319,8 +319,8 @@ for i = 1, 4 do
                         height = 512,
                         line_length = 64,
                         animation_speed = 0.4,
-                        priority = "medium"
-                    }
+                        priority = "medium",
+                    },
                 },
                 {
                     north_position = util.by_pixel(176, -64),
@@ -334,8 +334,8 @@ for i = 1, 4 do
                         height = 512,
                         line_length = 64,
                         animation_speed = 0.4,
-                        priority = "medium"
-                    }
+                        priority = "medium",
+                    },
                 },
                 --DOMO
                 {
@@ -348,9 +348,9 @@ for i = 1, 4 do
                         frame_count = 1,
                         width = 384,
                         height = 480,
-                        priority = "extra-high"
-                    }
-                }
+                        priority = "extra-high",
+                    },
+                },
             },
             animation = {
                 layers = {
@@ -370,7 +370,7 @@ for i = 1, 4 do
                         frame_count = 1,
                         shift = util.by_pixel(0, -32),
                         priority = "low",
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     --DOME
                     {
@@ -381,13 +381,13 @@ for i = 1, 4 do
                         shift = util.by_pixel(0, -64),
                         priority = "low",
                     },
-                }
+                },
             },
         },
         impact_category = "metal-large",
         working_sound = {
             sound = {filename = "__pyalienlifegraphics3__/sounds/arqad-hive.ogg", volume = 0.85},
             idle_sound = {filename = "__pyalienlifegraphics3__/sounds/arqad-hive.ogg", volume = 0.3},
-        }
+        },
     }
 end

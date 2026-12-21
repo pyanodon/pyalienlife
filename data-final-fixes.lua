@@ -422,7 +422,7 @@ local mod_cats = {
     "fawogae",
     "moondrop",
     "cottongut",
-    "guar"
+    "guar",
 }
 
 -- MOUNTS
@@ -433,7 +433,7 @@ local allowed_equipment = {
     "belt-immunity-equipment",
     "energy-shield-equipment",
     "movement-bonus-equipment",
-    "roboport-equipment"
+    "roboport-equipment",
 }
 for _, equipments in pairs(allowed_equipment) do
     for _, equipment in pairs(data.raw[equipments]) do

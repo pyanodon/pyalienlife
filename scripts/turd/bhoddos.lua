@@ -16,12 +16,12 @@ py.register_on_nth_tick(UPDATE_RATE, "bhoddos-turd-update", "pyal", function()
                     if math.random(probability) == 69 then
                         table.insert(exploded_cultures, culture)
                         culture.destructible = false
-                        culture.surface.create_entity {
+                        culture.surface.create_entity{
                             name = "atomic-rocket",
                             position = culture.position,
                             target = culture,
                             speed = 1,
-                            max_range = 0.1
+                            max_range = 0.1,
                         }
                     end
                 end
@@ -45,9 +45,9 @@ end)
 local radius = 76 / 2
 
 local function draw_circle(entity, player)
-    storage.bhoddos_circles[player] = rendering.draw_circle {
+    storage.bhoddos_circles[player] = rendering.draw_circle{
         draw_on_ground = true, color = {r = 100, g = 53.3, b = 0, a = 0.5}, radius = radius,
-        target = entity, filled = true, surface = entity.surface
+        target = entity, filled = true, surface = entity.surface,
     }.id
 end
 

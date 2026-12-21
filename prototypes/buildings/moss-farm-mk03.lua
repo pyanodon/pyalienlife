@@ -1,6 +1,6 @@
 local MODULE_SLOTS = 45
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "moss-farm-mk03",
     energy_required = 1,
@@ -11,14 +11,14 @@ RECIPE {
         {type = "item", name = "plastic-bar",          amount = 100},
         {type = "item", name = "nichrome",             amount = 50},
         {type = "item", name = "electric-engine-unit", amount = 30},
-        {type = "item", name = "processing-unit",      amount = 25}
+        {type = "item", name = "processing-unit",      amount = 25},
     },
     results = {
-        {type = "item", name = "moss-farm-mk03", amount = 1}
-    }
-}:add_unlock("botany-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 30}
+        {type = "item", name = "moss-farm-mk03", amount = 1},
+    },
+}:add_unlock("botany-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 30}
 
-ITEM {
+ITEM{
     type = "item",
     name = "moss-farm-mk03",
     icon = "__pyalienlifegraphics__/graphics/icons/moss-farm-mk03.png",
@@ -27,10 +27,10 @@ ITEM {
     subgroup = "py-alienlife-farm-buildings-mk03",
     order = "e",
     place_result = "moss-farm-mk03",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "moss-farm-mk03",
     icon = "__pyalienlifegraphics__/graphics/icons/moss-farm-mk03.png",
@@ -53,7 +53,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = -35
+            pollution = -35,
         },
     },
     energy_usage = "600kW",
@@ -68,7 +68,7 @@ ENTITY {
                     line_length = 10,
                     frame_count = 120,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(0, 80)
+                    shift = util.by_pixel(0, 80),
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/moss-farm/a1.png",
@@ -77,7 +77,7 @@ ENTITY {
                     line_length = 20,
                     frame_count = 120,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(-64, -64)
+                    shift = util.by_pixel(-64, -64),
                 },
 
                 {
@@ -88,7 +88,7 @@ ENTITY {
                     frame_count = 120,
                     animation_speed = 0.4,
                     shift = util.by_pixel(-64, -64),
-                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0}
+                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/moss-farm/a2.png",
@@ -97,7 +97,7 @@ ENTITY {
                     line_length = 20,
                     frame_count = 120,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(0, -64)
+                    shift = util.by_pixel(0, -64),
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/moss-farm/mask-2.png",
@@ -107,7 +107,7 @@ ENTITY {
                     frame_count = 120,
                     animation_speed = 0.4,
                     shift = util.by_pixel(0, -64),
-                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0}
+                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/moss-farm/a3.png",
@@ -116,7 +116,7 @@ ENTITY {
                     line_length = 20,
                     frame_count = 120,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(64, -64)
+                    shift = util.by_pixel(64, -64),
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/moss-farm/mask-3.png",
@@ -126,7 +126,7 @@ ENTITY {
                     frame_count = 120,
                     animation_speed = 0.4,
                     shift = util.by_pixel(64, -64),
-                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0}
+                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics2__/graphics/entity/moss-farm/sh.png",
@@ -136,9 +136,9 @@ ENTITY {
                     frame_count = 120,
                     draw_as_shadow = true,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(96, -10)
+                    shift = util.by_pixel(96, -10),
                 },
-            }
+            },
         },
     },
 
@@ -150,33 +150,33 @@ ENTITY {
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {1.5, -2.5}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {1.5, -2.5}, direction = defines.direction.north}},
         },
         {
             production_type = "input",
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {-1.5, -2.5}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {-1.5, -2.5}, direction = defines.direction.north}},
         },
         {
             production_type = "output",
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {1.5, 2.5}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "output", position = {1.5, 2.5}, direction = defines.direction.south}},
         },
         {
             production_type = "output",
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {-1.5, 2.5}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "output", position = {-1.5, 2.5}, direction = defines.direction.south}},
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/moss-farm.ogg", volume = 2.0},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/moss-farm.ogg", volume = 0.3},
-    }
+    },
 }

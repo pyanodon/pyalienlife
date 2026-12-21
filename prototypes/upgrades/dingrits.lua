@@ -1,5 +1,5 @@
 if data then
-    data:extend {
+    data:extend{
         {
             type = "module",
             name = "dingrits-alpha",
@@ -13,7 +13,7 @@ if data then
             effect = {pollution = 1, speed = 4, productivity = 0.01},
             fuel_categories = {"dingrits"},
             fuel_value = "1.5GW",
-            burnt_result = "dingrits-mk04"
+            burnt_result = "dingrits-mk04",
         },
         {
             type = "recipe",
@@ -23,28 +23,28 @@ if data then
             ingredients = {{type = "item", name = "dingrits-mk04", amount = 1}},
             results = {{name = "dingrits-alpha", independent_probability = 0.5, type = "item", amount = 1}},
             allow_productivity = true,
-            categories = {"dingrits"}
-        }
+            categories = {"dingrits"},
+        },
     }
 
     RECIPE("snarer-heart"):copy("snarer-heart-mutation"):extend().results = {
         {type = "item", independent_probability = 0.99,  name = "snarer-heart", amount = 1},
-        {type = "item", independent_probability = 0.099, name = "snarer-heart", amount = 1}
+        {type = "item", independent_probability = 0.099, name = "snarer-heart", amount = 1},
     }
 
     RECIPE("space-suit"):copy("space-suit-mutation"):extend():remove_ingredient("science-coating")
 
     RECIPE("space-dingrit"):copy("space-dingrit-mutation"):extend():multiply_ingredient_amount("immunosupressants", 0.5)
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("dingrits-1"):copy(),
         RECIPE("dingrits-2"):copy(),
         RECIPE("dingrits-3"):copy(),
         RECIPE("dingrits-4"):copy(),
     } do
         recipe.name = recipe.name .. "-training"
-        recipe:add_result {type = "item", amount = 1, independent_probability = 0.8, name = "dingrits-food-01", ignored_by_productivity = 1}
-        if i > 2 then recipe:add_result {type = "item", amount = 1, independent_probability = 0.8, name = "dingrits-food-02", ignored_by_productivity = 1} end
+        recipe:add_result{type = "item", amount = 1, independent_probability = 0.8, name = "dingrits-food-01", ignored_by_productivity = 1}
+        if i > 2 then recipe:add_result{type = "item", amount = 1, independent_probability = 0.8, name = "dingrits-food-02", ignored_by_productivity = 1} end
         recipe:extend()
     end
 end
@@ -76,9 +76,9 @@ return {
                 {"py-science-pack-4",       1},
                 {"utility-science-pack",    1},
             },
-            time = 45
+            time = 45,
         },
-        effects = {{type = "unlock-recipe", recipe = "dingrits-pack-mk04"}}
+        effects = {{type = "unlock-recipe", recipe = "dingrits-pack-mk04"}},
     },
     sub_techs = {
         {
@@ -87,7 +87,7 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {recipe = "dingrits-alpha", type = "unlock-recipe"}
+                {recipe = "dingrits-alpha", type = "unlock-recipe"},
             },
         },
         {
@@ -99,7 +99,7 @@ return {
                 {old = "snarer-heart",  new = "snarer-heart-mutation",  type = "recipe-replacement"},
                 {old = "space-suit",    new = "space-suit-mutation",    type = "recipe-replacement"},
                 {old = "space-dingrit", new = "space-dingrit-mutation", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "training",
@@ -111,8 +111,8 @@ return {
                 {old = "dingrits-2", new = "dingrits-2-training", type = "recipe-replacement"},
                 {old = "dingrits-3", new = "dingrits-3-training", type = "recipe-replacement"},
                 {old = "dingrits-4", new = "dingrits-4-training", type = "recipe-replacement"},
-            }
-        }
+            },
+        },
     },
-    module_category = "dingrits"
+    module_category = "dingrits",
 }

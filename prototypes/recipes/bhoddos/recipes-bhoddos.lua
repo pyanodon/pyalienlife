@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bhoddos-sample",
     categories = {"nursery"},
@@ -22,10 +22,10 @@ RECIPE {
     results = {
         {type = "item", name = "bhoddos", amount = 1},
     },
-    icons = py.composite_icon("bhoddos", "bhoddos-codex")
+    icons = py.composite_icon("bhoddos", "bhoddos-codex"),
 }:add_unlock("bhoddos")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bhoddos-codex",
     categories = {"crafting"},
@@ -42,7 +42,7 @@ RECIPE {
     },
 }:add_unlock("bhoddos")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bhoddos-spore",
     categories = {"spore"},
@@ -68,7 +68,8 @@ RECIPE {
         {type = 'item', name = 'bhoddos-spore', amount = 1, independent_probability = 0.6},
     },
 }:add_unlock("microfilters")
-]] --
+]]
+--
 -- RECIPE {
 --     type = "recipe",
 --     name = "bhoddos-spore-3",

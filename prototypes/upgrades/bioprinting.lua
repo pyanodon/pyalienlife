@@ -1,28 +1,28 @@
 if data then
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("bio-scafold"):copy(),
         RECIPE("bio-scafold-2"):copy(),
         RECIPE("bio-scafold-3"):copy(),
         RECIPE("bio-scafold-4"):copy(),
     } do
         recipe.name = recipe.name .. "-with-lamp"
-        recipe:add_ingredient {type = "item", name = "small-lamp", amount = 1}
+        recipe:add_ingredient{type = "item", name = "small-lamp", amount = 1}
         recipe:multiply_result_amount("bio-scafold", 2)
         recipe:extend()
     end
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("bio-printer-mk01"):copy(),
         RECIPE("bio-printer-mk02"):copy(),
         RECIPE("bio-printer-mk03"):copy(),
         RECIPE("bio-printer-mk04"):copy(),
     } do
         recipe.name = recipe.name .. "-yag"
-        recipe:add_ingredient {type = "item", name = "yag-laser-module", amount = 2 * i}
+        recipe:add_ingredient{type = "item", name = "yag-laser-module", amount = 2 * i}
         recipe:extend()
     end
 
-    data:extend {
+    data:extend{
         {
             type = "recipe",
             name = "stem-cell-recycle-1",
@@ -33,9 +33,9 @@ if data then
                 {type = "item",   name = "bones",       amount = 3},
                 {type = "item",   name = "chitin",      amount = 3},
                 {type = "item",   name = "mukmoux-fat", amount = 5},
-                {name = "oxygen", amount = 150,         type = "fluid"}
+                {name = "oxygen", amount = 150,         type = "fluid"},
             },
-            energy_required = 5
+            energy_required = 5,
         },
         {
             type = "recipe",
@@ -47,9 +47,9 @@ if data then
                 {type = "item",   name = "bonemeal", amount = 3},
                 {type = "item",   name = "skin",     amount = 5},
                 {type = "item",   name = "brain",    amount = 2},
-                {name = "oxygen", amount = 150,      type = "fluid"}
+                {name = "oxygen", amount = 150,      type = "fluid"},
             },
-            energy_required = 5
+            energy_required = 5,
         },
         {
             type = "recipe",
@@ -61,10 +61,10 @@ if data then
                 {type = "item",   name = "guts",  amount = 6},
                 {type = "item",   name = "meat",  amount = 4},
                 {type = "fluid",  name = "blood", amount = 40},
-                {name = "oxygen", amount = 150,   type = "fluid"}
+                {name = "oxygen", amount = 150,   type = "fluid"},
             },
-            energy_required = 5
-        }
+            energy_required = 5,
+        },
     }
 end
 
@@ -92,8 +92,8 @@ return {
                 {"py-science-pack-3",       2},
                 {"production-science-pack", 1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -119,7 +119,7 @@ return {
                 {old = "bio-printer-mk02", new = "bio-printer-mk02-yag", type = "recipe-replacement"},
                 {old = "bio-printer-mk03", new = "bio-printer-mk03-yag", type = "recipe-replacement"},
                 {old = "bio-printer-mk04", new = "bio-printer-mk04-yag", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "covalent",
@@ -129,9 +129,9 @@ return {
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
                 {type = "unlock-recipe", recipe = "stem-cell-recycle-1"},
                 {type = "unlock-recipe", recipe = "stem-cell-recycle-2"},
-                {type = "unlock-recipe", recipe = "stem-cell-recycle-3"}
-            }
-        }
+                {type = "unlock-recipe", recipe = "stem-cell-recycle-3"},
+            },
+        },
     },
-    module_category = "bioprinting"
+    module_category = "bioprinting",
 }

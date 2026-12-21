@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "navens-sample",
     categories = {"nursery"},
@@ -20,10 +20,10 @@ RECIPE {
     results = {
         {type = "item", name = "navens", amount = 2},
     },
-    icons = py.composite_icon("navens", "navens-codex")
+    icons = py.composite_icon("navens", "navens-codex"),
 }:add_unlock("navens")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "navens-codex",
     categories = {"crafting"},
@@ -39,7 +39,7 @@ RECIPE {
     },
 }:add_unlock("navens")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "navens-spore",
     categories = {"spore"},

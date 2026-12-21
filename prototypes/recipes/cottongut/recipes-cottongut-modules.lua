@@ -5,7 +5,7 @@
 --mk02--
 --DONE--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cottongut-mk02",
     categories = {"rc"},
@@ -16,7 +16,7 @@ RECIPE {
         {type = "item",  name = "cottongut-pup-mk01", amount = 1},
         {type = "fluid", name = "fetal-serum",        amount = 50},
         {type = "item",  name = "dna-polymerase",     amount = 1},
-        {type = "fluid", name = "artificial-blood",   amount = 20}
+        {type = "fluid", name = "artificial-blood",   amount = 20},
     },
     results = {
         {type = "item", name = "cottongut-mk02", amount = 1, independent_probability = 0.005},
@@ -30,10 +30,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-cottongut",
-    order = "za"
+    order = "za",
 }:add_unlock("cottongut-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cottongut-pup-mk02-raising",
     categories = {"cottongut"},
@@ -47,18 +47,18 @@ RECIPE {
         {type = "item", name = "cottongut-food-02", amount = 1},
     },
     results = {
-        {type = "item", name = "cottongut-mk02",     amount = 1,     ignored_by_stats = 1, ignored_by_productivity = 1},
-        {type = "item", name = "cottongut-mk02",     amount = 1,     independent_probability = 0.5,    ignored_by_productivity = 1},
-        {type = "item", name = "cottongut-pup-mk02", amount_min = 3, amount_max = 8,       independent_probability = 0.7},
+        {type = "item", name = "cottongut-mk02",     amount = 1,     ignored_by_stats = 1,          ignored_by_productivity = 1},
+        {type = "item", name = "cottongut-mk02",     amount = 1,     independent_probability = 0.5, ignored_by_productivity = 1},
+        {type = "item", name = "cottongut-pup-mk02", amount_min = 3, amount_max = 8,                independent_probability = 0.7},
     },
     main_product = "cottongut-pup-mk02",
     --icon = '__pyalienlifegraphics__/graphics/icons/evolution-mk02.png',
     icon_size = 64,
     subgroup = "py-alienlife-cottongut",
-    order = "za"
+    order = "za",
 }:add_unlock("cottongut-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cottongut-mature-basic-mk02",
     categories = {"cottongut"},
@@ -76,12 +76,12 @@ RECIPE {
     main_product = "cottongut-mk02",
     subgroup = "py-alienlife-cottongut",
     order = "a",
-}:add_unlock("cottongut-mk02"):add_ingredient {type = "item", name = "cadaveric-arum", amount = 1}
+}:add_unlock("cottongut-mk02"):add_ingredient{type = "item", name = "cadaveric-arum", amount = 1}
 
 --mk03--
 --DONE--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cottongut-mk03",
     categories = {"rc"},
@@ -107,10 +107,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-cottongut",
-    order = "zb"
+    order = "zb",
 }:add_unlock("cottongut-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cottongut-pup-mk03-raising",
     categories = {"cottongut"},
@@ -124,18 +124,18 @@ RECIPE {
         {type = "item", name = "cottongut-food-02", amount = 2},
     },
     results = {
-        {type = "item", name = "cottongut-mk03",     amount = 1,     ignored_by_stats = 1, ignored_by_productivity = 1},
-        {type = "item", name = "cottongut-mk03",     amount = 1,     independent_probability = 0.5,    ignored_by_productivity = 1},
-        {type = "item", name = "cottongut-pup-mk03", amount_min = 3, amount_max = 8,       independent_probability = 0.7},
+        {type = "item", name = "cottongut-mk03",     amount = 1,     ignored_by_stats = 1,          ignored_by_productivity = 1},
+        {type = "item", name = "cottongut-mk03",     amount = 1,     independent_probability = 0.5, ignored_by_productivity = 1},
+        {type = "item", name = "cottongut-pup-mk03", amount_min = 3, amount_max = 8,                independent_probability = 0.7},
     },
     main_product = "cottongut-pup-mk03",
     --icon = '__pyalienlifegraphics__/graphics/icons/evolution-mk03.png',
     icon_size = 64,
     subgroup = "py-alienlife-cottongut",
-    order = "za"
+    order = "za",
 }:add_unlock("cottongut-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cottongut-mature-basic-mk03",
     categories = {"cottongut"},
@@ -159,7 +159,7 @@ RECIPE {
 --mk04--
 --DONE--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cottongut-mk04",
     categories = {"rc"},
@@ -185,10 +185,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-cottongut",
-    order = "zc"
+    order = "zc",
 }:add_unlock("cottongut-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cottongut-pup-mk04-raising",
     categories = {"cottongut"},
@@ -201,18 +201,18 @@ RECIPE {
         {type = "item", name = "cottongut-food-02", amount = 3},
     },
     results = {
-        {type = "item", name = "cottongut-mk04",     amount = 1,     ignored_by_stats = 1, ignored_by_productivity = 1},
-        {type = "item", name = "cottongut-mk04",     amount = 1,     independent_probability = 0.5,    ignored_by_productivity = 1},
-        {type = "item", name = "cottongut-pup-mk04", amount_min = 3, amount_max = 8,       independent_probability = 0.7},
+        {type = "item", name = "cottongut-mk04",     amount = 1,     ignored_by_stats = 1,          ignored_by_productivity = 1},
+        {type = "item", name = "cottongut-mk04",     amount = 1,     independent_probability = 0.5, ignored_by_productivity = 1},
+        {type = "item", name = "cottongut-pup-mk04", amount_min = 3, amount_max = 8,                independent_probability = 0.7},
     },
     main_product = "cottongut-pup-mk04",
     --icon = '__pyalienlifegraphics__/graphics/icons/evolution-mk04.png',
     icon_size = 64,
     subgroup = "py-alienlife-cottongut",
-    order = "za"
-}:add_unlock("cottongut-mk04"):add_ingredient {type = "item", name = "moondrop", amount = 5}
+    order = "za",
+}:add_unlock("cottongut-mk04"):add_ingredient{type = "item", name = "moondrop", amount = 5}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cottongut-mature-basic-mk04",
     categories = {"cottongut"},

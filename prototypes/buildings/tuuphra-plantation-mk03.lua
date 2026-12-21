@@ -1,6 +1,6 @@
 local MODULE_SLOTS = 20
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tuuphra-plantation-mk03",
     energy_required = 0.5,
@@ -14,11 +14,11 @@ RECIPE {
         {type = "item", name = "electric-engine-unit",    amount = 8},
     },
     results = {
-        {type = "item", name = "tuuphra-plantation-mk03", amount = 1}
-    }
+        {type = "item", name = "tuuphra-plantation-mk03", amount = 1},
+    },
 }:add_unlock("botany-mk03")
 
-ITEM {
+ITEM{
     type = "item",
     name = "tuuphra-plantation-mk03",
     icon = "__pyalienlifegraphics__/graphics/icons/tuuphra-plantation-mk03.png",
@@ -27,10 +27,10 @@ ITEM {
     subgroup = "py-alienlife-farm-buildings-mk03",
     order = "e",
     place_result = "tuuphra-plantation-mk03",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "tuuphra-plantation-mk03",
     icon = "__pyalienlifegraphics__/graphics/icons/tuuphra-plantation-mk03.png",
@@ -53,7 +53,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = -3
+            pollution = -3,
         },
     },
     energy_usage = "650kW",
@@ -67,7 +67,7 @@ ENTITY {
                     line_length = 6,
                     frame_count = 150,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(6, 112)
+                    shift = util.by_pixel(6, 112),
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/tuuphra-plantation/a1-mask.png",
@@ -77,7 +77,7 @@ ENTITY {
                     frame_count = 150,
                     animation_speed = 0.4,
                     shift = util.by_pixel(6, 112),
-                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0}
+                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/tuuphra-plantation/a2.png",
@@ -86,7 +86,7 @@ ENTITY {
                     line_length = 6,
                     frame_count = 150,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(6, 48)
+                    shift = util.by_pixel(6, 48),
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/tuuphra-plantation/a2-mask.png",
@@ -96,7 +96,7 @@ ENTITY {
                     frame_count = 150,
                     animation_speed = 0.4,
                     shift = util.by_pixel(6, 48),
-                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0}
+                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/tuuphra-plantation/a3.png",
@@ -105,7 +105,7 @@ ENTITY {
                     line_length = 6,
                     frame_count = 150,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(6, -16)
+                    shift = util.by_pixel(6, -16),
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/tuuphra-plantation/a3-mask.png",
@@ -115,7 +115,7 @@ ENTITY {
                     frame_count = 150,
                     animation_speed = 0.4,
                     shift = util.by_pixel(6, -16),
-                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0}
+                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/tuuphra-plantation/a4.png",
@@ -124,7 +124,7 @@ ENTITY {
                     line_length = 6,
                     frame_count = 150,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(6, -80)
+                    shift = util.by_pixel(6, -80),
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/tuuphra-plantation/a4-mask.png",
@@ -134,7 +134,7 @@ ENTITY {
                     frame_count = 150,
                     animation_speed = 0.4,
                     shift = util.by_pixel(6, -80),
-                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0}
+                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/tuuphra-plantation/a5.png",
@@ -143,7 +143,7 @@ ENTITY {
                     line_length = 6,
                     frame_count = 150,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(6, -144)
+                    shift = util.by_pixel(6, -144),
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/tuuphra-plantation/a5-mask.png",
@@ -153,7 +153,7 @@ ENTITY {
                     frame_count = 150,
                     animation_speed = 0.4,
                     shift = util.by_pixel(6, -144),
-                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0}
+                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/tuuphra-plantation/a6.png",
@@ -162,9 +162,9 @@ ENTITY {
                     line_length = 6,
                     frame_count = 150,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(6, -192)
+                    shift = util.by_pixel(6, -192),
                 },
-            }
+            },
         },
     },
 
@@ -176,40 +176,40 @@ ENTITY {
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {3.0, -4.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {3.0, -4.0}, direction = defines.direction.north}},
         },
         {
             production_type = "input",
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {-3.0, -4.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {-3.0, -4.0}, direction = defines.direction.north}},
         },
         {
             production_type = "input",
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {0.0, -4.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {0.0, -4.0}, direction = defines.direction.north}},
         },
         {
             production_type = "output",
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {3.0, 4.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "output", position = {3.0, 4.0}, direction = defines.direction.south}},
         },
         {
             production_type = "output",
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {-3.0, 4.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "output", position = {-3.0, 4.0}, direction = defines.direction.south}},
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/tuuphra-plantation.ogg", volume = 1.5},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/tuuphra-plantation.ogg", volume = 0.3},
-    }
+    },
 }

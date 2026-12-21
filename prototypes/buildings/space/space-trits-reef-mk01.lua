@@ -1,6 +1,6 @@
 ---WIP---
 ---REDO RECIPE---
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "space-trits-reef-mk01",
     energy_required = 1,
@@ -14,11 +14,11 @@ RECIPE {
         {type = "item", name = "electronic-circuit", amount = 50},
     },
     results = {
-        {type = "item", name = "space-trits-reef-mk01", amount = 1}
-    }
+        {type = "item", name = "space-trits-reef-mk01", amount = 1},
+    },
 }:add_unlock("trits")
 
-ITEM {
+ITEM{
     type = "item",
     name = "space-trits-reef-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/trits-reef-mk01.png",
@@ -27,10 +27,10 @@ ITEM {
     subgroup = "py-alienlife-buildings-mk01",
     order = "d",
     place_result = "space-trits-reef-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "space-trits-reef-mk01",
     icon = "__pyalienlifegraphics__/graphics/icons/trits-reef-mk01.png",
@@ -51,7 +51,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 1
+            pollution = 1,
         },
     },
     energy_usage = "500kW",
@@ -68,8 +68,8 @@ ENTITY {
                     line_length = 30,
                     width = 64,
                     height = 320,
-                    animation_speed = 0.3
-                }
+                    animation_speed = 0.3,
+                },
             },
             {
                 north_position = util.by_pixel(-56, -174),
@@ -82,8 +82,8 @@ ENTITY {
                     line_length = 30,
                     width = 64,
                     height = 320,
-                    animation_speed = 0.3
-                }
+                    animation_speed = 0.3,
+                },
             },
             {
                 north_position = util.by_pixel(8, -174),
@@ -96,8 +96,8 @@ ENTITY {
                     line_length = 30,
                     width = 64,
                     height = 320,
-                    animation_speed = 0.3
-                }
+                    animation_speed = 0.3,
+                },
             },
             {
                 north_position = util.by_pixel(72, -174),
@@ -110,8 +110,8 @@ ENTITY {
                     line_length = 30,
                     width = 64,
                     height = 320,
-                    animation_speed = 0.3
-                }
+                    animation_speed = 0.3,
+                },
             },
             {
                 north_position = util.by_pixel(136, -174),
@@ -124,8 +124,8 @@ ENTITY {
                     line_length = 30,
                     width = 64,
                     height = 320,
-                    animation_speed = 0.3
-                }
+                    animation_speed = 0.3,
+                },
             },
             --OVER
             {
@@ -140,7 +140,7 @@ ENTITY {
                     frame_count = 1,
                     line_length = 1,
                     --shift = util.by_pixel(32, -96),
-                }
+                },
             },
         },
         animation = {
@@ -151,7 +151,7 @@ ENTITY {
                     height = 512,
                     frame_count = 1,
                     line_length = 1,
-                    shift = util.by_pixel(32, -96)
+                    shift = util.by_pixel(32, -96),
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/trits-reef/off-mask.png",
@@ -160,7 +160,7 @@ ENTITY {
                     frame_count = 1,
                     line_length = 1,
                     shift = util.by_pixel(32, -96),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
                 {
                     filename = "__pyalienlifegraphics3__/graphics/entity/trits-reef/over.png",
@@ -183,7 +183,7 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
             pipe_connections = {{flow_direction = "input", position = {-1.5, 4.5}, direction = defines.direction.south}},
-            secondary_draw_orders = {north = -1}
+            secondary_draw_orders = {north = -1},
         },
         {
             production_type = "input",
@@ -191,7 +191,7 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
             pipe_connections = {{flow_direction = "input", position = {1.5, 4.5}, direction = defines.direction.south}},
-            secondary_draw_orders = {north = -1}
+            secondary_draw_orders = {north = -1},
         },
         {
             production_type = "output",
@@ -199,7 +199,7 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
             pipe_connections = {{flow_direction = "output", position = {-1.5, -4.5}, direction = defines.direction.north}},
-            secondary_draw_orders = {north = -1}
+            secondary_draw_orders = {north = -1},
         },
         {
             production_type = "output",
@@ -207,12 +207,12 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.0, -0.88}, nil, nil),
             volume = 100,
             pipe_connections = {{flow_direction = "output", position = {1.5, -4.5}, direction = defines.direction.north}},
-            secondary_draw_orders = {north = -1}
+            secondary_draw_orders = {north = -1},
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyalienlifegraphics__/sounds/trits-reef.ogg", volume = 1.0},
         idle_sound = {filename = "__pyalienlifegraphics__/sounds/trits-reef.ogg", volume = 0.3},
-    }
+    },
 }

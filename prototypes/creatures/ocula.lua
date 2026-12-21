@@ -1,7 +1,7 @@
 ---@diagnostic disable: missing-parameter
 local util = require "util"
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ocula",
     energy_required = 90,
@@ -17,10 +17,10 @@ RECIPE {
         {type = "fluid", name = "artificial-blood",     amount = 200},
         {type = "fluid", name = "fetal-serum",          amount = 100},
     },
-    results = {{type = "item", name = "ocula", amount = 1}}
+    results = {{type = "item", name = "ocula", amount = 1}},
 }:add_unlock("domestication-mk02")
 
-ITEM {
+ITEM{
     type = "item",
     name = "ocula",
     icon = "__pyalienlifegraphics__/graphics/icons/ocula.png",
@@ -29,7 +29,7 @@ ITEM {
     order = "x",
     stack_size = 1,
     flags = {"not-stackable"},
-    place_result = "ocula"
+    place_result = "ocula",
 }
 
 data:extend
@@ -100,8 +100,8 @@ data:extend
                         animation_speed = 0.3,
                         --scale = scale,
                         draw_as_shadow = true,
-                    }
-                }
+                    },
+                },
             },
         },
         vision_distance = 0,
@@ -153,8 +153,8 @@ data:extend
                     animation_speed = 0.3,
                     --scale = scale,
                     draw_as_shadow = true,
-                }
-            }
+                },
+            },
         },
         render_layer = "air-object",
         working_sound =
@@ -162,12 +162,12 @@ data:extend
             aggregation =
             {
                 max_count = 2,
-                remove = true
+                remove = true,
             },
             filename = "__pyalienlifegraphics3__/sounds/ocula-walk.ogg",
-            volume = 0.65
-        }
-    }
+            volume = 0.65,
+        },
+    },
 }
 
 local beam = table.deepcopy(data.raw.beam["laser-beam"])
@@ -180,19 +180,19 @@ beam.action = {
         type = "instant",
         target_effects = {{
             type = "damage",
-            damage = {amount = 0, type = "impact"}
-        }}
-    }
+            damage = {amount = 0, type = "impact"},
+        }},
+    },
 }
-data:extend {beam}
+data:extend{beam}
 
-data:extend {
+data:extend{
     {
         type = "virtual-signal",
         icon = "__pyalienlifegraphics2__/graphics/icons/ocula-map-tag.png",
         name = "ocula-map-tag",
         subgroup = "py-alienlife-special-creatures",
         icon_size = 64,
-        localised_name = {"virtual-signal-name.ocula-map-tag"}
-    }
+        localised_name = {"virtual-signal-name.ocula-map-tag"},
+    },
 }

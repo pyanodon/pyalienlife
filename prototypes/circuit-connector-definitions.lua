@@ -9,7 +9,7 @@ circuit_connector_definitions["flora-collector-mkxx"] = circuit_connector_defini
             {variation = 24, main_offset = util.by_pixel(-110, -122), shadow_offset = util.by_pixel(-100, -117), show_shadow = false},
             {variation = 27, main_offset = util.by_pixel(105, 95),    shadow_offset = util.by_pixel(107, 100),   show_shadow = false},
             {variation = 26, main_offset = util.by_pixel(-105, 100),  shadow_offset = util.by_pixel(-104, 107),  show_shadow = false},
-            {variation = 26, main_offset = util.by_pixel(-105, 100),  shadow_offset = util.by_pixel(-111, 112),  show_shadow = false}
+            {variation = 26, main_offset = util.by_pixel(-105, 100),  shadow_offset = util.by_pixel(-111, 112),  show_shadow = false},
         }
     )
 
@@ -20,7 +20,7 @@ circuit_connector_definitions["fluid-drill-mkxx"] = circuit_connector_definition
             {variation = 18, main_offset = util.by_pixel(30, 50), shadow_offset = util.by_pixel(24, 62), show_shadow = false},
             {variation = 18, main_offset = util.by_pixel(30, 50), shadow_offset = util.by_pixel(24, 62), show_shadow = false},
             {variation = 18, main_offset = util.by_pixel(30, 50), shadow_offset = util.by_pixel(24, 62), show_shadow = false},
-            {variation = 18, main_offset = util.by_pixel(30, 50), shadow_offset = util.by_pixel(24, 62), show_shadow = false}
+            {variation = 18, main_offset = util.by_pixel(30, 50), shadow_offset = util.by_pixel(24, 62), show_shadow = false},
         }
     )
 
@@ -31,7 +31,7 @@ circuit_connector_definitions["harvester"] = circuit_connector_definitions.creat
             {variation = 25, main_offset = util.by_pixel(106, -12), shadow_offset = util.by_pixel(100, 0), show_shadow = false},
             {variation = 25, main_offset = util.by_pixel(106, -12), shadow_offset = util.by_pixel(100, 0), show_shadow = false},
             {variation = 25, main_offset = util.by_pixel(106, -12), shadow_offset = util.by_pixel(100, 0), show_shadow = false},
-            {variation = 25, main_offset = util.by_pixel(106, -12), shadow_offset = util.by_pixel(100, 0), show_shadow = false}
+            {variation = 25, main_offset = util.by_pixel(106, -12), shadow_offset = util.by_pixel(100, 0), show_shadow = false},
         }
     )
 
@@ -42,6 +42,6 @@ circuit_connector_definitions["biocranes"] = circuit_connector_definitions.creat
             {variation = 2, main_offset = util.by_pixel(-1, 1),      shadow_offset = util.by_pixel(-1, 1),      show_shadow = true},
             {variation = 3, main_offset = util.by_pixel(-1, -1),     shadow_offset = util.by_pixel(-1, -1),     show_shadow = true},
             {variation = 0, main_offset = util.by_pixel(-1.2, -5.5), shadow_offset = util.by_pixel(-1.2, -5.5), show_shadow = true},
-            {variation = 1, main_offset = util.by_pixel(1, -1),      shadow_offset = util.by_pixel(1, -1),      show_shadow = true}
+            {variation = 1, main_offset = util.by_pixel(1, -1),      shadow_offset = util.by_pixel(1, -1),      show_shadow = true},
         }
     )

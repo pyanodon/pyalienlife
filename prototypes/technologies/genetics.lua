@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "genetics-mk01",
     icon = "__pyalienlifegraphics__/graphics/technology/genetics-mk01.png",
@@ -11,11 +11,11 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "genetics-mk02",
     icon = "__pyalienlifegraphics__/graphics/technology/genetics-mk02.png",
@@ -27,13 +27,13 @@ TECHNOLOGY {
         count = 200,
         ingredients = {
             {"automation-science-pack", 1},
-            {"py-science-pack-1",       1}
+            {"py-science-pack-1",       1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "genetics-mk03",
     icon = "__pyalienlifegraphics__/graphics/technology/genetics-mk03.png",
@@ -46,13 +46,13 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
             {"py-science-pack-1",       1},
-            {"logistic-science-pack",   1}
+            {"logistic-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "genetics-mk04",
     icon = "__pyalienlifegraphics__/graphics/technology/genetics-mk04.png",
@@ -69,11 +69,11 @@ TECHNOLOGY {
             {"py-science-pack-2",       1},
             {"chemical-science-pack",   3},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "genetics-mk05",
     icon = "__pyalienlifegraphics__/graphics/technology/genetics-mk05.png",
@@ -89,6 +89,6 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"production-science-pack", 1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

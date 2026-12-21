@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "b-molasse",
     icon = "__pyalienlifegraphics__/graphics/icons/b-molasse.png",
@@ -9,5 +9,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alienlife-fluids",
-    order = "f"
+    order = "f",
 }

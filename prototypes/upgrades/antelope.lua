@@ -1,5 +1,5 @@
 if data then
-    for _, recipe in pairs {
+    for _, recipe in pairs{
         RECIPE("caged-antelope-1"):copy(),
         RECIPE("caged-antelope-2"):copy(),
         RECIPE("caged-antelope-3"):copy(),
@@ -10,9 +10,9 @@ if data then
         RECIPE("caged-antelope-8"):copy(),
     } do
         recipe.name = recipe.name .. "-5th-dimension"
-        for _, result in pairs(recipe.results--[[@cast -?]]) do
+        for _, result in pairs(recipe.results --[[@cast -?]]) do
             if result.name == "caged-antelope" then
-                result.independent_probability = result.independent_probability--[[@cast -?]] + 0.2
+                result.independent_probability = result.independent_probability --[[@cast -?]] + 0.2
             end
         end
         recipe:extend()
@@ -20,9 +20,9 @@ if data then
 
     local strangelets = RECIPE("full-render-antelope"):copy("full-render-antelope-existential"):extend()
     strangelets.main_product = "strangelets"
-    strangelets:add_result {type = "item", name = "strangelets", independent_probability = 0.5, amount = 1}
+    strangelets:add_result{type = "item", name = "strangelets", independent_probability = 0.5, amount = 1}
 
-    data:extend {
+    data:extend{
         {
             type = "module",
             name = "pos-tilope",
@@ -33,7 +33,7 @@ if data then
             effect = {pollution = 1, speed = 1},
             tier = 1,
             order = "r",
-            category = "antelope"
+            category = "antelope",
         },
         {
             type = "module",
@@ -45,7 +45,7 @@ if data then
             effect = {pollution = 1, speed = 1},
             tier = 1,
             order = "r",
-            category = "antelope"
+            category = "antelope",
         },
         {
             type = "module",
@@ -57,7 +57,7 @@ if data then
             effect = {pollution = 1, speed = 1},
             tier = 1,
             order = "r",
-            category = "antelope"
+            category = "antelope",
         },
         {
             type = "recipe",
@@ -75,7 +75,7 @@ if data then
             energy_required = 40,
             subgroup = "py-alienlife-antelope",
             icon = "__pyalienlifegraphics__/graphics/icons/antelope.png",
-            icon_size = 64
+            icon_size = 64,
         },
         {
             type = "recipe",
@@ -93,7 +93,7 @@ if data then
             energy_required = 40,
             subgroup = "py-alienlife-antelope",
             icon = "__pyalienlifegraphics3__/graphics/icons/anti-lope.png",
-            icon_size = 64
+            icon_size = 64,
         },
         {
             type = "recipe",
@@ -112,7 +112,7 @@ if data then
             energy_required = 40,
             subgroup = "py-alienlife-antelope",
             icon = "__pyalienlifegraphics3__/graphics/icons/pos-tilope.png",
-            icon_size = 64
+            icon_size = 64,
         },
         {
             type = "recipe",
@@ -123,21 +123,21 @@ if data then
             enabled = false,
             categories = {"antelope"},
             results = {
-                {type = "item", name = "antelope",     amount = 1,        independent_probability = 0.5},
-                {type = "item", name = "pos-tilope",   amount = 1,        independent_probability = 0.5},
+                {type = "item", name = "antelope",     amount = 1,                    independent_probability = 0.5},
+                {type = "item", name = "pos-tilope",   amount = 1,                    independent_probability = 0.5},
                 {type = "item", name = "quantum-dots", independent_probability = 0.5, amount = 1},
             },
             energy_required = 40,
             subgroup = "py-alienlife-antelope",
             icon = "__pyalienlifegraphics3__/graphics/icons/neutra-lope.png",
-            icon_size = 64
+            icon_size = 64,
         },
     }
 end
 
 return {
     affected_entities = { -- the entities that should be effected by this tech upgrade
-        "antelope-enclosure-mk01"
+        "antelope-enclosure-mk01",
     },
     master_tech = { -- tech that is shown in the tech tree
         name = "schrodinger-antelope-upgrade",
@@ -160,8 +160,8 @@ return {
                 {"utility-science-pack",    1},
                 {"space-science-pack",      1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -189,7 +189,7 @@ return {
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
                 {speed = -0.1,                 type = "module-effects"},
                 {old = "full-render-antelope", new = "full-render-antelope-existential", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "higgs-field",
@@ -201,8 +201,8 @@ return {
                 {recipe = "quantum-dots-folding-2", type = "unlock-recipe"},
                 {recipe = "quantum-dots-folding-3", type = "unlock-recipe"},
                 {recipe = "quantum-dots-folding-4", type = "unlock-recipe"},
-            }
-        }
+            },
+        },
     },
-    module_category = "antelope"
+    module_category = "antelope",
 }

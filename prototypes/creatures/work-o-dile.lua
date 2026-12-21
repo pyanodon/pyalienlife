@@ -1,7 +1,7 @@
 local item_icon = "__pyalienlifegraphics3__/graphics/icons/work-o-dile.png"
 local time_taken_for_workodile_to_mine = 8
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "work-o-dile",
     energy_required = 240,
@@ -19,10 +19,10 @@ RECIPE {
         {type = "item",  name = "cdna",                 amount = 5},
         {type = "item",  name = "anabolic-rna",         amount = 1},
     },
-    results = {{type = "item", name = "work-o-dile", amount = 1}}
-}:add_unlock {"nexelit-mk03"}
+    results = {{type = "item", name = "work-o-dile", amount = 1}},
+}:add_unlock{"nexelit-mk03"}
 
-ITEM {
+ITEM{
     type = "module",
     name = "work-o-dile",
     icon = item_icon,
@@ -49,7 +49,7 @@ local running_animation = {
                 "__pyalienlifegraphics3__/graphics/entity/work-o-dile/w5-min.png",
                 "__pyalienlifegraphics3__/graphics/entity/work-o-dile/w6-min.png",
                 "__pyalienlifegraphics3__/graphics/entity/work-o-dile/w7-min.png",
-                "__pyalienlifegraphics3__/graphics/entity/work-o-dile/w8-min.png"
+                "__pyalienlifegraphics3__/graphics/entity/work-o-dile/w8-min.png",
             },
             slice = 6,
             lines_per_file = 5,
@@ -58,7 +58,7 @@ local running_animation = {
             height = 288,
             frame_count = 30,
             direction_count = 8,
-            shift = util.mul_shift(util.by_pixel(-0, -0), 0.5)
+            shift = util.mul_shift(util.by_pixel(-0, -0), 0.5),
         },
         {
             filenames = {
@@ -69,7 +69,7 @@ local running_animation = {
                 "__pyalienlifegraphics3__/graphics/entity/work-o-dile/ws5-min.png",
                 "__pyalienlifegraphics3__/graphics/entity/work-o-dile/ws6-min.png",
                 "__pyalienlifegraphics3__/graphics/entity/work-o-dile/ws7-min.png",
-                "__pyalienlifegraphics3__/graphics/entity/work-o-dile/ws8-min.png"
+                "__pyalienlifegraphics3__/graphics/entity/work-o-dile/ws8-min.png",
             },
             slice = 6,
             lines_per_file = 5,
@@ -79,7 +79,7 @@ local running_animation = {
             frame_count = 30,
             direction_count = 8,
             draw_as_shadow = true,
-            shift = util.mul_shift(util.by_pixel(-0, -0), 0.5)
+            shift = util.mul_shift(util.by_pixel(-0, -0), 0.5),
         },
         {
             filenames = {
@@ -90,7 +90,7 @@ local running_animation = {
                 "__pyalienlifegraphics3__/graphics/entity/work-o-dile/wa5-min.png",
                 "__pyalienlifegraphics3__/graphics/entity/work-o-dile/wa6-min.png",
                 "__pyalienlifegraphics3__/graphics/entity/work-o-dile/wa7-min.png",
-                "__pyalienlifegraphics3__/graphics/entity/work-o-dile/wa8-min.png"
+                "__pyalienlifegraphics3__/graphics/entity/work-o-dile/wa8-min.png",
             },
             slice = 6,
             lines_per_file = 5,
@@ -99,9 +99,9 @@ local running_animation = {
             height = 288,
             frame_count = 30,
             direction_count = 8,
-            shift = util.mul_shift(util.by_pixel(-0, -0), 0.5)
+            shift = util.mul_shift(util.by_pixel(-0, -0), 0.5),
         },
-    }
+    },
 }
 
 local mining_animation = {
@@ -115,7 +115,7 @@ local mining_animation = {
                 "__pyalienlifegraphics3__/graphics/entity/work-o-dile/d5-min.png",
                 "__pyalienlifegraphics3__/graphics/entity/work-o-dile/d6-min.png",
                 "__pyalienlifegraphics3__/graphics/entity/work-o-dile/d7-min.png",
-                "__pyalienlifegraphics3__/graphics/entity/work-o-dile/d8-min.png"
+                "__pyalienlifegraphics3__/graphics/entity/work-o-dile/d8-min.png",
             },
             slice = 7,
             lines_per_file = 7,
@@ -125,7 +125,7 @@ local mining_animation = {
             frame_count = 49,
             direction_count = 8,
             animation_speed = 1 / 2,
-            shift = util.mul_shift(util.by_pixel(-0, -0), 0.5)
+            shift = util.mul_shift(util.by_pixel(-0, -0), 0.5),
         },
         {
             filenames = {
@@ -136,7 +136,7 @@ local mining_animation = {
                 "__pyalienlifegraphics3__/graphics/entity/work-o-dile/ds5-min.png",
                 "__pyalienlifegraphics3__/graphics/entity/work-o-dile/ds6-min.png",
                 "__pyalienlifegraphics3__/graphics/entity/work-o-dile/ds7-min.png",
-                "__pyalienlifegraphics3__/graphics/entity/work-o-dile/ds8-min.png"
+                "__pyalienlifegraphics3__/graphics/entity/work-o-dile/ds8-min.png",
             },
             slice = 7,
             lines_per_file = 7,
@@ -147,7 +147,7 @@ local mining_animation = {
             direction_count = 8,
             animation_speed = 1 / 2,
             draw_as_shadow = true,
-            shift = util.mul_shift(util.by_pixel(-0, -0), 0.5)
+            shift = util.mul_shift(util.by_pixel(-0, -0), 0.5),
         },
         {
             filenames = {
@@ -158,7 +158,7 @@ local mining_animation = {
                 "__pyalienlifegraphics3__/graphics/entity/work-o-dile/dao5-min.png",
                 "__pyalienlifegraphics3__/graphics/entity/work-o-dile/dao6-min.png",
                 "__pyalienlifegraphics3__/graphics/entity/work-o-dile/dao7-min.png",
-                "__pyalienlifegraphics3__/graphics/entity/work-o-dile/dao8-min.png"
+                "__pyalienlifegraphics3__/graphics/entity/work-o-dile/dao8-min.png",
             },
             slice = 7,
             lines_per_file = 7,
@@ -168,7 +168,7 @@ local mining_animation = {
             frame_count = 49,
             direction_count = 8,
             animation_speed = 1 / 2,
-            shift = util.mul_shift(util.by_pixel(-0, -0), 0.5)
+            shift = util.mul_shift(util.by_pixel(-0, -0), 0.5),
         },
         {
             filenames = {
@@ -179,7 +179,7 @@ local mining_animation = {
                 "__pyalienlifegraphics3__/graphics/entity/work-o-dile/db5-min.png",
                 "__pyalienlifegraphics3__/graphics/entity/work-o-dile/db6-min.png",
                 "__pyalienlifegraphics3__/graphics/entity/work-o-dile/db7-min.png",
-                "__pyalienlifegraphics3__/graphics/entity/work-o-dile/db8-min.png"
+                "__pyalienlifegraphics3__/graphics/entity/work-o-dile/db8-min.png",
             },
             slice = 7,
             lines_per_file = 7,
@@ -190,12 +190,12 @@ local mining_animation = {
             direction_count = 8,
             animation_speed = 1 / 2,
             draw_as_glow = true,
-            shift = util.mul_shift(util.by_pixel(-0, -0), 0.5)
+            shift = util.mul_shift(util.by_pixel(-0, -0), 0.5),
         },
-    }
+    },
 }
 
-ENTITY {
+ENTITY{
     type = "unit",
     tall = true,
     name = "work-o-dile",
@@ -214,7 +214,7 @@ ENTITY {
         cooldown = 49 * 2,
         ammo_category = "melee",
         ammo_type = _G.make_unit_melee_ammo_type(1),
-        animation = mining_animation
+        animation = mining_animation,
     },
     --selectable_in_game = false,
     selection_box = {{-1, -1}, {1, 1}},
@@ -228,7 +228,7 @@ ENTITY {
     dying_explosion = "blood-explosion-small",
     has_belt_immunity = true,
     affected_by_tiles = true,
-    run_animation = running_animation
+    run_animation = running_animation,
 }
 
 local sound =
@@ -240,15 +240,15 @@ local sound =
         {
             max_count = 1,
             remove = true,
-            count_already_playing = true
+            count_already_playing = true,
         },
         filename = "__pyalienlifegraphics3__/sounds/work-o-dile.ogg",
         volume = 0.65,
-        audible_distance_modifier = 0.22
-    }
+        audible_distance_modifier = 0.22,
+    },
 }
 
-ENTITY {
+ENTITY{
     type = "simple-entity",
     name = "work-o-dile-mineable-proxy",
     localised_name = "",
@@ -265,16 +265,16 @@ ENTITY {
     picture = {
         filename = "__core__/graphics/empty.png",
         width = 1,
-        height = 1
+        height = 1,
     },
     attack_reaction = {{
         range = 150,
         action = {
             action_delivery = {
                 source_effects = {sound},
-                type = "instant"
+                type = "instant",
             },
-            type = "direct"
-        }
-    }}
+            type = "direct",
+        },
+    }},
 }

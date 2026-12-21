@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "flora-collector-mk01",
     energy_required = 5,
@@ -12,11 +12,11 @@ RECIPE {
         {type = "item", name = "steam-engine",        amount = 1},
     },
     results = {
-        {type = "item", name = "flora-collector-mk01", amount = 1}
-    }
+        {type = "item", name = "flora-collector-mk01", amount = 1},
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "flora-collector-mk02",
     energy_required = 5,
@@ -32,11 +32,11 @@ RECIPE {
         {type = "item", name = "neuroprocessor",       amount = 5},
     },
     results = {
-        {type = "item", name = "flora-collector-mk02", amount = 1}
-    }
-}:add_unlock("biotech-machines-mk02"):add_ingredient {type = "item", name = "small-parts-02", amount = 50}
+        {type = "item", name = "flora-collector-mk02", amount = 1},
+    },
+}:add_unlock("biotech-machines-mk02"):add_ingredient{type = "item", name = "small-parts-02", amount = 50}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "flora-collector-mk03",
     energy_required = 5,
@@ -51,11 +51,11 @@ RECIPE {
         {type = "item", name = "super-alloy",           amount = 30},
     },
     results = {
-        {type = "item", name = "flora-collector-mk03", amount = 1}
-    }
-}:add_unlock("biotech-machines-mk03"):add_ingredient {type = "item", name = "small-parts-03", amount = 50}
+        {type = "item", name = "flora-collector-mk03", amount = 1},
+    },
+}:add_unlock("biotech-machines-mk03"):add_ingredient{type = "item", name = "small-parts-03", amount = 50}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "flora-collector-mk04",
     energy_required = 5,
@@ -69,8 +69,8 @@ RECIPE {
         {type = "item", name = "boron-carbide",        amount = 30},
     },
     results = {
-        {type = "item", name = "flora-collector-mk04", amount = 1}
-    }
+        {type = "item", name = "flora-collector-mk04", amount = 1},
+    },
 }:add_unlock("biotech-machines-mk04")
 
 for i = 1, 4 do
@@ -78,7 +78,7 @@ for i = 1, 4 do
     local icon = "__pyalienlifegraphics3__/graphics/icons/" .. name .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -87,10 +87,10 @@ for i = 1, 4 do
         subgroup = "py-alienlife-buildings-mk0" .. i,
         order = "x",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "mining-drill",
         name = name,
         icon = icon,
@@ -111,7 +111,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = i * 3
+                pollution = i * 3,
             },
         },
         energy_usage = (100 * (2 ^ (i - 1))) .. "kW",
@@ -122,7 +122,7 @@ for i = 1, 4 do
         radius_visualisation_picture = {
             filename = "__base__/graphics/entity/electric-mining-drill/electric-mining-drill-radius-visualization.png",
             width = 4,
-            height = 4
+            height = 4,
         },
         collision_mask = {layers = {item = true, object = true, water_tile = true}},
         circuit_connector = circuit_connector_definitions["flora-collector-mkxx"],
@@ -137,7 +137,7 @@ for i = 1, 4 do
                         line_length = 64,
                         frame_count = 255,
                         animation_speed = 0.2,
-                        shift = util.by_pixel(-96, 0)
+                        shift = util.by_pixel(-96, 0),
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/flora-collector/f2.png",
@@ -146,7 +146,7 @@ for i = 1, 4 do
                         line_length = 64,
                         frame_count = 255,
                         animation_speed = 0.2,
-                        shift = util.by_pixel(-64, 0)
+                        shift = util.by_pixel(-64, 0),
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/flora-collector/f3.png",
@@ -155,7 +155,7 @@ for i = 1, 4 do
                         line_length = 64,
                         frame_count = 255,
                         animation_speed = 0.2,
-                        shift = util.by_pixel(-32, 0)
+                        shift = util.by_pixel(-32, 0),
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/flora-collector/f4.png",
@@ -164,7 +164,7 @@ for i = 1, 4 do
                         line_length = 64,
                         frame_count = 255,
                         animation_speed = 0.2,
-                        shift = util.by_pixel(0, 0)
+                        shift = util.by_pixel(0, 0),
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/flora-collector/f5.png",
@@ -173,7 +173,7 @@ for i = 1, 4 do
                         line_length = 64,
                         frame_count = 255,
                         animation_speed = 0.2,
-                        shift = util.by_pixel(32, 0)
+                        shift = util.by_pixel(32, 0),
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/flora-collector/f6.png",
@@ -182,7 +182,7 @@ for i = 1, 4 do
                         line_length = 64,
                         frame_count = 255,
                         animation_speed = 0.2,
-                        shift = util.by_pixel(64, 0)
+                        shift = util.by_pixel(64, 0),
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/flora-collector/f7.png",
@@ -191,7 +191,7 @@ for i = 1, 4 do
                         line_length = 64,
                         frame_count = 255,
                         animation_speed = 0.2,
-                        shift = util.by_pixel(96, 0)
+                        shift = util.by_pixel(96, 0),
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/flora-collector/f8.png",
@@ -200,7 +200,7 @@ for i = 1, 4 do
                         line_length = 64,
                         frame_count = 255,
                         animation_speed = 0.2,
-                        shift = util.by_pixel(128, 0)
+                        shift = util.by_pixel(128, 0),
                     },
                     --MASKS
                     {
@@ -211,7 +211,7 @@ for i = 1, 4 do
                         frame_count = 255,
                         animation_speed = 0.2,
                         tint = py.tints[i],
-                        shift = util.by_pixel(-96, 0)
+                        shift = util.by_pixel(-96, 0),
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/flora-collector/f2-mask.png",
@@ -221,7 +221,7 @@ for i = 1, 4 do
                         frame_count = 255,
                         animation_speed = 0.2,
                         tint = py.tints[i],
-                        shift = util.by_pixel(-64, 0)
+                        shift = util.by_pixel(-64, 0),
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/flora-collector/f3-mask.png",
@@ -231,7 +231,7 @@ for i = 1, 4 do
                         frame_count = 255,
                         animation_speed = 0.2,
                         tint = py.tints[i],
-                        shift = util.by_pixel(-32, 0)
+                        shift = util.by_pixel(-32, 0),
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/flora-collector/f4-mask.png",
@@ -241,7 +241,7 @@ for i = 1, 4 do
                         frame_count = 255,
                         animation_speed = 0.2,
                         tint = py.tints[i],
-                        shift = util.by_pixel(0, 0)
+                        shift = util.by_pixel(0, 0),
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/flora-collector/f5-mask.png",
@@ -251,7 +251,7 @@ for i = 1, 4 do
                         frame_count = 255,
                         animation_speed = 0.2,
                         tint = py.tints[i],
-                        shift = util.by_pixel(32, 0)
+                        shift = util.by_pixel(32, 0),
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/flora-collector/f6-mask.png",
@@ -261,7 +261,7 @@ for i = 1, 4 do
                         frame_count = 255,
                         animation_speed = 0.2,
                         tint = py.tints[i],
-                        shift = util.by_pixel(64, 0)
+                        shift = util.by_pixel(64, 0),
                     },
                     {
                         filename = "__pyalienlifegraphics__/graphics/entity/flora-collector/f7-mask.png",
@@ -271,9 +271,9 @@ for i = 1, 4 do
                         frame_count = 255,
                         animation_speed = 0.2,
                         tint = py.tints[i],
-                        shift = util.by_pixel(96, 0)
+                        shift = util.by_pixel(96, 0),
                     },
-                }
+                },
             },
         },
         impact_category = "metal",
@@ -281,6 +281,6 @@ for i = 1, 4 do
             sound = {filename = "__pyalienlifegraphics__/sounds/flora-collector.ogg", volume = 0.9},
             idle_sound = {filename = "__pyalienlifegraphics__/sounds/flora-collector.ogg", volume = 0.3},
         },
-        next_upgrade = (i ~= 4) and ("flora-collector-mk0" .. (i + 1)) or nil
+        next_upgrade = (i ~= 4) and ("flora-collector-mk0" .. (i + 1)) or nil,
     }
 end

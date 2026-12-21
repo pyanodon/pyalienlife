@@ -1,5 +1,5 @@
 if data then
-    data:extend {
+    data:extend{
         {
             type = "item",
             name = "abacus",
@@ -7,7 +7,7 @@ if data then
             icon_size = 64,
             flags = {},
             subgroup = "py-alienlife-arthurian",
-            stack_size = 50
+            stack_size = 50,
         },
         {
             type = "recipe",
@@ -23,41 +23,41 @@ if data then
             results = {
                 {type = "item", name = "abacus", amount = 2},
             },
-        }
+        },
     }
 
-    py.allow_productivity {"abacus"}
+    py.allow_productivity{"abacus"}
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("arthurian-maturing-1"):copy(),
         RECIPE("arthurian-maturing-2"):copy(),
         RECIPE("arthurian-maturing-3"):copy(),
         RECIPE("arthurian-maturing-4"):copy(),
     } do
         recipe.name = recipe.name .. "-abacus"
-        recipe:add_ingredient {name = "abacus", amount = i, type = "item"}
+        recipe:add_ingredient{name = "abacus", amount = i, type = "item"}
         recipe:extend()
     end
 
-    for i, recipe in pairs {
+    for i, recipe in pairs{
         RECIPE("arthurian-egg-1"):copy(),
         RECIPE("arthurian-egg-2"):copy(),
         RECIPE("arthurian-egg-3"):copy(),
         RECIPE("arthurian-egg-4"):copy(),
     } do
         recipe.name = recipe.name .. "-hot-stones"
-        recipe:add_ingredient {name = "hot-stone-brick", amount = 2, type = "item"}
-        recipe:add_result {name = "warmer-stone-brick", amount = 2, type = "item"}
+        recipe:add_ingredient{name = "hot-stone-brick", amount = 2, type = "item"}
+        recipe:add_result{name = "warmer-stone-brick", amount = 2, type = "item"}
         recipe:add_result_amount("arthurian-egg", i)
         local _, barrels = recipe:remove_result("barrel")
-        recipe:add_result {type = "item", name = "hot-air-barrel", amount = barrels}--[[@as data.ProductPrototype]]
-        recipe.energy_required = recipe.energy_required--[[@cast -?]] / 2
+        recipe:add_result{type = "item", name = "hot-air-barrel", amount = barrels} --[[@as data.ProductPrototype]]
+        recipe.energy_required = recipe.energy_required --[[@cast -?]] / 2
         recipe.main_product = "warmer-stone-brick"
         recipe:remove_ingredient("bedding")
         recipe:extend()
     end
 
-    data:extend {{
+    data:extend{{
         type = "recipe",
         name = "arthurian-cannibalism",
         enabled = false,
@@ -75,7 +75,7 @@ if data then
             {name = "barrel",       amount = 3, type = "item"},
         },
         categories = {"arthurian"},
-        main_product = "agar"
+        main_product = "agar",
     }}
 end
 
@@ -102,8 +102,8 @@ return {
                 {"py-science-pack-3",       1},
                 {"production-science-pack", 1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     },
     sub_techs = {
         {
@@ -130,7 +130,7 @@ return {
                 {old = "arthurian-egg-2", new = "arthurian-egg-2-hot-stones", type = "recipe-replacement"},
                 {old = "arthurian-egg-3", new = "arthurian-egg-3-hot-stones", type = "recipe-replacement"},
                 {old = "arthurian-egg-4", new = "arthurian-egg-4-hot-stones", type = "recipe-replacement"},
-            }
+            },
         },
         {
             name = "cannibalism",
@@ -138,9 +138,9 @@ return {
             icon_size = 128,
             order = "c-a",
             effects = { -- the effects the tech will have on the building. valid types: 'module-effects', 'unlock-recipe', 'recipe-replacement', 'machine-replacement'
-                {recipe = "arthurian-cannibalism", type = "unlock-recipe"}
-            }
-        }
+                {recipe = "arthurian-cannibalism", type = "unlock-recipe"},
+            },
+        },
     },
-    module_category = "arthurian"
+    module_category = "arthurian",
 }

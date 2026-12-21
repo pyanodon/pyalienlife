@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "artificial-calcification",
     icon = "__pyalienlifegraphics__/graphics/technology/artificial-calcification.png",
@@ -13,6 +13,6 @@ TECHNOLOGY {
             {"logistic-science-pack",   2},
             {"chemical-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

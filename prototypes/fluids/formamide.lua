@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "formamide",
     categories = {"chemistry"},
@@ -13,10 +13,10 @@ RECIPE {
         {type = "fluid", name = "formamide", amount = 100},
         {type = "fluid", name = "methanol",  amount = 100, ignored_by_productivity = 100, ignored_by_stats = 100},
     },
-    main_product = "formamide"
+    main_product = "formamide",
 }:add_unlock("biotech-mk02")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "formamide",
     icon = "__pyalienlifegraphics__/graphics/icons/formamide.png",
@@ -27,5 +27,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alienlife-fluids",
-    order = "a"
+    order = "a",
 }
