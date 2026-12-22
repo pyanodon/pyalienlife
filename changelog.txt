@@ -12,6 +12,7 @@ Date: ???
     - Allowed productivity on all starch recipes
     - Buff starch stage 3 output by 2x
     - Fixed that composting was not locked behind oil industry machinery stage 1. Resolves https://github.com/pyanodon/pybugreports/issues/1659
+    - Fixed that the hidden TURD beacon could accept all modules. Resolves https://github.com/pyanodon/pybugreports/issues/1652
 ---------------------------------------------------------------------------------------------------
 Version: 3.1.9
 Date: 2026-11-16
