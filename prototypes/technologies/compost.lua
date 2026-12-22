@@ -7,7 +7,7 @@ TECHNOLOGY{
     prerequisites = {
         "biotech-mk01",
         "py-science-pack-1",
-        "oil-machines-mk01e",
+        "oil-machines-mk01",
     },
     effects = {},
     unit = {
