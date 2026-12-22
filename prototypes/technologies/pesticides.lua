@@ -4,7 +4,7 @@ TECHNOLOGY{
     icon = "__pyalienlifegraphics3__/graphics/technology/pesticides-mk01.png",
     icon_size = 128,
     order = "c-a",
-    prerequisites = {"arqad-mk02", "biotech-mk03"},
+    prerequisites = {"arqad-mk02"},
     effects = {},
     unit = {
         count = 200,
@@ -26,7 +26,7 @@ TECHNOLOGY{
     icon = "__pyalienlifegraphics3__/graphics/technology/pesticides-mk02.png",
     icon_size = 128,
     order = "c-a",
-    prerequisites = {"pesticides-mk01", "biotech-mk04"},
+    prerequisites = {"pesticides-mk01"},
     effects = {},
     unit = {
         count = 300,
