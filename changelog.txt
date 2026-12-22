@@ -13,6 +13,7 @@ Date: ???
     - Buff starch stage 3 output by 2x
     - Fixed that composting was not locked behind oil industry machinery stage 1. Resolves https://github.com/pyanodon/pybugreports/issues/1659
     - Fixed that the hidden TURD beacon could accept all modules. Resolves https://github.com/pyanodon/pybugreports/issues/1652
+    - Fixed that pesticides stage 1 and 2 were locked behind biotech stage 3 and 4, respectively. Resolves https://github.com/pyanodon/pybugreports/issues/1588
 ---------------------------------------------------------------------------------------------------
 Version: 3.1.9
 Date: 2026-11-16
