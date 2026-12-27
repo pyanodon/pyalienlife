@@ -2,6 +2,8 @@ py.autorecipes{
     name = "yaedols",
     categories = {"yaedols"},
     main_product = "yaedols",
+	subgroup = "py-alienlife-yaedols",
+	order = "b-yaedols",
     number_icons = true,
     mats =
     {

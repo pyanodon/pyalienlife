@@ -274,7 +274,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-yaedols",
-    order = "a",
+    order = "c-spores",
     stack_size = 100,
 }
 
@@ -287,7 +287,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-yaedols",
-    order = "a",
+    order = "c-spores-mk02",
     stack_size = 100,
 }
 
@@ -300,7 +300,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-yaedols",
-    order = "a",
+    order = "c-spores-mk03",
     stack_size = 100,
 }
 
@@ -313,7 +313,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-yaedols",
-    order = "a",
+    order = "c-spores-mk04",
     stack_size = 100,
 }
 
@@ -7249,7 +7249,7 @@ ITEM{
     tier = 1,
     flags = {},
     subgroup = "py-alienlife-yaedols",
-    order = "yaed-a",
+    order = "d-yaedols",
     stack_size = 50,
     effect = {pollution = 1, speed = 1},
 }
@@ -7266,7 +7266,7 @@ ITEM{
     tier = 2,
     flags = {},
     subgroup = "py-alienlife-yaedols",
-    order = "yaed-b",
+    order = "d-yaedols-mk02",
     stack_size = 50,
     effect = {pollution = 1, speed = 2},
 }
@@ -7283,7 +7283,7 @@ ITEM{
     tier = 3,
     flags = {},
     subgroup = "py-alienlife-yaedols",
-    order = "yaed-c",
+    order = "d-yaedols-mk03",
     stack_size = 50,
     effect = {pollution = 1, speed = 3},
 }
@@ -7300,7 +7300,7 @@ ITEM{
     tier = 4,
     flags = {},
     subgroup = "py-alienlife-yaedols",
-    order = "yaed-d",
+    order = "d-yaedols-mk04",
     stack_size = 50,
     effect = {pollution = 1, speed = 4},
 }
