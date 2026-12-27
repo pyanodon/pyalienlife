@@ -328,8 +328,8 @@ ITEM{
         {size = 64, filename = "__pyalienlifegraphics__/graphics/icons/mip/seedling-3.png", scale = 0.66},
     },
     flags = {},
-    subgroup = "py-alienlife-plants",
-    order = "a",
+    subgroup = "py-alienlife-tree",
+    order = "d-seedling",
     stack_size = 100,
 }
 
@@ -339,8 +339,8 @@ ITEM{
     icon = "__pyalienlifegraphics__/graphics/icons/wood-seeds.png",
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-plants",
-    order = "a",
+    subgroup = "py-alienlife-tree",
+    order = "b-seeds",
     stack_size = 100,
 }
 
@@ -5776,8 +5776,8 @@ ITEM{
     },
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-plants",
-    order = "a",
+    subgroup = "py-alienlife-tree",
+    order = "d-seedling-mk02",
     stack_size = 100,
 }
 
@@ -5790,8 +5790,8 @@ ITEM{
     },
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-plants",
-    order = "a",
+    subgroup = "py-alienlife-tree",
+    order = "b-seeds-mk02",
     stack_size = 100,
 }
 
@@ -5804,8 +5804,8 @@ ITEM{
     },
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-plants",
-    order = "a",
+    subgroup = "py-alienlife-tree",
+    order = "d-seedling-mk03",
     stack_size = 100,
 }
 
@@ -5818,8 +5818,8 @@ ITEM{
     },
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-plants",
-    order = "a",
+    subgroup = "py-alienlife-tree",
+    order = "b-seeds-mk03",
     stack_size = 100,
 }
 
@@ -5832,8 +5832,8 @@ ITEM{
     },
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-plants",
-    order = "a",
+    subgroup = "py-alienlife-tree",
+    order = "d-seedling-mk04",
     stack_size = 100,
 }
 
@@ -5846,8 +5846,8 @@ ITEM{
     },
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-plants",
-    order = "a",
+    subgroup = "py-alienlife-tree",
+    order = "b-seeds-mk04",
     stack_size = 100,
 }
 

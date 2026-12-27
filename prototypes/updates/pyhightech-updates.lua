@@ -389,7 +389,7 @@ RECIPE("wyrmhole"):replace_ingredient("processing-unit", "intelligent-unit"):add
 ----RECIPES----
 RECIPE("fungal-substrate-02"):add_ingredient{type = "item", name = "urea", amount = 3}
 RECIPE("alien-sample-03"):replace_ingredient("plastic-bar", "graphene-roll")
-RECIPE("log7-2"):add_ingredient{type = "item", name = "wood-seedling", amount = 3}:subgroup_order("py-alienlife-plants", "a"):add_unlock("wood-processing-3"):replace_category("nursery", "fwf")
+RECIPE("log7-2"):add_ingredient{type = "item", name = "wood-seedling", amount = 3}:subgroup_order("py-alienlife-tree", "a-log7-2"):add_unlock("wood-processing-3"):replace_category("nursery", "fwf")
 --RECIPE('urea'):replace_ingredient('fawogae', 'seaweed'):subgroup_order('py-alienlife-items', 'a')
 RECIPE("bonemeal2"):remove_unlock("advanced-circuit"):subgroup_order("py-alienlife-items", "a"):set_fields{hidden = true}
 RECIPE("bonemeal3"):remove_unlock("advanced-circuit"):subgroup_order("py-alienlife-items", "a"):set_fields{hidden = true}
