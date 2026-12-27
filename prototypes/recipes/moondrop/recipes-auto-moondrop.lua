@@ -2,7 +2,7 @@ py.autorecipes{
     name = "moondrop",
     categories = {"moon"},
     subgroup = "py-alienlife-moon",
-    order = "a",
+    order = "b-moondrop",
     number_icons = true,
     mats =
     {

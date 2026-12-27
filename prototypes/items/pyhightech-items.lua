@@ -197,7 +197,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-moon",
-    order = "x",
+    order = "c-seeds",
     stack_size = 100,
 }
 
@@ -212,7 +212,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-moon",
-    order = "x",
+    order = "c-seeds-mk02",
     stack_size = 100,
 }
 
@@ -227,7 +227,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-moon",
-    order = "x",
+    order = "c-seeds-mk03",
     stack_size = 100,
 }
 
@@ -242,7 +242,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-moon",
-    order = "x",
+    order = "c-seeds-mk04",
     stack_size = 100,
 }
 
@@ -258,7 +258,7 @@ ITEM{
     tier = 1,
     flags = {},
     subgroup = "py-alienlife-moon",
-    order = "k-d",
+    order = "d-moondrop",
     stack_size = 50,
     effect = {pollution = 1, speed = 1},
 }
@@ -276,7 +276,7 @@ ITEM{
     tier = 2,
     flags = {},
     subgroup = "py-alienlife-moon",
-    order = "k-d",
+    order = "d-moondrop-mk02",
     stack_size = 50,
     effect = {pollution = 1, speed = 2},
 }
@@ -294,7 +294,7 @@ ITEM{
     tier = 3,
     flags = {},
     subgroup = "py-alienlife-moon",
-    order = "k-d",
+    order = "d-moondrop-mk03",
     stack_size = 50,
     effect = {pollution = 1, speed = 3},
 }
@@ -312,7 +312,7 @@ ITEM{
     tier = 4,
     flags = {},
     subgroup = "py-alienlife-moon",
-    order = "k-d",
+    order = "d-moondrop-mk04",
     stack_size = 50,
     effect = {pollution = 1, speed = 4},
 }
@@ -320,11 +320,11 @@ ITEM{
 ITEM{
     type = "item",
     name = "moondrop-gas",
-    icon = "__pyalienlifegraphics__/graphics/icons/moondrop-flower-iron.png",
+    icon = "__pyalienlifegraphics__/graphics/icons/moondrop-flower-gold.png",
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-moon",
-    order = "k-c",
+    order = "x-moondrop-d",
     stack_size = 100,
 }
 
@@ -335,7 +335,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-moon",
-    order = "k-c",
+    order = "x-moondrop-b",
     stack_size = 100,
 }
 
@@ -346,18 +346,18 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-moon",
-    order = "k-c",
+    order = "x-moondrop-c",
     stack_size = 100,
 }
 
 ITEM{
     type = "item",
     name = "moondrop-fueloil",
-    icon = "__pyalienlifegraphics__/graphics/icons/moondrop-flower-gold.png",
+    icon = "__pyalienlifegraphics__/graphics/icons/moondrop-flower-iron.png",
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-moon",
-    order = "k-c",
+    order = "x-moondrop-a",
     stack_size = 100,
 }
 
