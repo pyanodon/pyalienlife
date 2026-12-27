@@ -29,8 +29,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/navens.png",  icon_size = 64, scale = 0.35},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-navens",
-    order = "za",
 }:add_unlock("navens-mk02")
 
 RECIPE{
@@ -58,7 +56,7 @@ RECIPE{
     },
     icon_size = 64,
     subgroup = "py-alienlife-navens",
-    order = "za",
+    order = "e-breeder-mk02",
 }:add_unlock("navens-mk02")
 
 RECIPE{
@@ -74,14 +72,6 @@ RECIPE{
         {type = "item", name = "navens-spore-mk02", amount = 10},
     },
     main_product = "navens-spore-mk02",
-    icons =
-    {
-        {icon = "__pyalienlifegraphics__/graphics/icons/navens-spore.png", icon_size = 64},
-        {icon = "__pyalienlifegraphics__/graphics/icons/over-mk02.png",    icon_size = 64},
-    },
-    icon_size = 64,
-    subgroup = "py-alienlife-navens",
-    order = "za",
 }:add_unlock("navens-mk02")
 
 --mk03--
@@ -113,8 +103,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/navens.png",  icon_size = 64, scale = 0.35},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-navens",
-    order = "zb",
 }:add_unlock("navens-mk03")
 
 RECIPE{
@@ -142,7 +130,7 @@ RECIPE{
     },
     icon_size = 64,
     subgroup = "py-alienlife-navens",
-    order = "zb",
+    order = "e-breeder-mk03",
 }:add_unlock("navens-mk03")
 
 RECIPE{
@@ -158,9 +146,6 @@ RECIPE{
         {type = "item", name = "navens-spore-mk03", amount = 10},
     },
     main_product = "navens-spore-mk03",
-    icon_size = 64,
-    subgroup = "py-alienlife-navens",
-    order = "zb",
 }:add_unlock("navens-mk03")
 
 --mk04--
@@ -192,8 +177,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/navens.png",  icon_size = 64, scale = 0.35},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-navens",
-    order = "zc",
 }:add_unlock("navens-mk04")
 
 RECIPE{
@@ -220,7 +203,7 @@ RECIPE{
     },
     icon_size = 64,
     subgroup = "py-alienlife-navens",
-    order = "zc",
+    order = "e-breeder-mk04",
 }:add_unlock("navens-mk04"):add_ingredient{type = "item", name = "urea", amount = 25}:replace_ingredient("bacteria-1", "bacteria-2")
 
 RECIPE{
@@ -236,12 +219,4 @@ RECIPE{
         {type = "item", name = "navens-spore-mk04", amount = 10},
     },
     main_product = "navens-spore-mk04",
-    icons =
-    {
-        {icon = "__pyalienlifegraphics__/graphics/icons/navens-spore.png", icon_size = 64},
-        {icon = "__pyalienlifegraphics__/graphics/icons/over-mk04.png",    icon_size = 64},
-    },
-    icon_size = 64,
-    subgroup = "py-alienlife-navens",
-    order = "zc",
 }:add_unlock("navens-mk04")

@@ -221,7 +221,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-navens",
-    order = "a",
+    order = "c-spore",
     stack_size = 100,
 }
 
@@ -235,7 +235,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-navens",
-    order = "a",
+    order = "c-spore-mk02",
     stack_size = 100,
 }
 
@@ -249,7 +249,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-navens",
-    order = "a",
+    order = "c-spore-mk03",
     stack_size = 100,
 }
 
@@ -263,7 +263,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-navens",
-    order = "a",
+    order = "c-spore-mk04",
     stack_size = 100,
 }
 
@@ -6577,7 +6577,7 @@ ITEM{
     tier = 1,
     flags = {},
     subgroup = "py-alienlife-navens",
-    order = "na",
+    order = "d-navens",
     stack_size = 50,
     effect = {pollution = 1, speed = 7.5},
 }
@@ -6594,7 +6594,7 @@ ITEM{
     tier = 2,
     flags = {},
     subgroup = "py-alienlife-navens",
-    order = "nb",
+    order = "d-navens-mk02",
     stack_size = 50,
     effect = {pollution = 1, speed = 10},
 }
@@ -6611,7 +6611,7 @@ ITEM{
     tier = 3,
     flags = {},
     subgroup = "py-alienlife-navens",
-    order = "nc",
+    order = "d-navens-mk03",
     stack_size = 50,
     effect = {pollution = 1, speed = 12.5},
 }
@@ -6628,7 +6628,7 @@ ITEM{
     tier = 4,
     flags = {},
     subgroup = "py-alienlife-navens",
-    order = "nd",
+    order = "d-navens-mk04",
     stack_size = 50,
     effect = {pollution = 1, speed = 15},
 }
