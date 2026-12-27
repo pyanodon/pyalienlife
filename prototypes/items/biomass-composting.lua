@@ -524,6 +524,7 @@ for i, item in pairs(biomass_convertion) do
         enabled = false,
         hide_from_player_crafting = true,
         autotech_always_available = true,
+        hidden_in_factoriopedia = true,
         energy_required = 3,
         ingredients = {
             {type = local_name_type, name = i, amount = item.item_amount},
@@ -537,7 +538,11 @@ for i, item in pairs(biomass_convertion) do
         order = i,
         localised_name = {"recipe-name.biomass-composting", tostring(item.item_amount), prototype.localised_name or {local_name_type .. "-name." .. i}},
     } --[[@as data.RecipePrototype]]:add_unlock("compost")
-    py.add_to_description(prototype, {"item-description.compost-amount"}, {"", tostring(math.floor(item.biomass_amount / item.item_amount * 10) / 10), " [item=biomass]"})
+    if item.item_amount == 1 then
+        py.add_to_description(prototype, {"item-description.compost-amount"}, {"", tostring(item.biomass_amount), " [item=biomass]"})
+    else
+        py.add_to_description(prototype, {"item-description.compost-amount"}, {"", tostring(item.item_amount), " [".. local_name_type .."=".. i .."] → ", tostring(item.biomass_amount), " [item=biomass]"})
+    end
 
     ::continue::
 end
