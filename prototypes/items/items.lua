@@ -4699,8 +4699,8 @@ ITEM{
     icon = "__pyalienlifegraphics__/graphics/icons/sap.png",
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-latex",
-    order = "a",
+    subgroup = "py-alienlife-sap",
+    order = "a-sap",
     stack_size = 100,
 }
 
@@ -4713,8 +4713,8 @@ ITEM{
     },
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-latex",
-    order = "a",
+    subgroup = "py-alienlife-sap",
+    order = "a-sap-mk02",
     stack_size = 100,
 }
 
@@ -4727,8 +4727,8 @@ ITEM{
     },
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-latex",
-    order = "a",
+    subgroup = "py-alienlife-sap",
+    order = "a-sap-mk03",
     stack_size = 100,
 }
 
@@ -4741,8 +4741,8 @@ ITEM{
     },
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-latex",
-    order = "a",
+    subgroup = "py-alienlife-sap",
+    order = "a-sap-mk04",
     stack_size = 100,
 }
 
@@ -4752,8 +4752,8 @@ ITEM{
     icon = "__pyalienlifegraphics__/graphics/icons/sap-seeds.png",
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-latex",
-    order = "a",
+    subgroup = "py-alienlife-sap",
+    order = "b-seeds",
     stack_size = 100,
 }
 
@@ -4766,8 +4766,8 @@ ITEM{
     },
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-latex",
-    order = "a",
+    subgroup = "py-alienlife-sap",
+    order = "b-seeds-mk02",
     stack_size = 100,
 }
 
@@ -4780,8 +4780,8 @@ ITEM{
     },
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-latex",
-    order = "a",
+    subgroup = "py-alienlife-sap",
+    order = "b-seeds-mk03",
     stack_size = 100,
 }
 
@@ -4794,8 +4794,8 @@ ITEM{
     },
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-latex",
-    order = "a",
+    subgroup = "py-alienlife-sap",
+    order = "b-seeds-mk04",
     stack_size = 100,
 }
 
