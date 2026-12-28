@@ -367,7 +367,7 @@ data:extend{
         type = "item-subgroup",
         name = "py-alienlife-latex",
         group = "py-alienlife",
-        order = "f-aa",
+        order = "f-0",
     },
     {
         type = "item-subgroup",

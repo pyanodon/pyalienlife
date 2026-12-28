@@ -6287,7 +6287,7 @@ ITEM{
     tier = 2,
     flags = {},
     subgroup = "py-alienlife-ralesia",
-    order = "rb",
+    order = "d-ralesia-mk02",
     stack_size = 50,
     effect = {pollution = 1, speed = 2},
 }
@@ -6304,7 +6304,7 @@ ITEM{
     tier = 3,
     flags = {},
     subgroup = "py-alienlife-ralesia",
-    order = "rc",
+    order = "d-ralesia-mk03",
     stack_size = 50,
     effect = {pollution = 1, speed = 3},
 }
@@ -6321,7 +6321,7 @@ ITEM{
     tier = 4,
     flags = {},
     subgroup = "py-alienlife-ralesia",
-    order = "rd",
+    order = "d-ralesia-mk04",
     stack_size = 50,
     effect = {pollution = 1, speed = 4},
 }
@@ -6335,7 +6335,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-ralesia",
-    order = "ab",
+    order = "c-seeds-mk02",
     stack_size = 100,
 }
 
@@ -6348,7 +6348,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-ralesia",
-    order = "ac",
+    order = "c-seeds-mk03",
     stack_size = 100,
 }
 
@@ -6361,7 +6361,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-ralesia",
-    order = "ad",
+    order = "c-seeds-mk04",
     stack_size = 100,
 }
 

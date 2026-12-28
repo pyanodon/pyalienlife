@@ -478,6 +478,10 @@ RECIPE("dry-ralesia"):remove_unlock("zno-nanoparticles"):add_unlock("ralesia-mk0
 RECIPE("ralesia-powder"):remove_unlock("zno-nanoparticles"):add_unlock("ralesia-mk03")
 RECIPE("raw-ralesia-extract"):remove_unlock("zno-nanoparticles"):add_unlock("ralesia-mk03")
 RECIPE("ralesia-extract"):remove_unlock("zno-nanoparticles"):add_unlock("ralesia-mk03")
+ITEM("dry-ralesia"):subgroup_order("py-alienlife-ralesia", "z-a")
+ITEM("ralesia-powder"):subgroup_order("py-alienlife-ralesia", "z-b")
+FLUID("raw-ralesia-extract"):subgroup_order("py-alienlife-ralesia", "z-c")
+FLUID("ralesia-extract"):subgroup_order("py-alienlife-ralesia", "z-d")
 
 RECIPE("simik-food-01"):add_ingredient{type = "item", name = "cadaveric-arum", amount = 2}
 RECIPE("simik-food-02"):add_ingredient{type = "item", name = "cadaveric-arum", amount = 2}

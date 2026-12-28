@@ -4,8 +4,9 @@ ENTITY{
     category = "ralesia-flowers",
     icon = "__pyalienlifegraphics__/graphics/icons/ralesia-ore.png",
     icon_size = 64,
-    flags = {"placeable-neutral"},
-    order = "a-b-a",
+    flags = {"placeable-neutral", "always-show"},
+    subgroup = "py-alienlife-ralesia",
+    order = "x",
     map_color = {r = 0.960, g = 0.666, b = 0.0},
     minable = {
 

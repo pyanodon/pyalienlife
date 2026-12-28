@@ -62,7 +62,7 @@ data.raw.lab.lab.allowed_effects = {"consumption", "productivity", "pollution"}
 data.raw.lab.lab.allowed_module_categories = {"vatbrain"}
 
 --RECIPES--
-RECIPE("ralesia"):remove_unlock("ralesia")
+RECIPE("ralesia"):remove_unlock("ralesia"):subgroup_order("py-alienlife-ralesia", "d-ralesia")
 RECIPE("bonemeal"):remove_unlock("ulric"):set_fields{hidden = true}
 RECIPE("coal-fawogae"):remove_unlock("coal-processing-1"):add_unlock("fawogae-mk01")
 
@@ -82,7 +82,7 @@ RECIPE("automated-factory-mk01"):replace_ingredient("fast-inserter", "inserter")
 
 -----RECIPES-----
 FLUID("carbon-dioxide"):subgroup_order("py-alienlife-items", "a")
-ITEM("ralesia-seeds"):subgroup_order("py-alienlife-ralesia", "a")
+ITEM("ralesia-seeds"):subgroup_order("py-alienlife-ralesia", "c-seeds")
 ITEM("bonemeal"):subgroup_order("py-alienlife-creature-product", "a")
 ITEM("organics"):subgroup_order("py-alienlife-items", "a")
 ITEM("mukmoux-fat"):subgroup_order("py-alienlife-creature-product", "a")
@@ -104,7 +104,7 @@ RECIPE("fawogae-substrate"):add_unlock("basic-substrate").enabled = false
 RECIPE("wpu-mk01"):replace_ingredient("wood", {type = "item", name = "log", amount = 5}):remove_unlock("wood-processing")
 RECIPE("botanical-nursery"):replace_ingredient("wood", {type = "item", name = "planter-box", amount = 10})
 
-RECIPE("ralesia-seeds"):subgroup_order("py-alienlife-ralesia", "a"):replace_ingredient("ralesia", "ralesia"):replace_category("crafting", "nursery")
+RECIPE("ralesia-seeds"):subgroup_order(nil, nil):replace_ingredient("ralesia", "ralesia"):replace_category("crafting", "nursery")   --should inherit from item
 --RECIPE('chemical-science-pack'):add_ingredient({type = "item", name = "alien-sample-02", amount = 1})
 RECIPE("filtration-media"):add_ingredient{type = "item", name = "micro-fiber", amount = 2}
 RECIPE("flask"):remove_ingredient("wood"):add_ingredient{type = "item", name = "stopper", amount = 4}:remove_ingredient("molten-glass"):add_ingredient{type = "fluid", name = "molten-glass", amount = 100, fluidbox_index = 2}

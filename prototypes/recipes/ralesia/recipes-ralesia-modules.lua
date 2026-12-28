@@ -29,8 +29,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/ralesia.png", icon_size = 64, scale = 0.35},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-ralesia",
-    order = "za",
 }:add_unlock("ralesia-mk02")
 
 RECIPE{
@@ -58,7 +56,7 @@ RECIPE{
     },
     icon_size = 64,
     subgroup = "py-alienlife-ralesia",
-    order = "za",
+    order = "e-breeder-mk02",
 }:add_unlock("ralesia-mk02")
 
 RECIPE{
@@ -74,8 +72,6 @@ RECIPE{
         {type = "item", name = "ralesia-seeds-mk02", amount = 8},
     },
     main_product = "ralesia-seeds-mk02",
-    subgroup = "py-alienlife-ralesia",
-    order = "za",
 }:add_unlock("ralesia-mk02")
 
 --mk03--
@@ -107,8 +103,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/ralesia.png", icon_size = 64, scale = 0.35},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-ralesia",
-    order = "zb",
 }:add_unlock("ralesia-mk03")
 
 RECIPE{
@@ -136,7 +130,7 @@ RECIPE{
     },
     icon_size = 64,
     subgroup = "py-alienlife-ralesia",
-    order = "za",
+    order = "e-breeder-mk03",
 }:add_unlock("ralesia-mk03")
 
 RECIPE{
@@ -152,8 +146,6 @@ RECIPE{
         {type = "item", name = "ralesia-seeds-mk03", amount = 8},
     },
     main_product = "ralesia-seeds-mk03",
-    subgroup = "py-alienlife-ralesia",
-    order = "za",
 }:add_unlock("ralesia-mk03")
 
 --mk04--
@@ -184,8 +176,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/ralesia.png", icon_size = 64, scale = 0.35},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-ralesia",
-    order = "zc",
 }:add_unlock("ralesia-mk04")
 
 RECIPE{
@@ -213,7 +203,7 @@ RECIPE{
     },
     icon_size = 64,
     subgroup = "py-alienlife-ralesia",
-    order = "za",
+    order = "e-breeder-mk04",
 }:add_unlock("ralesia-mk04")
 
 RECIPE{
@@ -229,6 +219,4 @@ RECIPE{
         {type = "item", name = "ralesia-seeds-mk04", amount = 8},
     },
     main_product = "ralesia-seeds-mk04",
-    subgroup = "py-alienlife-ralesia",
-    order = "za",
 }:add_unlock("ralesia-mk04")

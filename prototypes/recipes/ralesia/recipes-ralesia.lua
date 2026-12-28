@@ -21,6 +21,8 @@ RECIPE{
         {type = "item", name = "ralesia", amount = 2},
     },
     icons = py.composite_icon("ralesia", "ralesia-codex"),
+    subgroup = "py-alienlife-ralesia",
+    order = "a-sample",
 }:add_unlock("ralesia")
 
 RECIPE{
