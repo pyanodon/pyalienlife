@@ -3,7 +3,7 @@ py.autorecipes{
     categories = {"grod"},
     main_product = "grod",
     subgroup = "py-alienlife-grod",
-    order = "a",
+    order = "b-grod",
     number_icons = true,
     mats =
     {

@@ -3850,7 +3850,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-grod",
-    order = "x",
+    order = "c-seeds",
     stack_size = 100,
 }
 
@@ -3864,7 +3864,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-grod",
-    order = "x",
+    order = "c-seeds-mk02-b",
     stack_size = 100,
 }
 
@@ -3878,7 +3878,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-grod",
-    order = "x",
+    order = "c-seeds-mk02-a",
     stack_size = 100,
 }
 
@@ -3892,7 +3892,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-grod",
-    order = "x",
+    order = "c-seeds-mk03-b",
     stack_size = 100,
 }
 
@@ -3906,7 +3906,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-grod",
-    order = "x",
+    order = "c-seeds-mk03-a",
     stack_size = 100,
 }
 
@@ -3920,7 +3920,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-grod",
-    order = "x",
+    order = "c-seeds-mk04-b",
     stack_size = 100,
 }
 
@@ -3934,7 +3934,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-grod",
-    order = "x",
+    order = "c-seeds-mk04-a",
     stack_size = 100,
 }
 
@@ -3956,7 +3956,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-grod",
-    order = "a",
+    order = "z-dried",
     stack_size = 100,
 }
 
@@ -7590,7 +7590,7 @@ ITEM{
     tier = 1,
     flags = {},
     subgroup = "py-alienlife-grod",
-    order = "ga",
+    order = "d-grod",
     stack_size = 50,
     effect = {pollution = 1, speed = 1},
 }
@@ -7607,7 +7607,7 @@ ITEM{
     tier = 2,
     flags = {},
     subgroup = "py-alienlife-grod",
-    order = "gb",
+    order = "d-grod-mk02",
     stack_size = 50,
     effect = {pollution = 1, speed = 2},
 }
@@ -7624,7 +7624,7 @@ ITEM{
     tier = 3,
     flags = {},
     subgroup = "py-alienlife-grod",
-    order = "gc",
+    order = "d-grod-mk03",
     stack_size = 50,
     effect = {pollution = 1, speed = 3},
 }
@@ -7641,7 +7641,7 @@ ITEM{
     tier = 4,
     flags = {},
     subgroup = "py-alienlife-grod",
-    order = "gd",
+    order = "d-grod-mk04",
     stack_size = 50,
     effect = {pollution = 1, speed = 4},
 }
