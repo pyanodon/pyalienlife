@@ -2,7 +2,7 @@ py.autorecipes{
     name = "kicalk",
     categories = {"kicalk"},
     subgroup = "py-alienlife-kicalk",
-    order = "a",
+    order = "b-kicalk",
     number_icons = true,
     mats =
     {

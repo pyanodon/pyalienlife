@@ -18,7 +18,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-kicalk",
-    order = "a",
+    order = "c-seeds",
     stack_size = 100,
 }
 
@@ -33,7 +33,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-kicalk",
-    order = "a",
+    order = "c-seeds-mk02",
     stack_size = 100,
 }
 
@@ -48,7 +48,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-kicalk",
-    order = "a",
+    order = "c-seeds-mk03",
     stack_size = 100,
 }
 
@@ -63,7 +63,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-kicalk",
-    order = "a",
+    order = "c-seeds-mk04",
     stack_size = 100,
 }
 
@@ -98,7 +98,7 @@ ITEM{
     tier = 1,
     flags = {},
     subgroup = "py-alienlife-kicalk",
-    order = "k-a",
+    order = "d-kicalk",
     stack_size = 50,
     effect = {pollution = 1, speed = 1},
 }
@@ -116,7 +116,7 @@ ITEM{
     tier = 2,
     flags = {},
     subgroup = "py-alienlife-kicalk",
-    order = "k-b",
+    order = "d-kicalk-mk02",
     stack_size = 50,
     effect = {pollution = 1, speed = 2},
 }
@@ -134,7 +134,7 @@ ITEM{
     tier = 3,
     flags = {},
     subgroup = "py-alienlife-kicalk",
-    order = "k-c",
+    order = "d-kicalk-mk03",
     stack_size = 50,
     effect = {pollution = 1, speed = 3},
 }
@@ -152,7 +152,7 @@ ITEM{
     tier = 4,
     flags = {},
     subgroup = "py-alienlife-kicalk",
-    order = "k-d",
+    order = "d-kicalk-mk04",
     stack_size = 50,
     effect = {pollution = 1, speed = 4},
 }
@@ -164,7 +164,7 @@ data:extend{{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-kicalk",
-    order = "b",
+    order = "dd-dry",
     stack_size = data.raw.module["kicalk"].stack_size * 2,
 }}
 
