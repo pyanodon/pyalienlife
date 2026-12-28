@@ -407,9 +407,15 @@ data:extend{
     },
     {
         type = "item-subgroup",
-        name = "py-alienlife-yotoi-fruit-smartfarm",
+        name = "py-alienlife-yotoi-fruit",
         group = "py-alienlife",
         order = "f-cc",
+    },
+    {
+        type = "item-subgroup",
+        name = "py-alienlife-yotoi-fruit-smartfarm",
+        group = "py-alienlife",
+        order = "f-cd",
     },
     {
         type = "item-subgroup",

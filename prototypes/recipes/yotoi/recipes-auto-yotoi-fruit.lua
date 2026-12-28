@@ -1,8 +1,8 @@
 py.autorecipes{
     name = "yotoi-fruit",
     categories = {"yotoi"},
-    subgroup = "py-alienlife-yotoi",
-    order = "z",
+    subgroup = "py-alienlife-yotoi-fruit",
+    order = "a-fruit",
     number_icons = true,
     mats =
     {

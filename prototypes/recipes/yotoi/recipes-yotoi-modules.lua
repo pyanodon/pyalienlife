@@ -29,8 +29,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/yotoi-fruit.png", icon_size = 64, scale = 0.35},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-yotoi",
-    order = "za",
 }:add_unlock("yotoi-mk02")
 
 RECIPE{
@@ -54,8 +52,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk02.png",   icon_size = 64},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-yotoi",
-    order = "za",
 }:add_unlock("yotoi-mk02")
 
 RECIPE{
@@ -80,8 +76,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk02.png", icon_size = 64},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-yotoi",
-    order = "za",
 }:add_unlock("yotoi-mk02")
 
 RECIPE{
@@ -105,8 +99,8 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk02.png",   icon_size = 64},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-yotoi",
-    order = "za",
+    subgroup = "py-alienlife-yotoi-fruit",
+    order = "c-fruit-mk02",
 }:add_unlock("yotoi-mk02")
 
 --mk03--
@@ -135,8 +129,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/yotoi-fruit.png", icon_size = 64, scale = 0.35},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-yotoi",
-    order = "zb",
 }:add_unlock("yotoi-mk03")
 
 RECIPE{
@@ -160,8 +152,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk03.png",   icon_size = 64},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-yotoi",
-    order = "zb",
 }:add_unlock("yotoi-mk03")
 
 RECIPE{
@@ -187,8 +177,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk03.png", icon_size = 64},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-yotoi",
-    order = "zb",
 }:add_unlock("yotoi-mk03")
 
 RECIPE{
@@ -212,8 +200,8 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk03.png",   icon_size = 64},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-yotoi",
-    order = "zb",
+    subgroup = "py-alienlife-yotoi-fruit",
+    order = "c-fruit-mk03",
 }:add_unlock("yotoi-mk03")
 
 --mk04--
@@ -243,8 +231,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/yotoi-fruit.png", icon_size = 64, scale = 0.35},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-yotoi",
-    order = "zc",
 }:add_unlock("yotoi-mk04")
 
 RECIPE{
@@ -268,8 +254,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk04.png",   icon_size = 64},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-yotoi",
-    order = "zc",
 }:add_unlock("yotoi-mk04")
 
 RECIPE{
@@ -297,8 +281,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk04.png", icon_size = 64},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-yotoi",
-    order = "zc",
 }:add_unlock("yotoi-mk04")
 
 RECIPE{
@@ -322,6 +304,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk04.png",   icon_size = 64},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-yotoi",
-    order = "zc",
+    subgroup = "py-alienlife-yotoi-fruit",
+    order = "c-fruit-mk04",
 }:add_unlock("yotoi-mk04")

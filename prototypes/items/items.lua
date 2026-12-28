@@ -2122,8 +2122,8 @@ ITEM{
     icon = "__pyalienlifegraphics__/graphics/icons/yotoi-fruit.png",
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-yotoi",
-    order = "h",
+    subgroup = "py-alienlife-yotoi-fruit",
+    order = "b-fruit",
     stack_size = 50,
 }
 
@@ -2136,8 +2136,8 @@ ITEM{
     },
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-yotoi",
-    order = "h",
+    subgroup = "py-alienlife-yotoi-fruit",
+    order = "b-fruit-mk02",
     stack_size = 100,
 }
 
@@ -2150,8 +2150,8 @@ ITEM{
     },
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-yotoi",
-    order = "h",
+    subgroup = "py-alienlife-yotoi-fruit",
+    order = "b-fruit-mk03",
     stack_size = 100,
 }
 
@@ -2164,8 +2164,8 @@ ITEM{
     },
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-yotoi",
-    order = "h",
+    subgroup = "py-alienlife-yotoi-fruit",
+    order = "b-fruit-mk04",
     stack_size = 100,
 }
 
@@ -2176,7 +2176,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-yotoi",
-    order = "h",
+    order = "z",
     stack_size = 100,
 }
 
@@ -2264,7 +2264,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-yotoi",
-    order = "h",
+    order = "c-seeds",
     stack_size = 100,
 }
 
@@ -2278,7 +2278,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-yotoi",
-    order = "h",
+    order = "c-seeds-mk02",
     stack_size = 100,
 }
 
@@ -2292,7 +2292,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-yotoi",
-    order = "h",
+    order = "c-seeds-mk03",
     stack_size = 100,
 }
 
@@ -2306,7 +2306,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-yotoi",
-    order = "h",
+    order = "c-seeds-mk04",
     stack_size = 100,
 }
 
@@ -6644,7 +6644,7 @@ ITEM{
     tier = 1,
     flags = {},
     subgroup = "py-alienlife-yotoi",
-    order = "ya",
+    order = "d-yotoi",
     stack_size = 50,
     effect = {pollution = 1, speed = 0.3},
 }
@@ -6661,7 +6661,7 @@ ITEM{
     tier = 2,
     flags = {},
     subgroup = "py-alienlife-yotoi",
-    order = "yb",
+    order = "d-yotoi-mk02",
     stack_size = 50,
     effect = {pollution = 1, speed = 0.6},
 }
@@ -6678,7 +6678,7 @@ ITEM{
     tier = 3,
     flags = {},
     subgroup = "py-alienlife-yotoi",
-    order = "yc",
+    order = "d-yotoi-mk03",
     stack_size = 50,
     effect = {pollution = 1, speed = 0.9},
 }
@@ -6695,7 +6695,7 @@ ITEM{
     tier = 4,
     flags = {},
     subgroup = "py-alienlife-yotoi",
-    order = "yd",
+    order = "d-yotoi-mk04",
     stack_size = 50,
     effect = {pollution = 1, speed = 1.2},
 }

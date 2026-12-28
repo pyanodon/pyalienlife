@@ -4,8 +4,9 @@ ENTITY{
     category = "yotoi-tree",
     icon = "__pyalienlifegraphics__/graphics/icons/yotoi.png",
     icon_size = 64,
-    flags = {"placeable-neutral"},
-    order = "a-b-a",
+    flags = {"placeable-neutral", "always-show"},
+    subgroup = "py-alienlife-yotoi",
+    order = "x",
     map_color = {r = 0.176, g = 0.525, b = 0.607},
     minable = {
 
