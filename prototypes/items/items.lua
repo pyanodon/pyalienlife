@@ -171,7 +171,7 @@ ITEM{
     icon_size = 32,
     flags = {},
     subgroup = "py-alienlife-fawogae",
-    order = "a",
+    order = "c-spores",
     stack_size = 100,
 }
 
@@ -184,7 +184,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-fawogae",
-    order = "a",
+    order = "c-spores-mk02",
     stack_size = 100,
 }
 
@@ -197,7 +197,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-fawogae",
-    order = "a",
+    order = "c-spores-mk03",
     stack_size = 100,
 }
 
@@ -210,7 +210,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-fawogae",
-    order = "a",
+    order = "c-spores-mk04",
     stack_size = 100,
 }
 
@@ -8204,7 +8204,7 @@ ITEM{
     tier = 1,
     flags = {},
     subgroup = "py-alienlife-fawogae",
-    order = "k-d",
+    order = "d-fawogae",
     stack_size = 50,
     effect = {pollution = 1, speed = 1},
 }
@@ -8220,7 +8220,7 @@ ITEM{
     tier = 2,
     flags = {},
     subgroup = "py-alienlife-fawogae",
-    order = "k-d",
+    order = "d-fawogae-mk02",
     stack_size = 50,
     effect = {pollution = 1, speed = 2},
 }
@@ -8239,7 +8239,7 @@ ITEM{
     tier = 3,
     flags = {},
     subgroup = "py-alienlife-fawogae",
-    order = "k-d",
+    order = "d-fawogae-mk03",
     stack_size = 50,
     effect = {pollution = 1, speed = 3},
 }
@@ -8258,7 +8258,7 @@ ITEM{
     tier = 4,
     flags = {},
     subgroup = "py-alienlife-fawogae",
-    order = "k-d",
+    order = "d-fawogae-mk04",
     stack_size = 50,
     effect = {pollution = 1, speed = 4},
 }
