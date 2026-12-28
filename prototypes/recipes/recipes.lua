@@ -625,6 +625,8 @@ RECIPE{
     },
     main_product = "bacteria-1",
     allow_productivity = true,
+    subgroup = "py-alienlife-microorganism",
+    order = "b-bacteria-2",
 }:add_unlock("biotech-mk03")
 
 RECIPE{

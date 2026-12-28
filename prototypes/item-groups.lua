@@ -146,6 +146,12 @@ data:extend{
         group = "py-alienlife",
         order = "bba",
     },
+    {
+        type = "item-subgroup",
+        name = "py-alienlife-latex",
+        group = "py-alienlife",
+        order = "bbaa"
+    },
 
 
     -- fluids
@@ -359,15 +365,9 @@ data:extend{
     },
     {
         type = "item-subgroup",
-        name = "py-alienlife-plants",
+        name = "py-alienlife-microorganism",
         group = "py-alienlife",
         order = "f",
-    },
-    {
-        type = "item-subgroup",
-        name = "py-alienlife-latex",
-        group = "py-alienlife",
-        order = "f-0",
     },
     {
         type = "item-subgroup",

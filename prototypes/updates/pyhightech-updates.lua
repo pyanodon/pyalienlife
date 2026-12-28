@@ -546,8 +546,8 @@ RECIPE{
         {type = "fluid", name = "phytoplankton", amount = 20},
     },
     main_product = "phytoplankton",
-    subgroup = "py-alienlife-plants",
-    order = "b",
+    subgroup = "py-alienlife-microorganism",
+    order = "a-plankton-2",
 }:add_unlock("microbiology-mk04")
 
 --scrondrix

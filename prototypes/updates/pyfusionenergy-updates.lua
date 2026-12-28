@@ -24,11 +24,14 @@ RECIPE("chemical-plant-mk03"):add_ingredient{type = "item", name = "super-alloy"
 RECIPE("chemical-plant-mk04"):add_ingredient{type = "item", name = "nbti-alloy", amount = 15}:add_ingredient{type = "item", name = "wall-shield", amount = 8}
 
 ----RECIPES----
-RECIPE("phytoplankton"):remove_unlock("vanadium-processing"):add_unlock("microbiology-mk01"):subgroup_order("py-alienlife-plants", "b")
+FLUID("phytoplankton"):subgroup_order("py-alienlife-microorganism", "a-plankton")
+RECIPE("jerky-to-phytoplankton"):subgroup_order("py-alienlife-microorganism", "a-plankton-1")
+RECIPE("phytoplankton"):remove_unlock("vanadium-processing"):add_unlock("microbiology-mk01")
 RECIPE("log8"):add_ingredient{type = "item", name = "wood-seedling", amount = 3}:subgroup_order("py-alienlife-tree", "a-log8"):replace_category("nursery", "fwf")
 RECIPE("log7"):add_ingredient{type = "item", name = "wood-seedling", amount = 3}:subgroup_order("py-alienlife-tree", "a-log7"):replace_category("nursery", "fwf")
 RECIPE("zogna-bacteria"):add_ingredient{type = "fluid", name = "pressured-air", amount = 50}
-RECIPE("bacteria-1"):remove_unlock("ethanolamine"):add_unlock("kmauts"):subgroup_order("py-alienlife-genetics", "b"):add_ingredient{type = "item", name = "petri-dish", amount = 3}
+FLUID("bacteria-1"):subgroup_order("py-alienlife-microorganism", "b-bacteria")
+RECIPE("bacteria-1"):remove_unlock("ethanolamine"):add_unlock("kmauts"):add_ingredient{type = "item", name = "petri-dish", amount = 3}
 RECIPE("serine"):remove_unlock("helium-processing"):add_unlock("kmauts"):subgroup_order("py-alienlife-kmauts", "b"):add_ingredient{type = "item", name = "tendon", amount = 5}:add_ingredient{type = "fluid", name = "zogna-bacteria", amount = 40}:remove_ingredient("kmauts-ration"):replace_category("kmauts", "bio-reactor")
 RECIPE("serine").allow_productivity = true
 ITEM("serine"):subgroup_order("py-alienlife-kmauts", "b")
