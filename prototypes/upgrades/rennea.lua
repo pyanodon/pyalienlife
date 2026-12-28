@@ -5,6 +5,7 @@ if data then
             name = "deadhead",
             stack_size = 50,
             subgroup = "py-alienlife-rennea",
+            order = "z",
             icon = "__pyalienlifegraphics__/graphics/icons/deadhead.png",
             icon_size = 64,
         },

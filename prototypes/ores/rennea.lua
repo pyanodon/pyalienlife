@@ -4,8 +4,9 @@ ENTITY{
     category = "rennea-flowers",
     icon = "__pyalienlifegraphics__/graphics/icons/rennea-ore.png",
     icon_size = 64,
-    flags = {"placeable-neutral"},
-    order = "a-b-a",
+    flags = {"placeable-neutral", "always-show"},
+    subgroup = "py-alienlife-rennea",
+    order = "x",
     map_color = {r = 0.780, g = 0.0, b = 0.129},
     minable = {
 

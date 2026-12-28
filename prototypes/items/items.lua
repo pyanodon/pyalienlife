@@ -2559,7 +2559,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-rennea",
-    order = "h",
+    order = "c-a-seeds",
     stack_size = 100,
 }
 
@@ -2572,7 +2572,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-rennea",
-    order = "h",
+    order = "c-a-seeds-mk02",
     stack_size = 100,
 }
 
@@ -2585,7 +2585,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-rennea",
-    order = "h",
+    order = "c-b-seeds-mk02",
     stack_size = 100,
 }
 
@@ -2598,7 +2598,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-rennea",
-    order = "h",
+    order = "c-c-seeds-mk02",
     stack_size = 100,
 }
 
@@ -2611,7 +2611,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-rennea",
-    order = "h",
+    order = "c-a-seeds-mk03",
     stack_size = 100,
 }
 
@@ -2624,7 +2624,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-rennea",
-    order = "h",
+    order = "c-b-seeds-mk03",
     stack_size = 100,
 }
 
@@ -2637,7 +2637,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-rennea",
-    order = "h",
+    order = "c-c-seeds-mk03",
     stack_size = 100,
 }
 
@@ -2650,7 +2650,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-rennea",
-    order = "h",
+    order = "c-a-seeds-mk04",
     stack_size = 100,
 }
 
@@ -2663,7 +2663,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-rennea",
-    order = "h",
+    order = "c-b-seeds-mk04",
     stack_size = 100,
 }
 
@@ -2676,7 +2676,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-rennea",
-    order = "h",
+    order = "c-c-seeds-mk04",
     stack_size = 100,
 }
 
@@ -6845,7 +6845,7 @@ ITEM{
     tier = 1,
     flags = {},
     subgroup = "py-alienlife-rennea",
-    order = "ren-a",
+    order = "d-rennea",
     stack_size = 50,
     effect = {pollution = 1, speed = 0.16},
 }
@@ -6862,7 +6862,7 @@ ITEM{
     tier = 2,
     flags = {},
     subgroup = "py-alienlife-rennea",
-    order = "ren-b",
+    order = "d-rennea-mk02",
     stack_size = 50,
     effect = {pollution = 1, speed = 0.32},
 }
@@ -6879,7 +6879,7 @@ ITEM{
     tier = 3,
     flags = {},
     subgroup = "py-alienlife-rennea",
-    order = "ren-c",
+    order = "d-rennea-mk03",
     stack_size = 50,
     effect = {pollution = 1, speed = 0.64},
 }
@@ -6896,7 +6896,7 @@ ITEM{
     tier = 4,
     flags = {},
     subgroup = "py-alienlife-rennea",
-    order = "ren-d",
+    order = "d-rennea-mk04",
     stack_size = 50,
     effect = {pollution = 1, speed = 1.28},
 }
