@@ -4258,7 +4258,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-bhoddos",
-    order = "a",
+    order = "c-spores",
     stack_size = 100,
 }
 
@@ -4272,7 +4272,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-bhoddos",
-    order = "a",
+    order = "c-spores-mk02",
     stack_size = 100,
 }
 
@@ -4286,7 +4286,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-bhoddos",
-    order = "a",
+    order = "c-spores-mk03",
     stack_size = 100,
 }
 
@@ -4300,7 +4300,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-bhoddos",
-    order = "a",
+    order = "c-spores-mk04",
     stack_size = 100,
 }
 
@@ -7722,7 +7722,7 @@ ITEM{
     tier = 1,
     flags = {},
     subgroup = "py-alienlife-bhoddos",
-    order = "b-a",
+    order = "e-bhoddos",
     stack_size = 50,
     effect = {pollution = 1, speed = 1},
 }
@@ -7739,7 +7739,7 @@ ITEM{
     tier = 2,
     flags = {},
     subgroup = "py-alienlife-bhoddos",
-    order = "b-b",
+    order = "e-bhoddos-mk02",
     stack_size = 50,
     effect = {pollution = 1, speed = 2},
 }
@@ -7756,7 +7756,7 @@ ITEM{
     tier = 3,
     flags = {},
     subgroup = "py-alienlife-bhoddos",
-    order = "b-c",
+    order = "e-bhoddos-mk03",
     stack_size = 50,
     effect = {pollution = 1, speed = 3},
 }
@@ -7773,7 +7773,7 @@ ITEM{
     tier = 4,
     flags = {},
     subgroup = "py-alienlife-bhoddos",
-    order = "b-d",
+    order = "e-bhoddos-mk04",
     stack_size = 50,
     effect = {pollution = 1, speed = 4},
 }

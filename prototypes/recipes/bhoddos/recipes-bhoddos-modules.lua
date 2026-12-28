@@ -22,7 +22,7 @@ RECIPE{
         {type = "item", name = "bhoddos-spore-mk02", amount = 1, independent_probability = 0.005},
         {type = "item", name = "bhoddos-spore",      amount = 5, independent_probability = 0.8},
     },
-    --main_product = "bhoddos-mk02",
+    main_product = "bhoddos-spore-mk02",
     icons =
     {
         {icon = "__pyalienlifegraphics2__/graphics/icons/c-mk02.png",       icon_size = 64},
@@ -30,8 +30,6 @@ RECIPE{
 
     },
     icon_size = 64,
-    subgroup = "py-alienlife-bhoddos",
-    order = "za",
 }:add_unlock("bhoddos-mk02")
 
 RECIPE{
@@ -58,8 +56,6 @@ RECIPE{
 
     },
     icon_size = 64,
-    subgroup = "py-alienlife-bhoddos",
-    order = "za",
 }:add_unlock("bhoddos-mk02")
 
 RECIPE{
@@ -80,11 +76,10 @@ RECIPE{
     icons =
     {
         {icon = "__pyalienlifegraphics__/graphics/icons/bhoddos-spore.png", icon_size = 64},
-        {icon = "__pyalienlifegraphics__/graphics/icons/over-mk02.png",     icon_size = 64},
+        {icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk02.png", icon_size = 64, scale = 0.25, shift = {-7.5, -7.5}},
     },
-    icon_size = 64,
     subgroup = "py-alienlife-bhoddos",
-    order = "za",
+    order = "d-breeder-mk02",
 }:add_unlock("bhoddos-mk02")
 
 --mk03--
@@ -108,7 +103,7 @@ RECIPE{
         {type = "item", name = "bhoddos-spore-mk03", amount = 1, independent_probability = 0.005},
         {type = "item", name = "bhoddos-spore-mk02", amount = 5, independent_probability = 0.8},
     },
-    --main_product = "bhoddos-mk02",
+    main_product = "bhoddos-spore-mk03",
     icons =
     {
         {icon = "__pyalienlifegraphics2__/graphics/icons/c-mk03.png",       icon_size = 64},
@@ -116,8 +111,6 @@ RECIPE{
 
     },
     icon_size = 64,
-    subgroup = "py-alienlife-bhoddos",
-    order = "za",
 }:add_unlock("bhoddos-mk03")
 
 RECIPE{
@@ -144,8 +137,6 @@ RECIPE{
 
     },
     icon_size = 64,
-    subgroup = "py-alienlife-bhoddos",
-    order = "za",
 }:add_unlock("bhoddos-mk03")
 
 RECIPE{
@@ -166,11 +157,10 @@ RECIPE{
     icons =
     {
         {icon = "__pyalienlifegraphics__/graphics/icons/bhoddos-spore.png", icon_size = 64},
-        {icon = "__pyalienlifegraphics__/graphics/icons/over-mk03.png",     icon_size = 64},
+        {icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk03.png", icon_size = 64, scale = 0.25, shift = {-7.5, -7.5}},
     },
-    icon_size = 64,
     subgroup = "py-alienlife-bhoddos",
-    order = "za",
+    order = "d-breeder-mk03",
 }:add_unlock("bhoddos-mk03")
 
 --mk04--
@@ -194,7 +184,7 @@ RECIPE{
         {type = "item", name = "bhoddos-spore-mk04", amount = 1, independent_probability = 0.005},
         {type = "item", name = "bhoddos-spore-mk03", amount = 5, independent_probability = 0.8},
     },
-    --main_product = "bhoddos-mk02",
+    main_product = "bhoddos-spore-mk04",
     icons =
     {
         {icon = "__pyalienlifegraphics2__/graphics/icons/c-mk04.png",       icon_size = 64},
@@ -202,8 +192,6 @@ RECIPE{
 
     },
     icon_size = 64,
-    subgroup = "py-alienlife-bhoddos",
-    order = "za",
 }:add_unlock("bhoddos-mk04")
 
 RECIPE{
@@ -230,8 +218,6 @@ RECIPE{
 
     },
     icon_size = 64,
-    subgroup = "py-alienlife-bhoddos",
-    order = "za",
 }:add_unlock("bhoddos-mk04")
 
 RECIPE{
@@ -253,9 +239,8 @@ RECIPE{
     icons =
     {
         {icon = "__pyalienlifegraphics__/graphics/icons/bhoddos-spore.png", icon_size = 64},
-        {icon = "__pyalienlifegraphics__/graphics/icons/over-mk04.png",     icon_size = 64},
+        {icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk04.png", icon_size = 64, scale = 0.25, shift = {-7.5, -7.5}},
     },
-    icon_size = 64,
     subgroup = "py-alienlife-bhoddos",
-    order = "za",
+    order = "d-breeder-mk04",
 }:add_unlock("bhoddos-mk04"):replace_ingredient("bacteria-1", "bacteria-2")

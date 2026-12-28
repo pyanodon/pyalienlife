@@ -23,6 +23,8 @@ RECIPE{
         {type = "item", name = "bhoddos", amount = 1},
     },
     icons = py.composite_icon("bhoddos", "bhoddos-codex"),
+    subgroup = "py-alienlife-bhoddos",
+    order = "a-sample",
 }:add_unlock("bhoddos")
 
 RECIPE{

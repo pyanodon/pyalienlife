@@ -2,7 +2,7 @@ py.autorecipes{
     name = "bhoddos",
     categories = {"bhoddos"},
     subgroup = "py-alienlife-bhoddos",
-    order = "b",
+    order = "b-bhoddos",
     number_icons = true,
     mats =
     {
