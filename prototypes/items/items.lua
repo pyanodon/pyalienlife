@@ -8345,7 +8345,7 @@ ITEM{
     tier = 1,
     flags = {},
     subgroup = "py-alienlife-guar",
-    order = "g-a",
+    order = "d-guar",
     stack_size = 50,
     effect = {pollution = 1, speed = 1},
 }
@@ -8362,7 +8362,7 @@ ITEM{
     tier = 2,
     flags = {},
     subgroup = "py-alienlife-guar",
-    order = "g-b",
+    order = "d-guar-mk02",
     stack_size = 50,
     effect = {pollution = 1, speed = 2},
 }
@@ -8377,7 +8377,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-guar",
-    order = "g-b",
+    order = "c-seeds-mk02",
     stack_size = 100,
 }
 
@@ -8393,7 +8393,7 @@ ITEM{
     tier = 3,
     flags = {},
     subgroup = "py-alienlife-guar",
-    order = "g-c",
+    order = "d-guar-mk03",
     stack_size = 50,
     effect = {pollution = 1, speed = 3},
 }
@@ -8408,7 +8408,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-guar",
-    order = "g-c",
+    order = "c-seeds-mk03",
     stack_size = 100,
 }
 
@@ -8424,7 +8424,7 @@ ITEM{
     tier = 4,
     flags = {},
     subgroup = "py-alienlife-guar",
-    order = "g-d",
+    order = "d-guar-mk04",
     stack_size = 50,
     effect = {pollution = 1, speed = 4},
 }
@@ -8439,7 +8439,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-guar",
-    order = "g-d",
+    order = "c-seeds-mk04",
     stack_size = 100,
 }
 

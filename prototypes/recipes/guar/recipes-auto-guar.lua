@@ -3,7 +3,7 @@ py.autorecipes{
     categories = {"guar"},
     main_product = "guar",
     subgroup = "py-alienlife-guar",
-    order = "a",
+    order = "b-guar",
     number_icons = true,
     mats =
     {
