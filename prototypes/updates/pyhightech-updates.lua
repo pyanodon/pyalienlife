@@ -734,6 +734,8 @@ RECIPE{
     results = {
         {type = "item", name = "raw-fiber", amount = 5},
     },
+    subgroup = "py-alienlife-fiber",
+    order = "a-raw-b",
 }:add_unlock("kicalk")
 
 RECIPE{
@@ -1392,6 +1394,8 @@ RECIPE{
         {type = "item", name = "raw-fiber", amount = 40},
     },
     allow_productivity = true,
+    subgroup = "py-alienlife-fiber",
+    order = "a-raw-d",
     --main_product = 'casein-pulp-01',
 }:add_unlock("biotech-mk03")
 

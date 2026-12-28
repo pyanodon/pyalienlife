@@ -38,6 +38,7 @@ if data then
     fiber.icon = nil
     fiber.icon_size = nil
     fiber.main_product = "fiber"
+    fiber.order = "b-fiber-b"
 
     local wood_fast = RECIPE("log-wood"):copy("log-wood-fast"):extend()
     wood_fast:multiply_result_amount("wood", 2)

@@ -533,9 +533,15 @@ data:extend{
     },
     {
         type = "item-subgroup",
+        name = "py-alienlife-fiber",
+        group = "py-alienlife",
+        order = "h",
+    },
+    {
+        type = "item-subgroup",
         name = "py-alienlife-tree",
         group = "py-alienlife",
-        order = "g-ed",
+        order = "h",
     },
     {
         type = "item-subgroup",

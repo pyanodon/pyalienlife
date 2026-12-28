@@ -2736,6 +2736,8 @@ RECIPE{
     results = {
         {type = "item", name = "raw-fiber", amount = 2},
     },
+    subgroup = "py-alienlife-fiber",
+    order = "a-raw-a",
 }:add_unlock("wood-processing")
 
 RECIPE{
@@ -2751,6 +2753,8 @@ RECIPE{
         {type = "item", name = "raw-fiber", amount = 3},
     },
     allow_productivity = true,
+    subgroup = "py-alienlife-fiber",
+    order = "a-raw-c",
 }:add_unlock("yotoi"):replace_category("wpu", "pulp")
 
 RECIPE{

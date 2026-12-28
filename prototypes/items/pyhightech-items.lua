@@ -6,8 +6,8 @@ ITEM{
     icon = "__pyalienlifegraphics__/graphics/icons/fiber.png",
     icon_size = 32,
     flags = {},
-    subgroup = "py-alienlife-kicalk",
-    order = "h",
+    subgroup = "py-alienlife-fiber",
+    order = "b-fiber",
     stack_size = 100,
 }
 

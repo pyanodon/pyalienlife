@@ -3486,8 +3486,8 @@ ITEM{
     icon = "__pyalienlifegraphics__/graphics/icons/bedding.png",
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-items",
-    order = "d",
+    subgroup = "py-alienlife-fiber",
+    order = "c-bed",
     stack_size = 100,
 }
 
@@ -5693,8 +5693,8 @@ ITEM{
     icon = "__pyalienlifegraphics__/graphics/icons/raw-fiber.png",
     icon_size = 32,
     flags = {},
-    subgroup = "py-alienlife-kicalk",
-    order = "a",
+    subgroup = "py-alienlife-fiber",
+    order = "a-raw",
     stack_size = 100,
 }
 
