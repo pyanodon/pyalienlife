@@ -1896,7 +1896,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-tuuphra",
-    order = "h",
+    order = "c-seeds",
     stack_size = 100,
 }
 
@@ -6510,7 +6510,7 @@ ITEM{
     tier = 1,
     flags = {},
     subgroup = "py-alienlife-tuuphra",
-    order = "ta",
+    order = "d-tuuphra",
     stack_size = 50,
     effect = {pollution = 1, speed = 1},
 }
@@ -6527,7 +6527,7 @@ ITEM{
     tier = 2,
     flags = {},
     subgroup = "py-alienlife-tuuphra",
-    order = "tb",
+    order = "d-tuuphra-mk02",
     stack_size = 50,
     effect = {pollution = 1, speed = 2},
 }
@@ -6544,7 +6544,7 @@ ITEM{
     tier = 3,
     flags = {},
     subgroup = "py-alienlife-tuuphra",
-    order = "tc",
+    order = "d-tuuphra-mk03",
     stack_size = 50,
     effect = {pollution = 1, speed = 3},
 }
@@ -6561,7 +6561,7 @@ ITEM{
     tier = 4,
     flags = {},
     subgroup = "py-alienlife-tuuphra",
-    order = "td",
+    order = "d-tuuphra-mk04",
     stack_size = 50,
     effect = {pollution = 1, speed = 4},
 }
