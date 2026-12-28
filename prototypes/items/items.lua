@@ -4535,7 +4535,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-cridren",
-    order = "x",
+    order = "c-seeds",
     stack_size = 100,
 }
 
@@ -4612,7 +4612,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-cridren",
-    order = "x",
+    order = "e-cortex",
     stack_size = 100,
 }
 
@@ -7854,7 +7854,7 @@ ITEM{
     tier = 1,
     flags = {},
     subgroup = "py-alienlife-cridren",
-    order = "a",
+    order = "d-cridren",
     stack_size = 50,
     effect = {pollution = 1, speed = 1},
 }
