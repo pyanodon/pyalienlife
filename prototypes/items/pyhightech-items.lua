@@ -423,7 +423,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-cadaveric",
-    order = "x",
+    order = "c-seeds",
     stack_size = 100,
 }
 
@@ -436,7 +436,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-cadaveric",
-    order = "x",
+    order = "c-seeds-mk02",
     stack_size = 100,
 }
 
@@ -449,7 +449,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-cadaveric",
-    order = "x",
+    order = "c-seeds-mk03",
     stack_size = 100,
 }
 
@@ -462,7 +462,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-cadaveric",
-    order = "x",
+    order = "c-seeds-mk04",
     stack_size = 100,
 }
 
@@ -478,7 +478,7 @@ ITEM{
     tier = 1,
     flags = {},
     subgroup = "py-alienlife-cadaveric",
-    order = "cad-a",
+    order = "d-cadaveric",
     stack_size = 50,
     effect = {pollution = 1, speed = 1},
 }
@@ -496,7 +496,7 @@ ITEM{
     tier = 2,
     flags = {},
     subgroup = "py-alienlife-cadaveric",
-    order = "cad-b",
+    order = "d-cadaveric-mk02",
     stack_size = 50,
     effect = {pollution = 1, speed = 2},
 }
@@ -514,7 +514,7 @@ ITEM{
     tier = 3,
     flags = {},
     subgroup = "py-alienlife-cadaveric",
-    order = "cad-c",
+    order = "d-cadaveric-mk03",
     stack_size = 50,
     effect = {pollution = 1, speed = 3},
 }
@@ -532,7 +532,7 @@ ITEM{
     tier = 4,
     flags = {},
     subgroup = "py-alienlife-cadaveric",
-    order = "cad-d",
+    order = "d-cadaveric-mk04",
     stack_size = 50,
     effect = {pollution = 1, speed = 4},
 }

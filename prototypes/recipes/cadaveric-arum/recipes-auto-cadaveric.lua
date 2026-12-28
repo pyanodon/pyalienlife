@@ -2,7 +2,7 @@ py.autorecipes{
     name = "cadaveric-arum",
     categories = {"arum"},
     subgroup = "py-alienlife-cadaveric",
-    order = "a",
+    order = "b-cadaveric",
     number_icons = true,
     mats =
     {

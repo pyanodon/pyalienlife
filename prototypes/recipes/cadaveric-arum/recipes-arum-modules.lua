@@ -30,8 +30,6 @@ RECIPE{
 
     },
     icon_size = 64,
-    subgroup = "py-alienlife-cadaveric",
-    order = "za",
 }:add_unlock("cadaveric-arum-mk02")
 
 RECIPE{
@@ -56,8 +54,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk02.png",                scale = 0.25, shift = {-7.5, -7.5}},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-cadaveric",
-    order = "za",
 }:add_unlock("cadaveric-arum-mk02")
 
 RECIPE{
@@ -76,15 +72,13 @@ RECIPE{
         {type = "fluid", name = "dms",                       amount = 25},
         {type = "fluid", name = "acidgas",                   amount = 50},
     },
-    --main_product = "cadaveric-arum-mk02",
+    main_product = "cadaveric-arum-seeds-mk02",
     icons =
     {
         {icon = "__pyalienlifegraphics__/graphics/icons/cadaveric-arum-seeds.png", icon_size = 64},
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk02.png",            icon_size = 64},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-cadaveric",
-    order = "za",
 }:add_unlock("cadaveric-arum-mk02")
 
 RECIPE{
@@ -111,7 +105,7 @@ RECIPE{
     },
     icon_size = 64,
     subgroup = "py-alienlife-cadaveric",
-    order = "za",
+    order = "e-breeder-mk02",
 }:add_unlock("cadaveric-arum-mk02")
 
 --MK03--
@@ -144,8 +138,6 @@ RECIPE{
 
     },
     icon_size = 64,
-    subgroup = "py-alienlife-cadaveric",
-    order = "zb",
 }:add_unlock("cadaveric-arum-mk03")
 
 
@@ -171,8 +163,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk03.png",                scale = 0.25, shift = {-7.5, -7.5}},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-cadaveric",
-    order = "za",
 }:add_unlock("cadaveric-arum-mk03")
 
 RECIPE{
@@ -191,15 +181,13 @@ RECIPE{
         {type = "fluid", name = "methane",                   amount = 100},
         {type = "fluid", name = "residual-gas",              amount = 50},
     },
-    --main_product = "cadaveric-arum-mk03",
+    main_product = "cadaveric-arum-seeds-mk03",
     icons =
     {
         {icon = "__pyalienlifegraphics__/graphics/icons/cadaveric-arum-seeds.png", icon_size = 64},
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk03.png",            icon_size = 64},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-cadaveric",
-    order = "za",
 }:add_unlock("cadaveric-arum-mk03")
 
 RECIPE{
@@ -226,7 +214,7 @@ RECIPE{
     },
     icon_size = 64,
     subgroup = "py-alienlife-cadaveric",
-    order = "za",
+    order = "e-breeder-mk03",
 }:add_unlock("cadaveric-arum-mk03")
 
 
@@ -261,8 +249,6 @@ RECIPE{
 
     },
     icon_size = 64,
-    subgroup = "py-alienlife-cadaveric",
-    order = "zc",
 }:add_unlock("cadaveric-arum-mk04")
 
 
@@ -288,8 +274,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk04.png",                scale = 0.25, shift = {-7.5, -7.5}},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-cadaveric",
-    order = "za",
 }:add_unlock("cadaveric-arum-mk04")
 
 RECIPE{
@@ -308,15 +292,13 @@ RECIPE{
         {type = "fluid", name = "dms",                       amount = 25},
         {type = "fluid", name = "acidgas",                   amount = 50},
     },
-    --main_product = "cadaveric-arum-mk04",
+    main_product = "cadaveric-arum-seeds-mk04",
     icons =
     {
         {icon = "__pyalienlifegraphics__/graphics/icons/cadaveric-arum-seeds.png", icon_size = 64},
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk04.png",            icon_size = 64},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-cadaveric",
-    order = "za",
 }:add_unlock("cadaveric-arum-mk04")
 
 RECIPE{
@@ -343,5 +325,5 @@ RECIPE{
     },
     icon_size = 64,
     subgroup = "py-alienlife-cadaveric",
-    order = "za",
+    order = "e-breeder-mk04",
 }:add_unlock("cadaveric-arum-mk04")
