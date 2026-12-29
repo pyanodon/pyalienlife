@@ -21,6 +21,8 @@ RECIPE{
         {type = "item", name = "kicalk", amount = 1},
     },
     icons = py.composite_icon("kicalk", "kicalk-codex"),
+    subgroup = "py-alienlife-kicalk",
+    order = "a-sample",
 }:add_unlock("kicalk")
 
 RECIPE{

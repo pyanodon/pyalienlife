@@ -30,8 +30,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/moondrop.png", icon_size = 64, scale = 0.35},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-moon",
-    order = "za",
 }:add_unlock("moondrop-mk02")
 
 RECIPE{
@@ -58,7 +56,7 @@ RECIPE{
     },
     icon_size = 64,
     subgroup = "py-alienlife-moon",
-    order = "za",
+    order = "e-breeder-mk02",
 }:add_unlock("moondrop-mk02")
 
 RECIPE{
@@ -109,8 +107,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/moondrop.png", icon_size = 64, scale = 0.35},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-ralesia",
-    order = "zb",
 }:add_unlock("moondrop-mk04")
 
 RECIPE{
@@ -138,7 +134,7 @@ RECIPE{
     },
     icon_size = 64,
     subgroup = "py-alienlife-moon",
-    order = "za",
+    order = "e-breeder-mk03",
 }:add_unlock("moondrop-mk04")
 
 RECIPE{
@@ -189,8 +185,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/moondrop.png", icon_size = 64, scale = 0.35},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-ralesia",
-    order = "zc",
 }:add_unlock("moondrop-mk05")
 
 RECIPE{
@@ -218,7 +212,7 @@ RECIPE{
     },
     icon_size = 64,
     subgroup = "py-alienlife-moon",
-    order = "za",
+    order = "e-breeder-mk04",
 }:add_unlock("moondrop-mk05")
 
 RECIPE{

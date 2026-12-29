@@ -162,8 +162,8 @@ if data then
         results = {
             {type = "item", name = "wood-seeds", amount = 2},
         },
-        subgroup = "py-alienlife-worm",
-        order = "bb",
+        subgroup = "py-alienlife-tree",
+        order = "bb-worm",
     }}
 
     data:extend{{

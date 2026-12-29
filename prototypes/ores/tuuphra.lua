@@ -4,8 +4,9 @@ ENTITY{
     category = "tuuphra-tuber",
     icon = "__pyalienlifegraphics__/graphics/icons/tuuphra.png",
     icon_size = 64,
-    flags = {"placeable-neutral"},
-    order = "a-b-a",
+    flags = {"placeable-neutral", "always-show"},
+    subgroup = "py-alienlife-tuuphra",
+    order = "x",
     map_color = {r = 0.4, g = 0.4, b = 0.4},
     minable = {
 

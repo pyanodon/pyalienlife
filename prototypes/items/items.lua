@@ -171,7 +171,7 @@ ITEM{
     icon_size = 32,
     flags = {},
     subgroup = "py-alienlife-fawogae",
-    order = "a",
+    order = "c-spores",
     stack_size = 100,
 }
 
@@ -184,7 +184,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-fawogae",
-    order = "a",
+    order = "c-spores-mk02",
     stack_size = 100,
 }
 
@@ -197,7 +197,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-fawogae",
-    order = "a",
+    order = "c-spores-mk03",
     stack_size = 100,
 }
 
@@ -210,7 +210,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-fawogae",
-    order = "a",
+    order = "c-spores-mk04",
     stack_size = 100,
 }
 
@@ -221,7 +221,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-navens",
-    order = "a",
+    order = "c-spore",
     stack_size = 100,
 }
 
@@ -235,7 +235,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-navens",
-    order = "a",
+    order = "c-spore-mk02",
     stack_size = 100,
 }
 
@@ -249,7 +249,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-navens",
-    order = "a",
+    order = "c-spore-mk03",
     stack_size = 100,
 }
 
@@ -263,7 +263,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-navens",
-    order = "a",
+    order = "c-spore-mk04",
     stack_size = 100,
 }
 
@@ -274,7 +274,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-yaedols",
-    order = "a",
+    order = "c-spores",
     stack_size = 100,
 }
 
@@ -287,7 +287,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-yaedols",
-    order = "a",
+    order = "c-spores-mk02",
     stack_size = 100,
 }
 
@@ -300,7 +300,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-yaedols",
-    order = "a",
+    order = "c-spores-mk03",
     stack_size = 100,
 }
 
@@ -313,7 +313,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-yaedols",
-    order = "a",
+    order = "c-spores-mk04",
     stack_size = 100,
 }
 
@@ -328,8 +328,8 @@ ITEM{
         {size = 64, filename = "__pyalienlifegraphics__/graphics/icons/mip/seedling-3.png", scale = 0.66},
     },
     flags = {},
-    subgroup = "py-alienlife-plants",
-    order = "a",
+    subgroup = "py-alienlife-tree",
+    order = "d-seedling",
     stack_size = 100,
 }
 
@@ -339,8 +339,8 @@ ITEM{
     icon = "__pyalienlifegraphics__/graphics/icons/wood-seeds.png",
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-plants",
-    order = "a",
+    subgroup = "py-alienlife-tree",
+    order = "b-seeds",
     stack_size = 100,
 }
 
@@ -1896,7 +1896,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-tuuphra",
-    order = "h",
+    order = "c-seeds",
     stack_size = 100,
 }
 
@@ -2122,8 +2122,8 @@ ITEM{
     icon = "__pyalienlifegraphics__/graphics/icons/yotoi-fruit.png",
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-yotoi",
-    order = "h",
+    subgroup = "py-alienlife-yotoi-fruit",
+    order = "b-fruit",
     stack_size = 50,
 }
 
@@ -2136,8 +2136,8 @@ ITEM{
     },
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-yotoi",
-    order = "h",
+    subgroup = "py-alienlife-yotoi-fruit",
+    order = "b-fruit-mk02",
     stack_size = 100,
 }
 
@@ -2150,8 +2150,8 @@ ITEM{
     },
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-yotoi",
-    order = "h",
+    subgroup = "py-alienlife-yotoi-fruit",
+    order = "b-fruit-mk03",
     stack_size = 100,
 }
 
@@ -2164,8 +2164,8 @@ ITEM{
     },
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-yotoi",
-    order = "h",
+    subgroup = "py-alienlife-yotoi-fruit",
+    order = "b-fruit-mk04",
     stack_size = 100,
 }
 
@@ -2176,7 +2176,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-yotoi",
-    order = "h",
+    order = "z",
     stack_size = 100,
 }
 
@@ -2264,7 +2264,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-yotoi",
-    order = "h",
+    order = "c-seeds",
     stack_size = 100,
 }
 
@@ -2278,7 +2278,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-yotoi",
-    order = "h",
+    order = "c-seeds-mk02",
     stack_size = 100,
 }
 
@@ -2292,7 +2292,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-yotoi",
-    order = "h",
+    order = "c-seeds-mk03",
     stack_size = 100,
 }
 
@@ -2306,7 +2306,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-yotoi",
-    order = "h",
+    order = "c-seeds-mk04",
     stack_size = 100,
 }
 
@@ -2559,7 +2559,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-rennea",
-    order = "h",
+    order = "c-a-seeds",
     stack_size = 100,
 }
 
@@ -2572,7 +2572,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-rennea",
-    order = "h",
+    order = "c-a-seeds-mk02",
     stack_size = 100,
 }
 
@@ -2585,7 +2585,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-rennea",
-    order = "h",
+    order = "c-b-seeds-mk02",
     stack_size = 100,
 }
 
@@ -2598,7 +2598,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-rennea",
-    order = "h",
+    order = "c-c-seeds-mk02",
     stack_size = 100,
 }
 
@@ -2611,7 +2611,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-rennea",
-    order = "h",
+    order = "c-a-seeds-mk03",
     stack_size = 100,
 }
 
@@ -2624,7 +2624,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-rennea",
-    order = "h",
+    order = "c-b-seeds-mk03",
     stack_size = 100,
 }
 
@@ -2637,7 +2637,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-rennea",
-    order = "h",
+    order = "c-c-seeds-mk03",
     stack_size = 100,
 }
 
@@ -2650,7 +2650,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-rennea",
-    order = "h",
+    order = "c-a-seeds-mk04",
     stack_size = 100,
 }
 
@@ -2663,7 +2663,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-rennea",
-    order = "h",
+    order = "c-b-seeds-mk04",
     stack_size = 100,
 }
 
@@ -2676,7 +2676,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-rennea",
-    order = "h",
+    order = "c-c-seeds-mk04",
     stack_size = 100,
 }
 
@@ -3486,8 +3486,8 @@ ITEM{
     icon = "__pyalienlifegraphics__/graphics/icons/bedding.png",
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-items",
-    order = "d",
+    subgroup = "py-alienlife-fiber",
+    order = "c-bed",
     stack_size = 100,
 }
 
@@ -3850,7 +3850,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-grod",
-    order = "x",
+    order = "c-seeds",
     stack_size = 100,
 }
 
@@ -3864,7 +3864,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-grod",
-    order = "x",
+    order = "c-seeds-mk02-b",
     stack_size = 100,
 }
 
@@ -3878,7 +3878,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-grod",
-    order = "x",
+    order = "c-seeds-mk02-a",
     stack_size = 100,
 }
 
@@ -3892,7 +3892,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-grod",
-    order = "x",
+    order = "c-seeds-mk03-b",
     stack_size = 100,
 }
 
@@ -3906,7 +3906,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-grod",
-    order = "x",
+    order = "c-seeds-mk03-a",
     stack_size = 100,
 }
 
@@ -3920,7 +3920,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-grod",
-    order = "x",
+    order = "c-seeds-mk04-b",
     stack_size = 100,
 }
 
@@ -3934,7 +3934,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-grod",
-    order = "x",
+    order = "c-seeds-mk04-a",
     stack_size = 100,
 }
 
@@ -3956,7 +3956,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-grod",
-    order = "a",
+    order = "z-dried",
     stack_size = 100,
 }
 
@@ -4258,7 +4258,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-bhoddos",
-    order = "a",
+    order = "c-spores",
     stack_size = 100,
 }
 
@@ -4272,7 +4272,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-bhoddos",
-    order = "a",
+    order = "c-spores-mk02",
     stack_size = 100,
 }
 
@@ -4286,7 +4286,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-bhoddos",
-    order = "a",
+    order = "c-spores-mk03",
     stack_size = 100,
 }
 
@@ -4300,7 +4300,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-bhoddos",
-    order = "a",
+    order = "c-spores-mk04",
     stack_size = 100,
 }
 
@@ -4535,7 +4535,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-cridren",
-    order = "x",
+    order = "c-seeds",
     stack_size = 100,
 }
 
@@ -4612,7 +4612,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-cridren",
-    order = "x",
+    order = "e-cortex",
     stack_size = 100,
 }
 
@@ -4699,8 +4699,8 @@ ITEM{
     icon = "__pyalienlifegraphics__/graphics/icons/sap.png",
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-latex",
-    order = "a",
+    subgroup = "py-alienlife-sap",
+    order = "a-sap",
     stack_size = 100,
 }
 
@@ -4713,8 +4713,8 @@ ITEM{
     },
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-latex",
-    order = "a",
+    subgroup = "py-alienlife-sap",
+    order = "a-sap-mk02",
     stack_size = 100,
 }
 
@@ -4727,8 +4727,8 @@ ITEM{
     },
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-latex",
-    order = "a",
+    subgroup = "py-alienlife-sap",
+    order = "a-sap-mk03",
     stack_size = 100,
 }
 
@@ -4741,8 +4741,8 @@ ITEM{
     },
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-latex",
-    order = "a",
+    subgroup = "py-alienlife-sap",
+    order = "a-sap-mk04",
     stack_size = 100,
 }
 
@@ -4752,8 +4752,8 @@ ITEM{
     icon = "__pyalienlifegraphics__/graphics/icons/sap-seeds.png",
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-latex",
-    order = "a",
+    subgroup = "py-alienlife-sap",
+    order = "b-seeds",
     stack_size = 100,
 }
 
@@ -4766,8 +4766,8 @@ ITEM{
     },
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-latex",
-    order = "a",
+    subgroup = "py-alienlife-sap",
+    order = "b-seeds-mk02",
     stack_size = 100,
 }
 
@@ -4780,8 +4780,8 @@ ITEM{
     },
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-latex",
-    order = "a",
+    subgroup = "py-alienlife-sap",
+    order = "b-seeds-mk03",
     stack_size = 100,
 }
 
@@ -4794,8 +4794,8 @@ ITEM{
     },
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-latex",
-    order = "a",
+    subgroup = "py-alienlife-sap",
+    order = "b-seeds-mk04",
     stack_size = 100,
 }
 
@@ -5693,8 +5693,8 @@ ITEM{
     icon = "__pyalienlifegraphics__/graphics/icons/raw-fiber.png",
     icon_size = 32,
     flags = {},
-    subgroup = "py-alienlife-kicalk",
-    order = "a",
+    subgroup = "py-alienlife-fiber",
+    order = "a-raw",
     stack_size = 100,
 }
 
@@ -5776,8 +5776,8 @@ ITEM{
     },
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-plants",
-    order = "a",
+    subgroup = "py-alienlife-tree",
+    order = "d-seedling-mk02",
     stack_size = 100,
 }
 
@@ -5790,8 +5790,8 @@ ITEM{
     },
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-plants",
-    order = "a",
+    subgroup = "py-alienlife-tree",
+    order = "b-seeds-mk02",
     stack_size = 100,
 }
 
@@ -5804,8 +5804,8 @@ ITEM{
     },
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-plants",
-    order = "a",
+    subgroup = "py-alienlife-tree",
+    order = "d-seedling-mk03",
     stack_size = 100,
 }
 
@@ -5818,8 +5818,8 @@ ITEM{
     },
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-plants",
-    order = "a",
+    subgroup = "py-alienlife-tree",
+    order = "b-seeds-mk03",
     stack_size = 100,
 }
 
@@ -5832,8 +5832,8 @@ ITEM{
     },
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-plants",
-    order = "a",
+    subgroup = "py-alienlife-tree",
+    order = "d-seedling-mk04",
     stack_size = 100,
 }
 
@@ -5846,8 +5846,8 @@ ITEM{
     },
     icon_size = 64,
     flags = {},
-    subgroup = "py-alienlife-plants",
-    order = "a",
+    subgroup = "py-alienlife-tree",
+    order = "b-seeds-mk04",
     stack_size = 100,
 }
 
@@ -6287,7 +6287,7 @@ ITEM{
     tier = 2,
     flags = {},
     subgroup = "py-alienlife-ralesia",
-    order = "rb",
+    order = "d-ralesia-mk02",
     stack_size = 50,
     effect = {pollution = 1, speed = 2},
 }
@@ -6304,7 +6304,7 @@ ITEM{
     tier = 3,
     flags = {},
     subgroup = "py-alienlife-ralesia",
-    order = "rc",
+    order = "d-ralesia-mk03",
     stack_size = 50,
     effect = {pollution = 1, speed = 3},
 }
@@ -6321,7 +6321,7 @@ ITEM{
     tier = 4,
     flags = {},
     subgroup = "py-alienlife-ralesia",
-    order = "rd",
+    order = "d-ralesia-mk04",
     stack_size = 50,
     effect = {pollution = 1, speed = 4},
 }
@@ -6335,7 +6335,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-ralesia",
-    order = "ab",
+    order = "c-seeds-mk02",
     stack_size = 100,
 }
 
@@ -6348,7 +6348,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-ralesia",
-    order = "ac",
+    order = "c-seeds-mk03",
     stack_size = 100,
 }
 
@@ -6361,7 +6361,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-ralesia",
-    order = "ad",
+    order = "c-seeds-mk04",
     stack_size = 100,
 }
 
@@ -6510,7 +6510,7 @@ ITEM{
     tier = 1,
     flags = {},
     subgroup = "py-alienlife-tuuphra",
-    order = "ta",
+    order = "d-tuuphra",
     stack_size = 50,
     effect = {pollution = 1, speed = 1},
 }
@@ -6527,7 +6527,7 @@ ITEM{
     tier = 2,
     flags = {},
     subgroup = "py-alienlife-tuuphra",
-    order = "tb",
+    order = "d-tuuphra-mk02",
     stack_size = 50,
     effect = {pollution = 1, speed = 2},
 }
@@ -6544,7 +6544,7 @@ ITEM{
     tier = 3,
     flags = {},
     subgroup = "py-alienlife-tuuphra",
-    order = "tc",
+    order = "d-tuuphra-mk03",
     stack_size = 50,
     effect = {pollution = 1, speed = 3},
 }
@@ -6561,7 +6561,7 @@ ITEM{
     tier = 4,
     flags = {},
     subgroup = "py-alienlife-tuuphra",
-    order = "td",
+    order = "d-tuuphra-mk04",
     stack_size = 50,
     effect = {pollution = 1, speed = 4},
 }
@@ -6577,7 +6577,7 @@ ITEM{
     tier = 1,
     flags = {},
     subgroup = "py-alienlife-navens",
-    order = "na",
+    order = "d-navens",
     stack_size = 50,
     effect = {pollution = 1, speed = 7.5},
 }
@@ -6594,7 +6594,7 @@ ITEM{
     tier = 2,
     flags = {},
     subgroup = "py-alienlife-navens",
-    order = "nb",
+    order = "d-navens-mk02",
     stack_size = 50,
     effect = {pollution = 1, speed = 10},
 }
@@ -6611,7 +6611,7 @@ ITEM{
     tier = 3,
     flags = {},
     subgroup = "py-alienlife-navens",
-    order = "nc",
+    order = "d-navens-mk03",
     stack_size = 50,
     effect = {pollution = 1, speed = 12.5},
 }
@@ -6628,7 +6628,7 @@ ITEM{
     tier = 4,
     flags = {},
     subgroup = "py-alienlife-navens",
-    order = "nd",
+    order = "d-navens-mk04",
     stack_size = 50,
     effect = {pollution = 1, speed = 15},
 }
@@ -6644,7 +6644,7 @@ ITEM{
     tier = 1,
     flags = {},
     subgroup = "py-alienlife-yotoi",
-    order = "ya",
+    order = "d-yotoi",
     stack_size = 50,
     effect = {pollution = 1, speed = 0.3},
 }
@@ -6661,7 +6661,7 @@ ITEM{
     tier = 2,
     flags = {},
     subgroup = "py-alienlife-yotoi",
-    order = "yb",
+    order = "d-yotoi-mk02",
     stack_size = 50,
     effect = {pollution = 1, speed = 0.6},
 }
@@ -6678,7 +6678,7 @@ ITEM{
     tier = 3,
     flags = {},
     subgroup = "py-alienlife-yotoi",
-    order = "yc",
+    order = "d-yotoi-mk03",
     stack_size = 50,
     effect = {pollution = 1, speed = 0.9},
 }
@@ -6695,7 +6695,7 @@ ITEM{
     tier = 4,
     flags = {},
     subgroup = "py-alienlife-yotoi",
-    order = "yd",
+    order = "d-yotoi-mk04",
     stack_size = 50,
     effect = {pollution = 1, speed = 1.2},
 }
@@ -6845,7 +6845,7 @@ ITEM{
     tier = 1,
     flags = {},
     subgroup = "py-alienlife-rennea",
-    order = "ren-a",
+    order = "d-rennea",
     stack_size = 50,
     effect = {pollution = 1, speed = 0.16},
 }
@@ -6862,7 +6862,7 @@ ITEM{
     tier = 2,
     flags = {},
     subgroup = "py-alienlife-rennea",
-    order = "ren-b",
+    order = "d-rennea-mk02",
     stack_size = 50,
     effect = {pollution = 1, speed = 0.32},
 }
@@ -6879,7 +6879,7 @@ ITEM{
     tier = 3,
     flags = {},
     subgroup = "py-alienlife-rennea",
-    order = "ren-c",
+    order = "d-rennea-mk03",
     stack_size = 50,
     effect = {pollution = 1, speed = 0.64},
 }
@@ -6896,7 +6896,7 @@ ITEM{
     tier = 4,
     flags = {},
     subgroup = "py-alienlife-rennea",
-    order = "ren-d",
+    order = "d-rennea-mk04",
     stack_size = 50,
     effect = {pollution = 1, speed = 1.28},
 }
@@ -7249,7 +7249,7 @@ ITEM{
     tier = 1,
     flags = {},
     subgroup = "py-alienlife-yaedols",
-    order = "yaed-a",
+    order = "d-yaedols",
     stack_size = 50,
     effect = {pollution = 1, speed = 1},
 }
@@ -7266,7 +7266,7 @@ ITEM{
     tier = 2,
     flags = {},
     subgroup = "py-alienlife-yaedols",
-    order = "yaed-b",
+    order = "d-yaedols-mk02",
     stack_size = 50,
     effect = {pollution = 1, speed = 2},
 }
@@ -7283,7 +7283,7 @@ ITEM{
     tier = 3,
     flags = {},
     subgroup = "py-alienlife-yaedols",
-    order = "yaed-c",
+    order = "d-yaedols-mk03",
     stack_size = 50,
     effect = {pollution = 1, speed = 3},
 }
@@ -7300,7 +7300,7 @@ ITEM{
     tier = 4,
     flags = {},
     subgroup = "py-alienlife-yaedols",
-    order = "yaed-d",
+    order = "d-yaedols-mk04",
     stack_size = 50,
     effect = {pollution = 1, speed = 4},
 }
@@ -7590,7 +7590,7 @@ ITEM{
     tier = 1,
     flags = {},
     subgroup = "py-alienlife-grod",
-    order = "ga",
+    order = "d-grod",
     stack_size = 50,
     effect = {pollution = 1, speed = 1},
 }
@@ -7607,7 +7607,7 @@ ITEM{
     tier = 2,
     flags = {},
     subgroup = "py-alienlife-grod",
-    order = "gb",
+    order = "d-grod-mk02",
     stack_size = 50,
     effect = {pollution = 1, speed = 2},
 }
@@ -7624,7 +7624,7 @@ ITEM{
     tier = 3,
     flags = {},
     subgroup = "py-alienlife-grod",
-    order = "gc",
+    order = "d-grod-mk03",
     stack_size = 50,
     effect = {pollution = 1, speed = 3},
 }
@@ -7641,7 +7641,7 @@ ITEM{
     tier = 4,
     flags = {},
     subgroup = "py-alienlife-grod",
-    order = "gd",
+    order = "d-grod-mk04",
     stack_size = 50,
     effect = {pollution = 1, speed = 4},
 }
@@ -7722,7 +7722,7 @@ ITEM{
     tier = 1,
     flags = {},
     subgroup = "py-alienlife-bhoddos",
-    order = "b-a",
+    order = "e-bhoddos",
     stack_size = 50,
     effect = {pollution = 1, speed = 1},
 }
@@ -7739,7 +7739,7 @@ ITEM{
     tier = 2,
     flags = {},
     subgroup = "py-alienlife-bhoddos",
-    order = "b-b",
+    order = "e-bhoddos-mk02",
     stack_size = 50,
     effect = {pollution = 1, speed = 2},
 }
@@ -7756,7 +7756,7 @@ ITEM{
     tier = 3,
     flags = {},
     subgroup = "py-alienlife-bhoddos",
-    order = "b-c",
+    order = "e-bhoddos-mk03",
     stack_size = 50,
     effect = {pollution = 1, speed = 3},
 }
@@ -7773,7 +7773,7 @@ ITEM{
     tier = 4,
     flags = {},
     subgroup = "py-alienlife-bhoddos",
-    order = "b-d",
+    order = "e-bhoddos-mk04",
     stack_size = 50,
     effect = {pollution = 1, speed = 4},
 }
@@ -7854,7 +7854,7 @@ ITEM{
     tier = 1,
     flags = {},
     subgroup = "py-alienlife-cridren",
-    order = "a",
+    order = "d-cridren",
     stack_size = 50,
     effect = {pollution = 1, speed = 1},
 }
@@ -8204,7 +8204,7 @@ ITEM{
     tier = 1,
     flags = {},
     subgroup = "py-alienlife-fawogae",
-    order = "k-d",
+    order = "d-fawogae",
     stack_size = 50,
     effect = {pollution = 1, speed = 1},
 }
@@ -8220,7 +8220,7 @@ ITEM{
     tier = 2,
     flags = {},
     subgroup = "py-alienlife-fawogae",
-    order = "k-d",
+    order = "d-fawogae-mk02",
     stack_size = 50,
     effect = {pollution = 1, speed = 2},
 }
@@ -8239,7 +8239,7 @@ ITEM{
     tier = 3,
     flags = {},
     subgroup = "py-alienlife-fawogae",
-    order = "k-d",
+    order = "d-fawogae-mk03",
     stack_size = 50,
     effect = {pollution = 1, speed = 3},
 }
@@ -8258,7 +8258,7 @@ ITEM{
     tier = 4,
     flags = {},
     subgroup = "py-alienlife-fawogae",
-    order = "k-d",
+    order = "d-fawogae-mk04",
     stack_size = 50,
     effect = {pollution = 1, speed = 4},
 }
@@ -8345,7 +8345,7 @@ ITEM{
     tier = 1,
     flags = {},
     subgroup = "py-alienlife-guar",
-    order = "g-a",
+    order = "d-guar",
     stack_size = 50,
     effect = {pollution = 1, speed = 1},
 }
@@ -8362,7 +8362,7 @@ ITEM{
     tier = 2,
     flags = {},
     subgroup = "py-alienlife-guar",
-    order = "g-b",
+    order = "d-guar-mk02",
     stack_size = 50,
     effect = {pollution = 1, speed = 2},
 }
@@ -8377,7 +8377,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-guar",
-    order = "g-b",
+    order = "c-seeds-mk02",
     stack_size = 100,
 }
 
@@ -8393,7 +8393,7 @@ ITEM{
     tier = 3,
     flags = {},
     subgroup = "py-alienlife-guar",
-    order = "g-c",
+    order = "d-guar-mk03",
     stack_size = 50,
     effect = {pollution = 1, speed = 3},
 }
@@ -8408,7 +8408,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-guar",
-    order = "g-c",
+    order = "c-seeds-mk03",
     stack_size = 100,
 }
 
@@ -8424,7 +8424,7 @@ ITEM{
     tier = 4,
     flags = {},
     subgroup = "py-alienlife-guar",
-    order = "g-d",
+    order = "d-guar-mk04",
     stack_size = 50,
     effect = {pollution = 1, speed = 4},
 }
@@ -8439,7 +8439,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-guar",
-    order = "g-d",
+    order = "c-seeds-mk04",
     stack_size = 100,
 }
 

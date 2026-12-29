@@ -189,6 +189,8 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/wood-seeds.png",     icon_size = 64},
         {icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk02.png", icon_size = 64, scale = 0.25, shift = {-7.5, -7.5}},
     },
+    subgroup = "py-alienlife-tree",
+    order = "c-breeder-mk02",
 }:add_unlock("wood-processing-2")
 
 RECIPE{
@@ -207,6 +209,8 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/wood-seeds.png",     icon_size = 64},
         {icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk03.png", icon_size = 64, scale = 0.25, shift = {-7.5, -7.5}},
     },
+    subgroup = "py-alienlife-tree",
+    order = "c-breeder-mk03",
 }:add_unlock("wood-processing-3")
 
 RECIPE{
@@ -225,4 +229,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/wood-seeds.png",     icon_size = 64},
         {icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk04.png", icon_size = 64, scale = 0.25, shift = {-7.5, -7.5}},
     },
+    subgroup = "py-alienlife-tree",
+    order = "c-breeder-mk04",
 }:add_unlock("wood-processing-4")

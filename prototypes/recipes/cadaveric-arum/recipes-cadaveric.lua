@@ -20,6 +20,21 @@ RECIPE{
     results = {
         {type = "item", name = "cadaveric-arum", amount = 2},
     },
+    icons = {
+        {
+            icon = "__pyalienlifegraphics__/graphics/icons/cadaveric-arum.png",
+            icon_size = 64
+        },
+        {
+            icon = "__pyalienlifegraphics__/graphics/icons/cadaveric-arum-codex.png",
+            icon_size = 64,
+            scale = 0.25,
+            shift = {-8, -8}
+        }
+    },
+    --icons = py.composite_icon("cadaveric-arum", "cadaveric-arum-codex"), (load order problems)
+    subgroup = "py-alienlife-cadaveric",
+    order = "a-sample",
 }:add_unlock("cadaveric-arum")
 
 RECIPE{

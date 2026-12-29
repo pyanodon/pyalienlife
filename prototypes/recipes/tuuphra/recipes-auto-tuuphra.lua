@@ -2,7 +2,7 @@ py.autorecipes{
     name = "tuuphra",
     categories = {"tuuphra"},
     subgroup = "py-alienlife-tuuphra",
-    order = "a",
+    order = "b-tuuphra",
     number_icons = true,
     mats =
     {

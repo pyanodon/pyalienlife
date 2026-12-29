@@ -4,8 +4,9 @@ ENTITY{
     category = "kicalk-tree",
     icon = "__pyalienlifegraphics__/graphics/icons/kicalk.png",
     icon_size = 64,
-    flags = {"placeable-neutral"},
-    order = "a-b-a",
+    flags = {"placeable-neutral", "always-show"},
+    subgroup = "py-alienlife-kicalk",
+    order = "x",
     map_color = {r = 0.462, g = 0.694, b = 0.705},
     minable = {
 

@@ -389,7 +389,7 @@ RECIPE("wyrmhole"):replace_ingredient("processing-unit", "intelligent-unit"):add
 ----RECIPES----
 RECIPE("fungal-substrate-02"):add_ingredient{type = "item", name = "urea", amount = 3}
 RECIPE("alien-sample-03"):replace_ingredient("plastic-bar", "graphene-roll")
-RECIPE("log7-2"):add_ingredient{type = "item", name = "wood-seedling", amount = 3}:subgroup_order("py-alienlife-plants", "a"):add_unlock("wood-processing-3"):replace_category("nursery", "fwf")
+RECIPE("log7-2"):add_ingredient{type = "item", name = "wood-seedling", amount = 3}:subgroup_order("py-alienlife-tree", "a-log7-2"):add_unlock("wood-processing-3"):replace_category("nursery", "fwf")
 --RECIPE('urea'):replace_ingredient('fawogae', 'seaweed'):subgroup_order('py-alienlife-items', 'a')
 RECIPE("bonemeal2"):remove_unlock("advanced-circuit"):subgroup_order("py-alienlife-items", "a"):set_fields{hidden = true}
 RECIPE("bonemeal3"):remove_unlock("advanced-circuit"):subgroup_order("py-alienlife-items", "a"):set_fields{hidden = true}
@@ -478,6 +478,10 @@ RECIPE("dry-ralesia"):remove_unlock("zno-nanoparticles"):add_unlock("ralesia-mk0
 RECIPE("ralesia-powder"):remove_unlock("zno-nanoparticles"):add_unlock("ralesia-mk03")
 RECIPE("raw-ralesia-extract"):remove_unlock("zno-nanoparticles"):add_unlock("ralesia-mk03")
 RECIPE("ralesia-extract"):remove_unlock("zno-nanoparticles"):add_unlock("ralesia-mk03")
+ITEM("dry-ralesia"):subgroup_order("py-alienlife-ralesia", "z-a")
+ITEM("ralesia-powder"):subgroup_order("py-alienlife-ralesia", "z-b")
+FLUID("raw-ralesia-extract"):subgroup_order("py-alienlife-ralesia", "z-c")
+FLUID("ralesia-extract"):subgroup_order("py-alienlife-ralesia", "z-d")
 
 RECIPE("simik-food-01"):add_ingredient{type = "item", name = "cadaveric-arum", amount = 2}
 RECIPE("simik-food-02"):add_ingredient{type = "item", name = "cadaveric-arum", amount = 2}
@@ -542,8 +546,8 @@ RECIPE{
         {type = "fluid", name = "phytoplankton", amount = 20},
     },
     main_product = "phytoplankton",
-    subgroup = "py-alienlife-plants",
-    order = "b",
+    subgroup = "py-alienlife-microorganism",
+    order = "a-plankton-2",
 }:add_unlock("microbiology-mk04")
 
 --scrondrix
@@ -734,6 +738,8 @@ RECIPE{
     results = {
         {type = "item", name = "raw-fiber", amount = 5},
     },
+    subgroup = "py-alienlife-fiber",
+    order = "a-raw-b",
 }:add_unlock("kicalk")
 
 RECIPE{
@@ -1392,6 +1398,8 @@ RECIPE{
         {type = "item", name = "raw-fiber", amount = 40},
     },
     allow_productivity = true,
+    subgroup = "py-alienlife-fiber",
+    order = "a-raw-d",
     --main_product = 'casein-pulp-01',
 }:add_unlock("biotech-mk03")
 

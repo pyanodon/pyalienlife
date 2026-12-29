@@ -4,8 +4,9 @@ ENTITY{
     category = "grod-flower",
     icon = "__pyalienlifegraphics__/graphics/icons/grod.png",
     icon_size = 64,
-    flags = {"placeable-neutral"},
-    order = "a-b-a",
+    flags = {"placeable-neutral", "always-show"},
+    subgroup = "py-alienlife-grod",
+    order = "x",
     map_color = {r = 0.0, g = 0.576, b = 0.517},
     minable = {
 

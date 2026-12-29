@@ -23,6 +23,8 @@ RECIPE{
         {type = "item", name = "yaedols", amount = 1},
     },
     icons = py.composite_icon("yaedols", "yaedols-codex"),
+    subgroup = "py-alienlife-yaedols",
+    order = "a-sample",
 }:add_unlock("yaedols")
 
 RECIPE{

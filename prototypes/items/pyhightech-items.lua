@@ -6,8 +6,8 @@ ITEM{
     icon = "__pyalienlifegraphics__/graphics/icons/fiber.png",
     icon_size = 32,
     flags = {},
-    subgroup = "py-alienlife-kicalk",
-    order = "h",
+    subgroup = "py-alienlife-fiber",
+    order = "b-fiber",
     stack_size = 100,
 }
 
@@ -18,7 +18,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-kicalk",
-    order = "a",
+    order = "c-seeds",
     stack_size = 100,
 }
 
@@ -33,7 +33,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-kicalk",
-    order = "a",
+    order = "c-seeds-mk02",
     stack_size = 100,
 }
 
@@ -48,7 +48,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-kicalk",
-    order = "a",
+    order = "c-seeds-mk03",
     stack_size = 100,
 }
 
@@ -63,7 +63,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-kicalk",
-    order = "a",
+    order = "c-seeds-mk04",
     stack_size = 100,
 }
 
@@ -98,7 +98,7 @@ ITEM{
     tier = 1,
     flags = {},
     subgroup = "py-alienlife-kicalk",
-    order = "k-a",
+    order = "d-kicalk",
     stack_size = 50,
     effect = {pollution = 1, speed = 1},
 }
@@ -116,7 +116,7 @@ ITEM{
     tier = 2,
     flags = {},
     subgroup = "py-alienlife-kicalk",
-    order = "k-b",
+    order = "d-kicalk-mk02",
     stack_size = 50,
     effect = {pollution = 1, speed = 2},
 }
@@ -134,7 +134,7 @@ ITEM{
     tier = 3,
     flags = {},
     subgroup = "py-alienlife-kicalk",
-    order = "k-c",
+    order = "d-kicalk-mk03",
     stack_size = 50,
     effect = {pollution = 1, speed = 3},
 }
@@ -152,7 +152,7 @@ ITEM{
     tier = 4,
     flags = {},
     subgroup = "py-alienlife-kicalk",
-    order = "k-d",
+    order = "d-kicalk-mk04",
     stack_size = 50,
     effect = {pollution = 1, speed = 4},
 }
@@ -164,7 +164,7 @@ data:extend{{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-kicalk",
-    order = "b",
+    order = "dd-dry",
     stack_size = data.raw.module["kicalk"].stack_size * 2,
 }}
 
@@ -197,7 +197,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-moon",
-    order = "x",
+    order = "c-seeds",
     stack_size = 100,
 }
 
@@ -212,7 +212,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-moon",
-    order = "x",
+    order = "c-seeds-mk02",
     stack_size = 100,
 }
 
@@ -227,7 +227,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-moon",
-    order = "x",
+    order = "c-seeds-mk03",
     stack_size = 100,
 }
 
@@ -242,7 +242,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-moon",
-    order = "x",
+    order = "c-seeds-mk04",
     stack_size = 100,
 }
 
@@ -258,7 +258,7 @@ ITEM{
     tier = 1,
     flags = {},
     subgroup = "py-alienlife-moon",
-    order = "k-d",
+    order = "d-moondrop",
     stack_size = 50,
     effect = {pollution = 1, speed = 1},
 }
@@ -276,7 +276,7 @@ ITEM{
     tier = 2,
     flags = {},
     subgroup = "py-alienlife-moon",
-    order = "k-d",
+    order = "d-moondrop-mk02",
     stack_size = 50,
     effect = {pollution = 1, speed = 2},
 }
@@ -294,7 +294,7 @@ ITEM{
     tier = 3,
     flags = {},
     subgroup = "py-alienlife-moon",
-    order = "k-d",
+    order = "d-moondrop-mk03",
     stack_size = 50,
     effect = {pollution = 1, speed = 3},
 }
@@ -312,7 +312,7 @@ ITEM{
     tier = 4,
     flags = {},
     subgroup = "py-alienlife-moon",
-    order = "k-d",
+    order = "d-moondrop-mk04",
     stack_size = 50,
     effect = {pollution = 1, speed = 4},
 }
@@ -320,11 +320,11 @@ ITEM{
 ITEM{
     type = "item",
     name = "moondrop-gas",
-    icon = "__pyalienlifegraphics__/graphics/icons/moondrop-flower-iron.png",
+    icon = "__pyalienlifegraphics__/graphics/icons/moondrop-flower-gold.png",
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-moon",
-    order = "k-c",
+    order = "x-moondrop-d",
     stack_size = 100,
 }
 
@@ -335,7 +335,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-moon",
-    order = "k-c",
+    order = "x-moondrop-b",
     stack_size = 100,
 }
 
@@ -346,18 +346,18 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-moon",
-    order = "k-c",
+    order = "x-moondrop-c",
     stack_size = 100,
 }
 
 ITEM{
     type = "item",
     name = "moondrop-fueloil",
-    icon = "__pyalienlifegraphics__/graphics/icons/moondrop-flower-gold.png",
+    icon = "__pyalienlifegraphics__/graphics/icons/moondrop-flower-iron.png",
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-moon",
-    order = "k-c",
+    order = "x-moondrop-a",
     stack_size = 100,
 }
 
@@ -423,7 +423,7 @@ ITEM{
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-cadaveric",
-    order = "x",
+    order = "c-seeds",
     stack_size = 100,
 }
 
@@ -436,7 +436,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-cadaveric",
-    order = "x",
+    order = "c-seeds-mk02",
     stack_size = 100,
 }
 
@@ -449,7 +449,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-cadaveric",
-    order = "x",
+    order = "c-seeds-mk03",
     stack_size = 100,
 }
 
@@ -462,7 +462,7 @@ ITEM{
     },
     flags = {},
     subgroup = "py-alienlife-cadaveric",
-    order = "x",
+    order = "c-seeds-mk04",
     stack_size = 100,
 }
 
@@ -478,7 +478,7 @@ ITEM{
     tier = 1,
     flags = {},
     subgroup = "py-alienlife-cadaveric",
-    order = "cad-a",
+    order = "d-cadaveric",
     stack_size = 50,
     effect = {pollution = 1, speed = 1},
 }
@@ -496,7 +496,7 @@ ITEM{
     tier = 2,
     flags = {},
     subgroup = "py-alienlife-cadaveric",
-    order = "cad-b",
+    order = "d-cadaveric-mk02",
     stack_size = 50,
     effect = {pollution = 1, speed = 2},
 }
@@ -514,7 +514,7 @@ ITEM{
     tier = 3,
     flags = {},
     subgroup = "py-alienlife-cadaveric",
-    order = "cad-c",
+    order = "d-cadaveric-mk03",
     stack_size = 50,
     effect = {pollution = 1, speed = 3},
 }
@@ -532,7 +532,7 @@ ITEM{
     tier = 4,
     flags = {},
     subgroup = "py-alienlife-cadaveric",
-    order = "cad-d",
+    order = "d-cadaveric-mk04",
     stack_size = 50,
     effect = {pollution = 1, speed = 4},
 }

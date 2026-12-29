@@ -41,6 +41,13 @@ RECIPE{
     results = {
         {type = "item", name = "sap-seeds-mk02", amount = 1},
     },
+    icons = {
+        {icon = "__pyalienlifegraphics2__/graphics/icons/c-mk02.png",  icon_size = 64},
+        {icon = "__pyalienlifegraphics__/graphics/icons/sap-seeds.png", icon_size = 64, scale = 0.35},
+    },
+    icon_size = 64,
+    subgroup = "py-alienlife-sap",
+    order = "bb-seeds-mk02",
 }:add_unlock("sap-mk02"):add_ingredient{type = "item", name = "urea", amount = 1}
 
 RECIPE{
@@ -109,6 +116,13 @@ RECIPE{
     results = {
         {type = "item", name = "sap-seeds-mk03", amount = 1},
     },
+    icons = {
+        {icon = "__pyalienlifegraphics2__/graphics/icons/c-mk03.png",  icon_size = 64},
+        {icon = "__pyalienlifegraphics__/graphics/icons/sap-seeds.png", icon_size = 64, scale = 0.35},
+    },
+    icon_size = 64,
+    subgroup = "py-alienlife-sap",
+    order = "bb-seeds-mk03",
 }:add_unlock("sap-mk03"):add_ingredient{type = "item", name = "urea", amount = 1}
 
 RECIPE{
@@ -176,6 +190,13 @@ RECIPE{
     results = {
         {type = "item", name = "sap-seeds-mk04", amount = 1},
     },
+    icons = {
+        {icon = "__pyalienlifegraphics2__/graphics/icons/c-mk04.png",  icon_size = 64},
+        {icon = "__pyalienlifegraphics__/graphics/icons/sap-seeds.png", icon_size = 64, scale = 0.35},
+    },
+    icon_size = 64,
+    subgroup = "py-alienlife-sap",
+    order = "bb-seeds-mk04",
 }:add_unlock("sap-mk04"):add_ingredient{type = "item", name = "urea", amount = 1}
 
 RECIPE{

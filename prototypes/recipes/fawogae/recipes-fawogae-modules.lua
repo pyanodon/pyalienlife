@@ -31,8 +31,6 @@ RECIPE{
         {icon = "__pycoalprocessinggraphics__/graphics/icons/fawogae-icon.png", icon_size = 32, scale = 0.7},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-fawogae",
-    order = "za",
 }:add_unlock("fawogae-mk02")
 
 RECIPE{
@@ -56,11 +54,11 @@ RECIPE{
     icons =
     {
         {icon = "__pycoalprocessinggraphics__/graphics/icons/fawogae-icon.png", icon_size = 32},
-        {icon = "__pyalienlifegraphics__/graphics/icons/over-mk02.png",         icon_size = 64},
+        {icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk02.png", icon_size = 64, scale = 0.25, shift = {-7.5, -7.5}},
     },
     icon_size = 64,
     subgroup = "py-alienlife-fawogae",
-    order = "za",
+    order = "e-breeder-mk02",
 }:add_unlock("fawogae-mk02")
 
 --mk03--
@@ -93,8 +91,6 @@ RECIPE{
         {icon = "__pycoalprocessinggraphics__/graphics/icons/fawogae-icon.png", icon_size = 32, scale = 0.7},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-fawogae",
-    order = "zb",
 }:add_unlock("fawogae-mk03")
 
 RECIPE{
@@ -120,11 +116,11 @@ RECIPE{
     icons =
     {
         {icon = "__pycoalprocessinggraphics__/graphics/icons/fawogae-icon.png", icon_size = 32},
-        {icon = "__pyalienlifegraphics__/graphics/icons/over-mk03.png",         icon_size = 64},
+        {icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk03.png", icon_size = 64, scale = 0.25, shift = {-7.5, -7.5}},
     },
     icon_size = 64,
     subgroup = "py-alienlife-fawogae",
-    order = "zb",
+    order = "e-breeder-mk03",
 }:add_unlock("fawogae-mk03")
 
 --mk04--
@@ -157,8 +153,6 @@ RECIPE{
         {icon = "__pycoalprocessinggraphics__/graphics/icons/fawogae-icon.png", icon_size = 32, scale = 0.7},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-fawogae",
-    order = "zc",
 }:add_unlock("fawogae-mk04")
 
 RECIPE{
@@ -184,9 +178,9 @@ RECIPE{
     icons =
     {
         {icon = "__pycoalprocessinggraphics__/graphics/icons/fawogae-icon.png", icon_size = 32},
-        {icon = "__pyalienlifegraphics__/graphics/icons/over-mk04.png",         icon_size = 64},
+        {icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk04.png", icon_size = 64, scale = 0.25, shift = {-7.5, -7.5}},
     },
     icon_size = 64,
     subgroup = "py-alienlife-fawogae",
-    order = "zc",
+    order = "e-breeder-mk04",
 }:add_unlock("fawogae-mk04")

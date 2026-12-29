@@ -146,6 +146,12 @@ data:extend{
         group = "py-alienlife",
         order = "bba",
     },
+    {
+        type = "item-subgroup",
+        name = "py-alienlife-latex",
+        group = "py-alienlife",
+        order = "bbaa"
+    },
 
 
     -- fluids
@@ -359,15 +365,9 @@ data:extend{
     },
     {
         type = "item-subgroup",
-        name = "py-alienlife-plants",
+        name = "py-alienlife-microorganism",
         group = "py-alienlife",
         order = "f",
-    },
-    {
-        type = "item-subgroup",
-        name = "py-alienlife-latex",
-        group = "py-alienlife",
-        order = "f-aa",
     },
     {
         type = "item-subgroup",
@@ -407,9 +407,15 @@ data:extend{
     },
     {
         type = "item-subgroup",
-        name = "py-alienlife-yotoi-fruit-smartfarm",
+        name = "py-alienlife-yotoi-fruit",
         group = "py-alienlife",
         order = "f-cc",
+    },
+    {
+        type = "item-subgroup",
+        name = "py-alienlife-yotoi-fruit-smartfarm",
+        group = "py-alienlife",
+        order = "f-cd",
     },
     {
         type = "item-subgroup",
@@ -533,9 +539,15 @@ data:extend{
     },
     {
         type = "item-subgroup",
+        name = "py-alienlife-fiber",
+        group = "py-alienlife",
+        order = "h",
+    },
+    {
+        type = "item-subgroup",
         name = "py-alienlife-tree",
         group = "py-alienlife",
-        order = "g-ed",
+        order = "h",
     },
     {
         type = "item-subgroup",

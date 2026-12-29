@@ -29,8 +29,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/grod.png",    icon_size = 64, scale = 0.35},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-grod",
-    order = "za",
 }:add_unlock("grod-mk02")
 
 RECIPE{
@@ -59,7 +57,7 @@ RECIPE{
     },
     icon_size = 64,
     subgroup = "py-alienlife-grod",
-    order = "za",
+    order = "e-breeder-mk02",
 }:add_unlock("grod-mk02"):add_ingredient{type = "item", name = "urea", amount = 10}
 
 RECIPE{
@@ -75,14 +73,7 @@ RECIPE{
         {type = "item", name = "grod-seeds-pod-mk02", amount = 2},
     },
     main_product = "grod-seeds-pod-mk02",
-    icons =
-    {
-        {icon = "__pyalienlifegraphics2__/graphics/icons/c-mk02.png",    icon_size = 64},
-        {icon = "__pyalienlifegraphics__/graphics/icons/grod-seeds.png", icon_size = 64, scale = 0.35},
-    },
     icon_size = 64,
-    subgroup = "py-alienlife-grod",
-    order = "za",
 }:add_unlock("grod-mk02")
 
 RECIPE{
@@ -105,8 +96,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk02.png",  icon_size = 64},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-grod",
-    order = "za",
 }:add_unlock("grod-mk02")
 
 --mk03--
@@ -137,8 +126,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/grod.png",    icon_size = 64, scale = 0.35},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-grod",
-    order = "zb",
 }:add_unlock("grod-mk03")
 
 RECIPE{
@@ -169,7 +156,7 @@ RECIPE{
     },
     icon_size = 64,
     subgroup = "py-alienlife-grod",
-    order = "zb",
+    order = "e-breeder-mk03",
 }:add_unlock("grod-mk03"):add_ingredient{type = "item", name = "urea", amount = 10}
 
 RECIPE{
@@ -185,14 +172,7 @@ RECIPE{
         {type = "item", name = "grod-seeds-pod-mk03", amount = 2},
     },
     main_product = "grod-seeds-pod-mk03",
-    icons =
-    {
-        {icon = "__pyalienlifegraphics2__/graphics/icons/c-mk03.png",    icon_size = 64},
-        {icon = "__pyalienlifegraphics__/graphics/icons/grod-seeds.png", icon_size = 64, scale = 0.35},
-    },
     icon_size = 64,
-    subgroup = "py-alienlife-grod",
-    order = "zc",
 }:add_unlock("grod-mk03")
 
 RECIPE{
@@ -215,8 +195,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk03.png",  icon_size = 64},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-grod",
-    order = "zc",
 }:add_unlock("grod-mk03"):replace_ingredient("sulfuric-acid", {type = "fluid", name = "phosphoric-acid", amount = 100})
 
 --mk04--
@@ -247,8 +225,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/grod.png",    icon_size = 64, scale = 0.35},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-grod",
-    order = "zc",
 }:add_unlock("grod-mk04")
 
 RECIPE{
@@ -279,7 +255,7 @@ RECIPE{
     },
     icon_size = 64,
     subgroup = "py-alienlife-grod",
-    order = "zc",
+    order = "e-breeder-mk04",
 }:add_unlock("grod-mk04"):add_ingredient{type = "item", name = "urea", amount = 10}
 
 RECIPE{
@@ -295,14 +271,7 @@ RECIPE{
         {type = "item", name = "grod-seeds-pod-mk04", amount = 2},
     },
     main_product = "grod-seeds-pod-mk04",
-    icons =
-    {
-        {icon = "__pyalienlifegraphics2__/graphics/icons/c-mk04.png",    icon_size = 64},
-        {icon = "__pyalienlifegraphics__/graphics/icons/grod-seeds.png", icon_size = 64, scale = 0.35},
-    },
     icon_size = 64,
-    subgroup = "py-alienlife-grod",
-    order = "zc",
 }:add_unlock("grod-mk04")
 
 RECIPE{
@@ -325,6 +294,4 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk04.png",  icon_size = 64},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-grod",
-    order = "zc",
 }:add_unlock("grod-mk04"):replace_ingredient("sulfuric-acid", {type = "fluid", name = "msa", amount = 100})

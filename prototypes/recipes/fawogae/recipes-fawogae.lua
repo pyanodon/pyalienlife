@@ -105,6 +105,8 @@ RECIPE{
         {type = "item", name = "fawogae", amount = 2},
     },
     icons = py.composite_icon("fawogae", "fawogae-codex"),
+    subgroup = "py-alienlife-fawogae",
+    order = "a-sample",
 }:add_unlock("fawogae-mk01")
 
 RECIPE{

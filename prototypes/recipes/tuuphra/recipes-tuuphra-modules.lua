@@ -25,15 +25,13 @@ RECIPE{
         {type = "item", name = "tuuphra",      amount = 1, independent_probability = 0.5,  ignored_by_productivity = 1},
         --{type = 'item', name = 'barrel', amount = 7},
     },
-    --main_product = "tuuphra-mk02",
+    main_product = "tuuphra-mk02",
     icons =
     {
         {icon = "__pyalienlifegraphics2__/graphics/icons/c-mk02.png", icon_size = 64},
         {icon = "__pyalienlifegraphics__/graphics/icons/tuuphra.png", icon_size = 64, scale = 0.35},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-tuuphra",
-    order = "za",
 }:add_unlock("tuuphra-mk02")
 
 RECIPE{
@@ -61,7 +59,7 @@ RECIPE{
     },
     icon_size = 64,
     subgroup = "py-alienlife-tuuphra",
-    order = "za",
+    order = "e-breeder-mk02",
 }:add_unlock("tuuphra-mk02"):replace_ingredient("sulfuric-acid", {type = "fluid", name = "phosphoric-acid", amount = 300, fluidbox_index = 3})
 
 
@@ -88,15 +86,13 @@ RECIPE{
         {type = "item", name = "tuuphra-mk02", amount = 1, independent_probability = 0.01, ignored_by_productivity = 1},
         {type = "item", name = "tuuphra-mk03", amount = 1, independent_probability = 0.004},
     },
-    --main_product = "tuuphra-mk03",
+    main_product = "tuuphra-mk03",
     icons =
     {
         {icon = "__pyalienlifegraphics2__/graphics/icons/c-mk03.png", icon_size = 64},
         {icon = "__pyalienlifegraphics__/graphics/icons/tuuphra.png", icon_size = 64, scale = 0.35},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-tuuphra",
-    order = "zb",
 }:add_unlock("tuuphra-mk03")
 
 RECIPE{
@@ -125,7 +121,7 @@ RECIPE{
     },
     icon_size = 64,
     subgroup = "py-alienlife-tuuphra",
-    order = "zb",
+    order = "e-breeder-mk03",
 }:add_unlock("tuuphra-mk03"):replace_ingredient("sulfuric-acid", {type = "fluid", name = "phosphoric-acid", amount = 300, fluidbox_index = 3})
 
 --mk04--
@@ -152,15 +148,13 @@ RECIPE{
         {type = "item", name = "tuuphra-mk03", amount = 1, independent_probability = 0.01, ignored_by_productivity = 1},
         {type = "item", name = "tuuphra-mk04", amount = 1, independent_probability = 0.003},
     },
-    --main_product = "tuuphra-mk04",
+    main_product = "tuuphra-mk04",
     icons =
     {
         {icon = "__pyalienlifegraphics2__/graphics/icons/c-mk04.png", icon_size = 64},
         {icon = "__pyalienlifegraphics__/graphics/icons/tuuphra.png", icon_size = 64, scale = 0.35},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-tuuphra",
-    order = "zc",
 }:add_unlock("tuuphra-mk04")
 
 RECIPE{
@@ -189,5 +183,5 @@ RECIPE{
     },
     icon_size = 64,
     subgroup = "py-alienlife-tuuphra",
-    order = "zc",
+    order = "e-breeder-mk04",
 }:add_unlock("tuuphra-mk04")

@@ -21,6 +21,9 @@ RECIPE{
     results = {
         {type = "item", name = "guar", amount = 1},
     },
+    icons = py.composite_icon("guar", "tuuphra-codex"),
+    subgroup = "py-alienlife-guar",
+    order = "a-sample",
 }:add_unlock("guar")
 
 ---breeding---

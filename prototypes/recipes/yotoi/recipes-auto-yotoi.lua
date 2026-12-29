@@ -2,7 +2,7 @@ py.autorecipes{
     name = "yotoi",
     categories = {"yotoi"},
     subgroup = "py-alienlife-yotoi",
-    order = "a",
+    order = "b-yotoi",
     number_icons = true,
     mats =
     {

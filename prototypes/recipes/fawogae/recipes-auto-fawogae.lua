@@ -2,7 +2,7 @@ py.autorecipes{
     name = "fawogae",
     categories = {"fawogae"},
     subgroup = "py-alienlife-fawogae",
-    order = "b",
+    order = "b-fawogae",
     number_icons = true,
     upgrades =
     {

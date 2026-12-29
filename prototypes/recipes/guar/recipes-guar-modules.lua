@@ -29,8 +29,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/guar.png",    icon_size = 64, scale = 0.35},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-guar",
-    order = "za",
 }:add_unlock("guar-mk02")
 
 RECIPE{
@@ -58,7 +56,7 @@ RECIPE{
     },
     icon_size = 64,
     subgroup = "py-alienlife-guar",
-    order = "za",
+    order = "e-breeder-mk02",
 }:add_unlock("guar-mk02")
 
 RECIPE{
@@ -81,8 +79,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk02.png",          icon_size = 64},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-guar",
-    order = "za",
 }:add_unlock("guar-mk02")
 
 
@@ -115,8 +111,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/guar.png",    icon_size = 64, scale = 0.35},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-guar",
-    order = "zb",
 }:add_unlock("guar-mk03")
 
 RECIPE{
@@ -144,7 +138,7 @@ RECIPE{
     },
     icon_size = 64,
     subgroup = "py-alienlife-guar",
-    order = "zb",
+    order = "e-breeder-mk03",
 }:add_unlock("guar-mk03"):add_ingredient{type = "fluid", name = "raw-ralesia-extract", amount = 100, fluidbox_index = 1}
 
 RECIPE{
@@ -167,8 +161,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk03.png",          icon_size = 64},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-guar",
-    order = "zb",
 }:add_unlock("guar-mk03")
 
 --mk04--
@@ -199,8 +191,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/guar.png",    icon_size = 64, scale = 0.35},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-guar",
-    order = "zc",
 }:add_unlock("guar-mk04")
 
 RECIPE{
@@ -230,7 +220,7 @@ RECIPE{
     },
     icon_size = 64,
     subgroup = "py-alienlife-guar",
-    order = "zc",
+    order = "e-breeder-mk04",
 }:add_unlock("guar-mk04"):add_ingredient{type = "fluid", name = "raw-ralesia-extract", amount = 100, fluidbox_index = 1}
 
 RECIPE{
@@ -253,6 +243,4 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk04.png",          icon_size = 64},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-guar",
-    order = "zc",
 }:add_unlock("guar-mk04")

@@ -30,8 +30,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/rennea-seeds.png", icon_size = 64, scale = 0.35},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-rennea",
-    order = "za",
 }:add_unlock("rennea-mk02"):replace_ingredient("filtration-media", "stone-wool")
 
 RECIPE{
@@ -57,8 +55,6 @@ RECIPE{
     },
     icon_size = 64,
     allow_productivity = true,
-    subgroup = "py-alienlife-rennea",
-    order = "za",
 }:add_unlock("rennea-mk02")
 
 RECIPE{
@@ -76,15 +72,13 @@ RECIPE{
         {type = "fluid", name = "liquid-manure",             amount = 100},
         {type = "item",  name = "abraded-rennea-seeds-mk02", amount = 7},
     },
-    --main_product = "cocoon",
+    main_product = "abraded-rennea-seeds-mk02",
     icons =
     {
         {icon = "__pyalienlifegraphics__/graphics/icons/rennea-seeds.png"},
         {icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk02.png", scale = 0.25, shift = {-7.5, -7.5}},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-rennea",
-    order = "za",
 }:add_unlock("rennea-mk02")
 
 RECIPE{
@@ -113,8 +107,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk02.png", icon_size = 64},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-rennea",
-    order = "za",
 }:add_unlock("rennea-mk02"):replace_ingredient("filtration-media", "stone-wool")
 
 RECIPE{
@@ -139,7 +131,7 @@ RECIPE{
     },
     icon_size = 64,
     subgroup = "py-alienlife-rennea",
-    order = "za",
+    order = "c-aa-seeds-mk02-seperation",
 }:add_unlock("rennea-mk02")
 
 --mk03--
@@ -170,8 +162,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/rennea-seeds.png", icon_size = 64, scale = 0.35},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-rennea",
-    order = "za",
 }:add_unlock("rennea-mk03"):replace_ingredient("filtration-media", "stone-wool")
 
 RECIPE{
@@ -197,8 +187,6 @@ RECIPE{
     },
     icon_size = 64,
     allow_productivity = true,
-    subgroup = "py-alienlife-rennea",
-    order = "za",
 }:add_unlock("rennea-mk03")
 
 RECIPE{
@@ -216,15 +204,13 @@ RECIPE{
         {type = "fluid", name = "liquid-manure",             amount = 100},
         {type = "item",  name = "abraded-rennea-seeds-mk03", amount = 7},
     },
-    --main_product = "cocoon",
+    main_product = "abraded-rennea-seeds-mk03",
     icons =
     {
         {icon = "__pyalienlifegraphics__/graphics/icons/rennea-seeds.png"},
         {icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk03.png", scale = 0.25, shift = {-7.5, -7.5}},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-rennea",
-    order = "za",
 }:add_unlock("rennea-mk03")
 
 RECIPE{
@@ -253,8 +239,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk03.png", icon_size = 64},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-rennea",
-    order = "za",
 }:add_unlock("rennea-mk03"):replace_ingredient("filtration-media", "stone-wool")
 
 RECIPE{
@@ -279,7 +263,7 @@ RECIPE{
     },
     icon_size = 64,
     subgroup = "py-alienlife-rennea",
-    order = "za",
+    order = "c-aa-seeds-mk03-seperation",
 }:add_unlock("rennea-mk03")
 
 --mk04--
@@ -310,8 +294,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/rennea-seeds.png", icon_size = 64, scale = 0.35},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-rennea",
-    order = "za",
 }:add_unlock("rennea-mk04"):replace_ingredient("filtration-media", "stone-wool")
 
 RECIPE{
@@ -337,8 +319,6 @@ RECIPE{
     },
     icon_size = 64,
     allow_productivity = true,
-    subgroup = "py-alienlife-rennea",
-    order = "za",
 }:add_unlock("rennea-mk04")
 
 RECIPE{
@@ -356,15 +336,13 @@ RECIPE{
         {type = "fluid", name = "liquid-manure",             amount = 100},
         {type = "item",  name = "abraded-rennea-seeds-mk04", amount = 7},
     },
-    --main_product = "cocoon",
+    main_product = "abraded-rennea-seeds-mk04",
     icons =
     {
         {icon = "__pyalienlifegraphics__/graphics/icons/rennea-seeds.png"},
         {icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk04.png", scale = 0.25, shift = {-7.5, -7.5}},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-rennea",
-    order = "za",
 }:add_unlock("rennea-mk04")
 
 RECIPE{
@@ -393,8 +371,6 @@ RECIPE{
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk04.png", icon_size = 64},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-rennea",
-    order = "za",
 }:add_unlock("rennea-mk04"):replace_ingredient("filtration-media", "stone-wool")
 
 RECIPE{
@@ -419,5 +395,5 @@ RECIPE{
     },
     icon_size = 64,
     subgroup = "py-alienlife-rennea",
-    order = "za",
+    order = "c-aa-seeds-mk04-seperation",
 }:add_unlock("rennea-mk04")

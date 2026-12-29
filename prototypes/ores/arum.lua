@@ -4,8 +4,9 @@ ENTITY{
     category = "arum",
     icon = "__pyalienlifegraphics__/graphics/icons/cadaveric-arum.png",
     icon_size = 64,
-    flags = {"placeable-neutral"},
-    order = "a-b-a",
+    flags = {"placeable-neutral", "always-show"},
+    subgroup = "py-alienlife-cadaveric",
+    order = "x",
     map_color = {r = 0.827, g = 1.0, b = 0.686},
     minable = {
 

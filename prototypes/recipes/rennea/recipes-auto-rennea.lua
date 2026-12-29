@@ -2,7 +2,7 @@ py.autorecipes{
     name = "rennea",
     categories = {"rennea"},
     subgroup = "py-alienlife-rennea",
-    order = "a",
+    order = "b-rennea",
     number_icons = true,
     mats =
     {

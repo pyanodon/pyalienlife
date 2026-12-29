@@ -2,7 +2,7 @@ py.autorecipes{
     name = "navens",
     categories = {"navens"},
     subgroup = "py-alienlife-navens",
-    order = "b",
+    order = "b-navens",
     number_icons = true,
     mats =
     {

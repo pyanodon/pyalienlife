@@ -21,6 +21,8 @@ RECIPE{
         {type = "item", name = "tuuphra", amount = 2},
     },
     icons = py.composite_icon("tuuphra", "tuuphra-codex"),
+    subgroup = "py-alienlife-tuuphra",
+    order = "a-sample",
 }:add_unlock("tuuphra")
 
 RECIPE{

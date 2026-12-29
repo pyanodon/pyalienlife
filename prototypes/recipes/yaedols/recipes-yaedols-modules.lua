@@ -22,15 +22,13 @@ RECIPE{
         {type = "item", name = "yaedols",      amount = 1, independent_probability = 0.5,  ignored_by_productivity = 1},
         --{type = 'item', name = 'barrel', amount = 7},
     },
-    --main_product = "yaedols-mk02",
+    main_product = "yaedols-mk02",
     icons =
     {
         {icon = "__pyalienlifegraphics2__/graphics/icons/c-mk02.png", icon_size = 64},
         {icon = "__pyalienlifegraphics__/graphics/icons/yaedols.png", icon_size = 64, scale = 0.35},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-yaedols",
-    order = "za",
 }:add_unlock("yaedols-mk02")
 
 RECIPE{
@@ -55,11 +53,11 @@ RECIPE{
     icons =
     {
         {icon = "__pyalienlifegraphics__/graphics/icons/yaedols.png",   icon_size = 64},
-        {icon = "__pyalienlifegraphics__/graphics/icons/over-mk02.png", icon_size = 64},
+        {icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk02.png", icon_size = 64, scale = 0.25, shift = {-7.5, -7.5}},
     },
     icon_size = 64,
     subgroup = "py-alienlife-yaedols",
-    order = "za",
+    order = "e-breeder-mk02",
 }:add_unlock("yaedols-mk02")
 
 RECIPE{
@@ -98,15 +96,13 @@ RECIPE{
         {type = "item", name = "yaedols",      amount = 1, independent_probability = 0.6},
         --{type = 'item', name = 'barrel', amount = 7},
     },
-    --main_product = "yaedols-mk03",
+    main_product = "yaedols-mk03",
     icons =
     {
         {icon = "__pyalienlifegraphics2__/graphics/icons/c-mk03.png", icon_size = 64},
         {icon = "__pyalienlifegraphics__/graphics/icons/yaedols.png", icon_size = 64, scale = 0.35},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-yaedols",
-    order = "zb",
 }:add_unlock("yaedols-mk03")
 
 RECIPE{
@@ -131,11 +127,11 @@ RECIPE{
     icons =
     {
         {icon = "__pyalienlifegraphics__/graphics/icons/yaedols.png",   icon_size = 64},
-        {icon = "__pyalienlifegraphics__/graphics/icons/over-mk03.png", icon_size = 64},
+        {icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk03.png", icon_size = 64, scale = 0.25, shift = {-7.5, -7.5}},
     },
     icon_size = 64,
     subgroup = "py-alienlife-yaedols",
-    order = "za",
+    order = "e-breeder-mk03",
 }:add_unlock("yaedols-mk03")
 
 RECIPE{
@@ -174,15 +170,13 @@ RECIPE{
         {type = "item", name = "yaedols",      amount = 1, independent_probability = 0.7},
         --{type = 'item', name = 'barrel', amount = 7},
     },
-    --main_product = "yaedols-mk04",
+    main_product = "yaedols-mk04",
     icons =
     {
         {icon = "__pyalienlifegraphics2__/graphics/icons/c-mk04.png", icon_size = 64},
         {icon = "__pyalienlifegraphics__/graphics/icons/yaedols.png", icon_size = 64, scale = 0.35},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-yaedols",
-    order = "zc",
 }:add_unlock("yaedols-mk04")
 
 RECIPE{
@@ -207,11 +201,11 @@ RECIPE{
     icons =
     {
         {icon = "__pyalienlifegraphics__/graphics/icons/yaedols.png",   icon_size = 64},
-        {icon = "__pyalienlifegraphics__/graphics/icons/over-mk04.png", icon_size = 64},
+        {icon = "__pyalienlifegraphics__/graphics/icons/evolution-mk04.png", icon_size = 64, scale = 0.25, shift = {-7.5, -7.5}},
     },
     icon_size = 64,
     subgroup = "py-alienlife-yaedols",
-    order = "za",
+    order = "e-breeder-mk04",
 }:add_unlock("yaedols-mk04")
 
 RECIPE{

@@ -24,15 +24,13 @@ RECIPE{
         {type = "item", name = "kicalk-seeds-mk02", amount = 1, independent_probability = 0.02},
         {type = "item", name = "kicalk",            amount = 1, independent_probability = 0.5,  ignored_by_productivity = 1},
     },
-    main_product = "kicalk-seeds-mk02",
+    main_product = "kicalk-mk02",
     icons =
     {
         {icon = "__pyalienlifegraphics2__/graphics/icons/c-mk02.png", icon_size = 64},
         {icon = "__pyalienlifegraphics__/graphics/icons/kicalk.png",  icon_size = 64, scale = 0.35},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-kicalk",
-    order = "za",
 }:add_unlock("kicalk-mk02")
 
 RECIPE{
@@ -62,7 +60,7 @@ RECIPE{
     },
     icon_size = 64,
     subgroup = "py-alienlife-kicalk",
-    order = "za",
+    order = "e-breeder-mk02",
 }:add_unlock("kicalk-mk02")
 
 RECIPE{
@@ -103,15 +101,13 @@ RECIPE{
         {type = "item", name = "kicalk",            amount = 1, independent_probability = 0.6},
         --{type = 'item', name = 'barrel', amount = 7},
     },
-    --main_product = "kicalk-mk03",
+    main_product = "kicalk-mk03",
     icons =
     {
         {icon = "__pyalienlifegraphics2__/graphics/icons/c-mk03.png", icon_size = 64},
         {icon = "__pyalienlifegraphics__/graphics/icons/kicalk.png",  icon_size = 64, scale = 0.35},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-kicalk",
-    order = "zb",
 }:add_unlock("kicalk-mk03")
 
 RECIPE{
@@ -144,7 +140,7 @@ RECIPE{
     },
     icon_size = 64,
     subgroup = "py-alienlife-kicalk",
-    order = "zb",
+    order = "e-breeder-mk03",
 }:add_unlock("kicalk-mk03")
 
 RECIPE{
@@ -185,15 +181,13 @@ RECIPE{
         {type = "item", name = "kicalk",            amount = 1, independent_probability = 0.7},
         --{type = 'item', name = 'barrel', amount = 7},
     },
-    --main_product = "kicalk-mk04",
+    main_product = "kicalk-mk04",
     icons =
     {
         {icon = "__pyalienlifegraphics2__/graphics/icons/c-mk04.png", icon_size = 64},
         {icon = "__pyalienlifegraphics__/graphics/icons/kicalk.png",  icon_size = 64, scale = 0.35},
     },
     icon_size = 64,
-    subgroup = "py-alienlife-kicalk",
-    order = "zc",
 }:add_unlock("kicalk-mk04")
 
 RECIPE{
@@ -230,7 +224,7 @@ RECIPE{
     },
     --icon_size = 64,
     subgroup = "py-alienlife-kicalk",
-    order = "zc",
+    order = "e-breeder-mk04",
 }:add_unlock("kicalk-mk04")
 
 RECIPE{
